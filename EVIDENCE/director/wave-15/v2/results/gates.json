@@ -1,0 +1,300 @@
+{
+  "extra": {
+    "CI10-24.tap": 24,
+    "UI04-45.tap": 45,
+    "FL-I01-12.tap": 12
+  },
+  "preparedMovement": {
+    "simulatedSeconds": 89.99999999999703,
+    "movementInputs": 1800,
+    "segments": 90,
+    "pathLength": 138.84524227798448,
+    "longestStop": 0,
+    "minimumOneSecondTravel": 0.3696855086218035,
+    "netShift": 5.365810952219946,
+    "cells": [
+      "CELL_MEMBRANE_NURSERY_001"
+    ],
+    "maximumPermittedStationarySeconds": 1,
+    "pass": true
+  },
+  "in06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "ci10": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+  "windows": {
+    "c01": {
+      "verdict": "PASS",
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "platform": "win32",
+      "headless": true,
+      "assertions": 18,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "build": {
+      "status": 0,
+      "elapsedSeconds": 38.6043337,
+      "timeoutSeconds": 240,
+      "byteParity": true,
+      "files": 543,
+      "pinnedCount": 541,
+      "actualCount": 541,
+      "archiveCount": 543,
+      "oldExtra": [
+        "build.log",
+        "summary.json"
+      ],
+      "newExtra": [],
+      "differences": []
+    },
+    "deterministic": [
+      {
+        "id": "launch-focused",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 11
+      },
+      {
+        "id": "pi03-contact",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 9
+      },
+      {
+        "id": "director-compatibility",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 9
+      },
+      {
+        "id": "production-build",
+        "exitCode": null,
+        "verdict": "FAIL",
+        "passed": 0
+      },
+      {
+        "id": "maintained",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 245
+      },
+      {
+        "id": "verifyWave1CoreProfiles",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "checkC63HubRouteAccess",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "validateRecipeDataLoad",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "smokeHC031W1StabilizedAimLocalContact",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "smokeHC031U21RelationshipIntentLatch",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "validateLS1BLivingSiltMaterialCycle",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "validateHC016QTenderCompanion",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "validateHC031C2FragmentFieldCapture",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "validateHC031DRuptureConsequence",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 0
+      },
+      {
+        "id": "smokeLS1E1",
+        "exitCode": 1,
+        "verdict": "BASELINE_EXCEPTION",
+        "passed": 0
+      },
+      {
+        "id": "smokeLS1E2",
+        "exitCode": 1,
+        "verdict": "BASELINE_EXCEPTION",
+        "passed": 0
+      },
+      {
+        "id": "pi04-runtime",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 15
+      },
+      {
+        "id": "ui03-owner-traces",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 5
+      },
+      {
+        "id": "director-revision-3",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 3
+      },
+      {
+        "id": "director-revision-4",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 5
+      },
+      {
+        "id": "conservation-accounting",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 4
+      },
+      {
+        "id": "nf06-geometry",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 8
+      },
+      {
+        "id": "pi05-restitution",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 19
+      },
+      {
+        "id": "director-revision-5",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 4
+      },
+      {
+        "id": "ui04-receiver-presentation",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 4
+      },
+      {
+        "id": "director-revision-6",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 6
+      },
+      {
+        "id": "pi06-tangential-impact",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 20
+      },
+      {
+        "id": "director-revision-7",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 6
+      },
+      {
+        "id": "nf02-pi04-analytical",
+        "exitCode": 0,
+        "verdict": "PASS",
+        "passed": 16
+      }
+    ],
+    "deterministicVerdict": "FAIL",
+    "freshPreparedGate": {
+      "passed": 10,
+      "total": 10
+    },
+    "originalPreparedGate": {
+      "passed": 10,
+      "total": 10
+    },
+    "journey": [
+      {
+        "file": "summary.json",
+        "sha256": "3aa47833b3ea566f2278d82cc47e70bafd7b14df31b4eaead2c1d9f25a57af2f",
+        "verdict": "PASS",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      }
+    ],
+    "ordinary": [
+      {
+        "file": "summary.json",
+        "sha256": "a6a6ea21b57317649f392bdf0a4a67ba74ae73847b307ea43697e406192de8c5",
+        "verdict": "PASS",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      }
+    ]
+  },
+  "hosted": {
+    "exactOriginalCI10": {
+      "launch-focused": 11,
+      "pi03-contact": 9,
+      "director-compatibility": 9,
+      "maintained": 245,
+      "pi04-runtime": 15,
+      "ui03-owner-traces": 5,
+      "director-revision-3": 3,
+      "director-revision-4": 5,
+      "conservation-accounting": 4,
+      "nf06-geometry": 8,
+      "pi05-restitution": 19,
+      "director-revision-5": 4,
+      "ui04-receiver-presentation": 4,
+      "director-revision-6": 6,
+      "pi06-tangential-impact": 20,
+      "director-revision-7": 6,
+      "nf02-pi04-analytical": 16
+    },
+    "C01": {
+      "verdict": "PASS",
+      "source": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+      "platform": "linux",
+      "headless": true,
+      "assertions": 18,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "legacy": [
+      [
+        "smokeLS1E1",
+        "Cannot read properties of undefined (reading 'observe')"
+      ],
+      [
+        "smokeLS1E2",
+        "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+      ]
+    ],
+    "newV2Run": false
+  }
+}

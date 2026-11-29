@@ -1,0 +1,71 @@
+[
+  {
+    "base": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "name": "cx02",
+    "count": 6,
+    "log": "results/CX02-lock.tap",
+    "files": [
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/cx02/intent-lock.mjs",
+        "publishedPath": "lab/cx02/intent-lock.mjs",
+        "sha256": "74eddd02eedbf505efc1415f6d4497ef15f9adfee73f85ee076e50127d0928ec"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/cx02/intent-lock.test.mjs",
+        "publishedPath": "lab/cx02/intent-lock.test.mjs",
+        "sha256": "250a4a103b642f5f0cde9c6ca655ffb1c4b54a0cb47ea26b3275f972a81abb46"
+      }
+    ]
+  },
+  {
+    "base": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "name": "pi07-supported",
+    "count": 14,
+    "log": "results/PI07-supported.tap",
+    "files": [
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/pi07-supported/PI06-authenticated-source.json",
+        "publishedPath": "lab/pi07-supported/PI06-authenticated-source.json",
+        "sha256": "2ab7ce7bdd986665ddcf339b51b263b00a4cecf9be1daf696a2dd477f226b0bd"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/pi07-supported/pi07-sliding-reference.mjs",
+        "publishedPath": "lab/pi07-supported/pi07-sliding-reference.mjs",
+        "sha256": "50c3b31db05a1796a7700587253a4cd5c67209c6b9e435c6025978a795e95c7d"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/pi07-supported/pi07-sliding-reference.test.mjs",
+        "publishedPath": "lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "sha256": "e3b9a46b4d41311627d1c21eb0a4afea5e22a60573ebf3d7b0297351a44dae9a"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/pi07-supported/supported-pair.mjs",
+        "publishedPath": "lab/pi07-supported/supported-pair.mjs",
+        "sha256": "bb01643959da1b18b77873169e146ec728576ecd4bc05e55496f6dcbc01e3b86"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/pi07-supported/supported-pair.test.mjs",
+        "publishedPath": "lab/pi07-supported/supported-pair.test.mjs",
+        "sha256": "2746d76b57502c1ddace56d359396e016ac66dc8474a640e10281ae50068589e"
+      }
+    ]
+  },
+  {
+    "base": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "name": "fe-s01",
+    "count": 5,
+    "log": "results/FE-S01.tap",
+    "files": [
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/fe-s01/planar-reference.mjs",
+        "publishedPath": "lab/fe-s01/planar-reference.mjs",
+        "sha256": "3b65af1b2c535543c09c2be83a9fef86b9dc3761dc07b394a392ac3674a2d1be"
+      },
+      {
+        "checkoutPath": "BLOB_BOT_SERIES1/director/experiments/fe-s01/planar-reference.test.mjs",
+        "publishedPath": "lab/fe-s01/planar-reference.test.mjs",
+        "sha256": "c7b7962e0ccaf1470952d9880454fc44275c4332a156313c7de925fa551b2a61"
+      }
+    ]
+  }
+]
