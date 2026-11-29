@@ -1,0 +1,66 @@
+name: BLOB Wave 15 v3 v2 qualification
+on:
+  push:
+    branches: [candidate/w15-v3-qualification]
+permissions:
+  contents: read
+env:
+  BLOB_EVIDENCE_SHA: 1be9097d00510d4f9e099e1fa88cf12ada9cb7f4
+  BLOB_BASELINE_SHA: 1d4e4c649723a10288dc18accd99a60cbaeb9d5a
+  BLOB_CI10_SHA: 286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56
+  BLOB_BOT_CHROMIUM_ARGS: '["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader"]'
+jobs:
+  windows-fixture-port:
+    name: Published v2 fixtures on pinned Linux
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.14.0'
+      - name: Verify and run the byte-exact v2 fixtures
+        run: node EVIDENCE/director/wave-15/v3/ci/qualify-v2.mjs deterministic
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: blob-w15v3-v2-fixtures
+          path: W15_V3_RESULTS/
+          if-no-files-found: warn
+          retention-days: 14
+  native-cx02-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.14.0'
+      - name: Provision exact IN05 host and pinned Chromium
+        run: |
+          set -euo pipefail
+          echo "PLAYWRIGHT_BROWSERS_PATH=$RUNNER_TEMP/blob-w15v3-chromium" >> "$GITHUB_ENV"
+          export PLAYWRIGHT_BROWSERS_PATH="$RUNNER_TEMP/blob-w15v3-chromium"
+          git worktree add --detach "$RUNNER_TEMP/blob-w15v3-in05" "$BLOB_BASELINE_SHA"
+          test "$(git -C "$RUNNER_TEMP/blob-w15v3-in05" rev-parse HEAD)" = "$BLOB_BASELINE_SHA"
+          git show "$BLOB_CI10_SHA:scripts/ci08-verify.mjs" > "$RUNNER_TEMP/blob-w15v3-ci08-verify.mjs"
+          cd "$RUNNER_TEMP/blob-w15v3-in05"
+          node "$RUNNER_TEMP/blob-w15v3-ci08-verify.mjs" --install
+          npm ci --prefix BLOB_BOT_SERIES1 --no-audit --no-fund
+          node BLOB_BOT_SERIES1/node_modules/playwright/cli.js install --with-deps chromium
+          git diff --exit-code
+      - name: Replay the exact v2 CX02 staged browser cases
+        run: node EVIDENCE/director/wave-15/v3/ci/qualify-v2.mjs browser "$RUNNER_TEMP/blob-w15v3-in05"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: blob-w15v3-v2-cx02-browser
+          path: W15_V3_RESULTS/
+          if-no-files-found: warn
+          retention-days: 14
