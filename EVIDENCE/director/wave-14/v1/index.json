@@ -1,0 +1,16 @@
+{
+  "verdict": "WAVE 14 PARTIAL QUALIFICATION — ISOLATED MATERIAL PATHWAY QUALIFIED, CONTACT ARCHITECTURE ADVANCED",
+  "governing": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+  "previous": "310b827c5a2f446beb33c60545bdf17a9b6e204d",
+  "isolatedCandidate": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "tooling": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+  "scenarioRevision": 7,
+  "fingerprint": "6836ece217438eafce0f94dc55f4dbe7ad12e3ff3d9a3f79181914829ca5fff3",
+  "priorEvidence": "b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc",
+  "regression": "CI09-verified.json",
+  "manifest": "IN05-C1-manifest.json",
+  "patch": "IN05-C1.patch",
+  "publishedArchitectureStatus": "PARTIAL_SOURCE",
+  "recordings": "recordings.json",
+  "protected": "protected-state.json"
+}

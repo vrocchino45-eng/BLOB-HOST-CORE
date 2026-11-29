@@ -1,0 +1,62 @@
+{
+  "verdict": "PASS",
+  "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+  "originalHead": "d7517ee78361bed2c50dc726472b9a2aa099331a",
+  "indexIdentical": true,
+  "originalClean": true,
+  "main": "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+  "connection61": "26e8cda5e8237252a822cba271849076252da1da",
+  "protectedRefsIdentical": true,
+  "recoveryFiles": 91,
+  "priorEvidenceFiles": 107,
+  "verifiedWorktreeHeads": [
+    {
+      "worktree": "in04",
+      "head": "3d0f4eef0e9b7f216c953da31189e08ba979fb83"
+    },
+    {
+      "worktree": "pi07",
+      "head": "3aa9341b14332299683006ecb3abcadcc61f5dbe"
+    },
+    {
+      "worktree": "pi08",
+      "head": "b85868b0785fa62042fb0ba09b15c464e019f146"
+    },
+    {
+      "worktree": "flow",
+      "head": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+    },
+    {
+      "worktree": "topology",
+      "head": "96f74927981a4abc12dbac61c916257188fa1c4f"
+    },
+    {
+      "worktree": "mp09",
+      "head": "3d0f4eef0e9b7f216c953da31189e08ba979fb83"
+    },
+    {
+      "worktree": "architecture",
+      "head": "81ea03afca9ad876fc1ce8def453c15181085283"
+    },
+    {
+      "worktree": "pf10",
+      "head": "3d0f4eef0e9b7f216c953da31189e08ba979fb83"
+    },
+    {
+      "worktree": "publication",
+      "head": "b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc"
+    },
+    {
+      "worktree": "in05",
+      "head": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+    },
+    {
+      "worktree": "ci09",
+      "head": "d0985452c018af0cda3d7f6093aeb452e85c303f"
+    },
+    {
+      "worktree": "revision3",
+      "head": "133c979aa0fd420eeede40d51df55c7bda668663"
+    }
+  ]
+}

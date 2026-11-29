@@ -1,0 +1,296 @@
+{
+  "verdict": "PASS",
+  "source": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+  "candidate": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "counts": {
+    "launch-focused": 11,
+    "pi03-contact": 9,
+    "director-compatibility": 9,
+    "maintained": 245,
+    "pi04-runtime": 15,
+    "ui03-owner-traces": 5,
+    "director-revision-3": 3,
+    "director-revision-4": 5,
+    "conservation-accounting": 4,
+    "nf06-geometry": 8,
+    "pi05-restitution": 19,
+    "director-revision-5": 4,
+    "ui04-receiver-presentation": 4,
+    "director-revision-6": 6,
+    "pi06-tangential-impact": 20,
+    "director-revision-7": 6,
+    "nf02-pi04-analytical": 16
+  },
+  "supplemental": 9,
+  "ui04": 45,
+  "flow": 12,
+  "exceptions": [
+    [
+      "smokeLS1E1",
+      "Cannot read properties of undefined (reading 'observe')"
+    ],
+    [
+      "smokeLS1E2",
+      "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+    ]
+  ],
+  "c01": {
+    "windows": {
+      "verdict": "PASS",
+      "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+      "platform": "win32",
+      "headless": true,
+      "assertions": 18,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "linux": {
+      "verdict": "PASS",
+      "source": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+      "platform": "linux",
+      "headless": true,
+      "assertions": 18,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "windowsDirectory": "CI09-C01-local"
+  },
+  "mounted": {
+    "pi04": true,
+    "pi05": true,
+    "pi06": true,
+    "legacyBrowserCases": 9,
+    "pi06BrowserCases": 12,
+    "shelf": "PASS"
+  },
+  "buildFiles": 541,
+  "hosted": {
+    "deterministic": {
+      "kind": "deterministic",
+      "source": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+      "run": {
+        "id": 46215660187,
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660187",
+        "attempt": 1,
+        "conclusion": "success"
+      },
+      "jobs": [
+        {
+          "id": 141199063480,
+          "conclusion": "success",
+          "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660187/job/141199063480",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install from the committed lockfile",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run runtime, numerical and pinned Director verification",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run FL-I01 and the 45 UI04 cases",
+              "conclusion": "success"
+            },
+            {
+              "name": "Upload verification evidence",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15291677637,
+          "filename": "CI09-deterministic-attempt-1-15291677637.zip",
+          "listing": [
+            "FL-I01.json",
+            "FL-I01.log",
+            "UI04.log",
+            "checkC63HubRouteAccess.log",
+            "conservation-accounting.log",
+            "director-compatibility.log",
+            "director-revision-3.log",
+            "director-revision-4.log",
+            "director-revision-6.log",
+            "director-revision-7.log",
+            "launch-focused.log",
+            "director-revision-5.log",
+            "maintained.log",
+            "mounted.json",
+            "nf02-pi04-analytical.log",
+            "nf06-geometry.log",
+            "pi03-contact.log",
+            "pi04-runtime.log",
+            "pi05-mounted.json",
+            "pi05-restitution.log",
+            "pi06-mounted.json",
+            "pi06-tangential-impact.log",
+            "production-build.log",
+            "smokeHC031U21RelationshipIntentLatch.log",
+            "smokeHC031W1StabilizedAimLocalContact.log",
+            "smokeLS1E1.log",
+            "smokeLS1E2.log",
+            "summary.json",
+            "ui04-receiver-presentation.log",
+            "ui03-owner-traces.log",
+            "validateHC016QTenderCompanion.log",
+            "validateHC031C2FragmentFieldCapture.log",
+            "validateHC031DRuptureConsequence.log",
+            "validateLS1BLivingSiltMaterialCycle.log",
+            "validateRecipeDataLoad.log",
+            "verifyWave1CoreProfiles.log"
+          ],
+          "sha256": "c2ec1ece01e70c80d9bfd2f0dc183194555961fc012964a945c9931b5ac72f90",
+          "bytes": 105301,
+          "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660187/artifacts/15291677637",
+          "expiresAt": "2026-12-13T02:25:33Z"
+        }
+      ],
+      "archive": "CI09-deterministic-attempt-1"
+    },
+    "chromium": {
+      "kind": "chromium",
+      "source": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+      "run": {
+        "id": 46215660191,
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660191",
+        "attempt": 1,
+        "conclusion": "success"
+      },
+      "jobs": [
+        {
+          "id": 141199063484,
+          "conclusion": "success",
+          "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660191/job/141199063484",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Set the runner-scoped Chromium cache",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install both locked dependency sets",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install the Playwright-locked Chromium",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run the bounded staged browser case",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pinned PI04 and PI05 browser controls on IN05",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pinned PI06 tangential impact browser cases",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify receiver-confirmed Shelf cue",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15292045162,
+          "filename": "CI09-chromium-attempt-1-15292045162.zip",
+          "listing": [
+            "CI09_SHELF_RESULTS/UI04-browser.json",
+            "CI09_SHELF_RESULTS/UI04-accepted.png",
+            "CI09_MOUNTED_RESULTS/summary.json",
+            "CI09_LEGACY_RESULTS/summary.json",
+            "CI09_CHROMIUM_RESULTS/C01.json",
+            "CI09_CHROMIUM_RESULTS/browser.log",
+            "CI09_CHROMIUM_RESULTS/summary.json"
+          ],
+          "sha256": "1047ce098dac87123cf8d0e2e970f05df63f2e216e108d7d28502be9bdf95afb",
+          "bytes": 317273,
+          "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46215660191/artifacts/15292045162",
+          "expiresAt": "2026-12-13T02:27:19Z"
+        }
+      ],
+      "archive": "CI09-chromium-attempt-1"
+    }
+  },
+  "build": {
+    "files": 541,
+    "windowsLinuxExact": true,
+    "exactPromotedOutputs": true,
+    "selectorsCompiledOut": true,
+    "ordinaryFixtureUnavailable": true
+  },
+  "ordinary": {
+    "mountedPhysicsExact": true,
+    "receiptsAndEightQ": true
+  },
+  "scenario": {
+    "revision": 7,
+    "fingerprint": "6836ece217438eafce0f94dc55f4dbe7ad12e3ff3d9a3f79181914829ca5fff3",
+    "changed": false
+  }
+}

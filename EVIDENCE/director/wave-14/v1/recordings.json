@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "filename": "Wave14-MP09-contact-representation.webm",
+      "source": "recordings/Wave14-MP09-contact-representation.webm",
+      "bytes": 2539091,
+      "sha256": "1497457df178b44d5ffc33789f386c67a4fa9e69b6484ccd982f4435384cbd2d",
+      "durationSeconds": 60,
+      "evidenceClass": "Matched visual diagnostic",
+      "sources": [
+        "3d0f4eef0e9b7f216c953da31189e08ba979fb83"
+      ],
+      "description": "Three treatments, four views and three owner phases from the same step in each comparison.",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/releases/download/director-wave-14-evidence-v1/Wave14-MP09-contact-representation.webm"
+    },
+    {
+      "filename": "Wave14-FL-I01-two-material-pathway.webm",
+      "source": "recordings/Wave14-FL-I01-two-material-pathway.webm",
+      "bytes": 1733165,
+      "sha256": "b5f57eb79ca7d746508b762bfbf7da90691e35f80a6e0acd34b333a2e951faad",
+      "durationSeconds": 60,
+      "evidenceClass": "Executable numerical-flow witness",
+      "sources": [
+        "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+      ],
+      "description": "Matched conductive, higher-conductivity, incompatible and capped pathways. Steps 5–7 briefly open the seam in compatible paths.",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/releases/download/director-wave-14-evidence-v1/Wave14-FL-I01-two-material-pathway.webm"
+    },
+    {
+      "filename": "Wave14-IN04-IN05-ordinary-parity.webm",
+      "source": "recordings/Wave14-IN04-IN05-ordinary-parity.webm",
+      "bytes": 1795900,
+      "sha256": "694ac37eac2a2300924f9ccbcbce7839afa9501103d643ed0fa20a722b38c0ac",
+      "durationSeconds": 60,
+      "evidenceClass": "Staged ordinary-gameplay parity",
+      "sources": [
+        "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+        "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+      ],
+      "description": "Paired staged ordinary-mode browser captures with no laboratory selector. Native timestamps are retained separately.",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/releases/download/director-wave-14-evidence-v1/Wave14-IN04-IN05-ordinary-parity.webm"
+    }
+  ],
+  "policy": "Short annotated visual and engineering evidence. Native time coordinates in manifests. Editorial playback holds.",
+  "retention": "Three public evidence release assets. Actions artifact access can expire or require GitHub sign-in."
+}

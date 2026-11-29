@@ -1,0 +1,281 @@
+{
+  "verdict": "INCONCLUSIVE",
+  "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+  "inputPlan": [
+    "warm-seed",
+    "cold-a",
+    "warm-a",
+    "cold-b",
+    "warm-b"
+  ],
+  "originalFailure": "Navigation had returned before application probe wait exceeded the original effective 30-second limit. Zero recorded assertions.",
+  "carriedPins": [
+    "source",
+    "platform",
+    "headless",
+    "timeoutSeconds",
+    "playwright",
+    "chromium",
+    "chromiumRevision",
+    "webGLRendererOnSameLaunchFlags",
+    "scope"
+  ],
+  "samples": [
+    {
+      "name": "warm-seed",
+      "outcome": "PASS",
+      "assertions": 18,
+      "stages": {
+        "Vite": {
+          "wallMs": 2839.4906,
+          "nodeCpuMs": 1297
+        },
+        "Browser": {
+          "wallMs": 14698.2935,
+          "nodeCpuMs": 18923
+        },
+        "Navigation": {
+          "wallMs": 23126.207000000002,
+          "nodeCpuMs": 18563
+        },
+        "Probe waiting": {
+          "wallMs": 4032.1523999999918,
+          "nodeCpuMs": 375
+        },
+        "Scenario readiness": {
+          "wallMs": 24612.4672,
+          "nodeCpuMs": 984
+        },
+        "18 assertions": {
+          "wallMs": 1270.2844999999943,
+          "nodeCpuMs": 235
+        }
+      },
+      "timeoutObserved": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "wallMs": 148265.2764,
+      "phaseRows": 11
+    },
+    {
+      "name": "cold-a",
+      "outcome": "PASS",
+      "assertions": 18,
+      "stages": {
+        "Vite": {
+          "wallMs": 2498.9352000000003,
+          "nodeCpuMs": 1282
+        },
+        "Browser": {
+          "wallMs": 6667.6241,
+          "nodeCpuMs": 11735
+        },
+        "Navigation": {
+          "wallMs": 20569.996499999994,
+          "nodeCpuMs": 21797
+        },
+        "Probe waiting": {
+          "wallMs": 3261.827900000004,
+          "nodeCpuMs": 454
+        },
+        "Scenario readiness": {
+          "wallMs": 23035.617599999998,
+          "nodeCpuMs": 1031
+        },
+        "18 assertions": {
+          "wallMs": 1065.2706000000035,
+          "nodeCpuMs": 156
+        }
+      },
+      "timeoutObserved": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "wallMs": 126923.1233,
+      "phaseRows": 11
+    },
+    {
+      "name": "warm-a",
+      "outcome": "PASS",
+      "assertions": 18,
+      "stages": {
+        "Vite": {
+          "wallMs": 3215.2958999999996,
+          "nodeCpuMs": 1172
+        },
+        "Browser": {
+          "wallMs": 4163.074299999999,
+          "nodeCpuMs": 7031
+        },
+        "Navigation": {
+          "wallMs": 11882.059500000003,
+          "nodeCpuMs": 13969
+        },
+        "Probe waiting": {
+          "wallMs": 3246.720699999998,
+          "nodeCpuMs": 250
+        },
+        "Scenario readiness": {
+          "wallMs": 22300.7181,
+          "nodeCpuMs": 1859
+        },
+        "18 assertions": {
+          "wallMs": 889.5051999999996,
+          "nodeCpuMs": 156
+        }
+      },
+      "timeoutObserved": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "wallMs": 121424.9646,
+      "phaseRows": 11
+    },
+    {
+      "name": "cold-b",
+      "outcome": "PASS",
+      "assertions": 18,
+      "stages": {
+        "Vite": {
+          "wallMs": 1857.0310999999997,
+          "nodeCpuMs": 1032
+        },
+        "Browser": {
+          "wallMs": 9760.5132,
+          "nodeCpuMs": 13281
+        },
+        "Navigation": {
+          "wallMs": 17909.229600000006,
+          "nodeCpuMs": 14921
+        },
+        "Probe waiting": {
+          "wallMs": 4591.622499999998,
+          "nodeCpuMs": 1281
+        },
+        "Scenario readiness": {
+          "wallMs": 26047.59199999999,
+          "nodeCpuMs": 1407
+        },
+        "18 assertions": {
+          "wallMs": 1440.8966000000073,
+          "nodeCpuMs": 110
+        }
+      },
+      "timeoutObserved": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "wallMs": 142539.7503,
+      "phaseRows": 11
+    },
+    {
+      "name": "warm-b",
+      "outcome": "PASS",
+      "assertions": 18,
+      "stages": {
+        "Vite": {
+          "wallMs": 1911.7244999999998,
+          "nodeCpuMs": 969
+        },
+        "Browser": {
+          "wallMs": 4278.776499999999,
+          "nodeCpuMs": 6874
+        },
+        "Navigation": {
+          "wallMs": 24617.916400000002,
+          "nodeCpuMs": 21766
+        },
+        "Probe waiting": {
+          "wallMs": 4850.718999999997,
+          "nodeCpuMs": 281
+        },
+        "Scenario readiness": {
+          "wallMs": 26824.8378,
+          "nodeCpuMs": 1813
+        },
+        "18 assertions": {
+          "wallMs": 1302.3242000000027,
+          "nodeCpuMs": 156
+        }
+      },
+      "timeoutObserved": false,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "wallMs": 132704.65189999994,
+      "phaseRows": 11
+    }
+  ],
+  "ranges": {
+    "cold": {
+      "Vite": {
+        "count": 2,
+        "min": 1857.0310999999997,
+        "median": 2177.98315,
+        "max": 2498.9352000000003
+      },
+      "Browser": {
+        "count": 2,
+        "min": 6667.6241,
+        "median": 8214.06865,
+        "max": 9760.5132
+      },
+      "Navigation": {
+        "count": 2,
+        "min": 17909.229600000006,
+        "median": 19239.61305,
+        "max": 20569.996499999994
+      },
+      "Probe waiting": {
+        "count": 2,
+        "min": 3261.827900000004,
+        "median": 3926.7252000000008,
+        "max": 4591.622499999998
+      },
+      "Scenario readiness": {
+        "count": 2,
+        "min": 23035.617599999998,
+        "median": 24541.604799999994,
+        "max": 26047.59199999999
+      },
+      "18 assertions": {
+        "count": 2,
+        "min": 1065.2706000000035,
+        "median": 1253.0836000000054,
+        "max": 1440.8966000000073
+      }
+    },
+    "warm": {
+      "Vite": {
+        "count": 2,
+        "min": 1911.7244999999998,
+        "median": 2563.5101999999997,
+        "max": 3215.2958999999996
+      },
+      "Browser": {
+        "count": 2,
+        "min": 4163.074299999999,
+        "median": 4220.925399999999,
+        "max": 4278.776499999999
+      },
+      "Navigation": {
+        "count": 2,
+        "min": 11882.059500000003,
+        "median": 18249.987950000002,
+        "max": 24617.916400000002
+      },
+      "Probe waiting": {
+        "count": 2,
+        "min": 3246.720699999998,
+        "median": 4048.7198499999977,
+        "max": 4850.718999999997
+      },
+      "Scenario readiness": {
+        "count": 2,
+        "min": 22300.7181,
+        "median": 24562.77795,
+        "max": 26824.8378
+      },
+      "18 assertions": {
+        "count": 2,
+        "min": 889.5051999999996,
+        "median": 1095.9147000000012,
+        "max": 1302.3242000000027
+      }
+    }
+  },
+  "sampleOverheadMs": 0.03447214166666667,
+  "overheadScope": "Node timestamp, CPU/RSS sampling and JSON formatting only. Log pipe and browser scheduling costs unmeasured.",
+  "note": "Bounded serialized cache trials, two per treatment. The process CPU counters exclude Chromium children. GPU backend identity is available but GPU occupancy is unmeasured."
+}

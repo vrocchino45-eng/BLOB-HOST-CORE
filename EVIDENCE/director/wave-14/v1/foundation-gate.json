@@ -1,0 +1,56 @@
+{
+  "scope": "Ten fresh runs of the existing prepared native Silt-entry/return owner fixture, with labels parity. Not ten uncontrolled human attempts.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 2,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 3,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 4,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 5,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 6,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 7,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 8,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 9,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 10,
+      "pass": true,
+      "exit": 0
+    }
+  ],
+  "pass": 10
+}

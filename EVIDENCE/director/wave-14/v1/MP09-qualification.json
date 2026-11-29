@@ -1,0 +1,284 @@
+{
+  "verdict": "DIAGNOSTIC_ONLY",
+  "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+  "reference": "310b827c5a2f446beb33c60545bdf17a9b6e204d",
+  "matchedOriginalGeometry": true,
+  "physicalStateParity": true,
+  "nativeGrainRendersUnchanged": true,
+  "sameAuthoredMaterialFamily": true,
+  "frames": 36,
+  "identity": [
+    "silt-grain-01",
+    "silt-grain-02"
+  ],
+  "ordinaryClutterControl": "Pre-contact and post-contact pixel equality across treatments.",
+  "projectionToleranceAcrossBuildsPx": 0.001,
+  "initialVerification": "An exact cross-build projected-pixel comparison differed by 0.000066 pixels in the close view. Per-treatment pixels and physical owner state retain exact checks.",
+  "humanRecognition": "OPEN",
+  "cases": [
+    {
+      "phase": "approach",
+      "view": "normal-facing",
+      "frame": 415,
+      "seconds": 9.698500000000065,
+      "centerPixels": 203.11759050759892,
+      "files": [
+        {
+          "name": "equal-approach-normal-facing-A.png",
+          "sha256": "61ba548ee6452685201b15a5127738310665e530d06b173b618aaa760ec6462c"
+        },
+        {
+          "name": "equal-approach-normal-facing-B.png",
+          "sha256": "61ba548ee6452685201b15a5127738310665e530d06b173b618aaa760ec6462c"
+        },
+        {
+          "name": "equal-approach-normal-facing-C.png",
+          "sha256": "61ba548ee6452685201b15a5127738310665e530d06b173b618aaa760ec6462c"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "approach",
+      "view": "oblique",
+      "frame": 415,
+      "seconds": 9.698500000000065,
+      "centerPixels": 34.71425716202955,
+      "files": [
+        {
+          "name": "equal-approach-oblique-A.png",
+          "sha256": "5579bd6b4770a1937e72d85688481aad5fd1d181e34bce2af2e33f2f6f58d7f4"
+        },
+        {
+          "name": "equal-approach-oblique-B.png",
+          "sha256": "5579bd6b4770a1937e72d85688481aad5fd1d181e34bce2af2e33f2f6f58d7f4"
+        },
+        {
+          "name": "equal-approach-oblique-C.png",
+          "sha256": "5579bd6b4770a1937e72d85688481aad5fd1d181e34bce2af2e33f2f6f58d7f4"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "approach",
+      "view": "along-normal",
+      "frame": 415,
+      "seconds": 9.698500000000065,
+      "centerPixels": 6.939829797501028e-13,
+      "files": [
+        {
+          "name": "equal-approach-along-normal-A.png",
+          "sha256": "8b7d661986802950ed25c7b7e3ca92bc638794717f7df50b34f05ddfc3d177ae"
+        },
+        {
+          "name": "equal-approach-along-normal-B.png",
+          "sha256": "8b7d661986802950ed25c7b7e3ca92bc638794717f7df50b34f05ddfc3d177ae"
+        },
+        {
+          "name": "equal-approach-along-normal-C.png",
+          "sha256": "8b7d661986802950ed25c7b7e3ca92bc638794717f7df50b34f05ddfc3d177ae"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "approach",
+      "view": "ordinary-distance",
+      "frame": 415,
+      "seconds": 9.698500000000065,
+      "centerPixels": 16.52127185171569,
+      "files": [
+        {
+          "name": "equal-approach-ordinary-distance-A.png",
+          "sha256": "8ad84de13ba3aa8449c325163bb55ca35554612669a6a97d23b15d6cb7bd1aca"
+        },
+        {
+          "name": "equal-approach-ordinary-distance-B.png",
+          "sha256": "8ad84de13ba3aa8449c325163bb55ca35554612669a6a97d23b15d6cb7bd1aca"
+        },
+        {
+          "name": "equal-approach-ordinary-distance-C.png",
+          "sha256": "8ad84de13ba3aa8449c325163bb55ca35554612669a6a97d23b15d6cb7bd1aca"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "accepted",
+      "view": "normal-facing",
+      "frame": 425,
+      "seconds": 9.86516666666674,
+      "centerPixels": 74.20003132509,
+      "files": [
+        {
+          "name": "equal-accepted-normal-facing-A.png",
+          "sha256": "96f1a139ff04db2351e7a169ee5a04217b3b2e06dd84c462e329eab4d56cbcdb"
+        },
+        {
+          "name": "equal-accepted-normal-facing-B.png",
+          "sha256": "d7e06db9fbe546f5fd8085eef52d68874403180b9ed95aacb3ece9bb8dc8fbd9"
+        },
+        {
+          "name": "equal-accepted-normal-facing-C.png",
+          "sha256": "d757ececd254110fccf9f9593798ed1214262f30e83bd09a4b12f49652c50416"
+        }
+      ],
+      "accentVisibleDifference": true
+    },
+    {
+      "phase": "accepted",
+      "view": "oblique",
+      "frame": 425,
+      "seconds": 9.86516666666674,
+      "centerPixels": 7.077697263520319,
+      "files": [
+        {
+          "name": "equal-accepted-oblique-A.png",
+          "sha256": "e254cb35b137001d734cee475e31bbe60f4b360e557f1b3d87ef8ba2907d9745"
+        },
+        {
+          "name": "equal-accepted-oblique-B.png",
+          "sha256": "440978f82663cd5138121e011c8ea78c63e89c53c6370b319fe594e011c0f04b"
+        },
+        {
+          "name": "equal-accepted-oblique-C.png",
+          "sha256": "220fb4145631d6eeba5ccae008843033d0dcde4eb716c5c0e78b371c1ebafa78"
+        }
+      ],
+      "accentVisibleDifference": true
+    },
+    {
+      "phase": "accepted",
+      "view": "along-normal",
+      "frame": 425,
+      "seconds": 9.86516666666674,
+      "centerPixels": 0.7252979902054406,
+      "files": [
+        {
+          "name": "equal-accepted-along-normal-A.png",
+          "sha256": "47ef527d25cc8bc9207d5567c27e2ae5783a2bad36de1f5c8a044b21a15a4d5d"
+        },
+        {
+          "name": "equal-accepted-along-normal-B.png",
+          "sha256": "420d416f02e73409cd4728230c02e6626f3fb847ae8e61367fb85129cf0533e6"
+        },
+        {
+          "name": "equal-accepted-along-normal-C.png",
+          "sha256": "966acbaebbf332694b71ca3223911828d452ced7b1a7a99b26e2a10346a6a6d3"
+        }
+      ],
+      "accentVisibleDifference": true
+    },
+    {
+      "phase": "accepted",
+      "view": "ordinary-distance",
+      "frame": 425,
+      "seconds": 9.86516666666674,
+      "centerPixels": 6.293539640895308,
+      "files": [
+        {
+          "name": "equal-accepted-ordinary-distance-A.png",
+          "sha256": "000335fdb3fbc52562d844beabf9ec1307b5be71957834048bf993cba3ef27d1"
+        },
+        {
+          "name": "equal-accepted-ordinary-distance-B.png",
+          "sha256": "0878cc4bfc3bf550189ee0afb2928f7aacf5f0f67abb750a28d2348967c7726e"
+        },
+        {
+          "name": "equal-accepted-ordinary-distance-C.png",
+          "sha256": "529325d014e06ed435d73aac3ca388f07c3c64736df285da518ba861b139fe10"
+        }
+      ],
+      "accentVisibleDifference": true
+    },
+    {
+      "phase": "after",
+      "view": "normal-facing",
+      "frame": 450,
+      "seconds": 10.281833333333427,
+      "centerPixels": 112.79554851185749,
+      "files": [
+        {
+          "name": "equal-after-normal-facing-A.png",
+          "sha256": "8948b8e3e5be8452afba31e6893f22480526e3976931b36542d6e0defae8dd9c"
+        },
+        {
+          "name": "equal-after-normal-facing-B.png",
+          "sha256": "8948b8e3e5be8452afba31e6893f22480526e3976931b36542d6e0defae8dd9c"
+        },
+        {
+          "name": "equal-after-normal-facing-C.png",
+          "sha256": "8948b8e3e5be8452afba31e6893f22480526e3976931b36542d6e0defae8dd9c"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "after",
+      "view": "oblique",
+      "frame": 450,
+      "seconds": 10.281833333333427,
+      "centerPixels": 114.7611367247271,
+      "files": [
+        {
+          "name": "equal-after-oblique-A.png",
+          "sha256": "b73801b137464fca1a91002e186d7cef2acc31a9e8754f3bcff12e9ae9ee3851"
+        },
+        {
+          "name": "equal-after-oblique-B.png",
+          "sha256": "b73801b137464fca1a91002e186d7cef2acc31a9e8754f3bcff12e9ae9ee3851"
+        },
+        {
+          "name": "equal-after-oblique-C.png",
+          "sha256": "b73801b137464fca1a91002e186d7cef2acc31a9e8754f3bcff12e9ae9ee3851"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "after",
+      "view": "along-normal",
+      "frame": 450,
+      "seconds": 10.281833333333427,
+      "centerPixels": 161.22781029708455,
+      "files": [
+        {
+          "name": "equal-after-along-normal-A.png",
+          "sha256": "2ab0f851a155ac119fdd01ae128d29073b2a5ca953995168ecaa1914fa9b96f9"
+        },
+        {
+          "name": "equal-after-along-normal-B.png",
+          "sha256": "2ab0f851a155ac119fdd01ae128d29073b2a5ca953995168ecaa1914fa9b96f9"
+        },
+        {
+          "name": "equal-after-along-normal-C.png",
+          "sha256": "2ab0f851a155ac119fdd01ae128d29073b2a5ca953995168ecaa1914fa9b96f9"
+        }
+      ],
+      "accentVisibleDifference": false
+    },
+    {
+      "phase": "after",
+      "view": "ordinary-distance",
+      "frame": 450,
+      "seconds": 10.281833333333427,
+      "centerPixels": 8.892701573525182,
+      "files": [
+        {
+          "name": "equal-after-ordinary-distance-A.png",
+          "sha256": "db82d01a083e990e4063a1af4636c87827e7f36f7000183c3319855eac2c4164"
+        },
+        {
+          "name": "equal-after-ordinary-distance-B.png",
+          "sha256": "db82d01a083e990e4063a1af4636c87827e7f36f7000183c3319855eac2c4164"
+        },
+        {
+          "name": "equal-after-ordinary-distance-C.png",
+          "sha256": "db82d01a083e990e4063a1af4636c87827e7f36f7000183c3319855eac2c4164"
+        }
+      ],
+      "accentVisibleDifference": false
+    }
+  ]
+}

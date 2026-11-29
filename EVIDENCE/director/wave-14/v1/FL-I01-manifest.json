@@ -1,0 +1,31 @@
+{
+  "verdict": "PASS",
+  "base": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+  "isolatedBranch": "experiment/fl-i01",
+  "standaloneRuntime": "289fe381af6de9a011d69b2ed3aa9ce03f950bae",
+  "standaloneQualification": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "inventory": [
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.mjs",
+      "sha256": "87ca4f13841e5012e7af6ed82b6e45648e4da7801198cdea2f40dfc22f2e962e"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-fixtures.mjs",
+      "sha256": "490d7c1ea1763ac8a429a9c6d418ba513934648c48654672ce390730a714f5b0"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs",
+      "sha256": "074a6c4066ecebd476a73f95bdace14d8a4d6323ba9780de1c45435bdb5de8bf"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs",
+      "sha256": "8f39c40a6c01e0a8385e9d4247ec5239715c12ce314dc5cc3f5d7e33ae6dcc25"
+    }
+  ],
+  "patchSHA256": "e2bb90da835c9e8a4f44f1b62c9fb10f477dd03b4b4860a8aba48c38e3803c21",
+  "tree": "6e04aa44c140317b2b5942ca94cb67b59794ad6b",
+  "focusedTests": 12,
+  "productionChanges": [],
+  "scopedOwner": "Standalone fixed-potential fixture",
+  "persistence": "Same-session fixture watermark only"
+}

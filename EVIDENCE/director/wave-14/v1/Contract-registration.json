@@ -1,0 +1,76 @@
+{
+  "commits": [
+    {
+      "track": "pi07",
+      "base": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "doc": "daa583721d042df5ca92171d9e37c8468eff3015",
+      "test": "3aa9341b14332299683006ecb3abcadcc61f5dbe",
+      "files": [
+        {
+          "path": "docs/director/wave-14/PI07-N01.md",
+          "sha256": "268127495e12610933f62b59c96fde9b5538f4c7bd356491c1aebec992c8e289"
+        }
+      ],
+      "tests": 7
+    },
+    {
+      "track": "pi08",
+      "base": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "doc": "b85868b0785fa62042fb0ba09b15c464e019f146",
+      "test": null,
+      "files": [
+        {
+          "path": "docs/director/wave-14/PI08-N01.md",
+          "sha256": "950c94ee1109f347fcdeacf88010fb21605ad937e7c4a5d2bda028b877875bc5"
+        }
+      ],
+      "tests": 0
+    },
+    {
+      "track": "topology",
+      "base": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "doc": "4b0b30923db277c19a6376f12afd5594d176b670",
+      "test": "96f74927981a4abc12dbac61c916257188fa1c4f",
+      "files": [
+        {
+          "path": "docs/director/wave-14/FL-N03.md",
+          "sha256": "bc0b4413ab34211321d7b12cc4ee2cbaee6ee38a890fab34201f7bd8034ba9d7"
+        }
+      ],
+      "tests": 7
+    },
+    {
+      "track": "architecture",
+      "base": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "doc": "81ea03afca9ad876fc1ce8def453c15181085283",
+      "test": null,
+      "files": [
+        {
+          "path": "docs/architecture/BLOB_Player_Learning_Progression_and_Autonomy_Blueprint_v1.md",
+          "sha256": "6086144da3dac31a1c4b39dd22190c50e53e67713cee57915ba05caa0c368b9b"
+        },
+        {
+          "path": "docs/architecture/BLOB_Living_Systems_and_Ecology_Blueprint_v1.md",
+          "sha256": "48630c9612b3f1a8537596ce53927b7a043f2feebf85740b02d38a1e0a48dd50"
+        }
+      ],
+      "tests": 0
+    }
+  ],
+  "lpLeStatus": "PARTIAL_SOURCE",
+  "unavailable": [
+    "LP-01–07 consolidated text",
+    "LE-01–09 consolidated text",
+    "LP-T01–60",
+    "LE-T01–80",
+    "LP-I01–05",
+    "LE laws and conditional fixtures",
+    "LO-01–05 specifications"
+  ],
+  "authoritySearched": [
+    "uploaded project work orders",
+    "local shared Drive project reference files",
+    "retained Wave 12 and Wave 13 evidence",
+    "registered FA and ED blueprints"
+  ]
+}

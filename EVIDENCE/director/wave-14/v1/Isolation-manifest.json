@@ -1,0 +1,56 @@
+[
+  {
+    "worktree": "in04",
+    "branch": "integration/in04-p1",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "pi07",
+    "branch": "audit/pi07-n01",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "pi08",
+    "branch": "audit/pi08-n01",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "flow",
+    "branch": "experiment/fl-i01",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "topology",
+    "branch": "audit/fl-n03",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "mp09",
+    "branch": "audit/mp09-visual-lock",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "architecture",
+    "branch": "audit/lp-le-wave14",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "pf10",
+    "branch": "audit/pf10",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "clean": true
+  },
+  {
+    "worktree": "publication",
+    "branch": "local/wave14-evidence",
+    "source": "b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc",
+    "clean": true
+  }
+]

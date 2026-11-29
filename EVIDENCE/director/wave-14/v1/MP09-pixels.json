@@ -1,0 +1,98 @@
+{
+  "normal-facing": {
+    "B": {
+      "changedPixels": 153,
+      "over16Pixels": 0,
+      "maxChannelDifference": 2,
+      "bounds": [
+        471,
+        262,
+        487,
+        278
+      ]
+    },
+    "C": {
+      "changedPixels": 4875,
+      "over16Pixels": 4850,
+      "maxChannelDifference": 171,
+      "bounds": [
+        377,
+        223,
+        581,
+        247
+      ]
+    }
+  },
+  "oblique": {
+    "B": {
+      "changedPixels": 22,
+      "over16Pixels": 0,
+      "maxChannelDifference": 1,
+      "bounds": [
+        476,
+        267,
+        484,
+        274
+      ]
+    },
+    "C": {
+      "changedPixels": 4873,
+      "over16Pixels": 3282,
+      "maxChannelDifference": 194,
+      "bounds": [
+        378,
+        223,
+        582,
+        247
+      ]
+    }
+  },
+  "along-normal": {
+    "B": {
+      "changedPixels": 27,
+      "over16Pixels": 0,
+      "maxChannelDifference": 1,
+      "bounds": [
+        475,
+        265,
+        485,
+        276
+      ]
+    },
+    "C": {
+      "changedPixels": 4875,
+      "over16Pixels": 4522,
+      "maxChannelDifference": 200,
+      "bounds": [
+        378,
+        223,
+        582,
+        247
+      ]
+    }
+  },
+  "ordinary-distance": {
+    "B": {
+      "changedPixels": 1,
+      "over16Pixels": 0,
+      "maxChannelDifference": 1,
+      "bounds": [
+        479,
+        270,
+        480,
+        271
+      ]
+    },
+    "C": {
+      "changedPixels": 4874,
+      "over16Pixels": 2101,
+      "maxChannelDifference": 194,
+      "bounds": [
+        378,
+        223,
+        582,
+        247
+      ]
+    }
+  }
+}

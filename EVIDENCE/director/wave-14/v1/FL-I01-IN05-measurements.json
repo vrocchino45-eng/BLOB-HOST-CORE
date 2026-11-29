@@ -1,0 +1,1686 @@
+{
+  "verdict": "PASS",
+  "classification": "Standalone numerical runtime, fixed potentials and synthetic coefficients",
+  "cases": [
+    {
+      "name": "connected",
+      "config": {
+        "id": "fl-i01-series",
+        "source": {
+          "id": "reference-source",
+          "socket": "feed",
+          "potential": 6,
+          "quantity": 10,
+          "energy": 60
+        },
+        "receiver": {
+          "id": "reference-receiver",
+          "socket": "sink",
+          "potential": 2,
+          "quantityCapacity": 12,
+          "energyCapacity": 24
+        },
+        "elements": [
+          {
+            "id": "specimen-a",
+            "input": "a-in",
+            "output": "a-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 4
+          },
+          {
+            "id": "specimen-b",
+            "input": "b-in",
+            "output": "b-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 1
+          }
+        ],
+        "interfaces": [
+          {
+            "from": "feed",
+            "to": "a-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "a-out",
+            "to": "b-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "b-out",
+            "to": "sink",
+            "resistance": 0.5
+          }
+        ]
+      },
+      "path": {
+        "compatible": true,
+        "bulk": [
+          0.5,
+          2
+        ],
+        "contact": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resistance": 4,
+        "drive": 4,
+        "elementIds": [
+          "specimen-a",
+          "specimen-b"
+        ]
+      },
+      "initial": {
+        "id": "fl-i01-series",
+        "step": 0,
+        "sourceQuantity": 10,
+        "sourceEnergy": 60,
+        "receiverQuantity": 0,
+        "receiverEnergy": 0,
+        "dissipatedEnergy": 0
+      },
+      "timeline": [
+        {
+          "id": "fl-i01-series/1",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 1,
+            "sourceQuantity": 9.75,
+            "sourceEnergy": 58.5,
+            "receiverQuantity": 0.25,
+            "receiverEnergy": 0.5,
+            "dissipatedEnergy": 1
+          }
+        },
+        {
+          "id": "fl-i01-series/2",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 2,
+            "sourceQuantity": 9.5,
+            "sourceEnergy": 57,
+            "receiverQuantity": 0.5,
+            "receiverEnergy": 1,
+            "dissipatedEnergy": 2
+          }
+        },
+        {
+          "id": "fl-i01-series/3",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 3,
+            "sourceQuantity": 9.25,
+            "sourceEnergy": 55.5,
+            "receiverQuantity": 0.75,
+            "receiverEnergy": 1.5,
+            "dissipatedEnergy": 3
+          }
+        },
+        {
+          "id": "fl-i01-series/4",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 4,
+            "sourceQuantity": 9,
+            "sourceEnergy": 54,
+            "receiverQuantity": 1,
+            "receiverEnergy": 2,
+            "dissipatedEnergy": 4
+          }
+        },
+        {
+          "id": "fl-i01-series/5",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 5,
+            "sourceQuantity": 9,
+            "sourceEnergy": 54,
+            "receiverQuantity": 1,
+            "receiverEnergy": 2,
+            "dissipatedEnergy": 4
+          }
+        },
+        {
+          "id": "fl-i01-series/6",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 6,
+            "sourceQuantity": 9,
+            "sourceEnergy": 54,
+            "receiverQuantity": 1,
+            "receiverEnergy": 2,
+            "dissipatedEnergy": 4
+          }
+        },
+        {
+          "id": "fl-i01-series/7",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 7,
+            "sourceQuantity": 9,
+            "sourceEnergy": 54,
+            "receiverQuantity": 1,
+            "receiverEnergy": 2,
+            "dissipatedEnergy": 4
+          }
+        },
+        {
+          "id": "fl-i01-series/8",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 8,
+            "sourceQuantity": 8.75,
+            "sourceEnergy": 52.5,
+            "receiverQuantity": 1.25,
+            "receiverEnergy": 2.5,
+            "dissipatedEnergy": 5
+          }
+        },
+        {
+          "id": "fl-i01-series/9",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 9,
+            "sourceQuantity": 8.5,
+            "sourceEnergy": 51,
+            "receiverQuantity": 1.5,
+            "receiverEnergy": 3,
+            "dissipatedEnergy": 6
+          }
+        },
+        {
+          "id": "fl-i01-series/10",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 10,
+            "sourceQuantity": 8.25,
+            "sourceEnergy": 49.5,
+            "receiverQuantity": 1.75,
+            "receiverEnergy": 3.5,
+            "dissipatedEnergy": 7
+          }
+        },
+        {
+          "id": "fl-i01-series/11",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 11,
+            "sourceQuantity": 8,
+            "sourceEnergy": 48,
+            "receiverQuantity": 2,
+            "receiverEnergy": 4,
+            "dissipatedEnergy": 8
+          }
+        },
+        {
+          "id": "fl-i01-series/12",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 12,
+            "sourceQuantity": 7.75,
+            "sourceEnergy": 46.5,
+            "receiverQuantity": 2.25,
+            "receiverEnergy": 4.5,
+            "dissipatedEnergy": 9
+          }
+        }
+      ]
+    },
+    {
+      "name": "more conductive B",
+      "config": {
+        "id": "fl-i01-series",
+        "source": {
+          "id": "reference-source",
+          "socket": "feed",
+          "potential": 6,
+          "quantity": 10,
+          "energy": 60
+        },
+        "receiver": {
+          "id": "reference-receiver",
+          "socket": "sink",
+          "potential": 2,
+          "quantityCapacity": 12,
+          "energyCapacity": 24
+        },
+        "elements": [
+          {
+            "id": "specimen-a",
+            "input": "a-in",
+            "output": "a-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 4
+          },
+          {
+            "id": "specimen-b",
+            "input": "b-in",
+            "output": "b-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 4
+          }
+        ],
+        "interfaces": [
+          {
+            "from": "feed",
+            "to": "a-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "a-out",
+            "to": "b-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "b-out",
+            "to": "sink",
+            "resistance": 0.5
+          }
+        ]
+      },
+      "path": {
+        "compatible": true,
+        "bulk": [
+          0.5,
+          0.5
+        ],
+        "contact": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resistance": 2.5,
+        "drive": 4,
+        "elementIds": [
+          "specimen-a",
+          "specimen-b"
+        ]
+      },
+      "initial": {
+        "id": "fl-i01-series",
+        "step": 0,
+        "sourceQuantity": 10,
+        "sourceEnergy": 60,
+        "receiverQuantity": 0,
+        "receiverEnergy": 0,
+        "dissipatedEnergy": 0
+      },
+      "timeline": [
+        {
+          "id": "fl-i01-series/1",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 1,
+            "sourceQuantity": 9.6,
+            "sourceEnergy": 57.6,
+            "receiverQuantity": 0.4,
+            "receiverEnergy": 0.8,
+            "dissipatedEnergy": 1.6000000000000003
+          }
+        },
+        {
+          "id": "fl-i01-series/2",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 2,
+            "sourceQuantity": 9.2,
+            "sourceEnergy": 55.2,
+            "receiverQuantity": 0.8,
+            "receiverEnergy": 1.6,
+            "dissipatedEnergy": 3.2000000000000006
+          }
+        },
+        {
+          "id": "fl-i01-series/3",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 3,
+            "sourceQuantity": 8.799999999999999,
+            "sourceEnergy": 52.800000000000004,
+            "receiverQuantity": 1.2000000000000002,
+            "receiverEnergy": 2.4000000000000004,
+            "dissipatedEnergy": 4.800000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/4",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 4,
+            "sourceQuantity": 8.399999999999999,
+            "sourceEnergy": 50.400000000000006,
+            "receiverQuantity": 1.6,
+            "receiverEnergy": 3.2,
+            "dissipatedEnergy": 6.400000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/5",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 5,
+            "sourceQuantity": 8.399999999999999,
+            "sourceEnergy": 50.400000000000006,
+            "receiverQuantity": 1.6,
+            "receiverEnergy": 3.2,
+            "dissipatedEnergy": 6.400000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/6",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 6,
+            "sourceQuantity": 8.399999999999999,
+            "sourceEnergy": 50.400000000000006,
+            "receiverQuantity": 1.6,
+            "receiverEnergy": 3.2,
+            "dissipatedEnergy": 6.400000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/7",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 7,
+            "sourceQuantity": 8.399999999999999,
+            "sourceEnergy": 50.400000000000006,
+            "receiverQuantity": 1.6,
+            "receiverEnergy": 3.2,
+            "dissipatedEnergy": 6.400000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/8",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 8,
+            "sourceQuantity": 7.999999999999998,
+            "sourceEnergy": 48.00000000000001,
+            "receiverQuantity": 2,
+            "receiverEnergy": 4,
+            "dissipatedEnergy": 8.000000000000002
+          }
+        },
+        {
+          "id": "fl-i01-series/9",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 9,
+            "sourceQuantity": 7.599999999999998,
+            "sourceEnergy": 45.60000000000001,
+            "receiverQuantity": 2.4,
+            "receiverEnergy": 4.8,
+            "dissipatedEnergy": 9.600000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/10",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 10,
+            "sourceQuantity": 7.1999999999999975,
+            "sourceEnergy": 43.20000000000001,
+            "receiverQuantity": 2.8,
+            "receiverEnergy": 5.6,
+            "dissipatedEnergy": 11.200000000000001
+          }
+        },
+        {
+          "id": "fl-i01-series/11",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 11,
+            "sourceQuantity": 6.799999999999997,
+            "sourceEnergy": 40.80000000000001,
+            "receiverQuantity": 3.1999999999999997,
+            "receiverEnergy": 6.3999999999999995,
+            "dissipatedEnergy": 12.8
+          }
+        },
+        {
+          "id": "fl-i01-series/12",
+          "reason": "accepted",
+          "quantity": 0.4,
+          "current": 1.6,
+          "activeTime": 0.25,
+          "debited": 2.4000000000000004,
+          "accepted": 0.8,
+          "loss": 1.6000000000000003,
+          "bulkLoss": [
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "interfaceLoss": [
+            0.32000000000000006,
+            0.32000000000000006,
+            0.32000000000000006
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 12,
+            "sourceQuantity": 6.399999999999997,
+            "sourceEnergy": 38.40000000000001,
+            "receiverQuantity": 3.5999999999999996,
+            "receiverEnergy": 7.199999999999999,
+            "dissipatedEnergy": 14.4
+          }
+        }
+      ]
+    },
+    {
+      "name": "incompatible",
+      "config": {
+        "id": "fl-i01-series",
+        "source": {
+          "id": "reference-source",
+          "socket": "feed",
+          "potential": 6,
+          "quantity": 10,
+          "energy": 60
+        },
+        "receiver": {
+          "id": "reference-receiver",
+          "socket": "sink",
+          "potential": 2,
+          "quantityCapacity": 12,
+          "energyCapacity": 24
+        },
+        "elements": [
+          {
+            "id": "specimen-a",
+            "input": "a-in",
+            "output": "a-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 4
+          },
+          {
+            "id": "specimen-b",
+            "input": "b-in",
+            "output": "b-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 1
+          }
+        ],
+        "interfaces": [
+          {
+            "from": "feed",
+            "to": "a-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "other-port",
+            "to": "b-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "b-out",
+            "to": "sink",
+            "resistance": 0.5
+          }
+        ]
+      },
+      "path": {
+        "compatible": false,
+        "bulk": [
+          0.5,
+          2
+        ],
+        "contact": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resistance": 4,
+        "drive": 4,
+        "elementIds": [
+          "specimen-a",
+          "specimen-b"
+        ]
+      },
+      "initial": {
+        "id": "fl-i01-series",
+        "step": 0,
+        "sourceQuantity": 10,
+        "sourceEnergy": 60,
+        "receiverQuantity": 0,
+        "receiverEnergy": 0,
+        "dissipatedEnergy": 0
+      },
+      "timeline": [
+        {
+          "id": "fl-i01-series/1",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 1,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/2",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 2,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/3",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 3,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/4",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 4,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/5",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 5,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/6",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 6,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/7",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 7,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/8",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 8,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/9",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 9,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/10",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 10,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/11",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 11,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        },
+        {
+          "id": "fl-i01-series/12",
+          "reason": "incompatible",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 12,
+            "sourceQuantity": 10,
+            "sourceEnergy": 60,
+            "receiverQuantity": 0,
+            "receiverEnergy": 0,
+            "dissipatedEnergy": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "capacity limited",
+      "config": {
+        "id": "fl-i01-series",
+        "source": {
+          "id": "reference-source",
+          "socket": "feed",
+          "potential": 6,
+          "quantity": 10,
+          "energy": 60
+        },
+        "receiver": {
+          "id": "reference-receiver",
+          "socket": "sink",
+          "potential": 2,
+          "quantityCapacity": 0.625,
+          "energyCapacity": 24
+        },
+        "elements": [
+          {
+            "id": "specimen-a",
+            "input": "a-in",
+            "output": "a-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 4
+          },
+          {
+            "id": "specimen-b",
+            "input": "b-in",
+            "output": "b-out",
+            "length": 2,
+            "area": 1,
+            "conductivity": 1
+          }
+        ],
+        "interfaces": [
+          {
+            "from": "feed",
+            "to": "a-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "a-out",
+            "to": "b-in",
+            "resistance": 0.5
+          },
+          {
+            "from": "b-out",
+            "to": "sink",
+            "resistance": 0.5
+          }
+        ]
+      },
+      "path": {
+        "compatible": true,
+        "bulk": [
+          0.5,
+          2
+        ],
+        "contact": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resistance": 4,
+        "drive": 4,
+        "elementIds": [
+          "specimen-a",
+          "specimen-b"
+        ]
+      },
+      "initial": {
+        "id": "fl-i01-series",
+        "step": 0,
+        "sourceQuantity": 10,
+        "sourceEnergy": 60,
+        "receiverQuantity": 0,
+        "receiverEnergy": 0,
+        "dissipatedEnergy": 0
+      },
+      "timeline": [
+        {
+          "id": "fl-i01-series/1",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 1,
+            "sourceQuantity": 9.75,
+            "sourceEnergy": 58.5,
+            "receiverQuantity": 0.25,
+            "receiverEnergy": 0.5,
+            "dissipatedEnergy": 1
+          }
+        },
+        {
+          "id": "fl-i01-series/2",
+          "reason": "accepted",
+          "quantity": 0.25,
+          "current": 1,
+          "activeTime": 0.25,
+          "debited": 1.5,
+          "accepted": 0.5,
+          "loss": 1,
+          "bulkLoss": [
+            0.125,
+            0.5
+          ],
+          "interfaceLoss": [
+            0.125,
+            0.125,
+            0.125
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 2,
+            "sourceQuantity": 9.5,
+            "sourceEnergy": 57,
+            "receiverQuantity": 0.5,
+            "receiverEnergy": 1,
+            "dissipatedEnergy": 2
+          }
+        },
+        {
+          "id": "fl-i01-series/3",
+          "reason": "accepted",
+          "quantity": 0.125,
+          "current": 1,
+          "activeTime": 0.125,
+          "debited": 0.75,
+          "accepted": 0.25,
+          "loss": 0.5,
+          "bulkLoss": [
+            0.0625,
+            0.25
+          ],
+          "interfaceLoss": [
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 3,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/4",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 4,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/5",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 5,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/6",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 6,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/7",
+          "reason": "open",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 7,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/8",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 8,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/9",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 9,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/10",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 10,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/11",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 11,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        },
+        {
+          "id": "fl-i01-series/12",
+          "reason": "full-receiver",
+          "quantity": 0,
+          "current": 0,
+          "activeTime": 0,
+          "debited": 0,
+          "accepted": 0,
+          "loss": 0,
+          "bulkLoss": [
+            0,
+            0
+          ],
+          "interfaceLoss": [
+            0,
+            0,
+            0
+          ],
+          "state": {
+            "id": "fl-i01-series",
+            "step": 12,
+            "sourceQuantity": 9.375,
+            "sourceEnergy": 56.25,
+            "receiverQuantity": 0.625,
+            "receiverEnergy": 1.25,
+            "dissipatedEnergy": 2.5
+          }
+        }
+      ]
+    }
+  ]
+}
