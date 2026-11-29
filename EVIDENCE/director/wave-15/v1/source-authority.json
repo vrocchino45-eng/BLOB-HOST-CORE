@@ -1,0 +1,72 @@
+{
+  "evidence": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+  "priorEvidenceFiles": 104,
+  "authority": [
+    {
+      "commit": "b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc",
+      "path": "docs/architecture/functional/BLOB_Functional_Architecture_and_Living_Machinery_Blueprint_v1.md",
+      "sha256": "521e5f950b9e6e2d289d1ca24dda0aac1f3344bcea75e5d4d7c05dcf90a475a7"
+    },
+    {
+      "commit": "b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc",
+      "path": "docs/architecture/experience/BLOB_Unified_Experience_Architecture_Blueprint_v1.md",
+      "sha256": "257445bc0ab486cddf7a55424366201d67af2b8f152563ebf0f3b9c5da63e957"
+    },
+    {
+      "commit": "1448ede43b5d650b2c7e2829970d0ef1548a291d",
+      "path": "EVIDENCE/director/wave-12/v1/BLOB_Flow_Engineering_Foundation_v1.md",
+      "sha256": "7f877287fb48499367293e6a0ae8f05f0d75cd6216d2daf93e417a8129912b29"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/PI07-N01.md",
+      "sha256": "268127495e12610933f62b59c96fde9b5538f4c7bd356491c1aebec992c8e289"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/PI08-N01.md",
+      "sha256": "950c94ee1109f347fcdeacf88010fb21605ad937e7c4a5d2bda028b877875bc5"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/FL-I01.md",
+      "sha256": "b46e3b24d02940834d99d6f836f77a559d052d719193555ff46cfdaa83922ef9"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/FL-N03.md",
+      "sha256": "bc0b4413ab34211321d7b12cc4ee2cbaee6ee38a890fab34201f7bd8034ba9d7"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/MP09-report.md",
+      "sha256": "37f32616f1fd9d9ab3d3d1e33712516b59bdb7bb3bbdaee9557519173aff3e3b"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/PF10-report.md",
+      "sha256": "fcc3aea4e3db8f072a9d0876c4ed28d57eebdd8c363a68d79fd0db28ce98da64"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "EVIDENCE/director/wave-14/v1/Pass-register.md",
+      "sha256": "f383e1f4adb5d98b02f035e58e50d42febff244896160da9f1e715ce43f59789"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "docs/architecture/BLOB_Player_Learning_Progression_and_Autonomy_Blueprint_v1.md",
+      "sha256": "6086144da3dac31a1c4b39dd22190c50e53e67713cee57915ba05caa0c368b9b"
+    },
+    {
+      "commit": "d23a42d95e132fb9b86380501524f2e7aac3405e",
+      "path": "docs/architecture/BLOB_Living_Systems_and_Ecology_Blueprint_v1.md",
+      "sha256": "48630c9612b3f1a8537596ce53927b7a043f2feebf85740b02d38a1e0a48dd50"
+    }
+  ],
+  "verifiedJourneyProbe": {
+    "productionChange": false,
+    "scriptsDifferOnlyIn": "siltMounted:r.siltPressureRouteSystem.active,custody:r.siltPressureRouteSystem.materialIdentity?.totalMass()??null",
+    "priorEndpoint": "CELL_SIGNAL_CHORUS_NERVE_001",
+    "retry": "PASS"
+  }
+}

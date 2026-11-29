@@ -1,0 +1,23 @@
+{
+  "verdict": "PASS",
+  "base": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "runtime": "28c184e79a023d7a69ebbf88b41d10825fe91756",
+  "head": "69da2320e3f1ebd1ba950ced696660ad3018cdd9",
+  "count": 8,
+  "inventory": [
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs",
+      "sha256": "bc04f187990f71ac897be6bc3dea04ea402cdeb384c87e21a4982aee2b7f071b"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs",
+      "sha256": "900895796c560be18d79ad2358de2fcda103e4118268ea31aab338f511fab2c1"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+      "sha256": "8940272d4e9876d97db683b0c4778174cc0fd21bf0d9fb0b65bb236ce8599b9a"
+    }
+  ],
+  "patchSHA256": "432322c699d2313cf2e1f548868078ef764e4e7542554abbf12767fd8ab04522",
+  "scope": "Laboratory runtime only"
+}

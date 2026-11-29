@@ -1,0 +1,424 @@
+{
+  "verdict": "OBSERVED",
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "pin": {
+    "chromium": "151.0.7922.34",
+    "fixture": "balanced revision 2",
+    "nativeStep": 0.016666666666666666
+  },
+  "scope": "Staged initial native Shelf pose and anatomy. Ordinary controller routing, motion and ownership after staging. Diagnostic fixed clock and deferred intermediate draws.",
+  "commonInitialPatchAndStagedPose": true,
+  "cases": [
+    {
+      "profile": "neutral-flow",
+      "scope": "108 matched held steps followed by 12 released steps at 1/60 Ts",
+      "poseStart": [
+        -2.432695383711466,
+        -0.5572745369356562,
+        -3.6993654094593316
+      ],
+      "shelf": [
+        -2.45,
+        -0.54,
+        -4.85
+      ],
+      "relativeStart": [
+        0.01730461628853419,
+        -0.01727453693565617,
+        1.150634590540668
+      ],
+      "relativeEnd": [
+        0.11978043764233082,
+        -0.11957223204032685,
+        0.9767362270311954
+      ],
+      "relativeDisplacement": 0.22628909213025733,
+      "peakRelativeDisplacement": 0.22628909213025733,
+      "velocityStart": [
+        0.05254968303612162,
+        -0.05245833975330297,
+        -0.08917521969766094
+      ],
+      "velocityEnd": [
+        0.05742139819437393,
+        -0.05732158676427445,
+        -0.09744237269348308
+      ],
+      "maxSpeed": 0.12679904288245533,
+      "finalSpeed": 0.12729093380344098,
+      "nonzeroInputAccelerationSteps": 0,
+      "nonzeroResolvedSteeringSteps": 0,
+      "maxEnvironmentAcceleration": 0.04780557790947379,
+      "fluidSlipEnd": 0.009464126609890256,
+      "settledSeconds": null,
+      "settlingDefinition": "15 consecutive held-window samples at or below 0.05 Lw/Ts, counted after correction release when applicable",
+      "excursionOvershootLw": null,
+      "overshootDefinition": "Maximum opposite signed displacement past the initial pose along the measured outward excursion axis, after correction release",
+      "acceptedCount": 108,
+      "acceptanceFraction": 1,
+      "firstLoss": null,
+      "contactCount": 108,
+      "targetHistory": [
+        "silt_porosity_shelf"
+      ],
+      "positiveAfterRelease": 0,
+      "shelfCredit": 0.2574851583790399,
+      "reserve": {
+        "start": 0.6940026597685409,
+        "end": 0.6296747410174286,
+        "net": -0.06432791875111232,
+        "chargedForFlow": 0.009611090293882185
+      },
+      "farViewMovement": 0.4944436864646928,
+      "near": false,
+      "nearbyMaterial": {
+        "maxRenderedPositionDelta": 0,
+        "tracked": 8,
+        "mountedCycle": false,
+        "Q": 8
+      },
+      "retainedContactParity": {
+        "identities": true,
+        "progression": true,
+        "receipts": true
+      },
+      "shots": [
+        {
+          "label": "baseline",
+          "frame": 43,
+          "file": "neutral-flow-baseline.png"
+        },
+        {
+          "label": "step-30",
+          "frame": 73,
+          "file": "neutral-flow-step-30.png"
+        },
+        {
+          "label": "step-61",
+          "frame": 104,
+          "file": "neutral-flow-step-61.png"
+        },
+        {
+          "label": "step-108",
+          "frame": 151,
+          "file": "neutral-flow-step-108.png"
+        },
+        {
+          "label": "step-120",
+          "frame": 163,
+          "file": "neutral-flow-step-120.png"
+        }
+      ]
+    },
+    {
+      "profile": "neutral-no-flow",
+      "scope": "108 matched held steps followed by 12 released steps at 1/60 Ts",
+      "poseStart": [
+        -2.432695383711466,
+        -0.5572745369356562,
+        -3.6993654094593316
+      ],
+      "shelf": [
+        -2.45,
+        -0.54,
+        -4.85
+      ],
+      "relativeStart": [
+        0.01730461628853419,
+        -0.01727453693565617,
+        1.150634590540668
+      ],
+      "relativeEnd": [
+        0.11978043764233082,
+        -0.11957223204032685,
+        0.9767362270311954
+      ],
+      "relativeDisplacement": 0.22628909213025733,
+      "peakRelativeDisplacement": 0.22628909213025733,
+      "velocityStart": [
+        0.05254968303612162,
+        -0.05245833975330297,
+        -0.08917521969766094
+      ],
+      "velocityEnd": [
+        0.05742139819437393,
+        -0.05732158676427445,
+        -0.09744237269348308
+      ],
+      "maxSpeed": 0.12679904288245533,
+      "finalSpeed": 0.12729093380344098,
+      "nonzeroInputAccelerationSteps": 0,
+      "nonzeroResolvedSteeringSteps": 0,
+      "maxEnvironmentAcceleration": 0.04780557790947379,
+      "fluidSlipEnd": 0.009464126609890256,
+      "settledSeconds": null,
+      "settlingDefinition": "15 consecutive held-window samples at or below 0.05 Lw/Ts, counted after correction release when applicable",
+      "excursionOvershootLw": null,
+      "overshootDefinition": "Maximum opposite signed displacement past the initial pose along the measured outward excursion axis, after correction release",
+      "acceptedCount": 0,
+      "acceptanceFraction": 0,
+      "firstLoss": {
+        "step": 1,
+        "reason": "ready"
+      },
+      "contactCount": 0,
+      "targetHistory": [
+        "silt_porosity_shelf"
+      ],
+      "positiveAfterRelease": 0,
+      "shelfCredit": 0,
+      "reserve": {
+        "start": 0.694086691620881,
+        "end": 0.6393698631636509,
+        "net": -0.05471682845723014,
+        "chargedForFlow": 0
+      },
+      "farViewMovement": 0.4944436864646928,
+      "near": false,
+      "nearbyMaterial": {
+        "maxRenderedPositionDelta": 0,
+        "tracked": 8,
+        "mountedCycle": false,
+        "Q": 8
+      },
+      "retainedContactParity": {
+        "identities": true,
+        "progression": true,
+        "receipts": true
+      },
+      "shots": [
+        {
+          "label": "baseline",
+          "frame": 38,
+          "file": "neutral-no-flow-baseline.png"
+        },
+        {
+          "label": "step-30",
+          "frame": 68,
+          "file": "neutral-no-flow-step-30.png"
+        },
+        {
+          "label": "step-61",
+          "frame": 99,
+          "file": "neutral-no-flow-step-61.png"
+        },
+        {
+          "label": "step-108",
+          "frame": 146,
+          "file": "neutral-no-flow-step-108.png"
+        },
+        {
+          "label": "step-120",
+          "frame": 158,
+          "file": "neutral-no-flow-step-120.png"
+        }
+      ]
+    },
+    {
+      "profile": "outward-correct-release",
+      "scope": "108 matched held steps followed by 12 released steps at 1/60 Ts",
+      "poseStart": [
+        -2.432695383711466,
+        -0.5572745369356562,
+        -3.6993654094593316
+      ],
+      "shelf": [
+        -2.45,
+        -0.54,
+        -4.85
+      ],
+      "relativeStart": [
+        0.01730461628853419,
+        -0.01727453693565617,
+        1.150634590540668
+      ],
+      "relativeEnd": [
+        0.22489359272141174,
+        -0.11992152927737543,
+        0.9790379822190198
+      ],
+      "relativeDisplacement": 0.28822731334962676,
+      "peakRelativeDisplacement": 0.3851474675428244,
+      "velocityStart": [
+        0.05254968303612162,
+        -0.05245833975330297,
+        -0.08917521969766094
+      ],
+      "velocityEnd": [
+        0.054760955102282155,
+        -0.0573242324487864,
+        -0.09743847008870597
+      ],
+      "maxSpeed": 1.3028449299749194,
+      "finalSpeed": 0.12687358374334093,
+      "nonzeroInputAccelerationSteps": 26,
+      "nonzeroResolvedSteeringSteps": 26,
+      "maxEnvironmentAcceleration": 0.04780557790947379,
+      "fluidSlipEnd": 0.008548137727154946,
+      "settledSeconds": null,
+      "settlingDefinition": "15 consecutive held-window samples at or below 0.05 Lw/Ts, counted after correction release when applicable",
+      "excursionOvershootLw": 0,
+      "overshootDefinition": "Maximum opposite signed displacement past the initial pose along the measured outward excursion axis, after correction release",
+      "acceptedCount": 72,
+      "acceptanceFraction": 0.666667,
+      "firstLoss": {
+        "step": 19,
+        "reason": "align_core"
+      },
+      "contactCount": 75,
+      "targetHistory": [
+        "silt_porosity_shelf"
+      ],
+      "positiveAfterRelease": 0,
+      "shelfCredit": 0.17520756161295567,
+      "reserve": {
+        "start": 0.6940026580284141,
+        "end": 0.6327563467969916,
+        "net": -0.061246311231422546,
+        "chargedForFlow": 0.006529482774192408
+      },
+      "farViewMovement": 0.5322200407754886,
+      "near": false,
+      "nearbyMaterial": {
+        "maxRenderedPositionDelta": 0,
+        "tracked": 8,
+        "mountedCycle": false,
+        "Q": 8
+      },
+      "retainedContactParity": {
+        "identities": true,
+        "progression": true,
+        "receipts": true
+      },
+      "shots": [
+        {
+          "label": "baseline",
+          "frame": 38,
+          "file": "outward-correct-release-baseline.png"
+        },
+        {
+          "label": "step-30",
+          "frame": 68,
+          "file": "outward-correct-release-step-30.png"
+        },
+        {
+          "label": "step-61",
+          "frame": 99,
+          "file": "outward-correct-release-step-61.png"
+        },
+        {
+          "label": "step-108",
+          "frame": 146,
+          "file": "outward-correct-release-step-108.png"
+        },
+        {
+          "label": "step-120",
+          "frame": 158,
+          "file": "outward-correct-release-step-120.png"
+        }
+      ]
+    },
+    {
+      "profile": "camera-look-only",
+      "scope": "108 matched held steps followed by 12 released steps at 1/60 Ts",
+      "poseStart": [
+        -2.432695383711466,
+        -0.5572745369356562,
+        -3.6993654094593316
+      ],
+      "shelf": [
+        -2.45,
+        -0.54,
+        -4.85
+      ],
+      "relativeStart": [
+        0.01730461628853419,
+        -0.01727453693565617,
+        1.150634590540668
+      ],
+      "relativeEnd": [
+        0.11978043764233082,
+        -0.11957223204032685,
+        0.9767362270311954
+      ],
+      "relativeDisplacement": 0.22628909213025733,
+      "peakRelativeDisplacement": 0.22628909213025733,
+      "velocityStart": [
+        0.05254968303612162,
+        -0.05245833975330297,
+        -0.08917521969766094
+      ],
+      "velocityEnd": [
+        0.05742139819437393,
+        -0.05732158676427445,
+        -0.09744237269348308
+      ],
+      "maxSpeed": 0.12679904288245533,
+      "finalSpeed": 0.12729093380344098,
+      "nonzeroInputAccelerationSteps": 0,
+      "nonzeroResolvedSteeringSteps": 0,
+      "maxEnvironmentAcceleration": 0.04780557790947379,
+      "fluidSlipEnd": 0.009464126609890256,
+      "settledSeconds": null,
+      "settlingDefinition": "15 consecutive held-window samples at or below 0.05 Lw/Ts, counted after correction release when applicable",
+      "excursionOvershootLw": null,
+      "overshootDefinition": "Maximum opposite signed displacement past the initial pose along the measured outward excursion axis, after correction release",
+      "acceptedCount": 108,
+      "acceptanceFraction": 1,
+      "firstLoss": null,
+      "contactCount": 108,
+      "targetHistory": [
+        "silt_porosity_shelf"
+      ],
+      "positiveAfterRelease": 0,
+      "shelfCredit": 0.2575626644521637,
+      "reserve": {
+        "start": 0.6940026576464724,
+        "end": 0.6296757409431608,
+        "net": -0.06432691670331159,
+        "chargedForFlow": 0.00961008824608145
+      },
+      "farViewMovement": 3.3748360060667877,
+      "near": false,
+      "nearbyMaterial": {
+        "maxRenderedPositionDelta": 0,
+        "tracked": 8,
+        "mountedCycle": false,
+        "Q": 8
+      },
+      "retainedContactParity": {
+        "identities": true,
+        "progression": true,
+        "receipts": true
+      },
+      "shots": [
+        {
+          "label": "baseline",
+          "frame": 38,
+          "file": "camera-look-only-baseline.png"
+        },
+        {
+          "label": "step-30",
+          "frame": 68,
+          "file": "camera-look-only-step-30.png"
+        },
+        {
+          "label": "step-61",
+          "frame": 99,
+          "file": "camera-look-only-step-61.png"
+        },
+        {
+          "label": "step-108",
+          "frame": 146,
+          "file": "camera-look-only-step-108.png"
+        },
+        {
+          "label": "step-120",
+          "frame": 158,
+          "file": "camera-look-only-step-120.png"
+        }
+      ]
+    }
+  ],
+  "meaning": "Neutral drift reproduced with and without accepted transfer. Read authoritative environment acceleration, steering, relative velocity, targeting, receiver state and reserve separately. Controller comfort requires physical testing."
+}

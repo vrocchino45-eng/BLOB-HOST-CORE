@@ -1,0 +1,36 @@
+{
+  "branch": "candidate/ci10-in06-c1",
+  "commit": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+  "inherited": "edbfa2963c59da3e60acf2d5bf7e5290ccee1a9f",
+  "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "base": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "previousTooling": "d0985452c018af0cda3d7f6093aeb452e85c303f",
+  "inventory": [
+    {
+      "path": ".github/workflows/blob-ci10-chromium.yml",
+      "sha256": "cd55ae64dc33a49397a498ce77502042f6ec31453202d650ebff09166924df4c"
+    },
+    {
+      "path": ".github/workflows/blob-ci10-deterministic.yml",
+      "sha256": "97c78ee52c866bb7ae454de1cfebc89475b2c38a1a7efcd474fe377c13299ecf"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/numerics/wave-14/pi07-sliding-reference.mjs",
+      "sha256": "50c3b31db05a1796a7700587253a4cd5c67209c6b9e435c6025978a795e95c7d"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/numerics/wave-14/pi07-sliding-reference.test.mjs",
+      "sha256": "e3b9a46b4d41311627d1c21eb0a4afea5e22a60573ebf3d7b0297351a44dae9a"
+    }
+  ],
+  "testPaths": [
+    "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs",
+    "BLOB_BOT_SERIES1/director/numerics/wave-14/pi07-sliding-reference.test.mjs"
+  ],
+  "scenario": {
+    "revision": 7,
+    "fingerprint": "6836ece217438eafce0f94dc55f4dbe7ad12e3ff3d9a3f79181914829ca5fff3",
+    "changed": false
+  }
+}

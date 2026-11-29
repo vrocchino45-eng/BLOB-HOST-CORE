@@ -1,0 +1,607 @@
+{
+  "verdict": "MEASURED",
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "original": {
+    "fail": {
+      "verdict": "FAIL",
+      "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "platform": "win32",
+      "headless": true,
+      "assertions": 0,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "retry": {
+      "verdict": "PASS",
+      "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "platform": "win32",
+      "headless": true,
+      "assertions": 18,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "invariantKeys": [
+      "source",
+      "platform",
+      "headless",
+      "timeoutSeconds",
+      "playwright",
+      "chromium",
+      "chromiumRevision",
+      "webGLRendererOnSameLaunchFlags",
+      "scope"
+    ]
+  },
+  "results": [
+    {
+      "name": "warm-seed",
+      "cache": "warm-shared",
+      "instrumented": true,
+      "wallMs": 106131.16100000001,
+      "exitCode": 0,
+      "summary": {
+        "verdict": "PASS",
+        "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "platform": "win32",
+        "headless": true,
+        "assertions": 18,
+        "timeoutSeconds": 240,
+        "playwright": "1.62.1",
+        "chromium": "151.0.7922.34",
+        "chromiumRevision": "1234",
+        "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+      },
+      "stages": [
+        {
+          "phase": "script-start",
+          "ms": 2013.3923,
+          "cpu": {
+            "user": 2328000,
+            "system": 234000
+          },
+          "rss": 111681536
+        },
+        {
+          "phase": "vite-ready",
+          "ms": 3574.8433,
+          "cpu": {
+            "user": 3015000,
+            "system": 453000
+          },
+          "rss": 121630720
+        },
+        {
+          "phase": "browser-request",
+          "ms": 3575.3025,
+          "cpu": {
+            "user": 3015000,
+            "system": 453000
+          },
+          "rss": 121630720
+        },
+        {
+          "phase": "browser-ready",
+          "ms": 6456.9079,
+          "cpu": {
+            "user": 4906000,
+            "system": 4187000
+          },
+          "rss": 156045312
+        },
+        {
+          "phase": "page-ready",
+          "ms": 15186.2996,
+          "cpu": {
+            "user": 9968000,
+            "system": 16203000
+          },
+          "rss": 270708736
+        },
+        {
+          "phase": "navigation-start",
+          "ms": 26486.6767,
+          "cpu": {
+            "user": 13000000,
+            "system": 25953000
+          },
+          "rss": 174022656
+        },
+        {
+          "phase": "main-fetch-start",
+          "ms": 33624.031,
+          "cpu": {
+            "user": 16968000,
+            "system": 32156000
+          },
+          "rss": 226140160
+        },
+        {
+          "phase": "main-response-received",
+          "ms": 34281.834,
+          "cpu": {
+            "user": 17593000,
+            "system": 32546000
+          },
+          "rss": 234823680
+        },
+        {
+          "phase": "network-idle",
+          "ms": 43949.1458,
+          "cpu": {
+            "user": 23328000,
+            "system": 34765000
+          },
+          "rss": 226983936
+        },
+        {
+          "phase": "application-probe-ready",
+          "ms": 47255.7716,
+          "cpu": {
+            "user": 24781000,
+            "system": 34875000
+          },
+          "rss": 237875200
+        },
+        {
+          "phase": "mount-replay-start",
+          "ms": 47256.5623,
+          "cpu": {
+            "user": 24781000,
+            "system": 34875000
+          },
+          "rss": 237875200
+        },
+        {
+          "phase": "assertion-execution",
+          "ms": 67603.8258,
+          "cpu": {
+            "user": 24890000,
+            "system": 34875000
+          },
+          "rss": 237858816
+        },
+        {
+          "phase": "assertion-results",
+          "ms": 68783.2034,
+          "cpu": {
+            "user": 24953000,
+            "system": 34890000
+          },
+          "rss": 240742400
+        }
+      ],
+      "timeoutObserved": false
+    },
+    {
+      "name": "warm-a",
+      "cache": "warm-shared",
+      "instrumented": true,
+      "wallMs": 109694.75739999999,
+      "exitCode": 0,
+      "summary": {
+        "verdict": "PASS",
+        "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "platform": "win32",
+        "headless": true,
+        "assertions": 18,
+        "timeoutSeconds": 240,
+        "playwright": "1.62.1",
+        "chromium": "151.0.7922.34",
+        "chromiumRevision": "1234",
+        "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+      },
+      "stages": [
+        {
+          "phase": "script-start",
+          "ms": 1916.1517,
+          "cpu": {
+            "user": 2156000,
+            "system": 312000
+          },
+          "rss": 110952448
+        },
+        {
+          "phase": "vite-ready",
+          "ms": 3402.2211,
+          "cpu": {
+            "user": 2781000,
+            "system": 484000
+          },
+          "rss": 121479168
+        },
+        {
+          "phase": "browser-request",
+          "ms": 3402.8363,
+          "cpu": {
+            "user": 2781000,
+            "system": 484000
+          },
+          "rss": 121479168
+        },
+        {
+          "phase": "browser-ready",
+          "ms": 5843.0513,
+          "cpu": {
+            "user": 4109000,
+            "system": 3000000
+          },
+          "rss": 146182144
+        },
+        {
+          "phase": "page-ready",
+          "ms": 12317.9033,
+          "cpu": {
+            "user": 8093000,
+            "system": 12406000
+          },
+          "rss": 209104896
+        },
+        {
+          "phase": "navigation-start",
+          "ms": 24265.2271,
+          "cpu": {
+            "user": 11234000,
+            "system": 23953000
+          },
+          "rss": 292261888
+        },
+        {
+          "phase": "main-fetch-start",
+          "ms": 32416.3253,
+          "cpu": {
+            "user": 15250000,
+            "system": 31015000
+          },
+          "rss": 340455424
+        },
+        {
+          "phase": "main-response-received",
+          "ms": 33270.6833,
+          "cpu": {
+            "user": 15734000,
+            "system": 31781000
+          },
+          "rss": 345534464
+        },
+        {
+          "phase": "network-idle",
+          "ms": 39018.295,
+          "cpu": {
+            "user": 19906000,
+            "system": 33125000
+          },
+          "rss": 377241600
+        },
+        {
+          "phase": "application-probe-ready",
+          "ms": 43781.5693,
+          "cpu": {
+            "user": 20171000,
+            "system": 33187000
+          },
+          "rss": 370442240
+        },
+        {
+          "phase": "mount-replay-start",
+          "ms": 43782.5794,
+          "cpu": {
+            "user": 20171000,
+            "system": 33187000
+          },
+          "rss": 370450432
+        },
+        {
+          "phase": "assertion-execution",
+          "ms": 69867.1564,
+          "cpu": {
+            "user": 21875000,
+            "system": 33406000
+          },
+          "rss": 205049856
+        },
+        {
+          "phase": "assertion-results",
+          "ms": 71458.9019,
+          "cpu": {
+            "user": 22046000,
+            "system": 33437000
+          },
+          "rss": 207179776
+        }
+      ],
+      "timeoutObserved": false
+    },
+    {
+      "name": "warm-b",
+      "cache": "warm-shared",
+      "instrumented": true,
+      "wallMs": 112881.24599999998,
+      "exitCode": 0,
+      "summary": {
+        "verdict": "PASS",
+        "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "platform": "win32",
+        "headless": true,
+        "assertions": 18,
+        "timeoutSeconds": 240,
+        "playwright": "1.62.1",
+        "chromium": "151.0.7922.34",
+        "chromiumRevision": "1234",
+        "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+      },
+      "stages": [
+        {
+          "phase": "script-start",
+          "ms": 2161.9863,
+          "cpu": {
+            "user": 2484000,
+            "system": 265000
+          },
+          "rss": 102887424
+        },
+        {
+          "phase": "vite-ready",
+          "ms": 3826.088,
+          "cpu": {
+            "user": 3218000,
+            "system": 546000
+          },
+          "rss": 117637120
+        },
+        {
+          "phase": "browser-request",
+          "ms": 3826.5591,
+          "cpu": {
+            "user": 3218000,
+            "system": 546000
+          },
+          "rss": 117637120
+        },
+        {
+          "phase": "browser-ready",
+          "ms": 7007.2225,
+          "cpu": {
+            "user": 5281000,
+            "system": 4265000
+          },
+          "rss": 153903104
+        },
+        {
+          "phase": "page-ready",
+          "ms": 33987.6601,
+          "cpu": {
+            "user": 13968000,
+            "system": 30093000
+          },
+          "rss": 287477760
+        },
+        {
+          "phase": "navigation-start",
+          "ms": 36698.6788,
+          "cpu": {
+            "user": 14812000,
+            "system": 32515000
+          },
+          "rss": 295411712
+        },
+        {
+          "phase": "main-fetch-start",
+          "ms": 39771.1984,
+          "cpu": {
+            "user": 16328000,
+            "system": 35531000
+          },
+          "rss": 313937920
+        },
+        {
+          "phase": "main-response-received",
+          "ms": 41636.9259,
+          "cpu": {
+            "user": 17750000,
+            "system": 36687000
+          },
+          "rss": 333279232
+        },
+        {
+          "phase": "network-idle",
+          "ms": 47386.6103,
+          "cpu": {
+            "user": 22328000,
+            "system": 38140000
+          },
+          "rss": 357457920
+        },
+        {
+          "phase": "application-probe-ready",
+          "ms": 50323.6731,
+          "cpu": {
+            "user": 22562000,
+            "system": 38171000
+          },
+          "rss": 362635264
+        },
+        {
+          "phase": "mount-replay-start",
+          "ms": 50324.5551,
+          "cpu": {
+            "user": 22562000,
+            "system": 38171000
+          },
+          "rss": 362635264
+        },
+        {
+          "phase": "assertion-execution",
+          "ms": 70847.1943,
+          "cpu": {
+            "user": 24187000,
+            "system": 38328000
+          },
+          "rss": 202166272
+        },
+        {
+          "phase": "assertion-results",
+          "ms": 71871.451,
+          "cpu": {
+            "user": 24390000,
+            "system": 38328000
+          },
+          "rss": 205279232
+        }
+      ],
+      "timeoutObserved": false
+    },
+    {
+      "name": "warm-c",
+      "cache": "warm-shared",
+      "instrumented": true,
+      "wallMs": 120752.36910000001,
+      "exitCode": 0,
+      "summary": {
+        "verdict": "PASS",
+        "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "platform": "win32",
+        "headless": true,
+        "assertions": 18,
+        "timeoutSeconds": 240,
+        "playwright": "1.62.1",
+        "chromium": "151.0.7922.34",
+        "chromiumRevision": "1234",
+        "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+      },
+      "stages": [
+        {
+          "phase": "script-start",
+          "ms": 2911.9596,
+          "cpu": {
+            "user": 2812000,
+            "system": 343000
+          },
+          "rss": 109502464
+        },
+        {
+          "phase": "vite-ready",
+          "ms": 4907.2375,
+          "cpu": {
+            "user": 3625000,
+            "system": 656000
+          },
+          "rss": 121434112
+        },
+        {
+          "phase": "browser-request",
+          "ms": 4907.6977,
+          "cpu": {
+            "user": 3625000,
+            "system": 656000
+          },
+          "rss": 121434112
+        },
+        {
+          "phase": "browser-ready",
+          "ms": 16084.2768,
+          "cpu": {
+            "user": 9078000,
+            "system": 10734000
+          },
+          "rss": 191893504
+        },
+        {
+          "phase": "page-ready",
+          "ms": 35116.4021,
+          "cpu": {
+            "user": 14968000,
+            "system": 27687000
+          },
+          "rss": 292802560
+        },
+        {
+          "phase": "navigation-start",
+          "ms": 37333.4255,
+          "cpu": {
+            "user": 16468000,
+            "system": 30015000
+          },
+          "rss": 295432192
+        },
+        {
+          "phase": "main-fetch-start",
+          "ms": 45839.8979,
+          "cpu": {
+            "user": 20140000,
+            "system": 37296000
+          },
+          "rss": 329355264
+        },
+        {
+          "phase": "main-response-received",
+          "ms": 46812.2841,
+          "cpu": {
+            "user": 20968000,
+            "system": 37718000
+          },
+          "rss": 328036352
+        },
+        {
+          "phase": "network-idle",
+          "ms": 52988.991,
+          "cpu": {
+            "user": 25296000,
+            "system": 39281000
+          },
+          "rss": 363081728
+        },
+        {
+          "phase": "application-probe-ready",
+          "ms": 56788.358,
+          "cpu": {
+            "user": 25562000,
+            "system": 39296000
+          },
+          "rss": 351076352
+        },
+        {
+          "phase": "mount-replay-start",
+          "ms": 56789.2159,
+          "cpu": {
+            "user": 25562000,
+            "system": 39296000
+          },
+          "rss": 351076352
+        },
+        {
+          "phase": "assertion-execution",
+          "ms": 79146.174,
+          "cpu": {
+            "user": 27437000,
+            "system": 39437000
+          },
+          "rss": 203603968
+        },
+        {
+          "phase": "assertion-results",
+          "ms": 79927.753,
+          "cpu": {
+            "user": 27562000,
+            "system": 39437000
+          },
+          "rss": 206032896
+        }
+      ],
+      "timeoutObserved": false
+    }
+  ],
+  "phaseTiming": "Node monotonic execution and cumulative process CPU paired with pinned browser WebGL renderer identification. No GPU timer in this probe.",
+  "guard": "Unchanged C01 wrapper and assertions, unchanged navigation and readiness limits."
+}

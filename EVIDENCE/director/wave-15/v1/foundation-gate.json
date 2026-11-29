@@ -1,0 +1,56 @@
+{
+  "scope": "Ten independent repetitions of the prepared native Silt gate ownership fixture",
+  "passed": 10,
+  "attempts": [
+    {
+      "attempt": 1,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 2,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 3,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 4,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 5,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 6,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 7,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 8,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 9,
+      "pass": true,
+      "exit": 0
+    },
+    {
+      "attempt": 10,
+      "pass": true,
+      "exit": 0
+    }
+  ]
+}

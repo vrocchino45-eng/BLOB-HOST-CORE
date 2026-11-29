@@ -1,0 +1,31 @@
+{
+  "assets": [
+    {
+      "filename": "Wave15-MP10-functional-connection.webm",
+      "source": "recordings-revised/Wave15-MP10-functional-connection.webm",
+      "bytes": 1246277,
+      "sha256": "e5d155090391b164388ec12b2686da19136e37b61bdc81f3f83edd3a1e477db0",
+      "durationSeconds": 64,
+      "description": "Native and separately labelled numerical witnesses for eight connection phases.",
+      "sources": [
+        "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      ],
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/releases/download/director-wave-15-evidence-v1/Wave15-MP10-functional-connection.webm"
+    },
+    {
+      "filename": "Wave15-CX01-Silt-drift.webm",
+      "source": "recordings-revised/Wave15-CX01-Silt-drift.webm",
+      "bytes": 3019570,
+      "sha256": "66888586d8e6d47509211c7d70bdfd038c4dcd45a45448e3077391e45be7d7bc",
+      "durationSeconds": 64,
+      "description": "Four native matched input profiles. Each input/release phase is retained with case totals separately annotated.",
+      "sources": [
+        "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+      ],
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/releases/download/director-wave-15-evidence-v1/Wave15-CX01-Silt-drift.webm"
+    }
+  ],
+  "scope": "Short annotated staged engineering and visual evidence. Preserve native timestamps separately.",
+  "retention": "Public evidence release media. Hosted Actions archive links may expire or require authenticated access."
+}
