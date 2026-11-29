@@ -18,4 +18,4 @@ Governing IN04 3d0f4eef0e9b7f216c953da31189e08ba979fb83. Isolated IN05 1d4e4c649
 
 Foundation evidence includes 90 simulated seconds of native movement and prepared Surface → Scar → Hub handoffs. Ten independent Silt gate test runs passed with prepared conditions. Player learning, unassisted gate repetition, controller feel and listening comfort remain open. [Journey](foundation-journey-retry/summary.json) · [Gate tests](foundation-gate.json).
 
-The numerical Flow model uses synthetic materials and its own settlement budgets. It grants no Core energy owner, mechanical attachment or production feature. [Recordings](recordings.json) · [Hosted archive inventory](hosted-archive-manifest.json) · [Protected state](protected-state.json).
+The numerical Flow model uses synthetic materials and its own settlement budgets. It grants no Core energy owner, mechanical attachment or production feature. [Pass register](Pass-register.md) · [Recordings](recordings.json) · [Hosted archive inventory](hosted-archive-manifest.json) · [Protected state](protected-state.json).
