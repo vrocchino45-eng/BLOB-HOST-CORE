@@ -1,0 +1,33 @@
+{
+  "candidate": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "parent": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "tree": "8b8fed8e18fb5a3e9968c5adf11af65104bb000a",
+  "mode": "local isolated opt-in candidate",
+  "qualification": "partial: retention passes; full mounted placement/removal fails",
+  "combineWithFLI02": false,
+  "files": [
+    {
+      "path": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+      "size": 11684,
+      "sha256": "c9b90efe38e78151afdc63be3b64c6fb385d5c05367a9f008fc114cb3fa8673c"
+    },
+    {
+      "path": "scripts/testPI08WaitingSite.mjs",
+      "size": 14655,
+      "sha256": "04034a8f3f5fc1c15ae2559a9ab86043362accf55c994cff0bfe4ec0317db096"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "size": 36221,
+      "sha256": "6eabd9fc65b204c9fa99671d7fadc9c0ce11a1f82af4f39f56a22ca5dac7c475"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "size": 169879,
+      "sha256": "1170533c08ed0c2c1b01a4e5a37c6d9f1dbfda7df760ee01df4eea65789c52ae"
+    }
+  ],
+  "patchSHA256": "90f3346653d2e9a30a990355fb0993cb5faf0bbfa20fb5cfba0e83698d572e28",
+  "localPatchReconstructed": true,
+  "apply": "git apply --unidiff-zero CANDIDATE.patch on the exact PI08 v12 parent"
+}

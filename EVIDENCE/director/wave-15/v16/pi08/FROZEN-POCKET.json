@@ -1,0 +1,67 @@
+{
+  "version": 16,
+  "parent": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "priorEvidence": "482570e03bbd50341e61552e4dbcf23065bbeb9d",
+  "site": {
+    "id": "SILT_ENTRY_WAITING_POCKET_V15",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "center": [
+      -1.05,
+      -0.65,
+      -1.35
+    ],
+    "mouthAxis": [
+      0.35,
+      0.13,
+      0.927
+    ],
+    "radius": 0.2,
+    "mouthOffset": 0.06,
+    "boundRadius": 0.22,
+    "capacity": 1,
+    "phase": "settled",
+    "generation": 0,
+    "originSignature": "silt_accumulation_connection"
+  },
+  "files": [
+    "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+    "src/routes/SiltPressureRouteSystem.js",
+    "src/contact/SiltTrajectoryMemory.js",
+    "scripts/testPI08WaitingSite.mjs"
+  ],
+  "trial": {
+    "specimen": "silt-grain-01",
+    "stepTs": 0.0125,
+    "maxIngressSteps": 80,
+    "retentionIntervals": 104,
+    "retentionTs": 1.3,
+    "chargeSteps": 64,
+    "carryMaxLwPerStep": 0.025,
+    "preMouthLeadLw": 0.15,
+    "observationAfterRelease": 184,
+    "positionToleranceLw": 1e-8,
+    "specificImpulseMin": 1e-8,
+    "accountingTolerance": 1e-9,
+    "gripRangeLw": 2.2,
+    "reacquireDistanceLw": 0.72,
+    "outOfRangeDistanceLw": 2.4,
+    "origin": "Exact PI02 route harness unlocks LS1B via native controls and acquires grain 01. Ordinary release, wait until same grain settles at generation 0, then native post-settle grip. Fixture positions approach Core and moves Core with <=0.025 Lw steps during carry. It measures authentic mounted grip, release and reacquisition, with inherited deterministic Core pose drive instead of live browser movement input. Hold alignment at a frozen release point on the mouth axis 0.15 Lw from center. Aim back along the axis and charge native X for 64 steps. Both arms use the same inputs and poses. Control disables only cup reaction. No material pose/velocity or clock mutation.",
+    "post": "Observe both arms for 184 native steps, measure mouth and wall separately. Require 104 continuously contained 12.5ms intervals after first wall impact, control containment strictly shorter, measurable nonconservative inward-removing wall response and no kinetic gain, mass Q8 and identical Host receipts. Only after fixed observation, test actual out-of-range and in-range grip. Verify stale mount and interruption using fresh exact replay from the registered same scenario; never retune geometry or launch to obtain a passing result.",
+    "negative": [
+      "invalid specimen identity",
+      "incompatible origin or phase",
+      "other entrant during reservation",
+      "stale mount",
+      "out-of-range grip",
+      "interrupted site and authenticated fresh release recovery"
+    ]
+  },
+  "authorities": {
+    "route": "authentic scoped one-grain occupancy and site lifecycle",
+    "trajectory": "native force, passive impulse, continuous motion and separation",
+    "materialLedger": "custody and Q8",
+    "grip": "existing range and removal",
+    "shelf": "unchanged owner; cup witness cannot grant Shelf ingress"
+  }
+}

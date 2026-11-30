@@ -1,0 +1,63 @@
+{
+  "status": "DIRECTOR_ACCEPTED_ISOLATED_FUNCTIONAL_REGULATION",
+  "authority": "../DIRECTOR-AUTHORIZATION.json",
+  "publishedLaboratory": "482570e03bbd50341e61552e4dbcf23065bbeb9d",
+  "files": [
+    {
+      "path": "lab/regulator.mjs",
+      "sha256": "d82634fdf90b1fdb7ebf78d53d26215810474f1f8d1ecd03efd2d2a747a6bd7d",
+      "bytes": 6344
+    },
+    {
+      "path": "lab/regulator.test.mjs",
+      "sha256": "5b7adc57efa5f15331109b9ef48a14417dbb6c2b157aaba4efad9bee95549e4d",
+      "bytes": 15502
+    }
+  ],
+  "resultsSHA256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6",
+  "freshRerun": {
+    "stats": {
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "rawTAPSHA256": "c7c7ea5d9401012ce2e2524a4bd0440289e715d31c44a26e9f359f3b8cf81aec",
+    "publishedTAPSHA256": "e6b3e7d73c64e80d46f687ff29223ae767585bd205f678c7cd08f3daa6fd884d"
+  },
+  "identicalTraceBytes": true,
+  "accounting": {
+    "measuredIntervals": 77,
+    "intervalsWithSettlement": 56,
+    "intervalsWithNoEnergyChange": 21,
+    "maxFloatResidualE": 2.7755575615628914e-17,
+    "integerResidualQ": 0
+  },
+  "reference": {
+    "capacityE": 0.2,
+    "ratingEPerTs": 1,
+    "intervalTs": 0.0125,
+    "interruptionTs": 0.1,
+    "actualOutageChargeE": 0.1,
+    "actualExhaustionChargeE": 0.025,
+    "modeledInternalLossE": 0
+  },
+  "nativeExistingRerun": {
+    "stats": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "rawTAPSHA256": "7aadb6d29bd5a17bea8a2969ee043bf3bad5856a5eca5a7c2a6d583829beadd1",
+    "publishedTAPSHA256": "158fd54bf2532343a3ba8dd8260edbe315f1210a5d9d4a147bcfa8b0ea069dca"
+  },
+  "nativeCandidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "oldNativeAdmission": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+  "nativeRegulatorChanges": [],
+  "nativeRegulatorDisposition": "BLOCKED_AT_OWNERSHIP_AND_CAPACITY_GATE"
+}
