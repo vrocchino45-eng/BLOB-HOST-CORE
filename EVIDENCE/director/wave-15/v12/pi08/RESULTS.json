@@ -1,0 +1,2201 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "frozenCalibrationSHA256": "52bb482e858a57c0ac10c1128b42f80bddce1388a0ed2b91828271712f0027c3",
+  "isolatedSupportAndFree": {
+    "classification": "isolated trajectory authority, no mounted overlap",
+    "arms": [
+      {
+        "mode": "supported",
+        "trace": [
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 11,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:11:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": 1.0000000022381024e-07,
+                "endLevel": 1,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  3.9980400440000134,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0.04997550055000017,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1700001000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  1.6499449999999085e-05,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.049983500550000004,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -7.999999999834528e-06,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  1.6499449999999085e-05,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -7.999999999834528e-06,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -9.999999999793161e-08,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 3.9999999999172643e-07,
+                "supportWork": 0,
+                "specimenReactionWork": -3.998040043917318e-07,
+                "kineticChange": 3.1999999998676226e-11,
+                "nativeMidpointWork": -6.599779999863125e-11,
+                "rawWorkDifference": -3.999020021917291e-07,
+                "discreteWorkAdjustment": -3.999020021917291e-07,
+                "workResidual": 0
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 11,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:11:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": 1.0000000007989044e-07,
+                "endLevel": 1,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  3.99412013199893
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0.049926501649986625
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.6999999
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  1.6499449999999085e-05
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.016650167216666668
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -8.000000004459301e-06
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  4.949834999999725e-05
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  -2.4000000013377903e-05
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  3.469446951953614e-18
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -1.0000000005574127e-07
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 4.000000002229651e-07,
+                "supportWork": 0,
+                "specimenReactionWork": -3.9941201342253037e-07,
+                "kineticChange": 9.600000010702324e-11,
+                "nativeMidpointWork": -1.9799340011035303e-10,
+                "rawWorkDifference": -3.997060068227477e-07,
+                "discreteWorkAdjustment": -3.997060068227477e-07,
+                "workResidual": 0
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -7.999999999834528e-06,
+                0,
+                -2.4000000013377903e-05
+              ],
+              "nativeImpulse": [
+                1.6499449999999085e-05,
+                0,
+                4.949834999999725e-05
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0.04997550055000017,
+                0,
+                0.049926501649986625
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                3.469446951953614e-18
+              ],
+              "appliedWork": 8.000000002146915e-07,
+              "supportWork": 0,
+              "kineticChange": 1.2800000010569946e-10,
+              "nativeMidpointWork": -2.6399120010898426e-10,
+              "discreteWorkAdjustment": -7.996080090144768e-07,
+              "workResidual": 0
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 12,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:12:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": 0,
+                "endLevel": 1,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  3.999314079999337,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0.049991425999991713,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  -7.999999999834528e-06,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  8.574000000163345e-06,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.04999142599999984,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -8.125444761475364e-15,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  1.6573999999997873e-05,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  7.999999991709084e-06,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -1.0156805951844206e-16,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 4.0627223807376825e-16,
+                "supportWork": 0,
+                "specimenReactionWork": -4.06202570510316e-16,
+                "kineticChange": -3.1999999998676226e-11,
+                "nativeMidpointWork": -6.629600006595579e-11,
+                "rawWorkDifference": 3.429559379504149e-11,
+                "discreteWorkAdjustment": 3.429559379504347e-11,
+                "workResidual": -1.9839410004201523e-24
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 12,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:12:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": 0,
+                "endLevel": 1,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  3.997942240000501
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0.04997427800000626
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  -8.000000004459301e-06
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  8.57399999558135e-06
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.016658092666671086
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -2.3314683517128287e-15
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  4.9722000000121955e-05
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  2.40000000063835e-05
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  3.469446951953614e-18
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -2.914335439641036e-17
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 1.1657341758564144e-16,
+                "supportWork": 0,
+                "specimenReactionWork": -1.1651344755671327e-16,
+                "kineticChange": -9.600000010702324e-11,
+                "nativeMidpointWork": -1.9888800016931315e-10,
+                "rawWorkDifference": 1.0288788348887232e-10,
+                "discreteWorkAdjustment": 1.0288788348887839e-10,
+                "workResidual": -6.074607623436297e-24
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                7.999999991709084e-06,
+                0,
+                2.40000000063835e-05
+              ],
+              "nativeImpulse": [
+                1.6573999999997873e-05,
+                0,
+                4.9722000000121955e-05
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0.049991425999991713,
+                0,
+                0.04997427800000626
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                3.469446951953614e-18
+              ],
+              "appliedWork": 5.228456556594097e-16,
+              "supportWork": 0,
+              "kineticChange": -1.2800000010569946e-10,
+              "nativeMidpointWork": -2.651840002352689e-10,
+              "discreteWorkAdjustment": 1.3718347728392186e-10,
+              "workResidual": -8.06501097239202e-24
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 13,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:13:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": 0,
+                "endLevel": 1,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  3.9986800000006797,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0.04998350000000849,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  -8.125444761475364e-15,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  1.649999999194912e-05,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.049983500000008056,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  4.371503159461554e-16,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  1.6500000000074564e-05,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  8.56259507742152e-15,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  5.464378949326943e-18,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": -2.1857515797307772e-17,
+                "supportWork": 0,
+                "specimenReactionWork": 2.1850302817098373e-17,
+                "kineticChange": -3.291587608652781e-29,
+                "nativeMidpointWork": -6.342842917590261e-20,
+                "rawWorkDifference": 2.1920944226450758e-17,
+                "discreteWorkAdjustment": 2.192094422645075e-17,
+                "workResidual": 9.244463733058732e-33
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 13,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:13:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": 0,
+                "endLevel": 1,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  3.9960400000014418
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0.04995050000001802
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  -2.3314683517128287e-15
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  1.6499999997689502e-05
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.016650166666668978
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  3.694961003830599e-15
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  4.950000000006291e-05
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  1.8079288066630284e-14
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  -3.469446951953614e-18
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  4.618701254788249e-17
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": -1.8474805019152996e-16,
+                "supportWork": 0,
+                "specimenReactionWork": 1.8456514962190693e-16,
+                "kineticChange": 1.2325488217185441e-29,
+                "nativeMidpointWork": 3.37464431399577e-20,
+                "rawWorkDifference": 1.8471430374840232e-16,
+                "discreteWorkAdjustment": 1.8471430374840232e-16,
+                "workResidual": 0
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                8.56259507742152e-15,
+                0,
+                1.8079288066630284e-14
+              ],
+              "nativeImpulse": [
+                1.6500000000074564e-05,
+                0,
+                4.950000000006291e-05
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0.04998350000000849,
+                0,
+                0.04995050000001802
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                -3.469446951953614e-18
+              ],
+              "appliedWork": -2.0660556598883772e-16,
+              "supportWork": 0,
+              "kineticChange": -2.0590387869342368e-29,
+              "nativeMidpointWork": -2.968198603594491e-20,
+              "discreteWorkAdjustment": 2.0663524797485308e-16,
+              "workResidual": 0
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 14,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:14:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": 0,
+                "endLevel": 1,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  3.9986799999997196,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0.049983499999996496,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1700000000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  4.371503159461554e-16,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  1.650000000043251e-05,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.04998349999999957,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -3.073929999430902e-15,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  1.649999999999536e-05,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -3.5110803153770576e-15,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -3.842412499288628e-17,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 1.5369649997154512e-16,
+                "supportWork": 0,
+                "specimenReactionWork": -1.5364578012654373e-16,
+                "kineticChange": 4.6289726213347214e-30,
+                "nativeMidpointWork": -2.1753432388743045e-20,
+                "rawWorkDifference": -1.5367474653915176e-16,
+                "discreteWorkAdjustment": -1.5367474653915176e-16,
+                "workResidual": 0
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "supported",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 14,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:14:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": 0,
+                "endLevel": 1.0000000000000004,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  3.9960400000014418
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0.04995050000001802
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.6999999999999997
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  3.694961003830599e-15
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  1.6500000003660186e-05
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.016650166666663007
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  9.665879208142769e-15
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  4.9499999999895676e-05
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  1.791275461293651e-14
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  -3.469446951953614e-18
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  1.2082349010178462e-16
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": -4.832939604071385e-16,
+                "supportWork": 0,
+                "specimenReactionWork": 4.828154993865096e-16,
+                "kineticChange": 1.1966472606986679e-28,
+                "nativeMidpointWork": 3.306807952456439e-19,
+                "rawWorkDifference": 4.829632796120125e-16,
+                "discreteWorkAdjustment": 4.829632796120125e-16,
+                "workResidual": 0
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -3.5110803153770576e-15,
+                0,
+                1.791275461293651e-14
+              ],
+              "nativeImpulse": [
+                1.649999999999536e-05,
+                0,
+                4.9499999999895676e-05
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0.049983499999996496,
+                0,
+                0.04995050000001802
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                -3.469446951953614e-18
+              ],
+              "appliedWork": -3.2959746043559335e-16,
+              "supportWork": 0,
+              "kineticChange": 1.242936986912015e-28,
+              "nativeMidpointWork": 3.089273628569009e-19,
+              "discreteWorkAdjustment": 3.2928853307286077e-16,
+              "workResidual": -4.930380657631324e-32
+            }
+          }
+        ]
+      },
+      {
+        "mode": "free-control",
+        "trace": [
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 11,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:11:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": 1.0000000022381024e-07,
+                "endLevel": 0.9990747418923058,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1700001000000002,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1693753062431251,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  1.6499449999999085e-05,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.049983500550000004,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -0.049983500550000004,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  1.6499449999999085e-05,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -0.049983500550000004,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -0.0006247937568750001,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.0024991750275000003,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.0012491751636159254,
+                "nativeMidpointWork": -4.123501340748259e-07,
+                "rawWorkDifference": -0.00124958751375,
+                "discreteWorkAdjustment": -0.0012495875137500001,
+                "workResidual": 2.168404344971009e-19
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 11,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:11:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": 1.0000000007989044e-07,
+                "endLevel": 0.9995620961815784,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.6999999
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7002080270902082
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  1.6499449999999085e-05
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.016650167216666668
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -0.016650167216666668
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  4.949834999999725e-05
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  -0.049950501650000007
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -0.00020812709020833335
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.0008325083608333334,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.0004158421025144422,
+                "nativeMidpointWork": -4.120779022245234e-07,
+                "rawWorkDifference": -0.0004162541804166667,
+                "discreteWorkAdjustment": -0.0004162541804166667,
+                "workResidual": 0
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -0.049983500550000004,
+                0,
+                -0.049950501650000007
+              ],
+              "nativeImpulse": [
+                1.6499449999999085e-05,
+                0,
+                4.949834999999725e-05
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0,
+                0,
+                0
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                0
+              ],
+              "appliedWork": 0.0033316833883333336,
+              "supportWork": 0,
+              "kineticChange": 0.0016650172661303677,
+              "nativeMidpointWork": -8.244280362993492e-07,
+              "discreteWorkAdjustment": -0.0016658416941666668,
+              "workResidual": 2.168404344971009e-19
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 12,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:12:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": -0.0006246937568750022,
+                "endLevel": 0.9972338282083227,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.1693753062431251,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.168131541026197,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  -0.049983500550000004,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  -0.04950121735424969,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.09950121735424969,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -0.09950121735424969,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  0.0004822831957503118,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -0.049517716804249684,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  6.938893903907228e-18,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -0.0012437652169281213,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.004975060867712485,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.0037010709638728946,
+                "nativeMidpointWork": -3.60469837333477e-05,
+                "rawWorkDifference": -0.0012379429201062426,
+                "discreteWorkAdjustment": -0.0012379429201062426,
+                "workResidual": 0
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 12,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:12:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": -0.00020802709020827762,
+                "endLevel": 0.9986902359172554,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7002080270902082
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7006223417863031
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  -0.016650167216666668
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  -0.016478509020916354
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.03314517568758302
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -0.03314517568758302
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  0.0005149745872509402
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  -0.049485025412749045
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  1.3877787807814457e-17
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -0.00041431469609478776
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.001657258784379151,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.001232061904526674,
+                "nativeMidpointWork": -1.2821668079567507e-05,
+                "rawWorkDifference": -0.0004123752117729095,
+                "discreteWorkAdjustment": -0.00041237521177290887,
+                "workResidual": -6.505213034913027e-19
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -0.049517716804249684,
+                0,
+                -0.049485025412749045
+              ],
+              "nativeImpulse": [
+                0.0004822831957503118,
+                0,
+                0.0005149745872509402
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0,
+                0,
+                0
+              ],
+              "momentumResidual": [
+                6.938893903907228e-18,
+                0,
+                1.3877787807814457e-17
+              ],
+              "appliedWork": 0.006632319652091636,
+              "supportWork": 0,
+              "kineticChange": 0.004933132868399569,
+              "nativeMidpointWork": -4.886865181291521e-05,
+              "discreteWorkAdjustment": -0.0016503181318791515,
+              "workResidual": -6.505213034913027e-19
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 13,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:13:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": -0.0018684589738031845,
+                "endLevel": 0.9944885267049932,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.168131541026197,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.16627461534408,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  -0.09950121735424969,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  -0.09855405456936696,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.14855405456936696,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -0.14855405456936696,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  0.0009471627848827296,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -0.04905283721511727,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -0.0018569256821170871,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.007427702728468349,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.006083907437010408,
+                "nativeMidpointWork": -0.00011747436108000777,
+                "rawWorkDifference": -0.0012263209303779322,
+                "discreteWorkAdjustment": -0.0012263209303779322,
+                "workResidual": 0
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 13,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:13:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "startGap": -0.0006223417863031645,
+                "endLevel": 0.9973892675378063,
+                "appliedForce": [
+                  0,
+                  0,
+                  -4
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.05
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7006223417863031
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7012409083687945
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  -0.03314517568758302
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  -0.03281865993264821
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.04948532659931487
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -0.04948532659931487
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  0.0009795472648044257
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  -0.04902045273519556
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  1.3877787807814457e-17
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -0.0006185665824914359
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.0024742663299657437,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.002025292315920174,
+                "nativeMidpointWork": -4.047024125227333e-05,
+                "rawWorkDifference": -0.00040850377279329653,
+                "discreteWorkAdjustment": -0.00040850377279329653,
+                "workResidual": 0
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -0.04905283721511727,
+                0,
+                -0.04902045273519556
+              ],
+              "nativeImpulse": [
+                0.0009471627848827296,
+                0,
+                0.0009795472648044257
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.05
+              ],
+              "reactionImpulse": [
+                0,
+                0,
+                0
+              ],
+              "momentumResidual": [
+                0,
+                0,
+                1.3877787807814457e-17
+              ],
+              "appliedWork": 0.009901969058434093,
+              "supportWork": 0,
+              "kineticChange": 0.008109199752930582,
+              "nativeMidpointWork": -0.0001579446023322811,
+              "discreteWorkAdjustment": -0.0016348247031712287,
+              "workResidual": -8.673617379884035e-19
+            }
+          },
+          {
+            "settlements": [
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 14,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-01",
+                "releaseSequence": 1,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-01:0:1:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:1:14:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 1,
+                "normal": [
+                  1,
+                  0,
+                  0
+                ],
+                "startGap": -0.00372538465592016,
+                "endLevel": 0.9908511381277597,
+                "appliedForce": [
+                  -4,
+                  0,
+                  0
+                ],
+                "appliedImpulse": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  1.16627461534408,
+                  -0.75,
+                  -2.65
+                ],
+                "endPosition": [
+                  1.1638103285947174,
+                  -0.75,
+                  -2.65
+                ],
+                "velocityBefore": [
+                  -0.14855405456936696,
+                  0,
+                  0
+                ],
+                "nativeVelocity": [
+                  -0.14714293994899275,
+                  0,
+                  0
+                ],
+                "trialVelocity": [
+                  -0.19714293994899273,
+                  0,
+                  0
+                ],
+                "outgoingVelocity": [
+                  -0.19714293994899273,
+                  0,
+                  0
+                ],
+                "nativeImpulse": [
+                  0.0014111146203742153,
+                  0,
+                  0
+                ],
+                "momentumChange": [
+                  -0.048588885379625774,
+                  0,
+                  0
+                ],
+                "momentumResidual": [
+                  1.3877787807814457e-17,
+                  0,
+                  0
+                ],
+                "displacement": [
+                  -0.0024642867493624094,
+                  0,
+                  0
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.009857146997449637,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.00839851582136685,
+                "nativeMidpointWork": -0.00024390904159214113,
+                "rawWorkDifference": -0.0012147221344906457,
+                "discreteWorkAdjustment": -0.0012147221344906457,
+                "workResidual": 0
+              },
+              {
+                "fixture": "w15-v12-pi08-dual-independent-support-1",
+                "mode": "free-control",
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountCount": 1,
+                "mountSequence": 1,
+                "generation": 0,
+                "frame": 14,
+                "substep": 0,
+                "microstep": 0,
+                "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "unitId": "silt-grain-02",
+                "releaseSequence": 3,
+                "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:10:0:0:silt-grain-02:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "id": "w15-v12-pi08-dual-independent-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-02:3:14:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+                "seconds": 0.0125,
+                "mass": 3,
+                "normal": [
+                  0,
+                  0,
+                  0.9999999999999999
+                ],
+                "startGap": -0.0012409083687944934,
+                "endLevel": 0.9956640892344722,
+                "appliedForce": [
+                  0,
+                  0,
+                  -3.9999999999999996
+                ],
+                "appliedImpulse": [
+                  0,
+                  0,
+                  -0.049999999999999996
+                ],
+                "reactionForce": [
+                  0,
+                  0,
+                  0
+                ],
+                "reactionImpulse": [
+                  0,
+                  0,
+                  0
+                ],
+                "startPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7012409083687945
+                ],
+                "endPosition": [
+                  -0.18,
+                  -0.75,
+                  -1.7020617949812809
+                ],
+                "velocityBefore": [
+                  0,
+                  0,
+                  -0.04948532659931487
+                ],
+                "nativeVelocity": [
+                  0,
+                  0,
+                  -0.04900426233224284
+                ],
+                "trialVelocity": [
+                  0,
+                  0,
+                  -0.0656709289989095
+                ],
+                "outgoingVelocity": [
+                  0,
+                  0,
+                  -0.0656709289989095
+                ],
+                "nativeImpulse": [
+                  0,
+                  0,
+                  0.0014431928012161033
+                ],
+                "momentumChange": [
+                  0,
+                  0,
+                  -0.048556807198783886
+                ],
+                "momentumResidual": [
+                  0,
+                  0,
+                  6.938893903907228e-18
+                ],
+                "displacement": [
+                  0,
+                  0,
+                  -0.0008208866124863688
+                ],
+                "boundaryDisplacement": [
+                  0,
+                  0,
+                  0
+                ],
+                "appliedWork": 0.0032835464499454746,
+                "supportWork": 0,
+                "specimenReactionWork": 0,
+                "kineticChange": 0.002795810050408429,
+                "nativeMidpointWork": -8.309633954717951e-05,
+                "rawWorkDifference": -0.0004046400599898663,
+                "discreteWorkAdjustment": -0.00040464005998986545,
+                "workResidual": -8.673617379884035e-19
+              }
+            ],
+            "combined": {
+              "seconds": 0.0125,
+              "momentumChange": [
+                -0.048588885379625774,
+                0,
+                -0.048556807198783886
+              ],
+              "nativeImpulse": [
+                0.0014111146203742153,
+                0,
+                0.0014431928012161033
+              ],
+              "appliedImpulse": [
+                -0.05,
+                0,
+                -0.049999999999999996
+              ],
+              "reactionImpulse": [
+                0,
+                0,
+                0
+              ],
+              "momentumResidual": [
+                1.3877787807814457e-17,
+                0,
+                6.938893903907228e-18
+              ],
+              "appliedWork": 0.013140693447395112,
+              "supportWork": 0,
+              "kineticChange": 0.011194325871775278,
+              "nativeMidpointWork": -0.00032700538113932063,
+              "discreteWorkAdjustment": -0.0016193621944805112,
+              "workResidual": -3.0357660829594124e-18
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "isolatedCumulative": [
+    {
+      "mode": "supported",
+      "seconds": 0.05,
+      "appliedWork": 8.000000002013341e-07,
+      "supportWork": 0,
+      "kineticChange": 1.0370331082185914e-28,
+      "nativeMidpointWork": -5.291752000650078e-10,
+      "discreteWorkAdjustment": -7.994708250012691e-07,
+      "workResidual": 1.0587911840678754e-22,
+      "maximumCombinedMomentumResidual": 3.469446951953614e-18
+    },
+    {
+      "mode": "free-control",
+      "seconds": 0.05,
+      "appliedWork": 0.03300666554625417,
+      "supportWork": 0,
+      "kineticChange": 0.025901675759235798,
+      "nativeMidpointWork": -0.0005346430633208163,
+      "discreteWorkAdjustment": -0.006570346723697558,
+      "workResidual": 0.0,
+      "maximumCombinedMomentumResidual": 1.5515838457795457e-17
+    }
+  ],
+  "nativeContactGate": {
+    "first": {
+      "result": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-02",
+        "generation": 0,
+        "frame": 1014,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.5070921985815612,
+        "intendedTargetId": "silt_porosity_shelf",
+        "actualRecipientId": null,
+        "releaseDirection": [
+          -0.4211230782826535,
+          0.06550803439952389,
+          -0.9046347607553299
+        ],
+        "releasePosition": [
+          -0.7855,
+          -0.7558,
+          -1.6168
+        ],
+        "releaseVelocity": [
+          -0.3572,
+          0.0556,
+          -0.7673
+        ],
+        "releaseDecisionSequence": 8
+      },
+      "provenance": {
+        "source": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "releaseSequence": 4,
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "touching": false
+      },
+      "carrySteps": 432,
+      "maximumCoreStep": 0.025000000000000168,
+      "maximumSpecimenStep": 0.025000000000000175
+    },
+    "ingress": {
+      "unitId": "silt-grain-02",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 1026,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 4,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.849984369402842,
+        -0.7424193384312238,
+        -1.8257942142452972
+      ],
+      "normal": [
+        -0.3701279760872773,
+        0.1325071775990653,
+        0.9194819896018984
+      ],
+      "incomingVelocity": [
+        -0.24687336904501334,
+        0.06732116743690912,
+        -1.1411569138275444
+      ],
+      "inwardSpeedRemoved": 0.9489779512498955,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "second": {
+      "id": "silt-grain-01",
+      "phase": "settled",
+      "generation": 0,
+      "visible": true,
+      "distanceLw": 9.579740729189131,
+      "maximumGripLw": 2.2
+    },
+    "eligible": false,
+    "nativeLoadedIntervals": 0,
+    "inventoryQ": 8
+  },
+  "nativeQualification": "BLOCKED_GRIP_RANGE",
+  "v11Replay": {
+    "byteIdentical": true,
+    "samples": [
+      122,
+      122
+    ],
+    "sha256": "f3c329fb9c7058e846ed211a3d199f7bf989160a741fbaa194ae345b7941528a",
+    "publishedSource": "../../v11/pi08/SYNCHRONIZED-TRACE.json.gz"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "APPROVED_FOR_EXECUTION",
+  "source": "Explicit Director authorization in the Wave 15 v12 work order",
+  "priorEvidence": "9395b3647845a008885e79495883d8d7d6ad9441",
+  "tracks": {
+    "pi08": {
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "scope": [
+        "src/routes/SiltPressureRouteSystem.js",
+        "src/contact/SiltTrajectoryMemory.js",
+        "scripts/testPI08NativeAttachment.mjs"
+      ]
+    },
+    "flI02": {
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "scope": [
+        "src/world/RegionalTerritoryExpansion.js",
+        "scripts/testFLI02NativeEnergySettlement.mjs"
+      ]
+    }
+  },
+  "promote": false,
+  "attachment": false,
+  "structuralClosure": false,
+  "combineTracks": false
+}

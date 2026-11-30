@@ -1,0 +1,55 @@
+{
+  "fixture": "w15-v12-fl-i02-matched-controls-1",
+  "source": {
+    "coordinate": 0.1,
+    "energy": 0.3
+  },
+  "timeTs": 0.0125,
+  "tolerance": 1e-10,
+  "units": "Existing commissioned E* and carrier U only. No equivalence to mechanical work or gameplay indices.",
+  "invariants": "Identical terminal IDs, authored geometry and live contact, mount/world step, finite independent meter allowances, atomic settlement contract and F1 behavior.",
+  "profiles": [
+    {
+      "id": "nominal",
+      "sourcePotential": 3,
+      "receiverPotential": 1,
+      "bulkR": 0.75,
+      "interfaceR": 0.25,
+      "rate": 2,
+      "debit": 0.075,
+      "delivery": 0.025,
+      "bulkLoss": 0.0375,
+      "interfaceLoss": 0.0125
+    },
+    {
+      "id": "equal-potential",
+      "sourcePotential": 1,
+      "receiverPotential": 1,
+      "bulkR": 0.75,
+      "interfaceR": 0.25,
+      "rate": 0,
+      "debit": 0,
+      "delivery": 0,
+      "bulkLoss": 0,
+      "interfaceLoss": 0
+    },
+    {
+      "id": "varied-resistance",
+      "sourcePotential": 3,
+      "receiverPotential": 1,
+      "bulkR": 1.75,
+      "interfaceR": 0.25,
+      "rate": 1,
+      "debit": 0.0375,
+      "delivery": 0.0125,
+      "bulkLoss": 0.021875,
+      "interfaceLoss": 0.003125
+    }
+  ],
+  "receiver": {
+    "coordinateAllowance": 0.1,
+    "energyAllowance": 0.1
+  },
+  "observations": "Four matched intervals per arm: drive, split resistance, requested transfer and source/receiver before/after. Derived declared fixture losses and measured conservation. Reopen after interruption at a new valid interval without catch-up.",
+  "acceptance": "All original ten and nine checks retained. Equal potential has positive available budgets and genuine live contact with zero debit/delivery/loss or owner settlement; no replay. Varied resistance changes bulk only and matches exact calibrated reference without tuning."
+}

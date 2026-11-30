@@ -1,0 +1,283 @@
+{
+  "source": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "retainedV11": {
+    "candidate": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "classificationMethod": "Verify exact reports and source bytes. No fresh energy test or build run.",
+    "nativeRows": [
+      {
+        "priorV9": {
+          "id": "B01",
+          "case": "Closed compatible single path",
+          "criterion": "Two owner-authenticated tissue ports, bounded interval; one source-side debit, separately accepted receiver allowance/credit, per-loss term and residual closure.",
+          "labCaseOrdinals": [
+            1,
+            2,
+            6
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B01 mounted tissue terminals settle an independently accounted closed path",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "One commissioned closed path with independent source/receiver meter observations and scoped conservation."
+      },
+      {
+        "priorV9": {
+          "id": "B02",
+          "case": "Direction and rate",
+          "criterion": "Check zero drive, reverse drive, wrong port orientation and matched resistance increase. Verify measured interval and calibrated rate; maintain source/receiver identity.",
+          "labCaseOrdinals": [
+            1,
+            4,
+            7
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B02 direction, port order and incorrect native interval fail closed",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Wrong direction, port order and duration rejected; exact commissioned nominal rate witnessed."
+      },
+      {
+        "priorV9": {
+          "id": "B03",
+          "case": "Incompatible ports",
+          "criterion": "Wrong material signature, socket/face identity or physical contact refuses with zero changes.",
+          "labCaseOrdinals": [
+            4,
+            8
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B03 identity, carrier mismatch and a physically displaced terminal reject",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Wrong terminal, carrier mismatch and displaced real terminal reject."
+      },
+      {
+        "priorV9": {
+          "id": "B04",
+          "case": "Insufficient source budget",
+          "criterion": "Empty and nonzero-but-insufficient quantity/energy reject the whole proposed native interval. Source cannot be recreated by reopen.",
+          "labCaseOrdinals": [
+            5,
+            6,
+            7,
+            9
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B04 insufficient source energy has no partial debit or receiver change",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Positive but insufficient source energy and post-exhaustion controls reject."
+      },
+      {
+        "priorV9": {
+          "id": "B05",
+          "case": "Insufficient receiver allowance",
+          "criterion": "Full, partial and concurrently invalidated receiver allowance each leave source, receiver and losses unchanged under the scoped all-or-nothing proposal.",
+          "labCaseOrdinals": [
+            5,
+            6
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B05 insufficient receiver allowance has no source debit, acceptance or loss",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Insufficient receiver allowance and joint nominal exhaustion are covered."
+      },
+      {
+        "priorV9": {
+          "id": "B06",
+          "case": "Interrupted transfer",
+          "criterion": "Open, obstructed or unmounted path before or at precommit. Both endpoints retain state. Fresh compatible witness requires a new valid key; no queued delivery or catch-up.",
+          "labCaseOrdinals": [
+            3,
+            9
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B06 open interlock interrupts prepared transfer and requires a new native interval",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Contact interlock interrupt, stale prepared offer, and fresh same-mount recovery."
+      },
+      {
+        "priorV9": {
+          "id": "B07",
+          "case": "Stale identity or scope",
+          "criterion": "Replay after path recommissioning/remount or swap site, port, direction, step or generation/epoch. Reject without an energy record.",
+          "labCaseOrdinals": [
+            8,
+            9
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B07 host, cell, frame, mount and stale offer reject across remount",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Host, cell, frame, substep, mount and remount reject."
+      },
+      {
+        "priorV9": {
+          "id": "B08",
+          "case": "Duplicate settlement",
+          "criterion": "Duplicate, out-of-order and reentrant requests cause one owner commit at most. Reopen preserves the watermark; mount invalidates, with no refill.",
+          "labCaseOrdinals": [
+            2,
+            8,
+            9
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Repeated prepare, forged offer, repeated settlement and owner reopening reject."
+      },
+      {
+        "priorV9": {
+          "id": "B09",
+          "case": "Rejected transfer and loss parity",
+          "criterion": "Owner veto, nonfinite interval/calibration, inconsistent actual measured debit vs delivery/loss. Zero physical debit, acceptance, loss and half-commit.",
+          "labCaseOrdinals": [
+            6,
+            7,
+            8
+          ],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B09 geometry and world-context changes veto an already prepared offer atomically",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Displaced terminal and interruption in world context veto an offer without meter changes."
+      },
+      {
+        "priorV9": {
+          "id": "B10",
+          "case": "Unchanged normalized controls",
+          "criterion": "Match exact F1/B5/CH02 on and off, including receiver pressure and retained imprint, reserve settlement, conservation and C2 provenance.",
+          "labCaseOrdinals": [],
+          "status": "PROPOSED_UNEXECUTED"
+        },
+        "v10FocusedCase": "B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched",
+        "status": "NATIVE_QUALIFIED",
+        "evidence": "Matched accepted F1 delivery, imprint, physiology, chemistry and receipts."
+      }
+    ],
+    "isolatedLabRows": [
+      {
+        "ordinal": 1,
+        "case": "one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 2,
+        "case": "two paths in parallel share drive and settle their summed transfer once",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 3,
+        "case": "branch interruption and reconnection leave the other branch valid without catch-up",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 4,
+        "case": "interface mismatch isolates one branch and increasing resistance reduces its matched current",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 5,
+        "case": "capacity limiting shortens the shared interval and splits delivery in current proportion",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 6,
+        "case": "source energy and receiver energy are distinct bounded credits",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 7,
+        "case": "empty source, equal potential and reverse direction remain zero transfer",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 8,
+        "case": "invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      },
+      {
+        "ordinal": 9,
+        "case": "repeat evaluation, shared owner reopening and partitioned time preserve settlement",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+      }
+    ],
+    "additionalDispositions": [
+      {
+        "case": "B02",
+        "status": "ISOLATED_LAB_QUALIFIED",
+        "detail": "Equal potential, reversed potential gradient and varied resistance measured in the pinned topology lab."
+      },
+      {
+        "case": "B02",
+        "status": "DEFERRED",
+        "detail": "Matched equal-potential and varied-resistance controls through commissioned native owner."
+      },
+      {
+        "case": "B05",
+        "status": "DEFERRED",
+        "detail": "Separate prefilled/full receiver while source remains available; concurrent receiver allowance invalidation requires a separately approved model."
+      },
+      {
+        "case": "B09",
+        "status": "DEFERRED",
+        "detail": "Native malformed commissioning calibration or inconsistent loss injection with fail-closed metering."
+      },
+      {
+        "case": "B09",
+        "status": "BLOCKED",
+        "detail": "Independent physical dissipation requires a calibrated loss measurement witness."
+      },
+      {
+        "case": "B01/B10",
+        "status": "BLOCKED",
+        "detail": "Any equivalence between E* and mechanical work, normalized quantities or production resource use requires approved dimensional calibration."
+      },
+      {
+        "case": "B01",
+        "status": "UNASSESSED",
+        "detail": "Native multi-path, intermediate storage and cross-mount handoff are outside the independent one-path fixture."
+      }
+    ],
+    "priorEvidence": {
+      "v10Regression": "../../v10/fl-i02/REGRESSIONS.json",
+      "v10Settlement": "../../v10/fl-i02/SETTLEMENT.json",
+      "v9Lab": "../../v9/fl-i02/LAB-REPLAY.json",
+      "v10Acceptance": "../../v10/fl-i02/ACCEPTANCE.json"
+    }
+  },
+  "focusedCases": [
+    "B01 mounted tissue terminals settle an independently accounted closed path",
+    "B02 direction, port order and incorrect native interval fail closed",
+    "B03 identity, carrier mismatch and a physically displaced terminal reject",
+    "B04 insufficient source energy has no partial debit or receiver change",
+    "B05 insufficient receiver allowance has no source debit, acceptance or loss",
+    "B06 open interlock interrupts prepared transfer and requires a new native interval",
+    "B07 host, cell, frame, mount and stale offer reject across remount",
+    "B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit",
+    "B09 geometry and world-context changes veto an already prepared offer atomically",
+    "B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched",
+    "B11 equal potential has matched live contact and no physical settlement",
+    "B12 varied resistance changes only the bulk parameter and balances both meters",
+    "B13 an interrupted varied-resistance offer cannot be replayed"
+  ],
+  "testStatus": "PASS",
+  "newNativeControls": "PASS",
+  "stillUnqualified": [
+    "independent physical loss sensing",
+    "mechanical-work equivalence",
+    "generalized topology"
+  ]
+}

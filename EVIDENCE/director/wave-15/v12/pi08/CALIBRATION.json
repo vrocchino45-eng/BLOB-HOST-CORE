@@ -1,0 +1,51 @@
+{
+  "fixture": "w15-v12-pi08-dual-independent-support-1",
+  "source": "97f1fdd92867f580909584f640d9326d762bef35",
+  "nativeIntervalTs": 0.0125,
+  "minimumIntervals": 4,
+  "minimumTs": 0.05,
+  "host": "HOST_ALPHA_WOUNDED_NURSERY",
+  "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+  "authoredBoundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+  "endpoints": [
+    {
+      "id": "silt-grain-01",
+      "generation": 0,
+      "massMr": 1
+    },
+    {
+      "id": "silt-grain-02",
+      "generation": 0,
+      "massMr": 3
+    }
+  ],
+  "loadsMrLwPerTs2": [
+    -4,
+    -4,
+    -4,
+    -4
+  ],
+  "v8Tolerances": {
+    "normalCosine": 0.995,
+    "normalError": 1e-8,
+    "stepError": 1e-12,
+    "penetration": 1e-7,
+    "gap": 0.002,
+    "patchDistance": 0.15,
+    "balanceError": 1e-10,
+    "rawWorkError": 0.015,
+    "surfaceError": 1e-9
+  },
+  "nativeConfiguration": {
+    "name": "02 first, local handoff to 01 without distal carry",
+    "motivation": "The earlier grain left its native geometric window before ~414 carry steps for the second. Test a direct local acquisition near the same Shelf, eliminating that carry rather than delaying or holding released material.",
+    "releaseSchedule": "Use the exact v11 02-first approach and directed release. At the first authenticated grain-02 Shelf ingress only, inspect native grain-01 generation and eligible phase, visibility and authored grip distance from the current Core. Do not move the Core to acquire the second. If already eligible, aim and acquire through standard LT+A, and use the same 48-frame directed Pulse charge with no carry or pose staging. Four 12.5 ms dual support samples are allowed only after simultaneous fresh owner eligibility.",
+    "stop": "If grain 01 is outside authored grip or otherwise ineligible at that one decision, stop with evidence. No alternative timing, direction, artificial hold, movement override or search."
+  },
+  "analyticalControl": {
+    "classification": "Isolated trajectory solver/owner qualification, never mounted overlap evidence",
+    "starts": "At distinct aligned x and z axes of the exact authored ellipsoid, offset +0.003 Lw along respective outward normals; use independent directed native release and ingress in each isolated owner. Native points at these initial coordinates, no edited motion output.",
+    "staging": "One 12.5 ms ingress, then -4 for each of four consecutive accepted dual steps. Compare independent 1/3 Mr reactions and matched no-support arm over the same elapsed time.",
+    "negative": "Malformed/duplicate and stale or wrong-mount endpoints, missing ingress, removal, interrupt and duplicate settlement preserve both records on rejected transaction."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+  "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+  "branch": "candidate/w15-v12-fl-i02",
+  "patch": "CANDIDATE.patch",
+  "apply": "git apply --unidiff-zero CANDIDATE.patch",
+  "patchSHA256": "c680edc394b5e255e7f91d8f16ec2a89153e2f4029e587c0364415a867943018",
+  "files": [
+    {
+      "path": "scripts/testFLI02NativeEnergySettlement.mjs",
+      "bytes": 15089,
+      "sha256": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+      "gitBlob": "23acfdfffa08513cf36f1993f449c05efb4c2a21"
+    },
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "bytes": 45656,
+      "sha256": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac",
+      "gitBlob": "1a319db4a666395a1e38980c8e980ae539673c53"
+    }
+  ]
+}

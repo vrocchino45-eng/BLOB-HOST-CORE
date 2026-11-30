@@ -1,0 +1,29 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+  "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+  "branch": "candidate/w15-v12-pi08",
+  "patch": "CANDIDATE.patch",
+  "apply": "git apply --unidiff-zero CANDIDATE.patch",
+  "patchSHA256": "75254eb5ae14d0b836e6160a00bf607909870e7c2f589dd26b991af1ef84af55",
+  "files": [
+    {
+      "path": "scripts/testPI08NativeAttachment.mjs",
+      "bytes": 24377,
+      "sha256": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+      "gitBlob": "07a3a1a3867d04f34408ea0c77a595cf31f9cb0e"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "bytes": 31905,
+      "sha256": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+      "gitBlob": "00de76532940d30f44fe29aeb897e3f2704a9a3c"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "bytes": 165100,
+      "sha256": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156",
+      "gitBlob": "4a4838bf83aa5a4ab6ceee3e71e09197f3688200"
+    }
+  ]
+}
