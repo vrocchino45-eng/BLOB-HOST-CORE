@@ -1,0 +1,18 @@
+{
+  "source": "97f1fdd92867f580909584f640d9326d762bef35",
+  "parent": "6e80b570bf8318247910154c137e77b22b607f5c",
+  "tree": "6aba888015be7929a26fae27eced9e4c710cb14d",
+  "branch": "candidate/w15-v11-pi08",
+  "patch": "CANDIDATE.patch",
+  "apply": "git apply --unidiff-zero CANDIDATE.patch",
+  "patchSHA256": "c7e921718a30c0b9c3c236e709ac73ae1bf5a44d4ec0b8b9aebda852bc6bcb4e",
+  "files": [
+    {
+      "path": "scripts/testPI08NativeAttachment.mjs",
+      "sha256": "d8a61419678e3a187933e65d5cb94614b7160c301539c7133edbda461319d93d",
+      "bytes": 13398,
+      "gitBlob": "ffc16268807bb4750c2c81b9d6f6dbeeff129af7"
+    }
+  ],
+  "runtimeSourceChanges": 0
+}

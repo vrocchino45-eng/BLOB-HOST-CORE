@@ -1,0 +1,17 @@
+{
+  "disposition": "APPROVED FOR EXECUTION",
+  "authority": "Explicit Director authorization in the supplied Wave 15 v11 work order",
+  "base": {
+    "v8": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+    "pi08": "6e80b570bf8318247910154c137e77b22b607f5c",
+    "flI02": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "evidence": "1c956c992707dc3d5ea6695bad4b17d5d966385a"
+  },
+  "allowed": {
+    "pi08": "Mounted diagnostics; only scripts/testPI08NativeAttachment.mjs may change. One justified fixture experiment is conditional on existing dual authority.",
+    "flI02": "Register exact candidate for bounded isolated admission; inspect v10 and lab evidence; prepare controls without runtime changes."
+  },
+  "noRuntimeEdits": true,
+  "noAttachment": true,
+  "noPromotion": true
+}

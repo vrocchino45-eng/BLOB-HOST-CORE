@@ -1,0 +1,21 @@
+{
+  "protocol": "w15-v11-pi08-contact-observation-1",
+  "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+  "orders": [
+    "01-then-02",
+    "02-then-01"
+  ],
+  "v10FixtureUnchanged": true,
+  "expectedSharedSamplesPerOrder": 122,
+  "instrumentation": "Snapshot after native grip and before Silt trajectory update, then again after actual trajectory update. Preserve authored ingress receipts and capture end-of-step authoritative position, velocity, normal and tangent. Keep presentation pose separate from accepted native trajectory.",
+  "gap": {
+    "production": "Signed root along the local ellipsoid gradient, or null when this ray has no admissible root.",
+    "supplemental": "Signed center-ray distance in Lw for diagnosis only; does not substitute for the native gap."
+  },
+  "normalCosine": 0.995,
+  "dt": 0.0125,
+  "minimumDuration": 0.05,
+  "newLaunchConfiguration": "Conditional on existing dual support authority. Do not select, freeze or run a revised launch if the native authority cannot represent it.",
+  "classification": "An ingress receipt is an observed collision; geometric eligibility is a read-only reproduction of the v10 geometric subset; support needs a distinct authorized native settlement.",
+  "noChangesToTestsThresholdsOrSchedule": true
+}

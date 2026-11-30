@@ -1,0 +1,110 @@
+{
+  "version": 11,
+  "parentEvidence": "1c956c992707dc3d5ea6695bad4b17d5d966385a",
+  "source": "97f1fdd92867f580909584f640d9326d762bef35",
+  "retainedV7": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "retainedV8": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "outcome": {
+    "PI08": "DIAGNOSTIC_REPRODUCED_DUAL_SUPPORT_BLOCKED",
+    "FL-I02": "EXACT_BOUNDED_ISOLATED_ADMISSION"
+  },
+  "productionFilesChanged": 0,
+  "recoveryFilesVerified": 91,
+  "documents": [
+    {
+      "path": "DEPENDENCIES.md",
+      "bytes": 1736,
+      "sha256": "d21d302b3b8f4c8ae248b6fe89f3ef3566a953d170fc4a7b9cc1725061dd7729"
+    },
+    {
+      "path": "DIRECTOR-AUTHORIZATION.json",
+      "bytes": 780,
+      "sha256": "0b4931e77edbf6a73b3d53c6a43223135bb3c7cfb756e90005ab683936c56870"
+    },
+    {
+      "path": "fl-i02/BOUNDED-ADMISSION.json",
+      "bytes": 5971,
+      "sha256": "645602b09d0254c6dbd8c704494e000005611cad25d6b637d9f01ef09e467ac0"
+    },
+    {
+      "path": "fl-i02/COVERAGE.json",
+      "bytes": 10195,
+      "sha256": "98562750d625ad2aa4e1ddeab44f19b722594cc574ee0c0325d43db92e696d4e"
+    },
+    {
+      "path": "fl-i02/REPORT.md",
+      "bytes": 3547,
+      "sha256": "46cccb1d719b5f1cf53a6a059f80954df364bec4939686c43920c4b583087fe1"
+    },
+    {
+      "path": "pi08/ACCEPTANCE.json",
+      "bytes": 7391,
+      "sha256": "02efead5e3a0e8209d8e1a2844934c287c450d1eeb26b3467c9f7b8176a1795d"
+    },
+    {
+      "path": "pi08/BROWSER.json",
+      "bytes": 957,
+      "sha256": "24ac05b3c5095e0000cbce769f5ab36ebad540770c30e94446fb7ef632c3ce96"
+    },
+    {
+      "path": "pi08/BUILD.json",
+      "bytes": 220,
+      "sha256": "bb78a5a459a8c5617f7e00c55bd805992613acc9d88fdfd7b54bd564fbb1ad99"
+    },
+    {
+      "path": "pi08/CANDIDATE-MANIFEST.json",
+      "bytes": 656,
+      "sha256": "cd4c4622c594344cc8412861597778a5a3d2f753c874f20914070758eb8e9b1d"
+    },
+    {
+      "path": "pi08/CANDIDATE.patch",
+      "bytes": 5765,
+      "sha256": "c7e921718a30c0b9c3c236e709ac73ae1bf5a44d4ec0b8b9aebda852bc6bcb4e"
+    },
+    {
+      "path": "pi08/CONTACT-WINDOWS.json",
+      "bytes": 44150,
+      "sha256": "a94f06a6a8a4d19a4feabb75dc9e02891397a70af3d5e8bd2d2dbafca5fb3540"
+    },
+    {
+      "path": "pi08/DIAGNOSTIC-PROTOCOL.json",
+      "bytes": 1276,
+      "sha256": "7929aef98d95b1306d1627b5668125a6ffade0e9bdef6b17d2c60fe12515fa5b"
+    },
+    {
+      "path": "pi08/FOCUSED.tap",
+      "bytes": 22958,
+      "sha256": "b9218c23eb00d46c4747cbe6b15a231316b8f9c21336b16156746c1d70738300"
+    },
+    {
+      "path": "pi08/OWNERSHIP.md",
+      "bytes": 3622,
+      "sha256": "3674a195255355d08ad7b11404096eef4ac337eb997d60ab4374e49ef6da9244"
+    },
+    {
+      "path": "pi08/REGRESSIONS.json",
+      "bytes": 4059,
+      "sha256": "3b39a20ea15e73f9966350b26d9e477b8a5fe32864359e17f94232e6f34c112b"
+    },
+    {
+      "path": "pi08/REPORT.md",
+      "bytes": 2872,
+      "sha256": "e614ebac191cedf7a85e8bd307e4558fdd1575a24a9f3c6b414b1e752d73213c"
+    },
+    {
+      "path": "pi08/SYNCHRONIZED-TRACE.json.gz",
+      "bytes": 683243,
+      "sha256": "1986e391a00a54cd72d84fa1406d05c29bb5b68929bb926e57375893b02858b4"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 4081,
+      "sha256": "8ab3e9c37693becfd9cc2be6d6fa23b89dc9b32433de45165acbe4378b22fb57"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1395,
+      "sha256": "ff00e5735eb5b3f23c60d8b568ce5b0055b7bab83df20cd128f0fdb00f88e692"
+    }
+  ]
+}

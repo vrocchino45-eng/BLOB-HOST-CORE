@@ -1,0 +1,145 @@
+{
+  "source": "97f1fdd92867f580909584f640d9326d762bef35",
+  "freshDiagnosticPasses": 2,
+  "v8SupportPasses": 13,
+  "pinnedPasses": 107,
+  "separatePI04Passes": 15,
+  "Q8Witnesses": true,
+  "original25msRejectionReproduced": true,
+  "allFreshResults": {
+    "FOCUSED": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "expected": 2,
+      "counts": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "b9218c23eb00d46c4747cbe6b15a231316b8f9c21336b16156746c1d70738300"
+    },
+    "V8-SUPPORT": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "ee496de4f8be654c2b1df7d902727e21c529a0652d5529ccfca972985c1ce31c"
+    },
+    "PI04-MOUNTED": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 15,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "e02c8f12a62e6efd8c93427aa5308bfedd79a19579bfc12c46fbdbd785580cf3"
+    },
+    "PI03-PI04": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 24,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "a6114d37d46d44e752c1b8763dfaafa8830f23aa7bd0f5a06ec82dcb0c96806c"
+    },
+    "F1-B5-CH02": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "expected": 42,
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "ea18e66d844f4ada2fcb01dfc7d5f31382a41f1b19f35d260f79ba952b07cf31"
+    },
+    "T1-return-Hub": {
+      "source": "97f1fdd92867f580909584f640d9326d762bef35",
+      "files": [
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "expected": 10,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "9c62c7efb3a6060fb86b70398225d3765ea445b538c1383891e0e056dc3b5097"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": [
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "expected": 14,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "7623f96830f28fc3851e511056abfee185a1c9f36df71888b2d0c0980b966530"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": [
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "expected": 17,
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "2586411e2e501eb393255a53398a6ab0471469a34c63ca4d56bf47fdf1a504bb"
+    }
+  },
+  "byteIdenticalCommittedTrace": true
+}

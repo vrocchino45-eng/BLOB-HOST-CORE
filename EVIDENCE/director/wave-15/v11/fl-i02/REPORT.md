@@ -1,0 +1,18 @@
+# FL-I02 bounded isolated admission
+
+**Disposition · Director-approved admission for exact `6445ed49828ad4ae18d5c398a02c2f1452263b73` in its commissioned isolated fixture.** Its v8 parent, exact tree, patch and both file hashes were verified. The candidate received no v11 changes. The ten v10 native cases, nine isolated topology cases, v10 regressions, browser/build and the initial spline-coordinate assertion are byte-verified prior evidence. No energy tests or build were freshly executed in v11. [Admission record](BOUNDED-ADMISSION.json) · [Complete coverage](COVERAGE.json) · [Exact v10 settlement](../../v10/fl-i02/SETTLEMENT.json)
+
+The approved path is `w15-v10-catchment-terminal` → `w15-v10-shelf-tissue-terminal` in one mounted Silt RegionalTerritoryExpansion instance. It uses the distinct tissue-facing port, approved centerline/geometric and interlock controls, fixed source and receiver budget profiles, external fixture carrier U, fixture energy E*, 12.5 ms steps, and the all-or-nothing atomic meter contract. F1 front-disc eligibility, normalized delivery, pressure, imprint, physiology, receipt and material accounting preserve their existing owners.
+
+The admitted transfer retains 2 U/Ts and four accepted intervals totaling 50 ms. Metered source debit is 0.300 E*, receiver credit 0.100 E*, and total modeled transmission loss 0.200 E*. The largest verified residual is 2.776e-17 E*. Bulk/interface dissipation terms are outputs of the declared constitutive model. Independent physical dissipation measurement and a dimensional equivalence between fixture E* and v8 mechanical work remain blocked. The original spline equality failure and correction under the frozen error bound remain pinned.
+
+## Next matched controls, proposed only
+
+Reuse the existing two terminal IDs, authored contact relationship, world and mount validation, scope, 12.5 ms step, independent meter readbacks and scaled accounting tolerance. Each arm uses a fresh exact nominal paired fixture, equal external meter allowances, equivalent mount/step conditions, and one declared calibration difference. Freeze the matched profiles before execution. Run the existing open/interruption/duplicate/receiver tests without weakening them. Preserve exact v10 nominal and all nine isolated topology cases.
+
+| Arm | Single commissioning change | Expected native measurement |
+| --- | --- | --- |
+| Equal potential | Source reference 1 E*/U equals receiver 1 E*/U. Keep Rbulk 0.75 and Rinterface 0.25, contact, and both nonempty allowances unchanged. | 0 U/Ts, no accepted transfer, debit, delivery, loss or deferred replay. Confirm authorized live contact independently of resulting zero drive. |
+| Matched high resistance | Keep source 3 and receiver 1 E*/U. Increase only Rbulk from 0.75 to 1.75 E*·Ts/U², with Rinterface fixed at 0.25. | 1 U/Ts, 0.0125 U in 12.5 ms, 0.0375 E* debit, 0.0125 E* receiver credit, modeled bulk 0.021875 and interface 0.003125 E* loss. Independently check both before/after meters and residual. |
+
+These are arithmetic expectations for a later authorized fixture, with no physical loss generalization. Verify reverse drive, missing/changed commissioning, full receiver before source exhaustion, and non-finite calibration explicitly if separately admitted. Proposed future write scope stays within `src/world/RegionalTerritoryExpansion.js` and `scripts/testFLI02NativeEnergySettlement.mjs`. No new ports, owner, network, resource, storage or conversion. [Original isolated topology witness](../../v9/fl-i02/LAB-REPLAY.json)
