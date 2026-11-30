@@ -1,0 +1,150 @@
+{
+  "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+  "focusedPassed": 2,
+  "v8SupportPassed": 13,
+  "pinnedPassed": 107,
+  "PI04PassedSeparately": 15,
+  "PI04MaterialQ": 8,
+  "original25msReproducedExactly": true,
+  "freshReceipts": {
+    "FOCUSED": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "expected": 2,
+      "counts": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "1560f9eb1a8f258d19b55040934c6fd153dd1c4a8768a5fb848a15395904c816"
+    },
+    "V8-SUPPORT": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "da9cf559a5c6bf47fcca8b318714a4cd41a58622672bf21f992b07d751db0132"
+    },
+    "PI04-MOUNTED": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 15,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "95382e2114eea7ccbc1541dee1ce448c52bd018b4abfc7e03c5d52eb7324de92"
+    },
+    "PI03-PI04": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 24,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "9b5b4b474aa9006e0e00b7a09153bb8e5e83b0e462cbac06798e53badb14cddd"
+    },
+    "F1-B5-CH02": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "expected": 42,
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "e407aae07aac3dc14be68d3420ceae6b36d2c555c89b100930d8186dcbd944de"
+    },
+    "T1-return-Hub": {
+      "source": "6e80b570bf8318247910154c137e77b22b607f5c",
+      "files": [
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "expected": 10,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "33e063e82d0b0d368f9e0c0b95df85ee43176b830df9649486891186622a33de"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": [
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "expected": 14,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "a3e7b027f4bb1fce69ee5d9583d92a4cbcc5051cb153b7f3272bc9de6a64eee9"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": [
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "expected": 17,
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "ccb0ecac6c955863008414d8c59fdaaabd4d056be21cf32c06b6b78f7c50f449"
+    }
+  },
+  "historicalCarryForward": [
+    "CI10",
+    "PF11",
+    "LS1E1",
+    "LS1E2"
+  ]
+}

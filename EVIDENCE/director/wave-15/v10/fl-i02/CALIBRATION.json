@@ -1,0 +1,82 @@
+{
+  "fixture": "w15-v10-fl-i02-native-one-path-1",
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "host": "HOST_ALPHA_WOUNDED_NURSERY",
+  "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+  "units": {
+    "energy": "E*=Mr Lw^2/Ts^2",
+    "coordinate": "U, reference carrier coordinate, no material or reserve conversion",
+    "rate": "U/Ts",
+    "potential": "E*/U",
+    "resistance": "E* Ts/U^2"
+  },
+  "interval": 0.0125,
+  "minTolerance": 1e-10,
+  "path": {
+    "source": {
+      "site": "silt_catchment_bowl",
+      "port": "w15-v10-catchment-terminal",
+      "center": [
+        2.65,
+        -0.9,
+        -10.45
+      ],
+      "potential": 3
+    },
+    "receiver": {
+      "site": "silt_porosity_shelf",
+      "port": "w15-v10-shelf-tissue-terminal",
+      "center": [
+        -2.45,
+        -0.72,
+        -5.8
+      ],
+      "potential": 1
+    },
+    "bend": [
+      0.1,
+      -1.05,
+      -8.125
+    ],
+    "signature": "w15-v10-silt-reference-carrier-u",
+    "geometryEvidence": "Existing owner-authored Catchment-to-Shelf centerline under the same rigid route instance plus separately commissioned finite tissue terminal disks at its native datum endpoints. Confirm center, tangent/face, identity, mount, and direct lifecycle interlock. The native F1 front disc is a separate normalized receiver.",
+    "maxContactGapLw": 1e-8,
+    "minAlignmentCosine": 0.995,
+    "terminalRadiusLw": 0.032,
+    "bulkR": 0.75,
+    "interfaceR": 0.25
+  },
+  "calibration": {
+    "provenance": "Director-authorized external in-game reference source and receiver. Fixed per-port potential standards 3 and 1 E*/U, two independently declared reaction-free reservoir/allowance references. Resistances are the declared dimensional first-fixture constitutive properties, verified against the independent numeric reference arithmetic; no derived values from existing normalized gameplay.",
+    "sourceNominal": {
+      "coordinate": 0.1,
+      "energy": 0.3
+    },
+    "receiverNominal": {
+      "coordinate": 0.1,
+      "energy": 0.1
+    },
+    "sourceLimited": {
+      "coordinate": 0.1,
+      "energy": 0.06
+    },
+    "receiverLimited": {
+      "coordinate": 0.1,
+      "energy": 0.02
+    },
+    "oneIntervalExpected": {
+      "rate": 2,
+      "coordinate": 0.025,
+      "debit": 0.075,
+      "accepted": 0.025,
+      "bulkLoss": 0.0375,
+      "interfaceLoss": 0.0125,
+      "loss": 0.05
+    }
+  },
+  "policy": {
+    "budget": "All-or-nothing 12.5 ms accepted interval. Separate before/after source and receiver meters, independently calibrated path loss and residual. Finite source, no global refills, remount cannot reopen.",
+    "rejection": "No debit, delivery or loss. No catch-up. Revalidate real current step, native site geometry, and path interlock at commit; pending offers carry one immutable identity. Fresh connected authorized intervals resume in same mount after transient interruption.",
+    "publication": "Only candidate-scoped test ledger, no changes to existing F1 acceptance or physiology."
+  }
+}

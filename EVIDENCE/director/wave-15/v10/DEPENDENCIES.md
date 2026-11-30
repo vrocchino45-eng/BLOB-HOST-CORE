@@ -1,0 +1,11 @@
+# v10 cross-track ownership and behavioral conflict review
+
+| Ownership boundary | PI08 candidate | FL-I02 candidate | Integration condition |
+| --- | --- | --- | --- |
+| Released motions, contact, grip and Q8 | Existing sources preserved. The test observes distinct serial ingress. | Existing sources preserved. Energy settlement leaves Q8 and the receipt ledger unchanged. | Require a fully qualified overlap before any attachment runtime admission. Preserve the v8 fixture and ordinary release exactly. |
+| Shelf geography | `SILT_ENTRY_SEDIMENT_SHELF_D11B` is the existing authored mechanical boundary | `silt_porosity_shelf` is the tissue instance with a separately commissioned port, and F1 uses `silt_porosity_shelf_front` | Shared region and distinct geometry/identity. Never equate support, calibrated energy contact and normalized Flow. |
+| Existing route and step scope | Reads release, generation, custody and route step already owned by Silt | Reads existing mounted territory and exact current step | Test both future owners through existing context and mount transitions under separate identities. |
+| Normalized Flow and physiological reserve | Unchanged | Unchanged, including measured F1 parity during commissioned settlement | Keep `acceptFlow` and `settleFlowReserve` independent from calibrated fixture accounting. |
+| Candidate file writes | One mounted test | RegionalTerritoryExpansion and one mounted test | Zero intersecting paths. No combined candidate was assembled or tested. |
+
+Only FL-I02 qualified its approved native fixture. It is eligible for Director review of a bounded admission separately from the unresolved PI08 prerequisite. Require explicit promotion and integration authority after review. The PI08 result qualifies the evidence for the specific blocked approach only. It needs an eligible native pair with a 50 ms support window before an attachment candidate can proceed. Structural closure and calibrated gameplay resources remain outside the fixture. No gameplay baseline promotion.

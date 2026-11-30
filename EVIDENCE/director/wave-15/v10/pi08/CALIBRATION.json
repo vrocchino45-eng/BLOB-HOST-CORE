@@ -1,0 +1,83 @@
+{
+  "fixture": "w15-v10-pi08-native-approach-1",
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "stage": "simultaneous native ingress eligibility; attachment gated after four settled supported intervals",
+  "host": "HOST_ALPHA_WOUNDED_NURSERY",
+  "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+  "receiver": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+  "endpoints": [
+    {
+      "id": "silt-grain-01",
+      "generation": 0,
+      "massMr": 1
+    },
+    {
+      "id": "silt-grain-02",
+      "generation": 0,
+      "massMr": 3
+    }
+  ],
+  "preparation": {
+    "orders": [
+      "01-then-02",
+      "02-then-01"
+    ],
+    "ordinaryReleaseInitialHeldBeforeBothOrders": true,
+    "approach": [
+      -1.1,
+      -0.75,
+      -2.3
+    ],
+    "gripApproachOffset": [
+      0.3,
+      0,
+      0.69
+    ],
+    "maxCoreCarryDistancePerSixtieth": 0.025,
+    "carryMaxSteps": 1400,
+    "availabilityMaxSteps": 1200,
+    "acquisitionMaxSteps": 35,
+    "settleAimSteps": 24,
+    "pulseChargeSteps": 48,
+    "afterBothReleaseObservationIntervals": 120,
+    "postReleaseStepSeconds": 0.0125,
+    "method": "Mounted PI02 input and existing grip/trajectory. Sample the bounded Core carry each step; do not write either specimen pose, velocity, phase or custody. Frozen two launch orders, one prescribed approach per grain. Record every actual authored ingress and end pose."
+  },
+  "envelope": {
+    "anchorDatum": "released center in the stationary translated Silt route frame; both need current authored ingress before a simultaneous support solve",
+    "anchorAxis": "One local axial separation between accepted endpoints after native support. Verify actual compatible geometry; no prepositioned contact or anchor snap.",
+    "provisionalRestSeparationLw": 0.12,
+    "minimumConsecutiveIntervals": 4,
+    "minimumDurationTs": 0.05,
+    "normalLoadsMrLwPerTs2": [
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "axialLoadsAfterGateMrLwPerTs2": [
+      4,
+      -2
+    ],
+    "axialReactionLimitMrLwPerTs2": 4,
+    "forceEvidence": "Actual independently solved normal and link impulses over the interval. No settlement assumed from contact provenance.",
+    "interruption": "Host, cell, mount, actual step, support, phase or custody changes retire the proposed fixture; authorized overload must detach atomically before committing either specimen.",
+    "recovery": "Existing native grip and release, one witness per original identity, Q8 and no fabricated receipt."
+  },
+  "v8Tolerances": {
+    "maxStartGap": 0.002,
+    "minStartGap": -1e-7,
+    "maxPatchDistance": 0.15,
+    "minNormalCosine": 0.995,
+    "inputNormalError": 1e-8,
+    "rigidFrameError": 1e-10,
+    "stepError": 1e-12,
+    "momentumResidual": 1e-10,
+    "workResidual": 1e-10,
+    "rawDiscreteWorkDifference": 0.015,
+    "surfaceResidual": 1e-9,
+    "maximumSpeed": 2.1,
+    "noReactionImpulse": 1e-10
+  },
+  "stop": "If no frame places both authenticated, distinct generation-zero releases within the current support envelope, no dual support result or attachment attempt. Preserve the recorded failure; no further timing/position search."
+}

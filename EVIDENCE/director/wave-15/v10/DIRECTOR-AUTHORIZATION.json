@@ -1,0 +1,25 @@
+{
+  "status": "APPROVED FOR EXECUTION",
+  "authority": "Explicit Director authorization in the attached Wave 15 v10 work order",
+  "nativeBase": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "v7": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "v8Evidence": "9847f4d1b4792e23751cf3f05d9fc22c459e0f25",
+  "v9Evidence": "f8b8523b86a1ac056a067e56fe4aa9c22f9e2d4e",
+  "tracks": {
+    "pi08": [
+      "src/routes/SiltPressureRouteSystem.js",
+      "src/contact/SiltTrajectoryMemory.js",
+      "scripts/testPI08NativeAttachment.mjs"
+    ],
+    "flI02": [
+      "src/world/RegionalTerritoryExpansion.js",
+      "scripts/testFLI02NativeEnergySettlement.mjs"
+    ]
+  },
+  "simultaneousSupportPrerequisite": true,
+  "nativeCandidatesSeparate": true,
+  "productionPromotion": false,
+  "in06": "isolated-only",
+  "m01": "unqualified",
+  "wave16": "unopened"
+}

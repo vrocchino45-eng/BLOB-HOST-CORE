@@ -1,0 +1,16 @@
+# PI08 native simultaneous-support gate
+
+**Outcome · Blocked before simultaneous support and attachment.** The local candidate is `6e80b570bf8318247910154c137e77b22b607f5c` on `candidate/w15-v10-pi08`, directly atop exact v8 `2a88d33b7badea72c65efbdc9cf00f2d41f39baa`. Its only change is `scripts/testPI08NativeAttachment.mjs`. The existing v8 solver and both proposed runtime owners retain their exact source.
+
+The [frozen fixture](CALIBRATION.json) admits only the authored Silt Shelf, two genuine generation-0 directed releases, existing native motion and the v8 support envelope. The controlled harness places the Core for acquisition while each grain is free. It then advances the Core in bounded 0.025 Lw increments during existing grip carry. Each launch uses existing inputs, target aim and trajectory ownership. Neither grain’s pose, velocity, generation, phase or ledger was written by the fixture. This is mounted deterministic evidence with scripted Core poses, and carries no physical-controller traversal acceptance.
+
+| Launch order | Existing authored ingresses | Same-mount samples with both release scopes | Pair inside the support envelope |
+| --- | --- | ---: | ---: |
+| 01 → 02 | Grain 01 at frames 698–699. Grain 02 at frames 1293, 1300 and 1301. | 122 | 0 |
+| 02 → 01 | Grain 02 at frames 1026–1044. Grain 01 at frames 1525–1537. | 122 | 0 |
+
+Both grains independently reached the existing authored boundary. After both had valid live release scopes, only the later grain had a valid patch contact under the frozen input sequence. The authored contacts were separated by at least 594 observed frame IDs in the first arm and 481 in the second, from the earlier grain’s last ingress to the later grain’s first ingress. Zero simultaneous load intervals were started. Q8 and receipt parity after legitimate release were preserved.
+
+Both mounted tests pass as blocker reproductions. No dual reaction, axial load, work, connection, detachment or attachment-specific recovery receipt exists. The complete v9 native acceptance rows remain pinned and the isolated eight-case PI08 lab suite was rerun. Positive and negative attachment cases depended on an established simultaneous support witness and remain blocked. The exact v8 single-body support and original 25 ms rejection passed independently again on the candidate. [Mounted traces](NATIVE-GATE.json) · [Acceptance dispositions](ACCEPTANCE.json) · [Regression evidence](REGRESSIONS.json)
+
+The smallest next engineering decision is a defensible two-grain approach or naturally retaining contact configuration that produces overlap within the approved support envelope. The current evidence covers the two frozen prescribed orders and does not establish global impossibility. Keep grain release and custody native. If any future approach requires a new constraint, authored boundary, or timed staging policy, submit that authority explicitly before editing runtime or rerunning qualification. [Pinned v9 ownership proposal](../../v9/pi08/REPORT.md) · [Changed files and candidate patch](CANDIDATE-MANIFEST.json)
