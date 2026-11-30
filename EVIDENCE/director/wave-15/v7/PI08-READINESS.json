@@ -1,0 +1,16 @@
+{
+  "source": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "authenticatedIngress": "REPRODUCED",
+  "calibratedFreeLoad": "PASS",
+  "sustainedSupport": "BLOCKED_NATIVE_NORMAL_SWEEP",
+  "persistentAttachment": "UNQUALIFIED",
+  "requiredLater": [
+    "persistent constraint authority",
+    "atomic custody and load settlement",
+    "interruption and disconnection with ordered-step evidence"
+  ],
+  "structuralClosure": "UNQUALIFIED",
+  "calibratedEnergySettlement": "UNQUALIFIED",
+  "M01": "UNQUALIFIED",
+  "wave16": "UNOPENED"
+}

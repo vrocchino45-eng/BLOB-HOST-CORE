@@ -1,0 +1,10 @@
+{
+  "source": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "result": "PASS",
+  "files": 541,
+  "seconds": 52.9542197,
+  "command": "npm run build -- --outDir <isolated-build>",
+  "warning": "Vite chunk size warning",
+  "rawLogSHA256": "064f53f4265b034c24965a79127ad6d597b58c51f28b9e5bfeb0f00d48637d03",
+  "localOutputManifestSHA256": "d1ff1cb37be82a181444661fb4c364fd40265f59e71148d69becd9dca8c0a37b"
+}

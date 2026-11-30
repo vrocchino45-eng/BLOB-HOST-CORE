@@ -1,0 +1,12 @@
+{
+  "IN05": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "v6": "64fb770dc2032f0b12e956cbc29ac48b234365ca",
+  "v6FilesVerified": 16,
+  "IN06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "IN06SourceFilesVerified": 6,
+  "IN06ReconstructedTree": "1d50d2d8811fb5ae3d0830ea7629c7ad598d4e27",
+  "AR05": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8",
+  "ActV": "5d570f57d679790fd245ebfec5d351f7b372f724",
+  "v6NegativePin": "6d9c84af04c976b8b58ddb6a613f3b64090eab7fdb43d0bca621ad136821e91d",
+  "frozenCalibration": "e48a39a42c027c2f062d4903222f619162a4d3cefd92801525366cade71b70c2"
+}

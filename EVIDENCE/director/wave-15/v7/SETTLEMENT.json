@@ -1,0 +1,202 @@
+{
+  "source": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "qualification": "BLOCKED_NATIVE_NORMAL_SWEEP",
+  "calibrationSHA256": "e48a39a42c027c2f062d4903222f619162a4d3cefd92801525366cade71b70c2",
+  "ingress": {
+    "unitId": "silt-grain-01",
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "mountCount": 1,
+    "frame": 265,
+    "substep": 0,
+    "generation": 0,
+    "releaseSequence": 3,
+    "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "microstep": 0,
+    "contactPosition": [
+      -0.8673749230181672,
+      -0.7359702451670441,
+      -1.8342535774182653
+    ],
+    "normal": [
+      -0.37370730429475785,
+      0.24134207248129697,
+      0.8955986013651303
+    ],
+    "incomingVelocity": [
+      -0.23533097198056818,
+      0.06648396676984591,
+      -1.1690431219796074
+    ],
+    "inwardSpeedRemoved": 0.9430031034975261,
+    "response": "accepted-stop-inward",
+    "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+  },
+  "exactV6IngressParity": true,
+  "inventoryQ": 8,
+  "supportedAttempt": {
+    "status": "rejected before settlement",
+    "frame": 266,
+    "fixtureLoad": -4,
+    "reason": "normal-sweep-out-of-range",
+    "measuredCosine": 0.9927299101697695,
+    "minimumCosine": 0.995,
+    "startGap": 1.7040654475650442e-05,
+    "trialNormalTravel": 0.0028049913013379144,
+    "normal": [
+      -0.3733506108095129,
+      0.262167315771548,
+      0.889875058617391
+    ],
+    "endNormal": [
+      -0.36825118747704577,
+      0.3759632228935949,
+      0.8503191859256186
+    ],
+    "observedNormalDegrees": 6.913070462370744,
+    "maximumNormalDegrees": 5.731967965197727,
+    "settledReaction": null,
+    "settledWork": null,
+    "sustainedIntervals": []
+  },
+  "freeControl": {
+    "fixture": "w15-v7-silt-normal-support-1",
+    "mode": "free-control",
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "mountCount": 1,
+    "frame": 266,
+    "substep": 0,
+    "generation": 0,
+    "microstep": 0,
+    "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "unitId": "silt-grain-01",
+    "releaseSequence": 3,
+    "ingressId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "id": "w15-v7-silt-normal-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:3:266:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "seconds": 0.025,
+    "mass": 1,
+    "normal": [
+      -0.3733506108095129,
+      0.262167315771548,
+      0.889875058617391
+    ],
+    "startGap": 1.7040654475650442e-05,
+    "endLevel": 0.9941718313754467,
+    "appliedForce": [
+      1.4934024432380515,
+      -1.048669263086192,
+      -3.559500234469564
+    ],
+    "appliedImpulse": [
+      0.03733506108095129,
+      -0.026216731577154803,
+      -0.0889875058617391
+    ],
+    "reactionForce": [
+      0,
+      0,
+      0
+    ],
+    "reactionImpulse": [
+      0,
+      0,
+      0
+    ],
+    "startPosition": [
+      -0.8699372458320223,
+      -0.7346882010338845,
+      -1.8356681284656617
+    ],
+    "endPosition": [
+      -0.8833347243068018,
+      -0.728007211448021,
+      -1.847069940732575
+    ],
+    "velocityBefore": [
+      -0.5877381197302192,
+      0.29407029012423386,
+      -0.32449086140424577
+    ],
+    "nativeVelocity": [
+      -0.5732342000721355,
+      0.29345631501169434,
+      -0.3670849848147943
+    ],
+    "trialVelocity": [
+      -0.5358991389911842,
+      0.2672395834345395,
+      -0.4560724906765334
+    ],
+    "outgoingVelocity": [
+      -0.5358991389911842,
+      0.2672395834345395,
+      -0.4560724906765334
+    ],
+    "nativeImpulse": [
+      0.01450391965808362,
+      -0.0006139751125395221,
+      -0.04259412341054852
+    ],
+    "momentumChange": [
+      0.05183898073903492,
+      -0.02683070668969434,
+      -0.13158162927228761
+    ],
+    "momentumResidual": [
+      1.3877787807814457e-17,
+      -1.3877787807814457e-17,
+      0
+    ],
+    "displacement": [
+      -0.013397478474779607,
+      0.006680989585863488,
+      -0.011401812266913336
+    ],
+    "boundaryDisplacement": [
+      0,
+      0,
+      0
+    ],
+    "appliedWork": 0.013570777924296912,
+    "supportWork": 0,
+    "specimenReactionWork": 0,
+    "kineticChange": 0.014699623412510743,
+    "nativeMidpointWork": 0.008302818465083898,
+    "rawWorkDifference": -0.007173972976870068,
+    "discreteWorkAdjustment": -0.007173972976870044,
+    "workResidual": -2.42861286636753e-17
+  },
+  "normalVelocityDeltaFromLoad": -0.09999999999999999,
+  "normalDisplacementDeltaFromLoad": -0.0025000000000000005,
+  "dependentPositives": {
+    "matchedAcceptedSupport": "BLOCKED_PRECONDITION",
+    "twoConsecutiveIntervals": "BLOCKED_PRECONDITION",
+    "loadChange": "BLOCKED_PRECONDITION",
+    "unloadAfterSupport": "BLOCKED_PRECONDITION",
+    "supportInterruption": "BLOCKED_PRECONDITION",
+    "postSupportRecovery": "BLOCKED_PRECONDITION",
+    "exactlyOnceAcceptedSupport": "BLOCKED_PRECONDITION"
+  },
+  "cases": {
+    "mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control": "FAIL",
+    "mounted free-load control advances the native specimen by the calibrated load": "PASS",
+    "unsupported contact": "PASS",
+    "incorrect material generation": "PASS",
+    "mount mismatch": "PASS",
+    "invalid normal": "PASS",
+    "stale interval": "PASS",
+    "duplicate settlement": "FAIL",
+    "removed support": "FAIL",
+    "load outside the authorized direction": "PASS",
+    "unsupported load magnitude": "PASS",
+    "interruption during settlement": "FAIL"
+  },
+  "rawEvidenceSHA256": {
+    "qualification-first.tap": "77da11112cce266c27e63bea38b9007eb4f0e82d48348bf3911eac99b0d9b224",
+    "qualification-final.tap": "205cf83c01ccd46f9be6f94f3dbd920cbba6bed3968eacfc2d1d8eb8c648f263",
+    "qualification-diagnostic-2.tap": "823d74026703d027d1eed53252c1de894a7dbbbd444e1319f28af53c8c5adc1d"
+  }
+}

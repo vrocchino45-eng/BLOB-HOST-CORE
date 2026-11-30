@@ -1,0 +1,54 @@
+{
+  "sourceV6": "64fb770dc2032f0b12e956cbc29ac48b234365ca",
+  "nativeBase": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "revision": "w15-v7-silt-normal-support-1",
+  "calibration": {
+    "units": {
+      "distance": "Lw",
+      "time": "Ts",
+      "mass": "Mr",
+      "force": "Mr Lw/Ts^2",
+      "momentum": "Mr Lw/Ts",
+      "work": "Mr Lw^2/Ts^2",
+      "inventory": "Q"
+    },
+    "mass": 1,
+    "unitId": "silt-grain-01",
+    "generation": 0,
+    "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "stepSeconds": 0.025,
+    "loadSchedule": [
+      -4,
+      -4,
+      -5,
+      0
+    ],
+    "freeControlSchedule": [
+      -4
+    ],
+    "direction": "Authored inward only in the measured start outward-normal axis. Unload is zero. Supported schedule ends after four steps or the first interruption.",
+    "start": "Identical mounted PI03 procedure and unmodified ingress. Measure accepted position and velocity at end of ingress step. Start on the next simulation step, retaining the same native drive. Fixture enables exactly one surface omission for the free control.",
+    "loadJustification": "At 0.025 Ts the native acceleration cap of 1.8 Lw/Ts^2 bounds native acceleration. The 4 and 5 Mr Lw/Ts^2 loads are scoped to low displacement on the authored patch after the oblique ingress. The measured native drive and the ellipsoid curvature stay in the solver. Current native outcomes are bounded by the existing speed cap.",
+    "interruption": "Unmount, context, lost custody, surface removal, invalid local frame, or interrupted commit. No continuing fixture in a new mount, after reacquisition, or after the frozen schedule.",
+    "workModel": "Native sampled velocity stages and attributed midpoint impulse terms. Actual applied work uses accepted displacement, receiver work uses measured stationary geometric datum displacement. Reconcile the discrete midpoint-to-accepted-work difference explicitly. No claimed material dissipation."
+  },
+  "tolerances": {
+    "maxStartGap": 0.002,
+    "minStartGap": -1e-7,
+    "maxPatchDistance": 0.15,
+    "minNormalCosine": 0.995,
+    "inputNormalError": 1e-8,
+    "rigidFrameError": 1e-10,
+    "stepError": 1e-12,
+    "momentumResidual": 1e-10,
+    "workResidual": 1e-10,
+    "rawDiscreteWorkDifference": 0.015,
+    "surfaceResidual": 1e-9,
+    "maximumSpeed": 2.1,
+    "noReactionImpulse": 1e-10
+  },
+  "calibrationScope": "Closed fixture only. NF02 draft defines the units. No SI mass/length scale, Q-to-Mr conversion, global force calibration or gameplay energy mapping.",
+  "frozenBeforeQualification": true
+}

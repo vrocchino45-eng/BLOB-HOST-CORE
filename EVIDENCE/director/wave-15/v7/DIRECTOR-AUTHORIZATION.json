@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "authorization": "Director explicit authorization via the Wave 15 v7 user message",
+  "disposition": "APPROVED FOR EXECUTION",
+  "approved": [
+    "Register exact IN06 for isolated laboratory qualification only.",
+    "Implement approved route and trajectory ownership.",
+    "Freeze bounded fixture calibration, authored load and matched free control before qualification.",
+    "Modify exactly two runtime source files and add the mounted regression on an isolated candidate branch.",
+    "Execute mounted positives, all ten pinned negatives, regression and build checks."
+  ],
+  "protected": [
+    "No protected baseline promotion or native IN06 admission.",
+    "No additional runtime files.",
+    "No persistent attachment, structural closure or calibrated energy conversion.",
+    "M01 unqualified. Wave 16 unopened."
+  ]
+}
