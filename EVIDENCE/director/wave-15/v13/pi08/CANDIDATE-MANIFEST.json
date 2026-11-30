@@ -1,0 +1,17 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+  "originalParent": "97f1fdd92867f580909584f640d9326d762bef35",
+  "revised": false,
+  "changedFilesFromV12": [],
+  "sourceSHA256": {
+    "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+    "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+    "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+  },
+  "retainedPatch": "../../v12/pi08/CANDIDATE.patch",
+  "retainedManifest": "../../v12/pi08/CANDIDATE-MANIFEST.json",
+  "frozenReplay": "../../v12/pi08/CALIBRATION.json",
+  "newFrozenConfiguration": null,
+  "decision": "No verified legal new sequence meets handling, ingress and overlap preconditions in the admitted scope."
+}

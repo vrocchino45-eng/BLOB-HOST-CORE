@@ -1,0 +1,117 @@
+{
+  "version": 13,
+  "parentEvidence": "f59042c109e19eb7b81d180f94515647419f7ec9",
+  "candidates": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "verdict": {
+    "PI08": "ISOLATED_AUTHORITY_ACCEPTED_MOUNTED_HANDLING_BLOCKED",
+    "FLI02": "DIRECTOR_APPROVED_BOUNDED_ISOLATED_ADMISSION"
+  },
+  "evidenceOnly": true,
+  "documents": [
+    {
+      "path": "DIRECTOR-AUTHORIZATION.json",
+      "bytes": 4726,
+      "sha256": "a497b9cc8d427ccd1eb01e097c6decc6145e7c293832b53073ba1af7200c322f"
+    },
+    {
+      "path": "fl-i02/BOUNDED-ADMISSION.json",
+      "bytes": 4028,
+      "sha256": "c148b71b3749a63365bb8e5968afa5502f98b3d98256cd789dbe464b0d1840dc"
+    },
+    {
+      "path": "fl-i02/FUNCTIONAL-DEPENDENCIES.md",
+      "bytes": 4707,
+      "sha256": "5ce78238a96e8170931020062f4d11f3133a2876c364697f7c596c3e19b928f0"
+    },
+    {
+      "path": "OWNERSHIP-AND-BLOCKERS.md",
+      "bytes": 2153,
+      "sha256": "f325a8b317a7b7d2564cfa5c56234d2cc3ce2f15c736d3153f0262b06d4a4d1b"
+    },
+    {
+      "path": "pi08/CANDIDATE-MANIFEST.json",
+      "bytes": 911,
+      "sha256": "2861968231e5c8bb465319273249236ef61c7615f849a7a16d7aeb9a8cb9f056"
+    },
+    {
+      "path": "pi08/FOCUSED.tap",
+      "bytes": 57523,
+      "sha256": "23df42d1bcf3c28146e6d2d6843ff2159988ba366c3d4b34204cec3fb46d57ac"
+    },
+    {
+      "path": "pi08/FROZEN-REPLAY.json",
+      "bytes": 518,
+      "sha256": "4746c278e4df83736ba3db6c57e4851ca1ee003ccbc43f2fcee967c8c95ae0df"
+    },
+    {
+      "path": "pi08/HANDLING-RESULTS.json",
+      "bytes": 57319,
+      "sha256": "12e834dcae46887557b4506653154321c6bef624c56fbb57b9abe0c3f70cf473"
+    },
+    {
+      "path": "pi08/HANDLING-TRACE.json.gz",
+      "bytes": 667723,
+      "sha256": "d5835252a2d6f23398cb3122795eeb0fb5e869a2e9eb1fb92e8bfaf90b67e8c6"
+    },
+    {
+      "path": "pi08/observe-handling.mjs",
+      "bytes": 3354,
+      "sha256": "a7f222b59e79f91b78e80c414bed72fdd900e6477f89b1dc52bff15a59a327a5"
+    },
+    {
+      "path": "pi08/REGRESSIONS.json",
+      "bytes": 5375,
+      "sha256": "4f735b64746855926723e4b75a268a8643ea78dcc8407917908bd19076627fc0"
+    },
+    {
+      "path": "pi08/REPLAY.md",
+      "bytes": 1005,
+      "sha256": "b3f1058e4e9bac48b6fe55fbcf6b5dcfcdd30b5ddf5597b4d5b21001d1e30003"
+    },
+    {
+      "path": "pi08/REPORT.md",
+      "bytes": 6060,
+      "sha256": "aae7d64968838c4d8f7bf9b801f254cb22c09eaff6643bb792580875bf1a89e8"
+    },
+    {
+      "path": "pi08/V8-SUPPORT.tap",
+      "bytes": 25645,
+      "sha256": "83b030efccb948929b8271a4f0c5119dd5ef1e81dab98502158074eeca66c235"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 2201,
+      "sha256": "8c08d498782f14f079078779ca9135d3c5a4daca52b5a20b8eb89e6ed1fba53a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1769,
+      "sha256": "45bd665a8deb55404bc21aeaf0a7db5f59bc3910b19281a0b22eb90ee93bd318"
+    },
+    {
+      "path": "V12-READBACK.json",
+      "bytes": 1474,
+      "sha256": "4b9305f080efd940e05ff9b05ede4fc7bafaf30aff600935a5815c83fde0d5d5"
+    }
+  ]
+}

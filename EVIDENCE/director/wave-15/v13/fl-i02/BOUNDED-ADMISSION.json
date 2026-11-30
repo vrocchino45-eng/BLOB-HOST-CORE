@@ -1,0 +1,137 @@
+{
+  "status": "DIRECTOR_APPROVED_BOUNDED_ISOLATED_ADMISSION",
+  "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+  "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+  "sourceSHA256": {
+    "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+    "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+  },
+  "previousAdmission": "../../v11/fl-i02/BOUNDED-ADMISSION.json",
+  "previousAdmissionUnchanged": true,
+  "authority": "../DIRECTOR-AUTHORIZATION.json",
+  "evidence": "../../v12/fl-i02/RESULTS.json",
+  "freshExecution": false,
+  "freshRemoteEvidenceVerified": true,
+  "runtimeChanged": false,
+  "path": {
+    "source": {
+      "site": "silt_catchment_bowl",
+      "port": "w15-v10-catchment-terminal",
+      "center": [
+        2.65,
+        -0.9,
+        -10.45
+      ],
+      "potential": 3
+    },
+    "receiver": {
+      "site": "silt_porosity_shelf",
+      "port": "w15-v10-shelf-tissue-terminal",
+      "center": [
+        -2.45,
+        -0.72,
+        -5.8
+      ],
+      "potential": 1
+    },
+    "bend": [
+      0.1,
+      -1.05,
+      -8.125
+    ],
+    "signature": "w15-v10-silt-reference-carrier-u",
+    "geometryEvidence": "Existing owner-authored Catchment-to-Shelf centerline under the same rigid route instance plus separately commissioned finite tissue terminal disks at its native datum endpoints. Confirm center, tangent/face, identity, mount, and direct lifecycle interlock. The native F1 front disc is a separate normalized receiver.",
+    "maxContactGapLw": 1e-08,
+    "minAlignmentCosine": 0.995,
+    "terminalRadiusLw": 0.032,
+    "bulkR": 0.75,
+    "interfaceR": 0.25
+  },
+  "initialBudgets": {
+    "source": {
+      "coordinate": 0.1,
+      "energy": 0.3
+    },
+    "receiver": {
+      "coordinateAllowance": 0.1,
+      "energyAllowance": 0.1
+    }
+  },
+  "accountingTolerance": 1e-10,
+  "intervalTs": 0.0125,
+  "calibrationSHA256": "39688364db71c2d1f71853974c89e5ec7f9201f8fc076840df7679ee26192bf1",
+  "qualifiedCases": [
+    "nominal transmission",
+    "equal potential under live contact and available budgets",
+    "doubled total resistance under otherwise matched conditions",
+    "duplicate rejection",
+    "interruption without meter changes",
+    "fresh-interval recovery"
+  ],
+  "cumulative": {
+    "nominal": {
+      "seconds": 0.05,
+      "requestedTransfer": 0.30000000000000004,
+      "debit": 0.3,
+      "acceptedDelivery": 0.1,
+      "loss": 0.2,
+      "residual": -2.7755575615628914e-17
+    },
+    "equalPotential": {
+      "seconds": 0.05,
+      "requestedTransfer": 0,
+      "debit": 0,
+      "acceptedDelivery": 0,
+      "loss": 0,
+      "residual": 0
+    },
+    "variedResistance": {
+      "seconds": 0.05,
+      "requestedTransfer": 0.15000000000000002,
+      "debit": 0.15000000000000005,
+      "acceptedDelivery": 0.05,
+      "loss": 0.1,
+      "residual": 4.163336342344337e-17
+    }
+  },
+  "profileCalibration": [
+    {
+      "id": "nominal",
+      "sourcePotential": 3,
+      "receiverPotential": 1,
+      "bulkR": 0.75,
+      "interfaceR": 0.25,
+      "rate": 2,
+      "debit": 0.075,
+      "delivery": 0.025,
+      "bulkLoss": 0.0375,
+      "interfaceLoss": 0.0125
+    },
+    {
+      "id": "equal-potential",
+      "sourcePotential": 1,
+      "receiverPotential": 1,
+      "bulkR": 0.75,
+      "interfaceR": 0.25,
+      "rate": 0,
+      "debit": 0,
+      "delivery": 0,
+      "bulkLoss": 0,
+      "interfaceLoss": 0
+    },
+    {
+      "id": "varied-resistance",
+      "sourcePotential": 3,
+      "receiverPotential": 1,
+      "bulkR": 1.75,
+      "interfaceR": 0.25,
+      "rate": 1,
+      "debit": 0.0375,
+      "delivery": 0.0125,
+      "bulkLoss": 0.021875,
+      "interfaceLoss": 0.003125
+    }
+  ],
+  "interpretation": "Scoped one-path fixture E* and U; modeled loss, no separately sensed physical dissipation; no calibrated mechanical-work conversion, storage or consumption."
+}

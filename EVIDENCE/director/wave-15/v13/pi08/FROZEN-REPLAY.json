@@ -1,0 +1,17 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "contract": "../../v12/pi08/CALIBRATION.json",
+  "contractSHA256": "52bb482e858a57c0ac10c1128b42f80bddce1388a0ed2b91828271712f0027c3",
+  "workOrder": "v13",
+  "scheduleChanged": false,
+  "secondAcquisitionAttempted": false,
+  "nativeSupportAttempted": false,
+  "newConfiguration": null,
+  "frozenLoadRetained": [
+    -4,
+    -4,
+    -4,
+    -4
+  ],
+  "isolatedFourIntervals": "retained exact v12 outcome and freshly checked by the unchanged focused suite"
+}

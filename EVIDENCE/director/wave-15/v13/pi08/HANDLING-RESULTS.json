@@ -1,0 +1,1895 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "observedFrames": 4050,
+  "observerSHA256": "a7f222b59e79f91b78e80c414bed72fdd900e6477f89b1dc52bff15a59a327a5",
+  "traceSHA256": "d5835252a2d6f23398cb3122795eeb0fb5e869a2e9eb1fb92e8bfaf90b67e8c6",
+  "tapSHA256": "a2987ca569fdbcb80310cd6834ee55bf7a6edeb41cdc52ff57c6a861f5736505",
+  "scope": "Mounted route/input/targeting fixture. Core poses and carry increments are fixture inputs. No live movement-solver route claimed.",
+  "nativeContactGate": {
+    "first": {
+      "result": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-02",
+        "generation": 0,
+        "frame": 1014,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.5070921985815612,
+        "intendedTargetId": "silt_porosity_shelf",
+        "actualRecipientId": null,
+        "releaseDirection": [
+          -0.4211230782826535,
+          0.06550803439952389,
+          -0.9046347607553299
+        ],
+        "releasePosition": [
+          -0.7855,
+          -0.7558,
+          -1.6168
+        ],
+        "releaseVelocity": [
+          -0.3572,
+          0.0556,
+          -0.7673
+        ],
+        "releaseDecisionSequence": 8
+      },
+      "provenance": {
+        "source": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "releaseSequence": 4,
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "touching": false
+      },
+      "carrySteps": 432,
+      "maximumCoreStep": 0.025000000000000168,
+      "maximumSpecimenStep": 0.025000000000000175
+    },
+    "ingress": {
+      "unitId": "silt-grain-02",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 1026,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 4,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.849984369402842,
+        -0.7424193384312238,
+        -1.8257942142452972
+      ],
+      "normal": [
+        -0.3701279760872773,
+        0.1325071775990653,
+        0.9194819896018984
+      ],
+      "incomingVelocity": [
+        -0.24687336904501334,
+        0.06732116743690912,
+        -1.1411569138275444
+      ],
+      "inwardSpeedRemoved": 0.9489779512498955,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "second": {
+      "id": "silt-grain-01",
+      "phase": "settled",
+      "generation": 0,
+      "visible": true,
+      "distanceLw": 9.579740729189131,
+      "maximumGripLw": 2.2
+    },
+    "eligible": false,
+    "nativeLoadedIntervals": 0,
+    "inventoryQ": 8
+  },
+  "attemptedSecondTarget": {
+    "id": "silt-grain-01",
+    "phase": "settled",
+    "generation": 0,
+    "visible": true,
+    "bodyLocal": [
+      -3.343501964623388,
+      -0.7262910656841253,
+      -11.613300664085193
+    ],
+    "bodyWorld": [
+      -3.343501964623388,
+      -0.7262910656841253,
+      -11.613300664085193
+    ],
+    "signedGripMarginLw": -7.379740729189131,
+    "owner": "environment",
+    "representation": "individual",
+    "custodySequence": 2,
+    "seated": false
+  },
+  "coreLocal": [
+    -1.1,
+    -0.75,
+    -2.3
+  ],
+  "coreWorld": [
+    -1.1,
+    -0.75,
+    -2.3
+  ],
+  "distanceLw": 9.579740729189131,
+  "rangeDeficitLw": 7.379740729189131,
+  "diagnosticTiming": {
+    "reverseFirstWindowSimSeconds": 0.45,
+    "chargeFrames": 48,
+    "fixtureChargeSeconds": 0.8,
+    "chargesAreSpecificToHeldGrain": true,
+    "windowIsObservedAndNotGlobal": true
+  },
+  "simultaneousEligibleSamples": 0,
+  "nativeLoadedIntervals": 0,
+  "nativeMatchedFreeAndLoadedAccounting": "unexecuted; no eligible pair",
+  "reproducedHistoricalTrace": {
+    "published": "../../v11/pi08/SYNCHRONIZED-TRACE.json.gz",
+    "sameUncompressedBytes": true,
+    "sha256": "f3c329fb9c7058e846ed211a3d199f7bf989160a741fbaa194ae345b7941528a"
+  },
+  "freshScopeRegressions": 3,
+  "fullTrialSummary": [
+    {
+      "trial": 1,
+      "scopeRows": 1398,
+      "custodyAndLaunchEvents": [
+        {
+          "trial": 1,
+          "frame": 173,
+          "substep": 0,
+          "elapsed": 2.883333333333328,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-01",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "bodyWorld": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "signedGripMarginLw": 1.4330386037649965,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 1,
+          "frame": 175,
+          "substep": 0,
+          "elapsed": 2.916666666666661,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "ordinary-release",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": "silt-grain-01",
+          "heldAfter": null,
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "bodyWorld": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "signedGripMarginLw": 1.433037729366483,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 1,
+          "frame": 178,
+          "substep": 0,
+          "elapsed": 2.966666666666661,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            0.8769152799929603,
+            -0.4202096044717682,
+            -12.917194908783493
+          ],
+          "coreLocal": [
+            0.8769152799929603,
+            -0.4202096044717682,
+            -12.917194908783493
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-01",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.1769292978878674,
+                -0.42020788751663335,
+                -12.227199730031934
+              ],
+              "bodyWorld": [
+                1.1769292978878674,
+                -0.42020788751663335,
+                -12.227199730031934
+              ],
+              "signedGripMarginLw": 1.4476026597357023,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 3,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.1633863385804135,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 1,
+          "frame": 685,
+          "substep": 0,
+          "elapsed": 11.416666666666814,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": false,
+            "pulse": true
+          },
+          "kind": "directed-release",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": "silt-grain-01",
+          "heldAfter": null,
+          "charge": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "frame": 685,
+            "substep": 0,
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "sequence": 1,
+            "validCharge": true,
+            "charge01": 0.5070921985815612,
+            "rejectionReason": null,
+            "commitPressed": true
+          },
+          "release": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "frame": 685,
+            "substep": 0,
+            "chargeSequence": 1,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": "silt_porosity_shelf",
+            "actualRecipientId": null,
+            "releaseDirection": [
+              -0.4211230782826535,
+              0.06550803439952389,
+              -0.9046347607553299
+            ],
+            "releasePosition": [
+              -0.8,
+              -0.75,
+              -1.61
+            ],
+            "releaseVelocity": [
+              -0.3572,
+              0.0556,
+              -0.7673
+            ],
+            "releaseDecisionSequence": 8
+          },
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.8058025683676036,
+                -0.7490596202349088,
+                -1.6232737383368387
+              ],
+              "bodyWorld": [
+                -0.8058025683676036,
+                -0.7490596202349088,
+                -1.6232737383368387
+              ],
+              "signedGripMarginLw": 1.4620898114825909,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 4,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.033960143354601,
+                -0.6727904006601483,
+                -13.500893327239645
+              ],
+              "bodyWorld": [
+                4.033960143354601,
+                -0.6727904006601483,
+                -13.500893327239645
+              ],
+              "signedGripMarginLw": -10.121668693971017,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 1,
+          "frame": 688,
+          "substep": 0,
+          "elapsed": 11.466666666666816,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            3.7495751349862676,
+            -0.6698510954378565,
+            -14.203432508987406
+          ],
+          "coreLocal": [
+            3.7495751349862676,
+            -0.6698510954378565,
+            -14.203432508987406
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-02",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.8224204784611955,
+                -0.74616719367101,
+                -1.6659618344452929
+              ],
+              "bodyWorld": [
+                -0.8224204784611955,
+                -0.74616719367101,
+                -1.6659618344452929
+              ],
+              "signedGripMarginLw": -11.145304003702421,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 4,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.065113715413847,
+                -0.666971828476725,
+                -13.526053091690267
+              ],
+              "bodyWorld": [
+                4.065113715413847,
+                -0.666971828476725,
+                -13.526053091690267
+              ],
+              "signedGripMarginLw": 1.4527277866170207,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 1,
+          "frame": 1277,
+          "substep": 0,
+          "elapsed": 21.283333333333406,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": false,
+            "pulse": true
+          },
+          "kind": "directed-release",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": "silt-grain-02",
+          "heldAfter": null,
+          "charge": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "frame": 1277,
+            "substep": 0,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "sequence": 2,
+            "validCharge": true,
+            "charge01": 0.5070921985815612,
+            "rejectionReason": null,
+            "commitPressed": true
+          },
+          "release": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "frame": 1277,
+            "substep": 0,
+            "chargeSequence": 2,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": "silt_porosity_shelf",
+            "actualRecipientId": null,
+            "releaseDirection": [
+              -0.4211230782826535,
+              0.06550803439952389,
+              -0.9046347607553299
+            ],
+            "releasePosition": [
+              -0.7845,
+              -0.7471,
+              -1.6226
+            ],
+            "releaseVelocity": [
+              -0.3572,
+              0.0556,
+              -0.7673
+            ],
+            "releaseDecisionSequence": 10
+          },
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "garden_transit",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.165597580195278,
+                -0.6331882480694021,
+                -14.195891650574874
+              ],
+              "bodyWorld": [
+                4.165597580195278,
+                -0.6331882480694021,
+                -14.195891650574874
+              ],
+              "signedGripMarginLw": -10.809704109785297,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 4,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.790185776717626,
+                -0.7461951388197975,
+                -1.6358532782560682
+              ],
+              "bodyWorld": [
+                -0.790185776717626,
+                -0.7461951388197975,
+                -1.6358532782560682
+              ],
+              "signedGripMarginLw": 1.467135621059481,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        }
+      ],
+      "geometricWindows": {
+        "silt-grain-01": {
+          "eligibleSamples": 8,
+          "first": {
+            "frame": 698,
+            "substep": 0,
+            "endSimulationSeconds": 11.633333333333491,
+            "seconds": 0.016666666666666666
+          },
+          "last": {
+            "frame": 705,
+            "substep": 0,
+            "endSimulationSeconds": 11.750000000000163,
+            "seconds": 0.016666666666666666
+          },
+          "runs": [
+            {
+              "first": 698,
+              "last": 705,
+              "steps": 8,
+              "seconds": 0.13333333333333333
+            }
+          ],
+          "firstIngress": {
+            "unitId": "silt-grain-01",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 698,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 3,
+            "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+            "microstep": 0,
+            "contactPosition": [
+              -0.8673749240699734,
+              -0.7359702450771702,
+              -1.8342535778813722
+            ],
+            "normal": [
+              -0.3737073048174679,
+              0.24134207399559424,
+              0.8955986007389523
+            ],
+            "incomingVelocity": [
+              -0.23533097406205522,
+              0.06648396644145646,
+              -1.1690431113087127
+            ],
+            "inwardSpeedRemoved": 0.9430030922863596,
+            "response": "accepted-stop-inward",
+            "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:698:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+          }
+        },
+        "silt-grain-02": {
+          "eligibleSamples": 24,
+          "first": {
+            "frame": 1293,
+            "substep": 0,
+            "endSimulationSeconds": 21.48750000000006,
+            "seconds": 0.0125
+          },
+          "last": {
+            "frame": 1316,
+            "substep": 0,
+            "endSimulationSeconds": 21.775000000000045,
+            "seconds": 0.0125
+          },
+          "runs": [
+            {
+              "first": 1293,
+              "last": 1316,
+              "steps": 24,
+              "seconds": 0.30000000000000004
+            }
+          ],
+          "firstIngress": {
+            "unitId": "silt-grain-02",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 1293,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 5,
+            "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+            "microstep": 0,
+            "contactPosition": [
+              -0.8402903188796477,
+              -0.7353560620723137,
+              -1.8234157415254728
+            ],
+            "normal": [
+              -0.35616586143398826,
+              0.24993109566682636,
+              0.9003778798747581
+            ],
+            "incomingVelocity": [
+              -0.17194436507075947,
+              0.05552421733388901,
+              -1.1189755520914046
+            ],
+            "inwardSpeedRemoved": 0.9323828938452969,
+            "response": "accepted-stop-inward",
+            "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1293:0:0:silt-grain-02:0:5:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+          }
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "scopeRows": 1626,
+      "custodyAndLaunchEvents": [
+        {
+          "trial": 2,
+          "frame": 173,
+          "substep": 0,
+          "elapsed": 2.883333333333328,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-01",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "bodyWorld": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "signedGripMarginLw": 1.4330386037649965,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 2,
+          "frame": 175,
+          "substep": 0,
+          "elapsed": 2.916666666666661,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "ordinary-release",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": "silt-grain-01",
+          "heldAfter": null,
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "bodyWorld": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "signedGripMarginLw": 1.433037729366483,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 2,
+          "frame": 508,
+          "substep": 0,
+          "elapsed": 8.466666666666667,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            0.8956025234036149,
+            -0.3141588961865029,
+            -12.896879690146696
+          ],
+          "coreLocal": [
+            0.8956025234036149,
+            -0.3141588961865029,
+            -12.896879690146696
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-02",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.4804138489185155,
+                -0.7865312029904973,
+                -14.12323548262729
+              ],
+              "bodyWorld": [
+                4.4804138489185155,
+                -0.7865312029904973,
+                -14.12323548262729
+              ],
+              "signedGripMarginLw": -1.6181090038821484,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.2101328990178857,
+                -0.3200045365916303,
+                -12.21370541672103
+              ],
+              "bodyWorld": [
+                1.2101328990178857,
+                -0.3200045365916303,
+                -12.21370541672103
+              ],
+              "signedGripMarginLw": 1.4478759300710515,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 2,
+          "frame": 1014,
+          "substep": 0,
+          "elapsed": 16.900000000000322,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": false,
+            "pulse": true
+          },
+          "kind": "directed-release",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": "silt-grain-02",
+          "heldAfter": null,
+          "charge": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "frame": 1014,
+            "substep": 0,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "sequence": 1,
+            "validCharge": true,
+            "charge01": 0.5070921985815612,
+            "rejectionReason": null,
+            "commitPressed": true
+          },
+          "release": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "frame": 1014,
+            "substep": 0,
+            "chargeSequence": 1,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": "silt_porosity_shelf",
+            "actualRecipientId": null,
+            "releaseDirection": [
+              -0.4211230782826535,
+              0.06550803439952389,
+              -0.9046347607553299
+            ],
+            "releasePosition": [
+              -0.7855,
+              -0.7558,
+              -1.6168
+            ],
+            "releaseVelocity": [
+              -0.3572,
+              0.0556,
+              -0.7673
+            ],
+            "releaseDecisionSequence": 8
+          },
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "settled",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -3.036787431527981,
+                -0.7113374621091978,
+                -11.715279542847485
+              ],
+              "bodyWorld": [
+                -3.036787431527981,
+                -0.7113374621091978,
+                -11.715279542847485
+              ],
+              "signedGripMarginLw": -7.412498593847661,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.7912878084786087,
+                -0.7549022253876188,
+                -1.6300949460800547
+              ],
+              "bodyWorld": [
+                -0.7912878084786087,
+                -0.7549022253876188,
+                -1.6300949460800547
+              ],
+              "signedGripMarginLw": 1.4623686352417113,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 2,
+          "frame": 1017,
+          "substep": 0,
+          "elapsed": 16.95000000000032,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            -3.3632236230505166,
+            -0.7118662925790354,
+            -12.397072044993326
+          ],
+          "coreLocal": [
+            -3.3632236230505166,
+            -0.7118662925790354,
+            -12.397072044993326
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-01",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "settled",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -3.0895044853236797,
+                -0.7125313727039855,
+                -11.698806019696093
+              ],
+              "bodyWorld": [
+                -3.0895044853236797,
+                -0.7125313727039855,
+                -11.698806019696093
+              ],
+              "signedGripMarginLw": 1.450001299485198,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 3,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.8079223378324132,
+                -0.7519713240945517,
+                -1.6727865954202639
+              ],
+              "bodyWorld": [
+                -0.8079223378324132,
+                -0.7519713240945517,
+                -1.6727865954202639
+              ],
+              "signedGripMarginLw": -8.82458486636638,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 2,
+          "frame": 1505,
+          "substep": 0,
+          "elapsed": 25.08333333333319,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": false,
+            "pulse": true
+          },
+          "kind": "directed-release",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": "silt-grain-01",
+          "heldAfter": null,
+          "charge": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "frame": 1505,
+            "substep": 0,
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "sequence": 2,
+            "validCharge": true,
+            "charge01": 0.5070921985815612,
+            "rejectionReason": null,
+            "commitPressed": true
+          },
+          "release": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "frame": 1505,
+            "substep": 0,
+            "chargeSequence": 2,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": "silt_porosity_shelf",
+            "actualRecipientId": null,
+            "releaseDirection": [
+              -0.4211230782826535,
+              0.06550803439952389,
+              -0.9046347607553299
+            ],
+            "releasePosition": [
+              -0.8263,
+              -0.7507,
+              -1.6017
+            ],
+            "releaseVelocity": [
+              -0.3572,
+              0.0556,
+              -0.7673
+            ],
+            "releaseDecisionSequence": 10
+          },
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "settled",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.8324191142407709,
+                -0.7498137061309426,
+                -1.6149804476531446
+              ],
+              "bodyWorld": [
+                -0.8324191142407709,
+                -0.7498137061309426,
+                -1.6149804476531446
+              ],
+              "signedGripMarginLw": 1.4645740334835975,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 4,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "garden_transit",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.902522562251146,
+                -0.757979382820398,
+                -14.777064030509091
+              ],
+              "bodyWorld": [
+                4.902522562251146,
+                -0.757979382820398,
+                -14.777064030509091
+              ],
+              "signedGripMarginLw": -11.645846583084332,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        }
+      ],
+      "geometricWindows": {
+        "silt-grain-02": {
+          "eligibleSamples": 27,
+          "first": {
+            "frame": 1026,
+            "substep": 0,
+            "endSimulationSeconds": 17.10000000000031,
+            "seconds": 0.016666666666666666
+          },
+          "last": {
+            "frame": 1052,
+            "substep": 0,
+            "endSimulationSeconds": 17.53333333333362,
+            "seconds": 0.016666666666666666
+          },
+          "runs": [
+            {
+              "first": 1026,
+              "last": 1052,
+              "steps": 27,
+              "seconds": 0.45
+            }
+          ],
+          "firstIngress": {
+            "unitId": "silt-grain-02",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 1026,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 4,
+            "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+            "microstep": 0,
+            "contactPosition": [
+              -0.849984369402842,
+              -0.7424193384312238,
+              -1.8257942142452972
+            ],
+            "normal": [
+              -0.3701279760872773,
+              0.1325071775990653,
+              0.9194819896018984
+            ],
+            "incomingVelocity": [
+              -0.24687336904501334,
+              0.06732116743690912,
+              -1.1411569138275444
+            ],
+            "inwardSpeedRemoved": 0.9489779512498955,
+            "response": "accepted-stop-inward",
+            "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+          }
+        },
+        "silt-grain-01": {
+          "eligibleSamples": 21,
+          "first": {
+            "frame": 1525,
+            "substep": 0,
+            "endSimulationSeconds": 25.337499999999842,
+            "seconds": 0.0125
+          },
+          "last": {
+            "frame": 1545,
+            "substep": 0,
+            "endSimulationSeconds": 25.587499999999828,
+            "seconds": 0.0125
+          },
+          "runs": [
+            {
+              "first": 1525,
+              "last": 1545,
+              "steps": 21,
+              "seconds": 0.2625
+            }
+          ],
+          "firstIngress": {
+            "unitId": "silt-grain-01",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 1525,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 5,
+            "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+            "microstep": 0,
+            "contactPosition": [
+              -0.9464593483634789,
+              -0.7460086692604696,
+              -1.868117095051588
+            ],
+            "normal": [
+              -0.4355713053745112,
+              0.07176834086227406,
+              0.8972886621284261
+            ],
+            "incomingVelocity": [
+              -0.5373249769025312,
+              -0.01868738825572368,
+              -1.2141529270785967
+            ],
+            "inwardSpeedRemoved": 0.8567434768080642,
+            "response": "accepted-stop-inward",
+            "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1525:0:0:silt-grain-01:0:5:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+          }
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "scopeRows": 1026,
+      "custodyAndLaunchEvents": [
+        {
+          "trial": 3,
+          "frame": 173,
+          "substep": 0,
+          "elapsed": 2.883333333333328,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-01",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "bodyWorld": [
+                1.1769058876793261,
+                -0.4202107617023887,
+                -12.227191667128672
+              ],
+              "signedGripMarginLw": 1.4330386037649965,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 3,
+          "frame": 175,
+          "substep": 0,
+          "elapsed": 2.916666666666661,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "ordinary-release",
+          "coreWorld": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "coreLocal": [
+            1.1576541864386198,
+            -0.4226222267519951,
+            -11.460475722237476
+          ],
+          "heldBefore": "silt-grain-01",
+          "heldAfter": null,
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "bodyWorld": [
+                1.176908242947475,
+                -0.4202104705552988,
+                -12.227192481748654
+              ],
+              "signedGripMarginLw": 1.433037729366483,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "reservoir",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "bodyWorld": [
+                0.8124261980694584,
+                -0.75,
+                -11.936558719174055
+              ],
+              "signedGripMarginLw": 1.5269371572116355,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 0,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 3,
+          "frame": 508,
+          "substep": 0,
+          "elapsed": 8.466666666666667,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": true,
+            "pulse": false
+          },
+          "kind": "grip-acquired",
+          "coreWorld": [
+            0.8956025234036149,
+            -0.3141588961865029,
+            -12.896879690146696
+          ],
+          "coreLocal": [
+            0.8956025234036149,
+            -0.3141588961865029,
+            -12.896879690146696
+          ],
+          "heldBefore": null,
+          "heldAfter": "silt-grain-02",
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                4.4804138489185155,
+                -0.7865312029904973,
+                -14.12323548262729
+              ],
+              "bodyWorld": [
+                4.4804138489185155,
+                -0.7865312029904973,
+                -14.12323548262729
+              ],
+              "signedGripMarginLw": -1.6181090038821484,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                1.2101328990178857,
+                -0.3200045365916303,
+                -12.21370541672103
+              ],
+              "bodyWorld": [
+                1.2101328990178857,
+                -0.3200045365916303,
+                -12.21370541672103
+              ],
+              "signedGripMarginLw": 1.4478759300710515,
+              "owner": "grip",
+              "representation": "individual",
+              "custodySequence": 1,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 3,
+          "frame": 1014,
+          "substep": 0,
+          "elapsed": 16.900000000000322,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": true,
+            "interact": false,
+            "pulse": true
+          },
+          "kind": "directed-release",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": "silt-grain-02",
+          "heldAfter": null,
+          "charge": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "frame": 1014,
+            "substep": 0,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "sequence": 1,
+            "validCharge": true,
+            "charge01": 0.5070921985815612,
+            "rejectionReason": null,
+            "commitPressed": true
+          },
+          "release": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "frame": 1014,
+            "substep": 0,
+            "chargeSequence": 1,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": "silt_porosity_shelf",
+            "actualRecipientId": null,
+            "releaseDirection": [
+              -0.4211230782826535,
+              0.06550803439952389,
+              -0.9046347607553299
+            ],
+            "releasePosition": [
+              -0.7855,
+              -0.7558,
+              -1.6168
+            ],
+            "releaseVelocity": [
+              -0.3572,
+              0.0556,
+              -0.7673
+            ],
+            "releaseDecisionSequence": 8
+          },
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "settled",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -3.036787431527981,
+                -0.7113374621091978,
+                -11.715279542847485
+              ],
+              "bodyWorld": [
+                -3.036787431527981,
+                -0.7113374621091978,
+                -11.715279542847485
+              ],
+              "signedGripMarginLw": -7.412498593847661,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.7912878084786087,
+                -0.7549022253876188,
+                -1.6300949460800547
+              ],
+              "bodyWorld": [
+                -0.7912878084786087,
+                -0.7549022253876188,
+                -1.6300949460800547
+              ],
+              "signedGripMarginLw": 1.4623686352417113,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        },
+        {
+          "trial": 3,
+          "frame": 1026,
+          "substep": 0,
+          "elapsed": 17.10000000000031,
+          "dt": 0.016666666666666666,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountCount": 1,
+          "mountSequence": 1,
+          "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "input": {
+            "stabilize": false,
+            "interact": false,
+            "pulse": false
+          },
+          "kind": "stopped-grip-precheck",
+          "coreWorld": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "coreLocal": [
+            -1.1,
+            -0.75,
+            -2.3
+          ],
+          "heldBefore": null,
+          "heldAfter": null,
+          "charge": null,
+          "release": null,
+          "specimens": [
+            {
+              "id": "silt-grain-01",
+              "phase": "settled",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -3.343501964623388,
+                -0.7262910656841253,
+                -11.613300664085193
+              ],
+              "bodyWorld": [
+                -3.343501964623388,
+                -0.7262910656841253,
+                -11.613300664085193
+              ],
+              "signedGripMarginLw": -7.379740729189131,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            },
+            {
+              "id": "silt-grain-02",
+              "phase": "veins",
+              "generation": 0,
+              "visible": true,
+              "bodyLocal": [
+                -0.8504832625043807,
+                -0.7422582981879934,
+                -1.8260181373720088
+              ],
+              "bodyWorld": [
+                -0.8504832625043807,
+                -0.7422582981879934,
+                -1.8260181373720088
+              ],
+              "signedGripMarginLw": 1.6642973377537653,
+              "owner": "environment",
+              "representation": "individual",
+              "custodySequence": 2,
+              "seated": false
+            }
+          ]
+        }
+      ],
+      "geometricWindows": {}
+    }
+  ]
+}

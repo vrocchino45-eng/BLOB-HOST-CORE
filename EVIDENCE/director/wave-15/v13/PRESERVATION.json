@@ -1,0 +1,62 @@
+{
+  "v12Evidence": "f59042c109e19eb7b81d180f94515647419f7ec9",
+  "verifiedV12Documents": 28,
+  "v12IndexSHA256": "1f967858a04495b5bac5d2959afebc806d7cc0d971c2b1b3b0a12e9a24062950",
+  "candidates": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "priorAdmission": {
+    "candidate": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "evidence": "9395b3647845a008885e79495883d8d7d6ad9441",
+    "sha256": "645602b09d0254c6dbd8c704494e000005611cad25d6b637d9f01ef09e467ac0"
+  },
+  "newRuntimeFiles": 0,
+  "newCandidateFiles": 0,
+  "historiesPreserved": [
+    "CI10",
+    "PF11",
+    "LS1E1",
+    "LS1E2",
+    "v7",
+    "v8",
+    "v10",
+    "v11",
+    "v12"
+  ],
+  "in06": {
+    "isolatedOnly": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "tree": "1d50d2d8811fb5ae3d0830ea7629c7ad598d4e27",
+    "filesReverified": 6
+  },
+  "integratedTracks": false,
+  "protectedBaselinePromoted": false,
+  "recoveryFilesExpected": 91,
+  "m01": "unqualified",
+  "wave16": "unopened",
+  "prePublication": {
+    "originalClean": true,
+    "originalIndexUnchanged": true,
+    "protectedRefsUnchanged": true,
+    "recoveryFilesVerified": 91,
+    "checkedWorktrees": 9,
+    "remoteRefChangedOnly": null
+  }
+}

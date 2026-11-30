@@ -1,0 +1,191 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "tests": {
+    "FOCUSED": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "23df42d1bcf3c28146e6d2d6843ff2159988ba366c3d4b34204cec3fb46d57ac"
+    },
+    "V8-SUPPORT": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "83b030efccb948929b8271a4f0c5119dd5ef1e81dab98502158074eeca66c235"
+    },
+    "PI04-MOUNTED": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 15,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "99f7e58692ffa719aee6f0d38867d485a13fadaa155c9a19f11a6030f3e63c9e"
+    },
+    "PI03-PI04": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 24,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "c422d98cb0488c14218ddaff4addf65cd5a10779c6930c815e0f9e2c0f259cf6"
+    },
+    "F1-B5-CH02": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "expected": 42,
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "6b58f4b61017a48b8421c1a7114bc8d970911d211723fa2a45fc490785de2d03"
+    },
+    "T1-return-Hub": {
+      "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "files": [
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "expected": 10,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "9894b690bb7249f3197f256da1b588e98003357cb6d85dabfd23d85606cacc58"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": [
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "expected": 14,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "8e8feb715ba6910e79c5114f09a6d1b1d0862655ca4a0c9465cc0ac5065ed176"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": [
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "expected": 17,
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "a6c6889310c043b94e4368acafe17e4f71ff5b118c699c7c330122914c69a98e"
+    }
+  },
+  "original25msRejection": [
+    {
+      "reason": "normal-sweep-out-of-range",
+      "measuredCosine": 0.9927299101697695,
+      "minimumCosine": 0.995,
+      "startGap": 1.7040654475650442e-05,
+      "trialNormalTravel": 0.0028049913013379144,
+      "normal": [
+        -0.3733506108095129,
+        0.262167315771548,
+        0.889875058617391
+      ],
+      "endNormal": [
+        -0.36825118747704577,
+        0.3759632228935949,
+        0.8503191859256186
+      ]
+    }
+  ],
+  "normalizedTapPaths": [
+    "FOCUSED.tap",
+    "V8-SUPPORT.tap"
+  ],
+  "newInstrumentedHandlingReplay": {
+    "passed": 3,
+    "failed": 0,
+    "testsDidNotChange": true
+  },
+  "observedFixtureTooling": {
+    "initial": "Node rejected a bare drive-letter import (ERR_UNSUPPORTED_ESM_URL_SCHEME)",
+    "resolved": "Reran identical fixture with a file:/// URL; all three requested cases passed",
+    "originalLogSHA256": "d89411a09dea11830018e37a143bed172833a98b1375fceae0afbf70f1621615"
+  },
+  "build": {
+    "exit": 0,
+    "seconds": 34.0310046,
+    "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+    "files": 541,
+    "logSHA256": "0054ff1d15245971f414bd7b820faa074ebf9ba512063048becf6370cf0559dd",
+    "identicalFileBytesComparedWithV12": 541
+  },
+  "carriedForward": {
+    "browser": "../../v12/pi08/BROWSER.json",
+    "bothPreparedCrossings": true,
+    "browserSimulatedSeconds": 90,
+    "reason": "No revised mechanical candidate. Same exact source.",
+    "historical": [
+      "CI10",
+      "PF11",
+      "LS1E1",
+      "LS1E2"
+    ]
+  }
+}
