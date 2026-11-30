@@ -1,0 +1,212 @@
+{
+  "freshWindows": {
+    "PI03-PI04": {
+      "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "path": "results/PI03-PI04.tap",
+      "originalWindowsSHA256": "496278198ea24ecd9571a507d329a62b08ab10c72b564eea4772bdef1d5dd169",
+      "publishedSHA256": "74b07e8dad5945d94e72bbcfb867e6d3e87cb986bef671c6d968c2e089770b62"
+    },
+    "F1-B5-CH02": {
+      "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0,
+      "path": "results/F1-B5-CH02.tap",
+      "originalWindowsSHA256": "56ba07563550ac06ca4386b098b653aacafde79a5e8d043297197f6a183a32cd",
+      "publishedSHA256": "8b7b3e24c58ce72f5754ac03212f287a4038feedcf17d9e8d0c8bc323a6830fe"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "passed": 14,
+      "failed": 0,
+      "skipped": 0,
+      "path": "results/PI07-reference.tap",
+      "originalWindowsSHA256": "223972f4d80edf77d43f2521648876dc8e34e9fcd542b056b58957c634a49ee0",
+      "publishedSHA256": "290c2c08d6df7772b3e4ef90176652740da7ddb6df3416ce4ef55dacb1a75d44"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "path": "results/IN06-isolated.tap",
+      "originalWindowsSHA256": "2c80dc6839209a323c7512c15fb4b72bd9d50f925b2af62b6388c248bc35bdfb",
+      "publishedSHA256": "fbaf5b4af61ba31adfd6f18e41bf1b32fb2965cc32253daea9e480faf1569660"
+    }
+  },
+  "totalPassed": 97,
+  "retained": {
+    "verifiedRecoveryFiles": 91,
+    "verifiedHostedZIPs": 14,
+    "CI10": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+    "CI10Count": 389,
+    "LS1Exceptions": [
+      [
+        "smokeLS1E1",
+        "Cannot read properties of undefined (reading 'observe')"
+      ],
+      [
+        "smokeLS1E2",
+        "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+      ]
+    ],
+    "foundation": {
+      "movementSeconds": 89.99999999999703,
+      "preparedCrossings": 2,
+      "gateRepetitions": 10
+    },
+    "ordinary": {
+      "physicalTraceExact": true,
+      "Q8": true,
+      "receipts": true
+    },
+    "productionBuild": {
+      "files": 541,
+      "crossPlatformIdentical": true,
+      "productionReferenceIdentical": true,
+      "experimentalActivationAbsent": true
+    },
+    "windowsFailureAndRetry": {
+      "revision": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "firstFailure": {
+        "signature": "ETIMEDOUT",
+        "transformedModules": 186,
+        "originalLimitSeconds": 240
+      },
+      "intermediateAttempts": {
+        "stage": "before Vite",
+        "signature": "ENOENT",
+        "count": 2,
+        "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4"
+      },
+      "successfulRetry": {
+        "elapsedSeconds": 38.6043337,
+        "productionOutputs": 541,
+        "manifestDifferences": 0,
+        "archiveDirectoryEntries": 543,
+        "nonBuildRecords": [
+          "build.log",
+          "summary.json"
+        ]
+      },
+      "windowsCopyManifest": [
+        {
+          "name": "initial-failure/production-build.log",
+          "sha256": "79fa70e56faf2e63b7d41798a7a003018e23db45c3e3da25de42185d33653616",
+          "bytes": 268
+        },
+        {
+          "name": "successful-retry/build.log",
+          "sha256": "1750f353440ace9efbaeb32539b6eb1d259e6f465b7fda3f6645d294f60fdf4b",
+          "bytes": 1237
+        },
+        {
+          "name": "successful-retry/byte-parity.json",
+          "sha256": "97574bb8719e3e98702c1ee9326218b42f24a127c0431768dad117c4bd95c383",
+          "bytes": 188
+        },
+        {
+          "name": "successful-retry/summary.json",
+          "sha256": "8aaa0e36e69537bdd0cfde1f90c4d7b1ea0e1c34c5513d9273d0bdf79d83949d",
+          "bytes": 120
+        }
+      ],
+      "baselineExceptions": [
+        [
+          "smokeLS1E1",
+          "Cannot read properties of undefined (reading 'observe')"
+        ],
+        [
+          "smokeLS1E2",
+          "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+        ]
+      ],
+      "priorWindowsC01": 18,
+      "priorWindowsPreparedSilt": {
+        "passed": 10,
+        "total": 10
+      },
+      "originalCI10HostedZipsVerified": 12,
+      "correction": "The v2 prose used the archive directory count. The pinned build manifest and actual production output counts are both 541."
+    },
+    "PF11": {
+      "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+      "pins": {
+        "outerSeconds": 270,
+        "scenarioSeconds": 240,
+        "assertions": 18,
+        "browser": "151.0.7922.34"
+      },
+      "latestStatus": "INCONCLUSIVE",
+      "freshV4Runs": 0,
+      "priorMatchedTrials": 4,
+      "historicalFailure": {
+        "verdict": "FAIL",
+        "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+        "platform": "win32",
+        "headless": true,
+        "assertions": 0,
+        "timeoutSeconds": 240,
+        "playwright": "1.62.1",
+        "chromium": "151.0.7922.34",
+        "chromiumRevision": "1234",
+        "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+      }
+    },
+    "human": {
+      "stages": [
+        {
+          "name": "01-unconnected",
+          "sha256": "c2b9b6aabc1c9c4f1125362c10f6d6f1190050a0e2a4fb7ae1e935b79a678316",
+          "classification": "Native staged renderer"
+        },
+        {
+          "name": "02-contact",
+          "sha256": "1513de43bfb64e7f98039f67dc66604f555dda80bd6aeb466e2eb3bddc5470a9",
+          "classification": "Native staged renderer"
+        },
+        {
+          "name": "03-attachment",
+          "sha256": "a6be5278382384e6cc6b7c7972be151b5ba1fe4e4438b4a92cd8227fa8e15927",
+          "classification": "Isolated axial attachment schematic"
+        },
+        {
+          "name": "04-supported-load",
+          "sha256": "9ce63f528cecc9a7cd73b4cb4aab80528e8cd7a314b5df8a715d31d1a1afbdf4",
+          "classification": "Isolated axial attachment schematic"
+        },
+        {
+          "name": "05-energetic-connection",
+          "sha256": "57526bcc34861d9e0d5029a39074a458667993a45aa95871c34913e3648d34aa",
+          "classification": "Isolated FL-I02 ledger schematic"
+        },
+        {
+          "name": "06-flow-operation",
+          "sha256": "e5a2927ddb778238391916e91580561249222840e385c46996871c8a92ce4585",
+          "classification": "Native staged renderer"
+        },
+        {
+          "name": "07-interruption",
+          "sha256": "ad8a0faa8fd0d742f52e8a94c653ee411f29a56b82088fafadaac8e1fd6158d4",
+          "classification": "Isolated FL-I02 ledger schematic"
+        },
+        {
+          "name": "08-release",
+          "sha256": "db24efb767bb1f8f5b6003ecb2d5b8a43b67ef86056fd7fc8dbff49e15c6061f",
+          "classification": "Isolated axial attachment schematic"
+        }
+      ],
+      "verified": 8,
+      "physicalController": "pending Director scheduling",
+      "runSheetMinutes": 23,
+      "capMinutes": 25
+    }
+  },
+  "changesToTestsOrPins": 0,
+  "nativeSupportExecution": "deferred",
+  "nativeAttachmentExecution": "deferred"
+}

@@ -1,0 +1,44 @@
+{
+  "status": "prepared; native execution deferred",
+  "reference": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "labReference": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "authoredBoundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+  "route": "CELL_SILT_PRESSURE_ROUTE_001",
+  "participants": [
+    "silt-grain-01",
+    "silt-grain-02"
+  ],
+  "requiresBeforeExecution": [
+    "E01 sustained support and measured reactions admitted by Director",
+    "one admitted native axial constraint authority",
+    "fresh released identities, generations, frame/substep/microstep and Host/cell/mount stamps",
+    "two independent consecutive load/reaction witnesses and declared work units",
+    "environment custody and no grip, seat or competing settlement"
+  ],
+  "phases": [
+    "authenticate live scoped endpoints",
+    "validate and establish both endpoints together",
+    "measure force and displacement and settle the agreed intervals once",
+    "interrupt or disconnect and recover each original identity once"
+  ],
+  "reject": [
+    "unsupported-contact",
+    "stale-identity",
+    "invalid-support-direction",
+    "mount-mismatch",
+    "interruption",
+    "duplicate-settlement",
+    "overload",
+    "regrip or seat conflict",
+    "unqualified support",
+    "unaccountable work",
+    "partial recovery"
+  ],
+  "invariants": [
+    "Q=8",
+    "identities and generations preserved",
+    "no new receipt, material transfer, chemistry change or progression credit"
+  ],
+  "executedCases": 0,
+  "structuralClosure": "awaiting admitted native support and attachment"
+}

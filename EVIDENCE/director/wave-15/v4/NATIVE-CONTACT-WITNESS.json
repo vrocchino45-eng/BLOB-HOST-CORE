@@ -1,0 +1,192 @@
+{
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "test": "scripts/testPI03FreeMaterialContact.mjs",
+  "testName": "the canonically selected Shelf does not override intervening sediment contact",
+  "classification": "mounted native-owner deterministic ingress; acceptable support intervals absent",
+  "authoredBoundary": {
+    "recipe": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+    "id": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "center": [
+      -0.18,
+      -0.75,
+      -2.65
+    ],
+    "radii": [
+      1.35,
+      0.24,
+      0.95
+    ],
+    "policy": "stop-inward"
+  },
+  "observed": {
+    "canonicalSelection": "silt_porosity_shelf",
+    "coreToShelf": 2.8929396813621953,
+    "launch": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 252,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": "silt_porosity_shelf",
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.4211230782826535,
+        0.06550803439952389,
+        -0.9046347607553299
+      ],
+      "releasePosition": [
+        -0.8,
+        -0.75,
+        -1.61
+      ],
+      "releaseVelocity": [
+        -0.3572,
+        0.0556,
+        -0.7673
+      ],
+      "releaseDecisionSequence": 8
+    },
+    "delivered": {
+      "unitId": "silt-grain-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 265,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 3,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.8673749230181672,
+        -0.7359702451670441,
+        -1.8342535774182653
+      ],
+      "normal": [
+        -0.37370730429475785,
+        0.24134207248129697,
+        0.8955986013651303
+      ],
+      "incomingVelocity": [
+        -0.23533097198056818,
+        0.06648396676984591,
+        -1.1690431219796074
+      ],
+      "inwardSpeedRemoved": 0.9430031034975261,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "downstreamEndpoint": [
+      -2.45,
+      -0.54,
+      -4.85
+    ],
+    "ledgerTotal": 2,
+    "mass": 8
+  },
+  "computedGeometry": {
+    "ellipsoidEquation": 1.0,
+    "outwardNormalError": 2.7755575615628914e-17,
+    "inwardVelocityLwPerTs": 0.9430031034975261
+  },
+  "separateRetainedPI06": {
+    "source": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+    "sourceSHA256": "2ab7ce7bdd986665ddcf339b51b263b00a4cecf9be1daf696a2dd477f226b0bd",
+    "case": "pi06:mu0-e05-one-to-three",
+    "identity": [
+      {
+        "id": "silt-grain-01",
+        "generation": 0,
+        "releaseSequence": 1,
+        "releaseFrame": 223,
+        "releaseSubstep": 0,
+        "mass": 1
+      },
+      {
+        "id": "silt-grain-02",
+        "generation": 0,
+        "releaseSequence": 3,
+        "releaseFrame": 558,
+        "releaseSubstep": 0,
+        "mass": 3
+      }
+    ],
+    "scope": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 570,
+      "substep": 0,
+      "microstep": 0
+    },
+    "normal": [
+      0.9448004465583141,
+      0.15735869258252044,
+      0.28738538246043394
+    ],
+    "impulse": 1.3619088338732068,
+    "impulseUnits": "Mr·Lw/Ts",
+    "slipAfter": 0.5640586318077906,
+    "receiptHashEqual": true,
+    "remountNoNewImpact": true,
+    "Q": 8,
+    "transfer": false,
+    "progressionCredit": false,
+    "hostReceipt": false,
+    "sustainedSupport": "unverified. Archive is an impulse record"
+  },
+  "missingSupportPublications": [
+    "appliedLoad",
+    "independentReaction",
+    "signedSupportDisplacement",
+    "supportWork",
+    "distinctSupportIntervalSettlement"
+  ],
+  "qualifiedSustainedIntervals": 0,
+  "nativeSupportNegativeCases": [
+    {
+      "case": "unsupported-contact",
+      "status": "deferred, no admitted sustained support owner"
+    },
+    {
+      "case": "stale-identity",
+      "status": "deferred, no admitted sustained support owner"
+    },
+    {
+      "case": "invalid-support-direction",
+      "status": "deferred, no admitted sustained support owner"
+    },
+    {
+      "case": "mount-mismatch",
+      "status": "deferred, no admitted sustained support owner"
+    },
+    {
+      "case": "interruption",
+      "status": "deferred, no admitted sustained support owner"
+    },
+    {
+      "case": "duplicate-settlement",
+      "status": "deferred, no admitted sustained support owner"
+    }
+  ],
+  "sourceFingerprints": {
+    "src/routes/SiltPressureRouteSystem.js": "3af3d8ab3c0e93c2a211eb377a8692f3f34a597d15a3efa40d4afc073b83cd9c",
+    "src/contact/SiltTrajectoryMemory.js": "f564b105d330296cbc65c49837f27a963fc6e3f87683e332989bfeae99402c38",
+    "src/contact/SiltPairMomentum.js": "0eaf734d3d92c16618bd40827eeb384b5b668d606ad2ce203939d0ff8a70b023",
+    "src/ecology/MaterialIdentityLedger.js": "db46fbde05d64cdafb3bbf68b885bfb84012a0b8ffe225ec07297be05aa63590",
+    "src/contact/SiltGripAuthority.js": "33955707701cdeb547bb942bc7ebe8ffaa9d7dc51e18234a1b33f1a48ba025d8",
+    "src/contact/SiltPlateSeat.js": "cf241184a2689b0dc5e6d5eeecf8e1ec6476c429cbe867ad8435fd6ba0b4fc6c",
+    "src/player/PlayerMovementController.js": "0ecfd902afacd878055ab3aa8b55146e5ef7622cc6b5cb10f38a0bc44f5a9c97",
+    "src/interaction/SiltFlowContract.js": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade",
+    "src/player/CoreFlowSystem.js": "b395b2506dca0b0bafeb859414ccb81468469646ddc0e3ace303df2956e039b2",
+    "src/player/CoreRadialPerformanceSystem.js": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+    "src/world/RegionalTerritoryExpansion.js": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+    "public/data/routes/siltPressureRouteCircuit_HC012A.json": "242cb4f8587a8d891ce08b4c0938a0b36619d0e30a0dfbe2e96ac554c4be8c4f"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "verdict": "PASS",
+  "branch": "docs/ar05-act-v-amendments-v0.1",
+  "commit": "5d570f57d679790fd245ebfec5d351f7b372f724",
+  "tree": "e16e1c3d6b19127b32a3195d5048bc8b1c3863fd",
+  "parent": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8",
+  "unchangedArchivalTree": "bb6824dac70b62d29c41c7414feb4b4560d6bca9",
+  "files": {
+    "docs/architecture/AR-05/amendments/v0.1/AV-A01_PRIMITIVE_ARCADE_FUNCTIONAL_GRAMMAR.md": {
+      "workingSHA256": "c6bc6dde20d291ebae87b3e2ab106d41dc0074e542da9493812843be41d3b44f",
+      "size": 1844,
+      "stagedSHA256": "c6bc6dde20d291ebae87b3e2ab106d41dc0074e542da9493812843be41d3b44f",
+      "fetchedSHA256": "c6bc6dde20d291ebae87b3e2ab106d41dc0074e542da9493812843be41d3b44f",
+      "publicSHA256": "c6bc6dde20d291ebae87b3e2ab106d41dc0074e542da9493812843be41d3b44f"
+    },
+    "docs/architecture/AR-05/amendments/v0.1/AV-A02_ENGINE_REGRESSION_AND_CONVERGENCE.md": {
+      "workingSHA256": "6e0450045b5d2f2b28a7e94a84722d8224c123bcb948e2b31c0ca5043a244afa",
+      "size": 1550,
+      "stagedSHA256": "6e0450045b5d2f2b28a7e94a84722d8224c123bcb948e2b31c0ca5043a244afa",
+      "fetchedSHA256": "6e0450045b5d2f2b28a7e94a84722d8224c123bcb948e2b31c0ca5043a244afa",
+      "publicSHA256": "6e0450045b5d2f2b28a7e94a84722d8224c123bcb948e2b31c0ca5043a244afa"
+    }
+  },
+  "otherRemoteRefsUnchanged": true,
+  "expectedObservedTrackers": [
+    "refs/remotes/origin/docs/ar05-act-v-amendments-v0.1"
+  ],
+  "productionFilesChanged": 0
+}
