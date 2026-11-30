@@ -1,0 +1,31 @@
+{
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "branch": "candidate/w15-v8-native-support",
+  "parent": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "tree": "5baa89418926846d360b627192f1c7eb81d008a4",
+  "IN05": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "v7Evidence": "70baa2c5d51e3d294f0af3887cd99b73609d15c5",
+  "patch": "CANDIDATE.patch",
+  "apply": "git apply --unidiff-zero CANDIDATE.patch",
+  "patchSHA256": "a8b6c75a65529a8a9e9964f38bb57176063acf8cbaf1c50b2fcf90ec7953b437",
+  "files": [
+    {
+      "path": "scripts/testW15SiltNormalSupport.mjs",
+      "blob": "4127432f4d933d144a3108da8dd78b65c54b6413",
+      "sha256": "a2f6e611372d4d9adc820bbfd3e140739bb905aa365880399fa370e557fb328d",
+      "bytes": 18150
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "blob": "fdb2fb916817d4338382122e31cb5eee16db39cb",
+      "sha256": "a659a73682443762500cd2e400bd65a45b7a62a7b3a2e1f88a561a9288d25909",
+      "bytes": 28159
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "blob": "5fa96f8199d41dc2d43220b87f52f467b7107abb",
+      "sha256": "63f28432ea783c6881f3107922bca90da4830356fb667e4edcfc7e5a1803e0b4",
+      "bytes": 161444
+    }
+  ]
+}

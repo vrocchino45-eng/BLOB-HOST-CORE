@@ -1,0 +1,19 @@
+{
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "authenticatedIngress": "REPRODUCED",
+  "calibratedFreeLoad": "PASS_50MS",
+  "sustainedSupport": "PASS_BOUNDED_12_5MS_X4",
+  "dynamicSupportChecks": "PASS_BOUNDED_FIXTURE",
+  "attachmentReadiness": "SUSTAINED_SUPPORT_PREREQUISITE_MET_FOR_THIS_FIXTURE",
+  "persistentAttachment": "UNQUALIFIED",
+  "requiredLater": [
+    "separately authorized persistent constraint authority",
+    "atomic custody and load settlement",
+    "interruption and disconnection across ordered steps and mounts",
+    "separate matched native attachment evidence"
+  ],
+  "structuralClosure": "UNQUALIFIED",
+  "calibratedEnergySettlement": "UNQUALIFIED",
+  "M01": "UNQUALIFIED",
+  "wave16": "UNOPENED"
+}

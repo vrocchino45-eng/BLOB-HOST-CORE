@@ -1,0 +1,99 @@
+{
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "v7Evidence": "70baa2c5d51e3d294f0af3887cd99b73609d15c5",
+  "v6AcceptanceSHA256": "6d9c84af04c976b8b58ddb6a613f3b64090eab7fdb43d0bca621ad136821e91d",
+  "attempted": 10,
+  "passed": 10,
+  "results": [
+    {
+      "pinnedDefinition": {
+        "case": "unsupported contact",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03 near miss and PI04 corridor near miss."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "incorrect material generation",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03 and PI04 generation rejection."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "mount mismatch",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03 and PI04 scoped mount checks."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "invalid normal",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI07 laboratory geometry validation."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "stale interval",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03/04 ordered release scope and PI07 laboratory stale-step checking."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "duplicate settlement",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03/04 event latch and PI07 laboratory duplicate controls."
+      },
+      "v7Disposition": "BLOCKED_PRECONDITION",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "removed support",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "No existing case can measure continuing support removal."
+      },
+      "v7Disposition": "BLOCKED_PRECONDITION",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "load outside the authorized direction",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "No authorized direction or calibrated load path."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "unsupported load magnitude",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI04 rejects unsupported impact speed at its original scope."
+      },
+      "v7Disposition": "PASS",
+      "v8Disposition": "PASS"
+    },
+    {
+      "pinnedDefinition": {
+        "case": "interruption during settlement",
+        "nativeSupport": "DEFERRED_UNEXECUTED",
+        "existingEvidence": "PI03 native off-route pause and PI07 isolated interruption."
+      },
+      "v7Disposition": "BLOCKED_PRECONDITION",
+      "v8Disposition": "PASS"
+    }
+  ]
+}

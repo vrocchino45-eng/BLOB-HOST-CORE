@@ -1,0 +1,80 @@
+{
+  "version": 8,
+  "parentEvidence": "70baa2c5d51e3d294f0af3887cd99b73609d15c5",
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "nativeBase": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "status": "PASS_BOUNDED_MOUNTED_SUPPORT",
+  "recoveryVerified": 91,
+  "documents": [
+    {
+      "path": "BROWSER.json",
+      "bytes": 992,
+      "sha256": "3ef5b3ae68306aa9040aba39ae80d8e889ba5921ba40c5d68731ca575861f8b7"
+    },
+    {
+      "path": "BUILD.json",
+      "bytes": 404,
+      "sha256": "ab55d771819d931a72c911facac919343bfe626d859451c301529ef165efea46"
+    },
+    {
+      "path": "CALIBRATION.json",
+      "bytes": 5062,
+      "sha256": "ced5b328f22cecb11a88726b4a566b56cc007f14c96f6d6740f2e9d435f63449"
+    },
+    {
+      "path": "CALIBRATION.sha256",
+      "bytes": 64,
+      "sha256": "b07736518fd76ddab640d4188072a0940f49266b27cd02ccfd026a5c0575c3e2"
+    },
+    {
+      "path": "CANDIDATE-MANIFEST.json",
+      "bytes": 1208,
+      "sha256": "5b3c7a38ebebdb762786706adcebcb940674e5ad90543bddc9af9e6ee3844b2b"
+    },
+    {
+      "path": "CANDIDATE.patch",
+      "bytes": 18259,
+      "sha256": "a8b6c75a65529a8a9e9964f38bb57176063acf8cbaf1c50b2fcf90ec7953b437"
+    },
+    {
+      "path": "DIRECTOR-AUTHORIZATION.json",
+      "bytes": 656,
+      "sha256": "700987a1f06234db6825eed0e54d0f6dc16217f8623aef10c60e8612185a006d"
+    },
+    {
+      "path": "IN06-ISOLATED-ADMISSION.json",
+      "bytes": 3868,
+      "sha256": "c943ca5ce56f5899853910e4fafe6ade7898bb21b026fd63d40a26ba7a477351"
+    },
+    {
+      "path": "NEGATIVE-CASES.json",
+      "bytes": 3131,
+      "sha256": "99e6804cfe626ebd0da7a79071e3f2c3482e241b29a30ffd1a346ef644a4f1cb"
+    },
+    {
+      "path": "PI08-READINESS.json",
+      "bytes": 737,
+      "sha256": "3b02e98c61f9e4db430019cda21f1f2277dd421dbbc2549ade1fb658974045bc"
+    },
+    {
+      "path": "QUALIFICATION.tap",
+      "bytes": 25656,
+      "sha256": "19c35ef055ee8d41b57748b1a5a55f75119e6c5fa01056078a6fab4f03f547e3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1709,
+      "sha256": "1da75bf7237190477aa2f83186e471a4bbe2fa40d58cf93dac26b71d49199c45"
+    },
+    {
+      "path": "REGRESSIONS.json",
+      "bytes": 5995,
+      "sha256": "58388f5deb246f38cd637c923cebb959d88304b3411063dc33c703a874444a96"
+    },
+    {
+      "path": "SETTLEMENT.json",
+      "bytes": 41631,
+      "sha256": "eb77004aeea23a9dea427bdb66a11604943cb1b7456ec48b8415cc1e9a061cea"
+    }
+  ]
+}

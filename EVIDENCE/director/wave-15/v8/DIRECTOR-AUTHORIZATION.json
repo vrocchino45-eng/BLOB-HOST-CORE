@@ -1,0 +1,17 @@
+{
+  "disposition": "APPROVED FOR EXECUTION",
+  "source": "Explicit Director authorization in the Wave 15 v8 request",
+  "parentCandidate": "9b822ca6992eb83086644367bd2cfb6d93a0134c",
+  "approvedStepSeconds": 0.0125,
+  "minimumConsecutiveIntervals": 4,
+  "minimumSustainedSeconds": 0.05,
+  "sameNormalSweepAndMechanicalTolerances": true,
+  "runtimeAllowlist": [
+    "src/routes/SiltPressureRouteSystem.js",
+    "src/contact/SiltTrajectoryMemory.js",
+    "scripts/testW15SiltNormalSupport.mjs"
+  ],
+  "globalClockChangesAuthorized": false,
+  "persistentAttachmentClosureOrCalibratedEnergyAuthorized": false,
+  "protectedBaselinePromotionAuthorized": false
+}
