@@ -1,0 +1,2 @@
+# DD-02.4 convergence
+Purpose: coordinate placement with axial and toroidal anatomy. Allowed offline studies only; locked engine grammar, existing runtime owners and historical revisions. Delete targets none. Visual target readable placement without implying shaft collision; feel target later: understandable tradeoffs. Acceptance enumeration and explicit unknown coupling; regression preserve previous records. Next DD-02.5 functional capabilities and regulation; MF and physical clearance unresolved. No runtime or visual qualification.
