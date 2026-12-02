@@ -283,11 +283,11 @@ export function auditDirectory(root = ROOT) {
   for (const record of sourceRecords) {
     const methods = new Set();
     const methodRegex = /^\s{2}(?:async\s+)?([A-Za-z_$][\w$]*)\s*\(/gm;
-    for (const match of record.masked.matchAll(methodRegex)) methods.add(match[1]);
+    for (const match of record.source.matchAll(methodRegex)) methods.add(match[1]);
 
     const calls = new Map();
     const callRegex = /this\.([A-Za-z_$][\w$]*)\s*\(/g;
-    for (const match of record.masked.matchAll(callRegex)) {
+    for (const match of record.source.matchAll(callRegex)) {
       const offsets = calls.get(match[1]) ?? [];
       offsets.push(match.index);
       calls.set(match[1], offsets);

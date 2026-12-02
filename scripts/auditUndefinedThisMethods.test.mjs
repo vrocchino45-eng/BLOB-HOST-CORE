@@ -71,6 +71,15 @@ test("does not treat unrelated undefined methods as injected callbacks", () => {
   assert.deepEqual(missingCalls(findings), ["unrelatedMethod"]);
 });
 
+test("keeps undefined calls in template expressions visible to the audit", () => {
+  const classSource = injectedClass.replace(
+    "    this.callback();",
+    "    this.callback();\n    const label = `${this.unrelatedMethod()}`;"
+  );
+  const findings = auditFixture("new InjectedSystem({ callback: () => true });", classSource);
+  assert.deepEqual(missingCalls(findings), ["unrelatedMethod"]);
+});
+
 test("requires assignment from a constructor-injected property", () => {
   const classSource = injectedClass.replace("this.callback = callback;", "this.callback = true;");
   const findings = auditFixture("new InjectedSystem({ callback: () => true });", classSource);
