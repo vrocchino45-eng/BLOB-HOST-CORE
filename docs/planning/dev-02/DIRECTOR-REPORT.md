@@ -12,6 +12,10 @@ DEV-02A's work-order schema and shared preflight pilot passed its available vali
 
 No evidence was deleted, no gameplay or CI was changed, and no protected ref was altered. Cleanup recommendations remain proposals. No candidate cleanup allowlist is approved. The initial coordination records are being published separately on `coordination/blob-current`; that branch must not be merged into production.
 
+## Execution deviation
+
+During worktree setup, one command briefly switched the original checkout away from `feature/f1-flow-silt-circuit` and then switched it back. The original reflog records both transitions. Its HEAD is again `d7517ee78361bed2c50dc726472b9a2aa099331a`, its working tree is clean, and no tracked files or pre-existing refs were changed. This was a deviation from the isolation instruction and is disclosed for review.
+
 ## DEV-02A — execution-efficiency pilot
 
 - Draft 2020-12 schema meta-validation and proposed work-order validation passed. Five negative cases were rejected: missing required field, extra property, invalid mode, malformed commit, and over-limit capture.
