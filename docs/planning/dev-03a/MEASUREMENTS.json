@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-03A",
+  "sourceBaseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+  "measurementNotes": [
+    "Filesystem byte values are logical file lengths, not allocated disk blocks.",
+    "Windows node_modules is a junction to the original checkout and is counted logically in each worktree scan, but is not a second dependency installation.",
+    "Sparse checkout changes materialization only; all omitted tracked content and refs remain in Git.",
+    "Full and sparse worktrees remain present, so the pilot has not reclaimed local disk space."
+  ],
+  "trackedTree": {
+    "baselineFiles": 9654,
+    "baselineBytes": 701810591,
+    "uniqueGitBlobs": 7087,
+    "uniqueBlobBytes": 647599159,
+    "duplicateGroups": 890,
+    "repeatedPaths": 2567,
+    "repeatedPathBytes": 54211432,
+    "sparseSelectedFiles": 2839,
+    "sparseSelectedGitBlobBytes": 20252446,
+    "fileCountReductionPercent": 70.593,
+    "trackedByteReductionPercent": 97.114,
+    "historicalMF03Reference": {
+      "files": 9607,
+      "bytesApprox": 700400000,
+      "uniqueGitBlobs": 7040
+    }
+  },
+  "filesystemWorktrees": {
+    "originalCheckoutPriorDEV02Inventory": {
+      "branch": "feature/f1-flow-silt-circuit",
+      "commit": "d7517ee78361bed2c50dc726472b9a2aa099331a",
+      "filesIncludingGit": 10806,
+      "logicalBytesIncludingGit": 1104990859,
+      "filesExcludingGit": 10480,
+      "logicalBytesExcludingGit": 885548569,
+      "measurementReference": "docs/planning/dev-02/DIRECTOR-REPORT.md"
+    },
+    "fullDEV02Worktree": {
+      "branch": "docs/dev-02a-b-candidate",
+      "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+      "files": 11543,
+      "logicalBytes": 774765431,
+      "includesNodeModulesJunction": true,
+      "includesDist": {
+        "files": 541,
+        "bytes": 5536183
+      }
+    },
+    "sparseDEV03AWorktreeBeforeCacheRemoval": {
+      "files": 4729,
+      "logicalBytes": 82461938,
+      "includesNodeModulesJunction": true,
+      "includesDist": {
+        "files": 541,
+        "bytes": 5536183
+      },
+      "generatedPythonCache": {
+        "files": 1,
+        "bytes": 14258,
+        "status": "removed from isolated worktree after measurement"
+      }
+    },
+    "sparseDEV03AWorktreeAfterCacheRemoval": {
+      "files": 4728,
+      "logicalBytes": 82447680,
+      "selectedTrackedFilesystemBytes": 20641428,
+      "nodeModulesJunctionBytes": 56269963,
+      "generatedDistBytes": 5536183,
+      "gitPointerBytes": 106
+    },
+    "logicalWorktreeReductionPercent": 89.358,
+    "nonDependencyPayloadBytesFull": 718495362,
+    "nonDependencyPayloadBytesSparse": 26177611,
+    "nonDependencyPayloadReductionPercent": 96.357,
+    "activeTrackedPlusBuildFilesFull": 10195,
+    "activeTrackedPlusBuildFilesSparse": 3380
+  },
+  "coordinationWorktree": {
+    "branch": "coordination/blob-current",
+    "commit": "a6732ae993543c3f98c8c2df1abbfd40c553d90d",
+    "communicationRecordFiles": 5,
+    "communicationRecordBytes": 10371,
+    "exactPaths": [
+      "docs/coordination/CURRENT.json",
+      "docs/coordination/INBOX.json",
+      "docs/coordination/OUTBOX.json",
+      "docs/coordination/STATUS.json",
+      "docs/coordination/DIRECTOR-REPORT.md"
+    ],
+    "priorFullWorktreeInventoryFiles": 9640,
+    "priorFullWorktreeInventoryBytes": 712151899
+  },
+  "gitStorage": {
+    "sharedGitCommonDirectoryBytes": 221121342,
+    "looseObjects": 221,
+    "looseObjectSize": "1.87 MiB",
+    "packCount": 3,
+    "packedObjects": 10852,
+    "packedSize": "203.79 MiB",
+    "prunePackable": 0,
+    "reportedGarbageMetadataBytes": 85,
+    "garbageNote": "Warnings referred to per-worktree refs/info/sparse-checkout metadata; no cleanup was attempted.",
+    "githubRepositoryMetadataKBBeforeDEV03APublication": 209125
+  },
+  "inventoryCategories": {
+    "runtimeSourceAndAssets": {
+      "files": 725,
+      "bytes": 7029851
+    },
+    "testAndBuildTools": {
+      "files": 413,
+      "bytes": 2838009
+    },
+    "documentation": {
+      "files": 718,
+      "bytes": 3936471
+    },
+    "historicalEvidenceAndResults": {
+      "files": 4834,
+      "bytes": 629837856
+    },
+    "recoveryAndPatch": {
+      "files": 875,
+      "bytes": 20556510
+    },
+    "trackedArchives": {
+      "files": 13,
+      "bytes": 5742597
+    },
+    "trackedGeneratedOutput": {
+      "files": 2,
+      "bytes": 12820
+    },
+    "otherOrUnresolved": {
+      "files": 2074,
+      "bytes": 31856477
+    },
+    "localNodeModules": {
+      "files": 1347,
+      "bytes": 56269963
+    }
+  },
+  "duplicateContent": {
+    "documentationOrTextTouchingGroups": 142,
+    "documentationOrTextRepeatedPaths": 147,
+    "documentationOrTextRepeatedBytes": 1313342,
+    "jsonYamlFamilyGroups": 236,
+    "jsonYamlFamilyRepeatedPaths": 1198,
+    "jsonYamlFamilyRepeatedBytes": 32747595,
+    "note": "Groups overlap; path equality is not proof of equal provenance."
+  },
+  "build": {
+    "tool": "Vite 7.1.0",
+    "nodeVersion": "24.14.0",
+    "modulesTransformed": 181,
+    "durationMs": 33590,
+    "sparseOutputFiles": 541,
+    "sparseOutputBytes": 5536183,
+    "fullOutputFiles": 541,
+    "fullOutputBytes": 5536183,
+    "pathAndSha256ManifestsEqual": true,
+    "manifestSha256": "6aac79a3c7f1ce9c19ea1196ce6798cbf4da905c62e4b271bd457d1e2957d048",
+    "lockSha256": "140ebe81458d2f8c0f3bc4e369967d08fc02225682a47786a6c476849a0e79d6",
+    "npmCiRun": false
+  },
+  "qualification": {
+    "dev01Preflight": {
+      "result": "PASS",
+      "passed": 10,
+      "total": 10,
+      "pythonVersion": "3.14.3"
+    },
+    "c62": {
+      "result": "FAIL",
+      "dependencyProbe": "PASS",
+      "build": "PASS",
+      "provenance": "FAIL: 8/9; src/input/InputSystem.js hash mismatch",
+      "undefinedMethodAudit": [
+        "this.acceptFlow()",
+        "this.readContactSurfaces()",
+        "this.readPatch()"
+      ],
+      "sameTwoFailuresInFullWorktree": true,
+      "exactWorkflowVersionsAvailable": false,
+      "workflowVersions": {
+        "node": "22",
+        "python": "3.12"
+      },
+      "localVersions": {
+        "node": "24.14.0",
+        "python": "3.14.3",
+        "otherPythonAvailable": "3.11"
+      }
+    },
+    "runtimeCpuMemoryAndDeviceHeadroom": "NOT MEASURED",
+    "mandatoryEvidenceCoverage": "Build, C62 workflow, and DEV-01 preflight were exercised; optional test/script closure remains incomplete."
+  },
+  "archiveProofReusedFromDEV02": {
+    "family": "BOT1D11L_RESULTS",
+    "entryCount": 82,
+    "originalBytes": 36067110,
+    "archiveBytes": 7508160,
+    "spaceReductionPercent": 79.1828,
+    "archiveSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+    "manifestSha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2",
+    "restoreAndVerifyMs": 4056.2954,
+    "allPathsAndHashesMatch": true,
+    "sharedDurableLocation": false
+  },
+  "archiveCostModel": {
+    "evidenceClassUncompressedBytes": 629837856,
+    "evidenceClassDecimalGB": 0.629837856,
+    "cloudflareR2StandardListPriceUsdPerGBMonth": 0.015,
+    "approximateMonthlyStorageUsdBeforeFreeTier": 0.00945,
+    "r2FreeStandardStorageGBMonth": 10,
+    "note": "Estimate excludes account-wide usage, request charges beyond free tier, tax, compression, and provider/account configuration."
+  },
+  "aiUsageTelemetrySnapshot": {
+    "turnIndex": 5,
+    "modelCalls": 35,
+    "inputTokens": 4863539,
+    "cacheReadTokens": 4729676,
+    "cacheWriteTokens": 133686,
+    "outputTokens": 71122,
+    "modelDurationMs": 550017,
+    "firstEventUtc": "2026-12-02T04:01:56.286Z",
+    "lastEventUtc": "2026-12-02T04:27:25.269Z",
+    "comparison": "No controlled before/after baseline; no savings claim."
+  },
+  "administrativeOverhead": {
+    "endToEndWallTimeMeasured": false,
+    "buildDurationMs": 33590,
+    "note": "Build runtime is not a measurement of engineering/admin overhead."
+  }
+}

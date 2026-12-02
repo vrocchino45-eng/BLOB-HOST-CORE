@@ -1,0 +1,30 @@
+{
+  "baseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+  "candidateBranch": "docs/dev-03a-candidate",
+  "entries": [
+    {
+      "path": "docs/planning/dev-03a/CHANGED-FILES.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-03a/DEPENDENCY-REGISTER.md",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-03a/DIRECTOR-REPORT.md",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-03a/MEASUREMENTS.json",
+      "change": "added"
+    }
+  ],
+  "productionSourceChanges": [],
+  "workflowChanges": [],
+  "generatedArtifactsExcluded": [
+    "dist/",
+    "docs/planning/dev-01/tools/__pycache__/"
+  ],
+  "cleanupOrArchiveMigration": false,
+  "mergeOrHistoryRewrite": false
+}
