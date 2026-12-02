@@ -89,6 +89,36 @@
       "archiveMigrationExecuted": false,
       "productionMergeExecuted": false,
       "historyRewritten": false
+    },
+    {
+      "id": "DEV-03C",
+      "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+      "status": "completed; published; pending Director review",
+      "candidateBranch": "docs/dev-03c-candidate",
+      "candidateCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "candidateCodeCheckpoint": "471e972a7eb41807dd079180669aa16f7aea6bff",
+      "publication": "fresh GitHub retrieval of the candidate commit and required evidence files passed",
+      "evidenceReferences": [
+        "docs/planning/dev-03c/DIRECTOR-REPORT.md",
+        "docs/planning/dev-03c/DEPENDENCY-REGISTER.md",
+        "docs/planning/dev-03c/MEASUREMENTS.json",
+        "docs/planning/dev-03c/CHANGED-FILES.json",
+        "docs/planning/dev-03c/CONTRACT-RECONCILIATION.md",
+        "docs/planning/dev-03c/ARCHIVE-READINESS.md",
+        "docs/planning/dev-03c/evidence/BUILD-COMPARISON.json",
+        "docs/planning/dev-03c/evidence/C62-FULL.json",
+        "docs/planning/dev-03c/evidence/C62-SPARSE.json"
+      ],
+      "qualification": "Preflight passed 10/10 in both worktrees; full/sparse builds matched 541 outputs by path, size, and SHA-256; undefined-method tests passed 8/8 in both worktrees; C62 remains FAIL only on the historical InputSystem unchanged-file invariant.",
+      "blockers": [
+        "Director disposition required for a distinct version-aware Silt-flow contract; HC-031W1 remains unchanged",
+        "GitHub Release immutability, write access, billing, and durable retention remain unverified",
+        "Optional dependency closure and runtime resource headroom remain unqualified"
+      ],
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false
     }
   ]
 }

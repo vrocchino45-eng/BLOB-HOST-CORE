@@ -2,40 +2,47 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
+    "kind": "DEV-03C mandatory qualification and contract reconciliation",
+    "branch": "docs/dev-03c-candidate",
+    "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "reportPaths": [
+      "docs/planning/dev-03c/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03c/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03c/MEASUREMENTS.json",
+      "docs/planning/dev-03c/CHANGED-FILES.json",
+      "docs/planning/dev-03c/CONTRACT-RECONCILIATION.md",
+      "docs/planning/dev-03c/ARCHIVE-READINESS.md"
+    ]
+  },
+  "previousPublishedCheckpoint": {
     "kind": "DEV-03B workspace convergence and baseline qualification",
     "branch": "docs/dev-03b-candidate",
     "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
-    "reportPaths": [
-      "docs/planning/dev-03b/DIRECTOR-REPORT.md",
-      "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
-      "docs/planning/dev-03b/MEASUREMENTS.json",
-      "docs/planning/dev-03b/CHANGED-FILES.json",
-      "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
-      "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json"
-    ]
+    "status": "published; retained for history and Director review"
   },
   "activeBaseline": {
-    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
-    "status": "DEV-03A source baseline; DEV-03B adds planning evidence and helpers only, with no runtime or gameplay changes"
+    "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+    "status": "Published DEV-03B baseline; DEV-03C is an isolated qualification candidate with no production adoption"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03B update published; fresh GitHub retrieval verified",
-    "priorVerifiedCommit": "6f116222b3bae8b451d12ee5dcf7577b48aa543a"
+    "status": "DEV-03C candidate referenced; communication-record publication and fresh readback pending",
+    "priorVerifiedCommit": "b16ca08a973d3a7d8e20a2de9415291e7bff1094"
   },
   "latestCandidateResult": {
-    "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
-    "branch": "docs/dev-03b-candidate",
-    "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
-    "publication": "published; fresh GitHub retrieval of report, dependency register, measurements, archive proposal, and changed-files manifest passed; pending Director review",
-    "remoteRef": "refs/heads/docs/dev-03b-candidate",
+    "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+    "codeCheckpoint": "471e972a7eb41807dd079180669aa16f7aea6bff",
+    "branch": "docs/dev-03c-candidate",
+    "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "publication": "published; fresh GitHub retrieval of the report, dependency register, measurements, contract reconciliation, archive readiness, changed-file manifest, build comparison, and both C62 records passed; pending Director review",
+    "remoteRef": "refs/heads/docs/dev-03c-candidate",
     "reportPaths": [
-      "docs/planning/dev-03b/DIRECTOR-REPORT.md",
-      "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
-      "docs/planning/dev-03b/MEASUREMENTS.json",
-      "docs/planning/dev-03b/CHANGED-FILES.json",
-      "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
-      "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json"
+      "docs/planning/dev-03c/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03c/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03c/MEASUREMENTS.json",
+      "docs/planning/dev-03c/CHANGED-FILES.json",
+      "docs/planning/dev-03c/CONTRACT-RECONCILIATION.md",
+      "docs/planning/dev-03c/ARCHIVE-READINESS.md"
     ]
   },
   "candidateResult": {

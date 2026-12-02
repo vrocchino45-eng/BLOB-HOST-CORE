@@ -1,13 +1,18 @@
-# DEV-03B — Coordination Checkpoint
+# DEV-03C — Coordination Checkpoint
 
-- **Source baseline:** `3753aa514dfbd92a2e681468789f030b1bcb5739`
-- **Candidate:** `docs/dev-03b-candidate` at `690f7e059a82bb8cd5a5c00cd24bc3d6921982d1`
-- **Status:** Published and freshly retrieved; pending Director review.
+- **Source baseline:** `690f7e059a82bb8cd5a5c00cd24bc3d6921982d1`
+- **Candidate:** [`docs/dev-03c-candidate`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/docs/dev-03c-candidate) at [`e776bcd513e283f6f80bf2c07322e9253b4907b5`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/e776bcd513e283f6f80bf2c07322e9253b4907b5)
+- **Code checkpoint:** `471e972a7eb41807dd079180669aa16f7aea6bff`
+- **Status:** Published; pending Director review.
 
-The retained sparse cone selects 2,843 / 9,658 tracked files (70.56% fewer) and 20,282,124 / 701,840,269 tracked bytes (97.11% fewer). The DEV-03B candidate worktree measured 2,852 files / 21,198,476 logical bytes. The five-file coordination materialization and reversible expansion were verified clean. Prior DEV-03A build/preflight evidence was reused; no build or optional tests were rerun.
+Node `v22.23.5` / npm `10.9.9` and Python `3.12.10` were qualified side-by-side. Clean `npm ci` preserved the lockfile hash. DEV-01 preflight passed 10/10 in both worktrees; full and sparse builds matched all 541 output paths, sizes, and hashes; the focused undefined-method tests passed 8/8 in both worktrees.
 
-The static map covers 301 package scripts. Exact Node 22/Python 3.12 and clean `npm ci` remain unavailable. Optional dependency closure, C62 contract disposition, runtime headroom, and durable archive controls remain unresolved. The BOT1D11L Release proposal is not an upload authorization.
+C62 remains **FAIL** in both worktrees only because the current `InputSystem.js` violates the unchanged-file hash in the historical HC-031W1 contract. That historical contract and all gate expectations remain unchanged. The candidate proposes separate version-aware Silt-flow qualification only if authorized by the Director.
 
-No gameplay/runtime, CI, root-instruction, or original checkout changes occurred. No files or evidence were deleted; no archive migration, protected-ref change, production merge, or history rewrite occurred. DEV-03B evidence references are in `CURRENT.json` and `OUTBOX.json`.
+The sparse worktree materialized 2,852 / 9,667 tracked files (70.498% fewer) and 21,211,584 / 713,529,336 bytes (97.027% fewer), excluding dependencies, build output, and Git storage. Build output was 5,536,183 bytes per worktree. These are local Windows materialization measurements, not Git storage measurements.
 
-The communication branch remains separate from production. IN05 is protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened. Historical HC, LS1, Connection, Bot, Wave, AR, MF, and DD identities remain preserved.
+The BOT1D11L archive remains checksum-identical and unuploaded. Release immutability, billing/retention, and write permissions remain unverified. Optional dependency closure and runtime resource headroom remain unresolved.
+
+No original file deletion, archive migration, gameplay, CI, production merge, protected-ref change, or history rewrite occurred. The original checkout remains at `d7517ee78361bed2c50dc726472b9a2aa099331a`, with both prior stashes preserved. IN05 remains protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened. Historical HC, LS1, Connection, Bot, Wave, AR, MF, and DD identities remain preserved.
+
+The complete report and evidence paths are in `CURRENT.json` and `OUTBOX.json`.

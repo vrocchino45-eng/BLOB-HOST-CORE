@@ -1,38 +1,42 @@
 {
   "schemaVersion": 1,
-  "activeBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+  "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
-    "branch": "docs/dev-03b-candidate",
-    "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
-    "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "branch": "docs/dev-03c-candidate",
+    "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "codeCheckpoint": "471e972a7eb41807dd079180669aa16f7aea6bff",
+    "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
     "status": "completed; published; pending Director review",
-    "publication": "candidate commit, report, dependency register, measurements, archive proposal, and changed-files manifest freshly retrieved",
+    "publication": "candidate commit, report, dependency register, measurements, archive readiness, contract reconciliation, changed-file manifest, build comparison, and both C62 results freshly retrieved",
     "filesystemFiles": 2852,
     "logicalBytes": 21198476,
-    "sparseTrackedFilesAtSource": 2843,
-    "sparseTrackedBytesAtSource": 20282124
+    "sparseTrackedFilesAtSource": 2852,
+    "sparseTrackedBytesAtSource": 21211584,
+    "fullTrackedFiles": 9667,
+    "fullTrackedBytes": 713529336,
+    "trackedFileReductionPercent": 70.498,
+    "trackedByteReductionPercent": 97.027
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03B update published and freshly retrieved",
-    "baselineCommit": "6f116222b3bae8b451d12ee5dcf7577b48aa543a"
+    "status": "DEV-03C update prepared; publication and fresh readback pending",
+    "baselineCommit": "b16ca08a973d3a7d8e20a2de9415291e7bff1094"
   },
   "blockers": [
-    "Exact Node 22/Python 3.12 workflow execution and clean npm ci were unavailable locally",
-    "C62 remains unqualified: InputSystem hash conflicts with later committed source evolution; callback findings appear to be a static-audit limitation",
-    "Runtime CPU/memory/device headroom has not been measured",
-    "Optional package-script and historical/recovery dependency closure is incomplete, including two missing script entrypoints",
-    "Archive has no approved shared durable storage location; Release immutability, write access, and billing are unverified",
-    "Administrative time and controlled AI-context savings were not measured"
+    "C62 remains unqualified because the historical HC-031W1 InputSystem unchanged-file invariant fails; no authorized supersession was found",
+    "Director must decide whether to authorize a distinct version-aware Silt-flow contract and accept the isolated audit correction",
+    "GitHub Release immutability, write access, billing, and durable retention are unverified; no archive migration is authorized",
+    "Optional dependency closure remains incomplete, including two missing optional script entrypoints",
+    "Runtime CPU/memory/device headroom and controlled administrative/AI savings were not measured"
   ],
   "unfinishedWork": [
-    "Director review of published DEV-02A/B, DEV-03A, and DEV-03B candidates",
-    "Exact hosted Node 22/Python 3.12 qualification remains blocked",
-    "Director disposition of the C62 InputSystem contract drift and any separate audit-parser correction",
+    "Director review of published DEV-02A/B, DEV-03A, DEV-03B, and DEV-03C candidates",
+    "Director review of the DEV-03C callback-audit correction",
+    "Director disposition of C62 InputSystem contract drift and any version-aware Silt-flow contract",
     "Approve any durable archive provider and run an independent retrieval/restore before migration",
     "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
   ],
-  "executionNote": "DEV-03B used isolated candidate and coordination worktrees; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a.",
+  "executionNote": "DEV-03C used isolated candidate and coordination worktrees; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a.",
   "protectedStatus": {
     "IN05": "protected",
     "IN06": "isolated-only",
@@ -51,12 +55,16 @@
     "DD"
   ],
   "workspaceResult": {
-    "sourceTrackedFiles": 9658,
-    "sourceTrackedBytes": 701840269,
-    "sparseTrackedFiles": 2843,
-    "sparseTrackedBytes": 20282124,
+    "sourceTrackedFiles": 9667,
+    "sourceTrackedBytes": 713529336,
+    "sparseTrackedFiles": 2852,
+    "sparseTrackedBytes": 21211584,
     "acceptedPriorBuildOutputsMatched": true,
-    "dev03bBuildRerun": false
+    "dev03cBuildRerun": true,
+    "buildOutputFiles": 541,
+    "buildOutputBytes": 5536183,
+    "fullSparsePathHashEquality": true,
+    "c62Status": "FAIL: historical InputSystem invariant only"
   },
   "cleanupExecuted": false,
   "archiveMigrationExecuted": false,
