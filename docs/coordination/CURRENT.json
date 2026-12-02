@@ -20,7 +20,7 @@
   },
   "candidateResult": {
     "branch": "docs/dev-02a-b-candidate",
-    "commit": "d30ac0898f682eb1b3e7cbdc27613592bc67d6e5",
+    "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
     "publication": "local-only; pending Director review",
     "reportPaths": [
       "docs/planning/dev-02/DIRECTOR-REPORT.md",

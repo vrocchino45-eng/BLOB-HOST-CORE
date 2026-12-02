@@ -1,7 +1,7 @@
 # DEV-02A/B — Coordination Checkpoint
 
 **Baseline:** `7f03d4c879c3932cbfd424a7452869eea2ef3dd3`
-**Candidate:** `docs/dev-02a-b-candidate` at `d30ac0898f682eb1b3e7cbdc27613592bc67d6e5` (local only; pending Director review)
+**Candidate:** `docs/dev-02a-b-candidate` at `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd` (local only; pending Director review)
 **Status:** DEV-02A/B are complete locally. Communication records were published and verified through fresh GitHub retrieval at commit `21e70fd29a046d6fb7af93ae730ab4c739692e45`. This branch is separate and must not be merged into production.
 
 The shared verification pilot passed schema validation, 10/10 focused preflight tests on Python 3.11 and 3.14, two identical 541-file builds, and seven matched retrieval rounds. The shared procedure used one subprocess versus 12 and reduced measured median retrieval time by 92.91% for identical pinned content.
@@ -9,5 +9,7 @@ The shared verification pilot passed schema validation, 10/10 focused preflight 
 The exact checkpoint tree contains 9,639 blobs / 701,030,087 bytes / 7,072 unique Git blobs. The original, candidate, and coordination worktrees were measured separately. One 82-file historical bot-results family (36,067,110 bytes) was compressed to 7,508,160 bytes and restored with all paths and hashes verified. Original evidence and protected refs were preserved; no cleanup or gameplay changes occurred.
 
 No deletion is approved. Git object storage will not shrink while refs/history are preserved. Exact hosted Node 22/Python 3.12 execution, runtime resource headroom, full historical dependency closure, and durable shared archive storage remain unresolved.
+
+During setup, the original checkout was briefly switched and restored. Its reflog records the transition; no tracked files or pre-existing refs changed, and the checkout is clean. The detailed candidate report discloses this deviation.
 
 Canonical detailed result is on the isolated candidate branch at `docs/planning/dev-02/DIRECTOR-REPORT.md`, with the dependency register at `docs/planning/dev-02/DEPENDENCY-REGISTER.md`. The archive sample remains in local session storage and is not published here.
