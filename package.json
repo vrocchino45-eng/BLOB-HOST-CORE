@@ -8,7 +8,7 @@
     "dev": "node node_modules/vite/bin/vite.js --host 127.0.0.1",
     "build": "node node_modules/vite/bin/vite.js build",
     "preview": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1",
-    "audit:undefined-methods": "node scripts/auditUndefinedThisMethods.mjs",
+    "audit:undefined-methods": "node --test scripts/auditUndefinedThisMethods.test.mjs && node scripts/auditUndefinedThisMethods.mjs",
     "validate:comb-threshold-foundation": "node scripts/validateCombThresholdFoundationHC013A.mjs",
     "validate:blueprint-translation": "node scripts/validateBlueprintTranslationLayer.mjs",
     "validate:recipe-data": "node scripts/validateRecipeDataLoad.mjs",
