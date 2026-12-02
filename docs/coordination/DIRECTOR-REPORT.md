@@ -1,15 +1,13 @@
-# DEV-02A/B — Coordination Checkpoint
+# DEV-03A — Coordination Checkpoint
 
-**Baseline:** `7f03d4c879c3932cbfd424a7452869eea2ef3dd3`
-**Candidate:** `docs/dev-02a-b-candidate` at `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd` (published; pending Director review)
-**Status:** DEV-02A/B are published for review. The detailed report, dependency register, storage/read/build measurements, archive restoration evidence, archive index, and changed-files manifest were freshly retrieved from GitHub. Communication records are on this separate branch; do not merge it into production.
+**Source baseline:** `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd`
+**Candidate:** `docs/dev-03a-candidate` at `3753aa514dfbd92a2e681468789f030b1bcb5739`
+**Status:** Candidate and coordination records published and freshly retrieved; pending Director review.
 
-The shared verification pilot passed schema validation, 10/10 focused preflight tests on Python 3.11 and 3.14, two identical 541-file builds, and seven matched retrieval rounds. The shared procedure used one subprocess versus 12 and reduced measured median retrieval time by 92.91% for identical pinned content.
+The sparse worktree materializes 2,839 / 9,654 tracked files (70.59% fewer) and 20,252,446 / 701,810,591 tracked bytes (97.11% fewer). Sparse and full Vite builds produced identical 541-file SHA-256 manifests. DEV-01 preflight passed 10/10. C62 remains **FAIL** for the same provenance mismatch and three undefined-method findings in both worktrees. Node 22/Python 3.12 hosted qualification, optional-test dependency closure, runtime headroom, and shared archive storage remain unresolved.
 
-The exact checkpoint tree contains 9,639 blobs / 701,030,087 bytes / 7,072 unique Git blobs. The original, candidate, and coordination worktrees were measured separately. One 82-file historical bot-results family (36,067,110 bytes) was compressed to 7,508,160 bytes and restored with all paths and hashes verified. Original evidence and protected refs were preserved; no cleanup or gameplay changes occurred.
+Only four DEV-03A planning/evidence documents changed. No source, gameplay, CI, root instructions, evidence, protected refs, or original checkout files were changed. No cleanup, archive migration, merge, or history rewrite was performed. No deletion is approved.
 
-No deletion is approved. Git object storage will not shrink while refs/history are preserved. Exact hosted Node 22/Python 3.12 execution, runtime resource headroom, full historical dependency closure, and durable shared archive storage remain unresolved.
+Canonical report and evidence: `docs/planning/dev-03a/DIRECTOR-REPORT.md`, `DEPENDENCY-REGISTER.md`, `MEASUREMENTS.json`, and `CHANGED-FILES.json` on the candidate branch. The prior DEV-02 archive sample remains in local session storage; it has not been migrated.
 
-During setup, the original checkout was briefly switched and restored. Its reflog records the transition; no tracked files or pre-existing refs changed, and the checkout is clean. The detailed candidate report discloses this deviation.
-
-Canonical detailed result is on the isolated candidate branch at `docs/planning/dev-02/DIRECTOR-REPORT.md`, with the dependency register at `docs/planning/dev-02/DEPENDENCY-REGISTER.md`. The archive sample remains in local session storage and is not published here.
+The communication branch remains separate from production. IN05 is protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened. Historical HC, LS1, Connection, Bot, Wave, AR, MF, and DD identities remain preserved.

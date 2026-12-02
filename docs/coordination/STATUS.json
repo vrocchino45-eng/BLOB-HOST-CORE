@@ -1,29 +1,30 @@
 {
   "schemaVersion": 1,
-  "activeBaseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+  "activeBaseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
   "candidate": {
-    "branch": "docs/dev-02a-b-candidate",
-    "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-    "status": "completed; pending Director review",
-    "publication": "published to GitHub; evidence paths freshly retrieved"
+    "branch": "docs/dev-03a-candidate",
+    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "status": "completed; published; pending Director review",
+    "publication": "candidate report, dependency register, measurements, and changed-files manifest freshly retrieved"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "published and verified through fresh GitHub retrieval",
-    "verifiedPublicationCommit": "21e70fd29a046d6fb7af93ae730ab4c739692e45"
+    "status": "DEV-03A update published and freshly retrieved"
   },
   "blockers": [
-    "Exact hosted Node 22 and Python 3.12 execution was not available locally",
-    "Runtime CPU/memory headroom has not been measured",
-    "Historical/recovery dependency closure is incomplete",
+    "Exact Node 22/Python 3.12 workflow execution and npm ci were unavailable locally",
+    "C62 remains FAIL for baseline provenance and undefined-method findings; same failures occur in full and sparse worktrees",
+    "Runtime CPU/memory/device headroom has not been measured",
+    "Optional package-script and historical/recovery dependency closure is incomplete",
     "Archive has no approved shared durable storage location"
   ],
   "unfinishedWork": [
-    "Director review of published DEV-02A/B report and candidate commit",
-    "Decide whether to authorize a sparse-worktree qualification pilot",
+    "Director review of published DEV-02A/B and DEV-03A candidates",
+    "Exact hosted Node 22/Python 3.12 qualification remains blocked",
+    "Approve any durable archive provider and run an independent restore before migration",
     "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
   ],
-  "executionNote": "One brief checkout switch during setup is disclosed in the candidate report; the original checkout was restored and is clean.",
+  "executionNote": "DEV-03A used an isolated sparse worktree; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a.",
   "protectedStatus": {
     "IN05": "protected",
     "IN06": "isolated-only",
@@ -41,7 +42,16 @@
     "MF",
     "DD"
   ],
+  "workspaceResult": {
+    "sourceTrackedFiles": 9654,
+    "sourceTrackedBytes": 701810591,
+    "sparseTrackedFiles": 2839,
+    "sparseTrackedBytes": 20252446,
+    "sparsePostBuildLogicalBytesIncludingSharedDependencies": 82447680,
+    "buildOutputsMatched": true
+  },
   "cleanupExecuted": false,
+  "archiveMigrationExecuted": false,
   "productionMergeExecuted": false,
   "historyRewritten": false
 }

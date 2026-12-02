@@ -2,28 +2,43 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "Director planning baseline",
-    "branch": "docs/dev-01-convergence",
-    "commit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "kind": "DEV-03A sparse-workspace candidate",
+    "branch": "docs/dev-03a-candidate",
+    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
     "reportPaths": [
-      "docs/planning/dev-01/DIRECTOR-REPORT.md"
+      "docs/planning/dev-03a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03a/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03a/MEASUREMENTS.json",
+      "docs/planning/dev-03a/CHANGED-FILES.json"
     ]
   },
   "activeBaseline": {
-    "commit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
-    "status": "unchanged"
+    "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+    "status": "unchanged DEV-03A source baseline; no source or gameplay changes"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "published and verified through fresh GitHub retrieval",
-    "verifiedPublicationCommit": "21e70fd29a046d6fb7af93ae730ab4c739692e45"
+    "status": "DEV-03A update published; fresh GitHub retrieval verified",
+    "priorVerifiedCommit": "a6732ae993543c3f98c8c2df1abbfd40c553d90d"
   },
   "candidateResult": {
+    "sourceBaseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+    "branch": "docs/dev-03a-candidate",
+    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "publication": "published to GitHub; fresh readback verified; pending Director review",
+    "remoteRef": "refs/heads/docs/dev-03a-candidate",
+    "remoteVerification": "Fresh GitHub retrieval of the Director report, dependency register, measurements, and changed-files manifest at the exact candidate commit passed.",
+    "reportPaths": [
+      "docs/planning/dev-03a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03a/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03a/MEASUREMENTS.json",
+      "docs/planning/dev-03a/CHANGED-FILES.json"
+    ]
+  },
+  "priorCandidateResult": {
     "branch": "docs/dev-02a-b-candidate",
     "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-    "publication": "published to GitHub; pending Director review",
-    "remoteRef": "refs/heads/docs/dev-02a-b-candidate",
-    "remoteVerification": "Fresh GitHub retrieval of report, dependency register, measurements, archive evidence, and changed-files manifest passed.",
+    "publication": "published; retained for Director review",
     "reportPaths": [
       "docs/planning/dev-02/DIRECTOR-REPORT.md",
       "docs/planning/dev-02/DEPENDENCY-REGISTER.md",

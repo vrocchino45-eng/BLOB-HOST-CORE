@@ -43,6 +43,25 @@
         "docs/coordination/OUTBOX.json",
         "docs/coordination/STATUS.json"
       ]
+    },
+    {
+      "id": "DEV-03A",
+      "sourceBaseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+      "status": "completed; published; pending Director review",
+      "candidateBranch": "docs/dev-03a-candidate",
+      "candidateCommit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+      "publication": "fresh GitHub retrieval of all four candidate evidence files passed",
+      "evidenceReferences": [
+        "docs/planning/dev-03a/DIRECTOR-REPORT.md",
+        "docs/planning/dev-03a/DEPENDENCY-REGISTER.md",
+        "docs/planning/dev-03a/MEASUREMENTS.json",
+        "docs/planning/dev-03a/CHANGED-FILES.json",
+        "docs/planning/dev-02/ARCHIVE-RESTORATION.json"
+      ],
+      "qualification": "Sparse/full build outputs matched; preflight 10/10; C62 remains FAIL for the same two baseline diagnostics in both worktrees.",
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false
     }
   ]
 }
