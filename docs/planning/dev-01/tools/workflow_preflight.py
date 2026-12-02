@@ -1,6 +1,7 @@
 """Read-only DEV-01 prototype. Emits planning/evidence JSON, with no Git writes."""
 from pathlib import Path, PurePosixPath
 from fnmatch import fnmatchcase
+from functools import lru_cache
 import argparse
 import hashlib
 import json
@@ -64,7 +65,27 @@ def relative_path(path):
     return path
 
 def allowed(path, patterns):
-    return any(PurePosixPath(path).full_match(pattern, case_sensitive=True) for pattern in patterns)
+    def matches(pattern):
+        path_parts = path.split("/")
+        pattern_parts = pattern.split("/")
+
+        @lru_cache(maxsize=None)
+        def visit(path_index, pattern_index):
+            if pattern_index == len(pattern_parts):
+                return path_index == len(path_parts)
+            if pattern_parts[pattern_index] == "**":
+                return visit(path_index, pattern_index + 1) or (
+                    path_index < len(path_parts) and visit(path_index + 1, pattern_index)
+                )
+            return (
+                path_index < len(path_parts)
+                and fnmatchcase(path_parts[path_index], pattern_parts[pattern_index])
+                and visit(path_index + 1, pattern_index + 1)
+            )
+
+        return visit(0, 0)
+
+    return any(matches(pattern) for pattern in patterns)
 
 def scope(paths, permit, deny):
     normalized = [relative_path(path) for path in paths]
@@ -86,6 +107,10 @@ def select(paths, metadata, gate, order_required=()):
         checks.add(metadata["unknownDependency"])
     return {"gate":gate,"tags":sorted(tags),"checks":sorted(checks),"unknownPaths":unknown,
             "executionStatus":"planned", "requiresReview":bool(unknown)}
+
+def verify_required_checks(selection, required):
+    missing = sorted(set(required) - set(selection.get("checks", [])))
+    return {"passed": not missing, "missing": missing}
 
 def carry_forward(receipt, dependency_key, required):
     # No network, shell evaluation or trust transfer. Exact origin and evidence
@@ -140,10 +165,14 @@ def main():
     elif args.command == "select":
         value = load(args.input)
         result = select(value["changed"],load(args.rules),value["gate"],value.get("required",[]))
+        result["mandatoryChecks"] = verify_required_checks(result,value.get("required",[]))
     else:
         result = inventory(args.root,load(args.list))
     print(json.dumps({"result":result,"elapsedMs":(time.perf_counter_ns()-start)/1_000_000},indent=2))
-    if isinstance(result,dict) and result.get("passed") is False:
+    if isinstance(result,dict) and (
+        result.get("passed") is False
+        or result.get("mandatoryChecks",{}).get("passed") is False
+    ):
         raise SystemExit(1)
 
 if __name__ == "__main__":

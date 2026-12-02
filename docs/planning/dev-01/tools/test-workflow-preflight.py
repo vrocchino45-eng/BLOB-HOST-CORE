@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import tempfile
 import unittest
-from workflow_preflight import carry_forward, digest, github_refs, inventory, scope, select, verify, verify_remote
+from workflow_preflight import allowed, carry_forward, digest, github_refs, inventory, scope, select, verify, verify_remote, verify_required_checks
 
 ROOT=Path(__file__).resolve().parents[1]
 RULES=json.loads((ROOT/"REGRESSION-RULES.v1.json").read_text(encoding="utf-8-sig"))
@@ -13,6 +13,13 @@ class PreflightTests(unittest.TestCase):
         self.assertTrue(verify(snapshot, dict(snapshot))["passed"])
         for name in snapshot:
             self.assertEqual(verify(snapshot,{**snapshot,name:"other"})["differences"],[name])
+
+    def test_stale_receipt_fails_closed_on_changed_dependency_state(self):
+        receipt={"head":"a","tree":"t","indexSHA256":"b","statusSHA256":"c","refs":{"refs/heads/main":"d"}}
+        changed={**receipt,"tree":"changed"}
+        result=verify(receipt,changed)
+        self.assertFalse(result["passed"])
+        self.assertEqual(result["differences"],["tree"])
 
     def test_remote_addition_exact_and_non_destructive(self):
         before={"refs/heads/main":"a"}
@@ -28,15 +35,41 @@ class PreflightTests(unittest.TestCase):
         self.assertFalse(scope(["docs/planning/x.md","src/game.js"],["docs/planning/**"],[])["passed"])
         self.assertFalse(scope(["docs/planning/old.md"],["docs/**"],["docs/planning/old.md"])["passed"])
         self.assertTrue(scope(["docs/planning/new.md"],["docs/planning/**"],[])["passed"])
+        self.assertTrue(allowed("docs/planning/dev-01/tools/a.py",["docs/planning/**"]))
+        self.assertFalse(allowed("docs/planning/dev-01/tools/nested/a.py",["**/tools/*.py"]))
         with self.assertRaises(ValueError):
             scope(["docs/../src/a.js"],["**"],[])
+        with self.assertRaises(ValueError):
+            scope(["C:/src/a.js"],["**"],[])
+        with self.assertRaises(ValueError):
+            scope(["docs\\src\\a.js"],["**"],[])
 
     def test_focused_check_excludes_unrelated_checks_and_retains_director_gates(self):
         work=select(["src/routes/SiltPressureRouteSystem.js"],RULES,"focused",["director-verbatim"])
         self.assertIn("native-support-and-negative-controls",work["checks"])
+        self.assertIn("movement-and-camera",work["checks"])
+        self.assertIn("material-and-c2-parity",work["checks"])
         self.assertIn("director-verbatim",work["checks"])
         self.assertNotIn("native-energy-and-flow",work["checks"])
         self.assertEqual(work["executionStatus"],"planned")
+
+    def test_changed_shared_runtime_dependency_adds_owner_checks(self):
+        baseline=select([],RULES,"focused")
+        changed=select(["src/core/GameRuntime.js"],RULES,"focused")
+        self.assertIn("movement-and-route",changed["tags"])
+        self.assertIn("build-and-shared-runtime",changed["tags"])
+        self.assertTrue(set(baseline["checks"]).issubset(changed["checks"]))
+        self.assertIn("production-build",changed["checks"])
+        self.assertIn("movement-and-camera",changed["checks"])
+
+    def test_missing_mandatory_gate_is_detected(self):
+        required=["order-specific-acceptance","director-verbatim"]
+        selected=select([],RULES,"focused",required)
+        self.assertTrue(verify_required_checks(selected,required)["passed"])
+        selected["checks"].remove("director-verbatim")
+        result=verify_required_checks(selected,required)
+        self.assertFalse(result["passed"])
+        self.assertEqual(result["missing"],["director-verbatim"])
 
     def test_integration_release_and_unknown_fail_closed(self):
         self.assertIn("applicable-full-integration-gate",select([],RULES,"integration")["checks"])

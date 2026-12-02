@@ -1,0 +1,101 @@
+{
+  "baseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+  "files": [
+    {
+      "path": "docs/planning/dev-01/AGENTS-PROPOSAL.md",
+      "gitBlob": "8da20d13c467c94a31d0dcf7efd606e85645d77e",
+      "sha256": "eae70ba16eaa27e2511526948a156d57a5ba7cfe575aa923f994717a6306c2c3"
+    },
+    {
+      "path": "docs/planning/dev-01/AUDIT.md",
+      "gitBlob": "74d0e2208a024aec8fb3e51f4e733649b19817e3",
+      "sha256": "094fbc145999210ae0b559e2ce7e7b8f32e69d394e522f987ce2fa00e94666a4"
+    },
+    {
+      "path": "docs/planning/dev-01/CURRENT-STATE.v1.json",
+      "gitBlob": "fdc7fcac4b95480800fcb8dee5e4f9ae905ef97a",
+      "sha256": "a15b03d33f884ac69653c2ffac49fdd70633bca1aed12c1c15df5a372f35fb93"
+    },
+    {
+      "path": "docs/planning/dev-01/DEPENDENCY-AND-QUALIFICATION.md",
+      "gitBlob": "efdad9017c5171876b3abd5aa977a8d18ae066b3",
+      "sha256": "7c6ae6de94674bdcda56b7df76c736deb86bc27595d268478978dce3a869c63a"
+    },
+    {
+      "path": "docs/planning/dev-01/DEV-02-PROPOSED-ORDER.json",
+      "gitBlob": "3c4548c2cee7e67c2c5a84e64ba1340cc531653b",
+      "sha256": "21bc055408e2675f4e7d1524c09c2fc9a394219be17a12a580bfa7224f6cdf81"
+    },
+    {
+      "path": "docs/planning/dev-01/DIRECTOR-REPORT.md",
+      "gitBlob": "7eb4a6803fa5f7477d92e32054c3530e137a425b",
+      "sha256": "0c0acdc5b2d9703291966db000bb408065e8c675068bd04d12230380713f55c0"
+    },
+    {
+      "path": "docs/planning/dev-01/EFFICIENCY-MEASUREMENTS.json",
+      "gitBlob": "10033de0326a954cb933a5978a7b2199d3b7871d",
+      "sha256": "a24ae6fb62a0ef2e9140024e66447ee88a9c8ad06a6ad58cd23903f0032e7926"
+    },
+    {
+      "path": "docs/planning/dev-01/EVIDENCE-AND-PUBLICATION.md",
+      "gitBlob": "daf79dcdbe902436de16fa6897f53660aeffc2d3",
+      "sha256": "d188444a2876f42da220f83f4957b858799dbb3b41bcb73baeca83035b9951b3"
+    },
+    {
+      "path": "docs/planning/dev-01/REGRESSION-RULES.v1.json",
+      "gitBlob": "dc20a8dec7e042284cc89f88f79453eb7ad39d96",
+      "sha256": "99530506e2727267136ffa0f51df0ff064902f7c4e76d796aec2d1483b9cdc25"
+    },
+    {
+      "path": "docs/planning/dev-01/WORK-ORDER.schema.v1.json",
+      "gitBlob": "971d23871b2c07c91221794b24e6b44230caa9be",
+      "sha256": "62bd4bfa838a35399cece4c09fe2cd6d664ad8bd9b7574dd05338c14726b6687"
+    },
+    {
+      "path": "docs/planning/dev-01/tools/workflow_preflight.py",
+      "gitBlob": "53da70fc12ddf5dfa2de4879d84e9e6d198cc9bd",
+      "sha256": "1fcfb8fcd94de8d775e950437d528f49c925ca3db824b28507b73dc124a3e2e5"
+    },
+    {
+      "path": "docs/planning/dev-01/tools/test-workflow-preflight.py",
+      "gitBlob": "88edf25f5266529da33a7df84fd3d6adf15f99b9",
+      "sha256": "50be409df8b509a5e4df9aaec2aa7a2e5c625fdc055f6f1d2c2d4af92cad0e79"
+    }
+  ],
+  "rounds": 7,
+  "sameContentEveryRound": true,
+  "medianMilliseconds": {
+    "legacy": 3126.2976,
+    "sharedBatch": 221.7432,
+    "reductionPercent": 92.90716277298745
+  },
+  "subprocessesPerRound": {
+    "legacy": 12,
+    "sharedBatch": 1
+  },
+  "retrievedBytesPerRound": {
+    "legacy": 50136,
+    "sharedBatch": 50136
+  },
+  "timingsByRoundMs": {
+    "legacy": [
+      3177.2516,
+      3661.8572,
+      3323.3702,
+      2660.6076,
+      3126.2976,
+      2641.6245,
+      2621.9108
+    ],
+    "sharedBatch": [
+      275.4889,
+      229.7575,
+      220.2632,
+      240.5705,
+      221.7432,
+      215.2946,
+      220.856
+    ]
+  },
+  "measurementBoundary": "Uses the same pinned local Git object store. Object IDs are resolved before timing as the shared receipt already pins exact blobs. Human interpretation, network, tests, and CI execution are excluded."
+}

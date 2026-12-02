@@ -1,0 +1,10 @@
+{
+  "baseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+  "repeatBuildElapsedMs": 64325,
+  "filesBefore": 541,
+  "filesAfter": 541,
+  "bytesAfter": 5536183.0,
+  "identicalPathsAndSHA256": true,
+  "differingEntries": 0,
+  "warning": "Vite emitted the existing >500 kB chunk advisory."
+}

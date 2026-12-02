@@ -1,0 +1,79 @@
+{
+  "baseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+  "candidateBranch": "docs/dev-02a-b-candidate",
+  "entries": [
+    {
+      "path": "docs/planning/dev-01/tools/test-workflow-preflight.py",
+      "change": "modified"
+    },
+    {
+      "path": "docs/planning/dev-01/tools/workflow_preflight.py",
+      "change": "modified"
+    },
+    {
+      "path": "docs/planning/dev-02/ARCHIVE-INDEX-PROPOSAL.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/ARCHIVE-RESTORATION.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/BUILD-REPRODUCIBILITY.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/CHANGED-FILES.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/CONTENT-READ-BENCHMARK.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/DEPENDENCY-REGISTER.md",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/DIRECTOR-REPORT.md",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/IGNORE-PROPOSAL.md",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/STORAGE-INVENTORY.json",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/archive_evidence.py",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/benchmark_content_reads.py",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/inventory_storage.py",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/requirements-schema.txt",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/restore_evidence.py",
+      "change": "added"
+    },
+    {
+      "path": "docs/planning/dev-02/tools/validate_work_order_schema.py",
+      "change": "added"
+    }
+  ],
+  "excludedGeneratedArtifacts": [
+    "docs/planning/dev-01/tools/__pycache__/",
+    "docs/planning/dev-02/tools/__pycache__/",
+    "dist/"
+  ]
+}

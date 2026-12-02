@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed; archive sample is local and not published",
+  "lookupKey": "sourcePrefix + sourceCommit",
+  "records": [
+    {
+      "id": "BOT1D11L-RESULTS",
+      "sourcePrefix": "BOT1D11L_RESULTS",
+      "sourceCommit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+      "entryCount": 82,
+      "originalBytes": 36067110,
+      "archiveBytes": 7508160,
+      "archiveSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+      "manifestSha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2",
+      "localArtifact": "DEV02-BOT1D11L_RESULTS.zip",
+      "manifestArtifact": "DEV02-BOT1D11L_RESULTS.manifest.json",
+      "proposedSharedKey": "historical/BOT1D11L_RESULTS/57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09.zip",
+      "restorationCommand": "python tools/restore_evidence.py --archive <archive> --manifest <manifest> --destination <new-empty-directory>",
+      "restorationVerified": true
+    }
+  ]
+}

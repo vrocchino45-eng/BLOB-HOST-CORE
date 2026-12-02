@@ -1,0 +1,14 @@
+{
+  "archive": "C:\\Users\\vrocc_000\\.copilot\\session-state\\81094616-178c-44e7-8e6f-95c46bc324d5\\files\\DEV02-BOT1D11L_RESULTS.zip",
+  "manifest": "C:\\Users\\vrocc_000\\.copilot\\session-state\\81094616-178c-44e7-8e6f-95c46bc324d5\\files\\DEV02-BOT1D11L_RESULTS.manifest.json",
+  "archiveSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+  "entryCount": 82,
+  "originalBytes": 36067110,
+  "archiveBytes": 7508160,
+  "compressionRatio": 0.20817193282189786,
+  "spaceReductionPercent": 79.18280671781022,
+  "packMs": 1953.2616,
+  "restoreAndVerifyMs": 4056.2954,
+  "restoreStatus": "PASS",
+  "allPathsAndHashesMatch": true
+}
