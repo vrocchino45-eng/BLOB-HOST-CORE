@@ -15,7 +15,8 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "records prepared; publication and fresh GitHub readback pending"
+    "status": "published and verified through fresh GitHub retrieval",
+    "verifiedPublicationCommit": "21e70fd29a046d6fb7af93ae730ab4c739692e45"
   },
   "candidateResult": {
     "branch": "docs/dev-02a-b-candidate",

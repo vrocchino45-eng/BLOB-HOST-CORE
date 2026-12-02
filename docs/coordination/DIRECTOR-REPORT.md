@@ -2,7 +2,7 @@
 
 **Baseline:** `7f03d4c879c3932cbfd424a7452869eea2ef3dd3`
 **Candidate:** `docs/dev-02a-b-candidate` at `d30ac0898f682eb1b3e7cbdc27613592bc67d6e5` (local only; pending Director review)
-**Status:** DEV-02A/B are complete locally. Communication records are prepared; publication and fresh GitHub readback are pending. This branch is separate and must not be merged into production.
+**Status:** DEV-02A/B are complete locally. Communication records were published and verified through fresh GitHub retrieval at commit `21e70fd29a046d6fb7af93ae730ab4c739692e45`. This branch is separate and must not be merged into production.
 
 The shared verification pilot passed schema validation, 10/10 focused preflight tests on Python 3.11 and 3.14, two identical 541-file builds, and seven matched retrieval rounds. The shared procedure used one subprocess versus 12 and reduced measured median retrieval time by 92.91% for identical pinned content.
 

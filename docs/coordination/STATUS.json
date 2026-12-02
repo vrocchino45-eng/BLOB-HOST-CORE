@@ -9,7 +9,8 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "records prepared; publication and fresh GitHub readback pending"
+    "status": "published and verified through fresh GitHub retrieval",
+    "verifiedPublicationCommit": "21e70fd29a046d6fb7af93ae730ab4c739692e45"
   },
   "blockers": [
     "Exact hosted Node 22 and Python 3.12 execution was not available locally",
@@ -18,7 +19,6 @@
     "Archive has no approved shared durable storage location"
   ],
   "unfinishedWork": [
-    "Publish the coordination records on the authorized branch and verify them through fresh GitHub retrieval",
     "Director review of DEV-02A/B report and candidate commit",
     "Decide whether to authorize a sparse-worktree qualification pilot",
     "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"

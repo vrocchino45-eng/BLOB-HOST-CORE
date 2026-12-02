@@ -33,7 +33,7 @@
         "Propose a dependency-qualified lean worktree, allowlist, and rollback plan"
       ],
       "authorizationStatus": "approved",
-      "status": "executing",
+      "status": "completed",
       "acceptanceCriteria": [
         "Inventory uses automated metadata measurement and exact content hashes",
         "Archive restore verifies exact original paths and content hashes",
@@ -61,7 +61,7 @@
         "GitHub readback verifies the published branch contents"
       ],
       "resultReference": "docs/coordination/DIRECTOR-REPORT.md",
-      "reviewStatus": "pending publication verification"
+      "reviewStatus": "pending Director review"
     }
   ]
 }
