@@ -21,7 +21,9 @@
   "candidateResult": {
     "branch": "docs/dev-02a-b-candidate",
     "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-    "publication": "local-only; pending Director review",
+    "publication": "published to GitHub; pending Director review",
+    "remoteRef": "refs/heads/docs/dev-02a-b-candidate",
+    "remoteVerification": "Fresh GitHub retrieval of report, dependency register, measurements, archive evidence, and changed-files manifest passed.",
     "reportPaths": [
       "docs/planning/dev-02/DIRECTOR-REPORT.md",
       "docs/planning/dev-02/DEPENDENCY-REGISTER.md",

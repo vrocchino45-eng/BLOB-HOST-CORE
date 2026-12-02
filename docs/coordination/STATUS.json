@@ -5,7 +5,7 @@
     "branch": "docs/dev-02a-b-candidate",
     "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
     "status": "completed; pending Director review",
-    "publication": "local-only"
+    "publication": "published to GitHub; evidence paths freshly retrieved"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
@@ -19,7 +19,7 @@
     "Archive has no approved shared durable storage location"
   ],
   "unfinishedWork": [
-    "Director review of DEV-02A/B report and candidate commit",
+    "Director review of published DEV-02A/B report and candidate commit",
     "Decide whether to authorize a sparse-worktree qualification pilot",
     "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
   ],

@@ -1,8 +1,8 @@
 # DEV-02A/B — Coordination Checkpoint
 
 **Baseline:** `7f03d4c879c3932cbfd424a7452869eea2ef3dd3`
-**Candidate:** `docs/dev-02a-b-candidate` at `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd` (local only; pending Director review)
-**Status:** DEV-02A/B are complete locally. Communication records were published and verified through fresh GitHub retrieval at commit `21e70fd29a046d6fb7af93ae730ab4c739692e45`. This branch is separate and must not be merged into production.
+**Candidate:** `docs/dev-02a-b-candidate` at `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd` (published; pending Director review)
+**Status:** DEV-02A/B are published for review. The detailed report, dependency register, storage/read/build measurements, archive restoration evidence, archive index, and changed-files manifest were freshly retrieved from GitHub. Communication records are on this separate branch; do not merge it into production.
 
 The shared verification pilot passed schema validation, 10/10 focused preflight tests on Python 3.11 and 3.14, two identical 541-file builds, and seven matched retrieval rounds. The shared procedure used one subprocess versus 12 and reduced measured median retrieval time by 92.91% for identical pinned content.
 

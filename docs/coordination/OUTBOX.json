@@ -7,7 +7,7 @@
       "status": "completed; pending Director review",
       "candidateBranch": "docs/dev-02a-b-candidate",
       "candidateCommit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-      "publication": "candidate commit remains local",
+      "publication": "published to GitHub; pending Director review",
       "evidenceReferences": [
         "docs/planning/dev-02/DIRECTOR-REPORT.md",
         "docs/planning/dev-02/CONTENT-READ-BENCHMARK.json",
@@ -21,7 +21,7 @@
       "status": "completed; pending Director review",
       "candidateBranch": "docs/dev-02a-b-candidate",
       "candidateCommit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-      "publication": "candidate commit remains local",
+      "publication": "published to GitHub; pending Director review",
       "evidenceReferences": [
         "docs/planning/dev-02/DIRECTOR-REPORT.md",
         "docs/planning/dev-02/DEPENDENCY-REGISTER.md",
