@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed; no tag, release, or asset was created",
+  "provider": "GitHub Releases",
+  "repository": "vrocchino45-eng/BLOB-HOST-CORE",
+  "repositoryVisibility": "public; anonymous API read verified",
+  "observedRepositorySizeMetadataKB": 209431,
+  "observedReleases": {
+    "count": 13,
+    "assetCount": 34,
+    "assetBytes": 38419742,
+    "immutable": "false for all 13 listed releases",
+    "automaticRetentionPeriod": "No automatic expiry was documented in the reviewed release guidance; maintainers can edit/delete mutable releases."
+  },
+  "assetLimits": {
+    "maximumAssetsPerRelease": 1000,
+    "maximumBytesPerAssetExclusive": 2147483648,
+    "documentedTotalReleaseSizeLimit": null,
+    "documentedBandwidthLimit": null,
+    "assetSpecificPrice": "Not identified in the reviewed documentation; confirm repository-plan billing before adoption."
+  },
+  "writeAccess": {
+    "releaseWritePermissionVerified": false,
+    "reason": "No draft/release/upload request was attempted; public read access does not prove release-write permission."
+  },
+  "bundle": {
+    "id": "BOT1D11L-RESULTS",
+    "sourcePrefix": "BOT1D11L_RESULTS",
+    "sourceCommit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "entryCount": 82,
+    "originalBytes": 36067110,
+    "compressionRatio": 0.20817193282189786,
+    "spaceReductionPercent": 79.183,
+    "restoreVerification": "PASS in prior DEV-02 proof; all 82 paths and hashes matched; 4056.2954 ms."
+  },
+  "assets": [
+    {
+      "name": "DEV02-BOT1D11L_RESULTS.zip",
+      "bytes": 7508160,
+      "sha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09"
+    },
+    {
+      "name": "DEV02-BOT1D11L_RESULTS.manifest.json",
+      "bytes": 39283,
+      "sha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2"
+    }
+  ],
+  "proposedRelease": {
+    "tag": "archive-bot1d11l-results-v1",
+    "tagCurrentlyPublished": false,
+    "targetCommit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "title": "Historical evidence archive: BOT1D11L_RESULTS v1",
+    "assets": 2,
+    "estimatedNewAssetBytes": 7547443,
+    "tagCreated": false
+  },
+  "integrityAndRetrieval": {
+    "independentDownloadCommand": "gh release download archive-bot1d11l-results-v1 --repo vrocchino45-eng/BLOB-HOST-CORE --pattern 'DEV02-BOT1D11L_RESULTS*' --dir <new-temporary-directory>",
+    "verification": "Verify both SHA-256 values before extraction; verify the manifest source commit and entries.",
+    "restoreCommand": "python docs/planning/dev-02/tools/restore_evidence.py --archive <downloaded-zip> --manifest <downloaded-manifest> --destination <new-empty-directory>",
+    "pathPolicy": "Restore only to a new temporary directory, preserving original repository-relative paths.",
+    "secondRestoreRequired": true,
+    "keepOriginalsUntilApproval": true
+  },
+  "immutability": {
+    "observedExistingReleasesImmutable": false,
+    "repositoryOrOrganizationSettingVerified": false,
+    "recommendation": "Before publication, ask the Director to confirm or enable immutable releases, use a unique new tag, publish only after assets and checksums are verified, and independently retrieve the published assets."
+  },
+  "references": [
+    "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+    "https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository",
+    "https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-03B",
+  "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+  "capturedAt": "2026-12-02T00:21:24-05:00",
+  "measurementNotes": [
+    "Filesystem byte values are logical file lengths, not allocated NTFS blocks.",
+    "Sparse checkout changes per-worktree materialization only; it does not prune Git objects, refs, or other worktrees.",
+    "No original files, historical evidence, dependencies, caches, refs, or stashes were deleted.",
+    "DEV-03A build/preflight evidence is reused as accepted evidence; it was not rerun in DEV-03B."
+  ],
+  "activeWorkspace": {
+    "sourceTrackedFiles": 9658,
+    "sourceTrackedBytes": 701840269,
+    "uniqueGitBlobs": 7091,
+    "duplicateGroups": 890,
+    "sparseTrackedFiles": 2843,
+    "sparseTrackedBytes": 20282124,
+    "fileCountReductionPercent": 70.563,
+    "trackedByteReductionPercent": 97.11,
+    "priorAcceptedBuild": {
+      "sourceCommit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
+      "result": "full and sparse output manifests identical",
+      "outputFiles": 541,
+      "outputBytes": 5536183,
+      "manifestSha256": "6aac79a3c7f1ce9c19ea1196ce6798cbf4da905c62e4b271bd457d1e2957d048",
+      "nodeVersion": "24.14.0",
+      "dev01Preflight": "PASS 10/10 on Python 3.14.3",
+      "inputDifferenceTo3753": "Four DEV-03A planning/evidence documents only; build/runtime inputs unchanged."
+    },
+    "dev03bBuildRerun": false
+  },
+  "dev03bCandidateWorktreeBeforeCommit": {
+    "sourceCommit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "filesystemFiles": 2852,
+    "logicalBytes": 21198476,
+    "materializedTrackedFilesAtSource": 2843,
+    "addedCandidateFiles": 8,
+    "gitPointerBytes": 102,
+    "nodeModulesPresent": false,
+    "distPresent": false,
+    "scanErrors": 0,
+    "note": "Logical worktree size includes the eight candidate evidence/helper files and .git pointer; no dependency install or build output is included."
+  },
+  "coordinationSparse": {
+    "branch": "coordination/blob-current",
+    "commitBeforeDev03bUpdate": "6f116222b3bae8b451d12ee5dcf7577b48aa543a",
+    "paths": [
+      "docs/coordination/CURRENT.json",
+      "docs/coordination/INBOX.json",
+      "docs/coordination/OUTBOX.json",
+      "docs/coordination/STATUS.json",
+      "docs/coordination/DIRECTOR-REPORT.md"
+    ],
+    "before": {
+      "filesystemFiles": 9645,
+      "logicalBytes": 712165575,
+      "trackedFiles": 9644,
+      "trackedBlobBytes": 701043482
+    },
+    "fiveFileMaterialization": {
+      "filesystemFiles": 6,
+      "logicalBytes": 13778,
+      "visibleTrackedFiles": 5,
+      "visibleTrackedBytes": 13676,
+      "gitPointerFiles": 1,
+      "gitPointerBytes": 102
+    },
+    "filesystemFileReductionPercent": 99.938,
+    "filesystemLogicalByteReductionPercent": 99.998,
+    "expansionTest": {
+      "command": "git -C <coordination-worktree> sparse-checkout disable",
+      "visibleTrackedAfterExpansion": 9644,
+      "statusCleanAfterExpansion": true,
+      "fiveFilePatternsReapplied": true,
+      "visibleTrackedAfterReapplication": 5,
+      "statusCleanAfterReapplication": true
+    }
+  },
+  "optionalPackageScripts": {
+    "scanner": "tools/dev-03b/map_package_scripts.py",
+    "mapBytes": 482295,
+    "mapSha256": "6e5e71fcc5c7693acf1816db5c6a6e72b1c0de286a4b6ac92aee87ffa1ff8c59",
+    "scripts": 301,
+    "distinctCommandFileReferences": 294,
+    "existingCommandFiles": 291,
+    "generatedDependencyCommandFiles": 1,
+    "missingCommandFiles": 2,
+    "npmScriptAliases": 13,
+    "missingAliases": 0,
+    "scannedLocalFiles": 435,
+    "unresolvedImportEdges": 61,
+    "distinctUnresolvedImportPaths": 29,
+    "unresolvedFixtureReferences": 7,
+    "scriptClosuresWithDynamicFileAccess": 230,
+    "scriptsExecuted": 0,
+    "limitations": "Static closure only; computed paths, runtime-loaded data, environment-dependent branches, and subprocess behavior remain unresolved."
+  },
+  "runtimeQualification": {
+    "requiredNode": "22",
+    "requiredPython": "3.12",
+    "availableNode": "24.14.0",
+    "availableNpm": "11.19.1",
+    "availablePython": [
+      "3.14.3",
+      "3.11"
+    ],
+    "exactVersionsAvailable": false,
+    "cleanNpmCiRun": false,
+    "buildOrOptionalTestsRun": false
+  },
+  "c62ReadOnlyInvestigation": {
+    "status": "UNQUALIFIED; DEV-03A gate result remains FAIL",
+    "lockedInputSystemSha256": "5117dc831d6dcc5be0fd9f38fc58c6a8eb125dd6f30a34c910d6ea07e669c0f1",
+    "lockedHashSourceCommits": [
+      "e23a792bb55cc64c6fd42a9cf62bd9859c276cca",
+      "8e95e3a1d67fb55686183576628760ec577b88ce",
+      "59d4e30a78e5cc07460ea8b2b9d6460aeb1fbde4"
+    ],
+    "laterSourceChanges": [
+      {
+        "commit": "a23981a17e2fbaf5a40c3ec97a06c56d8b555c87",
+        "sha256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+        "summary": "Silt-flow trigger and near-world input additions"
+      },
+      {
+        "commit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+        "sha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+        "summary": "Silt launch charge input additions"
+      }
+    ],
+    "candidateSourceSha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+    "classification": "Committed source evolution conflicts with the HC-031W1 unchanged-file lock; Director must determine contract intent.",
+    "methodAuditFindings": [
+      "this.readPatch()",
+      "this.acceptFlow()",
+      "this.readContactSurfaces()"
+    ],
+    "methodAuditClassification": "Constructor-injected callbacks supplied at the single GameRuntime construction site; parser limitation, not an established missing runtime method."
+  },
+  "archiveSample": {
+    "sourceCommit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "sourcePrefix": "BOT1D11L_RESULTS",
+    "entryCount": 82,
+    "originalBytes": 36067110,
+    "archiveBytes": 7508160,
+    "compressionRatio": 0.20817193282189786,
+    "spaceReductionPercent": 79.183,
+    "archiveSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+    "manifestBytes": 39283,
+    "manifestSha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2",
+    "restoreStatus": "PASS; reused DEV-02 evidence, not repeated",
+    "restoredPathCount": 82,
+    "pathAndContentHashesMatch": true,
+    "restoreAndVerifyMs": 4056.2954,
+    "publication": "not uploaded; Director approval required"
+  },
+  "githubStorage": {
+    "repositoryVisibility": "public",
+    "publicReadVerified": true,
+    "repositorySizeMetadataKB": 209431,
+    "releases": 13,
+    "releaseAssets": 34,
+    "releaseAssetBytes": 38419742,
+    "releaseImmutabilityApiValue": "false for all 13 listed releases",
+    "releaseWritePermissionVerified": false,
+    "repositoryImmutableSettingVerified": false,
+    "releaseAssetCost": "No specific price confirmed; check plan/billing before adoption."
+  },
+  "localGitStorage": {
+    "measurementBeforeDev03bCandidateCommit": true,
+    "commonGitDirectoryBytes": 222286836,
+    "packedObjects": 10852,
+    "packCount": 3,
+    "packedSizeKB": 208677,
+    "looseObjects": 243,
+    "looseSizeKB": 2033,
+    "prunePackable": 0,
+    "garbageObjects": 0,
+    "worktreesShareThisStore": true,
+    "sparseCheckoutObjectSavings": 0
+  },
+  "hostSnapshot": {
+    "capturedAt": "2026-12-02T00:21:24-05:00",
+    "drive": "C:",
+    "driveTotalBytes": 248787800064,
+    "driveFreeBytes": 50041327616,
+    "physicalMemoryBytes": 34305007616,
+    "freePhysicalMemoryBytes": 17657634816,
+    "logicalProcessors": 8,
+    "gameRuntimeHeadroom": "NOT MEASURED"
+  },
+  "overhead": {
+    "administrativeTime": "NOT MEASURED as a controlled before/after comparison.",
+    "aiUsage": {
+      "capturedAt": "2026-12-02T00:28:41-05:00",
+      "scope": "Whole local session aggregate, including earlier assignments; not a controlled DEV-03B comparison.",
+      "modelCalls": 209,
+      "inputTokens": 22729854,
+      "outputTokens": 402851,
+      "cacheReadTokens": 21668941,
+      "cacheWriteTokens": 1060070,
+      "modelDurationMs": 2967852
+    },
+    "aiContextSavingsClaimed": false
+  },
+  "safety": {
+    "originalCheckoutModified": false,
+    "gameplayModified": false,
+    "ciModified": false,
+    "rootInstructionsChanged": false,
+    "filesDeleted": false,
+    "archiveUploaded": false,
+    "historyRewritten": false,
+    "protectedRefsChanged": false,
+    "productionMerge": false
+  }
+}

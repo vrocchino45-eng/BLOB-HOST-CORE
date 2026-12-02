@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-03B",
+  "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+  "candidateBranch": "docs/dev-03b-candidate",
+  "scope": "Planning evidence and isolated audit/materialization helpers only.",
+  "files": [
+    {
+      "path": "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json",
+      "change": "added",
+      "purpose": "No-upload GitHub Release asset and retrieval proposal for the verified BOT1D11L bundle."
+    },
+    {
+      "path": "docs/planning/dev-03b/CHANGED-FILES.json",
+      "change": "added",
+      "purpose": "Exact DEV-03B candidate path manifest."
+    },
+    {
+      "path": "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
+      "change": "added",
+      "purpose": "Dependency-aware KEEP/CONSOLIDATE/COMPRESS/ARCHIVE/REGENERATE/DELETE/UNRESOLVED register."
+    },
+    {
+      "path": "docs/planning/dev-03b/DIRECTOR-REPORT.md",
+      "change": "added",
+      "purpose": "Consolidated Director report and decision requests."
+    },
+    {
+      "path": "docs/planning/dev-03b/MEASUREMENTS.json",
+      "change": "added",
+      "purpose": "Workspace, runtime, coordination, archive, and host measurement evidence."
+    },
+    {
+      "path": "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
+      "change": "added",
+      "purpose": "Static dependency map for all package scripts; no scripts executed."
+    },
+    {
+      "path": "tools/dev-03b/map_package_scripts.py",
+      "change": "added",
+      "purpose": "Reproducible standard-library scanner for package script commands and static local dependencies."
+    },
+    {
+      "path": "tools/dev-03b/materialize_active.ps1",
+      "change": "added",
+      "purpose": "Safe sparse materialization helper requiring a clean linked worktree and exact expected commit."
+    }
+  ],
+  "runtimeSourceChanges": 0,
+  "gameplayChanges": 0,
+  "ciChanges": 0,
+  "rootInstructionChanges": 0,
+  "deletions": 0,
+  "archiveUploads": 0,
+  "merges": 0,
+  "historyRewrites": 0
+}
