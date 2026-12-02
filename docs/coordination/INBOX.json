@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "assignments": [
+    {
+      "id": "DEV-02A",
+      "sourceBaseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Complete Draft 2020-12 validation",
+        "Verify preflight runner compatibility and mandatory gates",
+        "Compare matched legacy and shared verification procedures",
+        "Measure retrieval and subprocess overhead with equivalent evidence coverage"
+      ],
+      "authorizationStatus": "approved",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "Schema accepts the proposed work order and rejects invalid cases",
+        "Invalid scope, stale receipts, changed dependencies, and missing mandatory gates fail closed",
+        "Matched procedures cover identical pinned sources and evidence",
+        "No root AGENTS adoption or CI modification"
+      ],
+      "resultReference": "docs/planning/dev-02/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending Director review"
+    },
+    {
+      "id": "DEV-02B",
+      "sourceBaseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Inventory original workspace, exact checkpoint tree, Git objects, dependencies, generated outputs, evidence, worktrees, and archives",
+        "Classify candidates using KEEP, CONSOLIDATE, COMPRESS, ARCHIVE, REGENERATE, DELETE, or UNRESOLVED",
+        "Archive and restore one representative evidence family without modifying originals",
+        "Propose a dependency-qualified lean worktree, allowlist, and rollback plan"
+      ],
+      "authorizationStatus": "approved",
+      "status": "executing",
+      "acceptanceCriteria": [
+        "Inventory uses automated metadata measurement and exact content hashes",
+        "Archive restore verifies exact original paths and content hashes",
+        "Original files, gameplay, protected refs, and qualification gates remain intact",
+        "Cleanup is not executed and no deletion is approved"
+      ],
+      "resultReference": "docs/planning/dev-02/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending Director review"
+    },
+    {
+      "id": "DEV-02-COMMS",
+      "sourceBaseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Publish compact provider-independent communication records on coordination/blob-current",
+        "Reference existing schemas, current-state records, assignment outcomes, and report paths",
+        "Verify published records through fresh GitHub retrieval"
+      ],
+      "authorizationStatus": "approved",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "CURRENT, INBOX, OUTBOX, STATUS, and DIRECTOR-REPORT records are present",
+        "Assignments carry unique IDs, source baselines, agent, scope, status, acceptance criteria, and result references",
+        "Only the communication branch is published; no production merge",
+        "GitHub readback verifies the published branch contents"
+      ],
+      "resultReference": "docs/coordination/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending publication verification"
+    }
+  ]
+}

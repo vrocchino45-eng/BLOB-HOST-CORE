@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "activeBaseline": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+  "candidate": {
+    "branch": "docs/dev-02a-b-candidate",
+    "commit": "d30ac0898f682eb1b3e7cbdc27613592bc67d6e5",
+    "status": "completed; pending Director review",
+    "publication": "local-only"
+  },
+  "communicationBranch": {
+    "branch": "coordination/blob-current",
+    "status": "records prepared; publication and fresh GitHub readback pending"
+  },
+  "blockers": [
+    "Exact hosted Node 22 and Python 3.12 execution was not available locally",
+    "Runtime CPU/memory headroom has not been measured",
+    "Historical/recovery dependency closure is incomplete",
+    "Archive has no approved shared durable storage location"
+  ],
+  "unfinishedWork": [
+    "Publish the coordination records on the authorized branch and verify them through fresh GitHub retrieval",
+    "Director review of DEV-02A/B report and candidate commit",
+    "Decide whether to authorize a sparse-worktree qualification pilot",
+    "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
+  ],
+  "protectedStatus": {
+    "IN05": "protected",
+    "IN06": "isolated-only",
+    "M01": "unqualified",
+    "Wave 15 v19": "gated",
+    "Wave 16": "unopened"
+  },
+  "preservedIdentities": [
+    "HC",
+    "LS1",
+    "Connection",
+    "Bot",
+    "Wave",
+    "AR",
+    "MF",
+    "DD"
+  ],
+  "cleanupExecuted": false,
+  "productionMergeExecuted": false,
+  "historyRewritten": false
+}

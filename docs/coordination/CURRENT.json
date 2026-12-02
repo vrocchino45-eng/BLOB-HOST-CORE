@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "channel": "coordination/blob-current",
+  "latestPublishedCheckpoint": {
+    "kind": "Director planning baseline",
+    "branch": "docs/dev-01-convergence",
+    "commit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "reportPaths": [
+      "docs/planning/dev-01/DIRECTOR-REPORT.md"
+    ]
+  },
+  "activeBaseline": {
+    "commit": "7f03d4c879c3932cbfd424a7452869eea2ef3dd3",
+    "status": "unchanged"
+  },
+  "communicationBranch": {
+    "branch": "coordination/blob-current",
+    "status": "records prepared; publication and fresh GitHub readback pending"
+  },
+  "candidateResult": {
+    "branch": "docs/dev-02a-b-candidate",
+    "commit": "d30ac0898f682eb1b3e7cbdc27613592bc67d6e5",
+    "publication": "local-only; pending Director review",
+    "reportPaths": [
+      "docs/planning/dev-02/DIRECTOR-REPORT.md",
+      "docs/planning/dev-02/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-02/CHANGED-FILES.json"
+    ]
+  },
+  "communicationRecords": [
+    "docs/coordination/CURRENT.json",
+    "docs/coordination/INBOX.json",
+    "docs/coordination/OUTBOX.json",
+    "docs/coordination/STATUS.json",
+    "docs/coordination/DIRECTOR-REPORT.md"
+  ]
+}
