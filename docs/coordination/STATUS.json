@@ -9,7 +9,7 @@
     "status": "completed; published; pending Director review",
     "publication": "candidate commit, report, dependency register, measurements, archive readiness, contract reconciliation, changed-file manifest, build comparison, and both C62 results freshly retrieved",
     "filesystemFiles": 2852,
-    "logicalBytes": 21198476,
+    "logicalBytes": 21211584,
     "sparseTrackedFilesAtSource": 2852,
     "sparseTrackedBytesAtSource": 21211584,
     "fullTrackedFiles": 9667,
@@ -19,7 +19,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03C update prepared; publication and fresh readback pending",
+    "status": "DEV-03C update published; all five records freshly retrieved from GitHub",
     "baselineCommit": "b16ca08a973d3a7d8e20a2de9415291e7bff1094"
   },
   "blockers": [

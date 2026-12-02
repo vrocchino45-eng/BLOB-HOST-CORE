@@ -26,7 +26,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03C candidate referenced; communication-record publication and fresh readback pending",
+    "status": "DEV-03C communication update published; all five records freshly retrieved from GitHub",
     "priorVerifiedCommit": "b16ca08a973d3a7d8e20a2de9415291e7bff1094"
   },
   "latestCandidateResult": {
