@@ -62,6 +62,33 @@
       "cleanupExecuted": false,
       "archiveMigrationExecuted": false,
       "productionMergeExecuted": false
+    },
+    {
+      "id": "DEV-03B",
+      "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+      "status": "completed; published; pending Director review",
+      "candidateBranch": "docs/dev-03b-candidate",
+      "candidateCommit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+      "publication": "fresh GitHub retrieval of candidate commit and required evidence files passed",
+      "evidenceReferences": [
+        "docs/planning/dev-03b/DIRECTOR-REPORT.md",
+        "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
+        "docs/planning/dev-03b/MEASUREMENTS.json",
+        "docs/planning/dev-03b/CHANGED-FILES.json",
+        "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
+        "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json",
+        "docs/planning/dev-02/ARCHIVE-RESTORATION.json"
+      ],
+      "blockers": [
+        "Exact Node 22/Python 3.12 and clean npm ci qualification unavailable",
+        "C62 InputSystem provenance contract requires Director disposition",
+        "Optional package-script closure remains incomplete",
+        "Release write access, immutability settings, and billing remain unverified"
+      ],
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false
     }
   ]
 }

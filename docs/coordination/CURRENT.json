@@ -2,24 +2,41 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-03A sparse-workspace candidate",
-    "branch": "docs/dev-03a-candidate",
-    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "kind": "DEV-03B workspace convergence and baseline qualification",
+    "branch": "docs/dev-03b-candidate",
+    "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
     "reportPaths": [
-      "docs/planning/dev-03a/DIRECTOR-REPORT.md",
-      "docs/planning/dev-03a/DEPENDENCY-REGISTER.md",
-      "docs/planning/dev-03a/MEASUREMENTS.json",
-      "docs/planning/dev-03a/CHANGED-FILES.json"
+      "docs/planning/dev-03b/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03b/MEASUREMENTS.json",
+      "docs/planning/dev-03b/CHANGED-FILES.json",
+      "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
+      "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json"
     ]
   },
   "activeBaseline": {
-    "commit": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",
-    "status": "unchanged DEV-03A source baseline; no source or gameplay changes"
+    "commit": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "status": "DEV-03A source baseline; DEV-03B adds planning evidence and helpers only, with no runtime or gameplay changes"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03A update published; fresh GitHub retrieval verified",
-    "priorVerifiedCommit": "a6732ae993543c3f98c8c2df1abbfd40c553d90d"
+    "status": "DEV-03B update published; fresh GitHub retrieval verified",
+    "priorVerifiedCommit": "6f116222b3bae8b451d12ee5dcf7577b48aa543a"
+  },
+  "latestCandidateResult": {
+    "sourceBaseline": "3753aa514dfbd92a2e681468789f030b1bcb5739",
+    "branch": "docs/dev-03b-candidate",
+    "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+    "publication": "published; fresh GitHub retrieval of report, dependency register, measurements, archive proposal, and changed-files manifest passed; pending Director review",
+    "remoteRef": "refs/heads/docs/dev-03b-candidate",
+    "reportPaths": [
+      "docs/planning/dev-03b/DIRECTOR-REPORT.md",
+      "docs/planning/dev-03b/DEPENDENCY-REGISTER.md",
+      "docs/planning/dev-03b/MEASUREMENTS.json",
+      "docs/planning/dev-03b/CHANGED-FILES.json",
+      "docs/planning/dev-03b/OPTIONAL-SCRIPT-MAP.json",
+      "docs/planning/dev-03b/ARCHIVE-RELEASE-PROPOSAL.json"
+    ]
   },
   "candidateResult": {
     "sourceBaseline": "b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd",

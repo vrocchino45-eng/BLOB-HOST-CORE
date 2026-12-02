@@ -1,13 +1,13 @@
-# DEV-03A — Coordination Checkpoint
+# DEV-03B — Coordination Checkpoint
 
-**Source baseline:** `b204f5e8b1fcade083eaa2c54efffcfb8a8a4ecd`
-**Candidate:** `docs/dev-03a-candidate` at `3753aa514dfbd92a2e681468789f030b1bcb5739`
-**Status:** Candidate and coordination records published and freshly retrieved; pending Director review.
+- **Source baseline:** `3753aa514dfbd92a2e681468789f030b1bcb5739`
+- **Candidate:** `docs/dev-03b-candidate` at `690f7e059a82bb8cd5a5c00cd24bc3d6921982d1`
+- **Status:** Published and freshly retrieved; pending Director review.
 
-The sparse worktree materializes 2,839 / 9,654 tracked files (70.59% fewer) and 20,252,446 / 701,810,591 tracked bytes (97.11% fewer). Sparse and full Vite builds produced identical 541-file SHA-256 manifests. DEV-01 preflight passed 10/10. C62 remains **FAIL** for the same provenance mismatch and three undefined-method findings in both worktrees. Node 22/Python 3.12 hosted qualification, optional-test dependency closure, runtime headroom, and shared archive storage remain unresolved.
+The retained sparse cone selects 2,843 / 9,658 tracked files (70.56% fewer) and 20,282,124 / 701,840,269 tracked bytes (97.11% fewer). The DEV-03B candidate worktree measured 2,852 files / 21,198,476 logical bytes. The five-file coordination materialization and reversible expansion were verified clean. Prior DEV-03A build/preflight evidence was reused; no build or optional tests were rerun.
 
-Only four DEV-03A planning/evidence documents changed. No source, gameplay, CI, root instructions, evidence, protected refs, or original checkout files were changed. No cleanup, archive migration, merge, or history rewrite was performed. No deletion is approved.
+The static map covers 301 package scripts. Exact Node 22/Python 3.12 and clean `npm ci` remain unavailable. Optional dependency closure, C62 contract disposition, runtime headroom, and durable archive controls remain unresolved. The BOT1D11L Release proposal is not an upload authorization.
 
-Canonical report and evidence: `docs/planning/dev-03a/DIRECTOR-REPORT.md`, `DEPENDENCY-REGISTER.md`, `MEASUREMENTS.json`, and `CHANGED-FILES.json` on the candidate branch. The prior DEV-02 archive sample remains in local session storage; it has not been migrated.
+No gameplay/runtime, CI, root-instruction, or original checkout changes occurred. No files or evidence were deleted; no archive migration, protected-ref change, production merge, or history rewrite occurred. DEV-03B evidence references are in `CURRENT.json` and `OUTBOX.json`.
 
 The communication branch remains separate from production. IN05 is protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened. Historical HC, LS1, Connection, Bot, Wave, AR, MF, and DD identities remain preserved.
