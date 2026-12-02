@@ -1,0 +1,28 @@
+{
+  "sourceCommit": "471e972a7eb41807dd079180669aa16f7aea6bff",
+  "measurementMethod": "Path-by-path materialized tracked file lengths; excludes .git, node_modules, dist, and untracked evidence",
+  "coreAutocrlf": "true",
+  "full": {
+    "visibleTrackedFiles": 9667,
+    "visibleTrackedBytes": 713529336,
+    "commit": "471e972a7eb41807dd079180669aa16f7aea6bff"
+  },
+  "sparse": {
+    "visibleTrackedFiles": 2852,
+    "visibleTrackedBytes": 21211584,
+    "commit": "471e972a7eb41807dd079180669aa16f7aea6bff"
+  },
+  "fileReductionPercent": 70.498,
+  "trackedByteReductionPercent": 97.027,
+  "sparsePaths": [
+    ".github",
+    "BLOB_C0E2_COMPOUND_DELTA",
+    "docs",
+    "public",
+    "scripts",
+    "src",
+    "tools"
+  ],
+  "nodeModulesSharing": "junction to full candidate npm ci install; not counted as duplicate",
+  "distBytes": 5536183
+}

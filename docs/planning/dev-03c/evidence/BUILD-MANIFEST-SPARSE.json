@@ -1,0 +1,2716 @@
+{
+  "sourceCommit": "471e972a7eb41807dd079180669aa16f7aea6bff",
+  "node": "v22.23.5",
+  "npm": "10.9.9",
+  "elapsedMs": 39775,
+  "outputFiles": 541,
+  "outputBytes": 5536183,
+  "fileListSha256": "6547a700a1559f887ccdcc5b04b2989bb0ddad5e1c00344d6495bd8bed9b24d1",
+  "files": [
+    {
+      "path": "assets/ChemistryDebugPanel-Dp_qn8qI.js",
+      "bytes": 26488,
+      "sha256": "bd05ff961ed4e29e541977fb722e1549868ab66c5c5cf371b2d632307bf7466c"
+    },
+    {
+      "path": "assets/index-bbE6dZc5.js",
+      "bytes": 2837176,
+      "sha256": "1f31fa4cd951956a59820f9fc4078abdb1eb2b132eb4aced9909d3d2d3560536"
+    },
+    {
+      "path": "assets/RecipeDebugOverlay-CipxEfqk.js",
+      "bytes": 45633,
+      "sha256": "021773da77adcc65c82c7f7cbbdd97af22391b666150ae9a00c8c42dd63ad846"
+    },
+    {
+      "path": "assets/RuntimeDiagnosticSummary-Lnqmd6PF.js",
+      "bytes": 10272,
+      "sha256": "225e46492ddd5f7901bb4bc1388b2db1bc43ee203fb327a043c334d5811b90a3"
+    },
+    {
+      "path": "data/build/buildManifest.json",
+      "bytes": 37310,
+      "sha256": "0370a9f4cf7707cadb9c4d660269eb72fb688e49f82d9bb3db35762920c14b47"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC018E.json",
+      "bytes": 329,
+      "sha256": "f8872a408af48b7f88a14f93530ac6075b45fefe21c93a960d940da3ffd5e73e"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC019B.json",
+      "bytes": 323,
+      "sha256": "cb6c901bbf30f26b5b6e3e8d91319fb023cf656bf00cfda235e55c1fa875bec7"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC019C.json",
+      "bytes": 177,
+      "sha256": "b3e0c6e42cc2478d39649e1a0f8d8a8da26a48c4e1270c26395426ef884cbe90"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC019D.json",
+      "bytes": 173,
+      "sha256": "01e52f3dc45189989b38449027efbd6bb820043f8ff6d96a1c80e937a22439d0"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC019E.json",
+      "bytes": 175,
+      "sha256": "61e95faffed27824ed31c888864a0bd191d0efa80c6072ada4f43596fe85989a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC020B.json",
+      "bytes": 166,
+      "sha256": "9e3a1d86f95e8759737aea816e1f3d7a23ebb17bf4b1602d16726dcf927b77d0"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021A.json",
+      "bytes": 226,
+      "sha256": "015c7bdf0c31e40c8fc15fbc86d66607dd96ad10c020b0b93447b49a6b5eba1c"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021B.json",
+      "bytes": 291,
+      "sha256": "8db87febe5294b3d18ec466f1eac9f37b17d6a775beaa21b33937e41d294867b"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021C.json",
+      "bytes": 264,
+      "sha256": "0c1d7965223898cb24368286a923a3c798ac8460d0efd00d43a1775ae04f44d1"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021D.json",
+      "bytes": 211,
+      "sha256": "9825e6626e76905a7d853a256c36b2267d9009441acdcae19f7088a437b89171"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021E.json",
+      "bytes": 263,
+      "sha256": "af9af7cabf471f6676b15230aa06585bff90e251ac74ab05e8b84e2d8af2cc2a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC021F.json",
+      "bytes": 267,
+      "sha256": "ac15a6ba630b20805311c931003d97359a3080cba51d5d73ffa120376e8084bf"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022A.json",
+      "bytes": 318,
+      "sha256": "5a6befe1e136f415d3d3d424ae66979968b0f95e2fb9ef8619b8d484ebcd7df1"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022A1.json",
+      "bytes": 293,
+      "sha256": "4ac65d9f92ce422fae01551f83f000d48618d333b3bd8a9f8311c7b78beefccd"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022B.json",
+      "bytes": 238,
+      "sha256": "b894b45ea72990840767ad49ab7ee7ea2a4ea10748185727075dc4f91aa2ef4a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022C.json",
+      "bytes": 275,
+      "sha256": "bbb8c4706f3f4548a7fd13badd01b1f4749031cfb37e75c497a7ef21a35e020f"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022D.json",
+      "bytes": 287,
+      "sha256": "2b245f8db6da32379e1d8ca9293296629aeb6eeefbc09514139a36f186a0ba1e"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022E.json",
+      "bytes": 286,
+      "sha256": "d5daad5c915cffd324682b8f1bc113e2bed73fa732400417a2535f701a5dcb14"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022F.json",
+      "bytes": 332,
+      "sha256": "fbad5e53ef411fd2224c0db9e38511618f623ba3f9eafa94d4792c28c109c0aa"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC022G.json",
+      "bytes": 286,
+      "sha256": "23ca9c7bda8e8b715aad0b715c9ec51fd95e9630ab95b3abd8b15e0feded173f"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC023B.json",
+      "bytes": 497,
+      "sha256": "73051962a8e3171a96875663f3241520a05f783ce14b8e9ccbf6ddf7f5ae07ca"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC023C.json",
+      "bytes": 616,
+      "sha256": "dccd7b563e8ce73bc7722b48e8af343cb778fb14574757f2148aeae0674d0e61"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC023D_HOTFIX1.json",
+      "bytes": 344,
+      "sha256": "4cc4c23629e8a61c09507bb17ce37c5bb2af9cdaa9ce4c87ba6c19efe709b9f7"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024A.json",
+      "bytes": 251,
+      "sha256": "f2bb39a6b619144acd85c072e4c5ff07fad49fb9720a23d8f0352bfaa25e11d5"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024B.json",
+      "bytes": 283,
+      "sha256": "05343f961c0c03f4444290e7aa28eb1b1c8889730f118f286ee43625d1cc3943"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024C.json",
+      "bytes": 393,
+      "sha256": "972601045c9c28bd63ec1d237bb6a25f7a431b3597c1c5672b456aa7bd5ace3f"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024C1.json",
+      "bytes": 408,
+      "sha256": "037e1f76db46e18d67c34938512fa8f92cf935380a10dd15df2c0358fa090ffb"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024C2.json",
+      "bytes": 425,
+      "sha256": "cd120ae0feba0d7785d23f655330ddc37eb382812c6440137727a5ecafc7e20b"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024D1.json",
+      "bytes": 486,
+      "sha256": "081ccad2385844d9da3ca86f9bf97f6947043cb12b59fae12bfe5162b137ad51"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024D2.json",
+      "bytes": 480,
+      "sha256": "3f2a08bf7aab16f39c979f17a51d8e6e141e044fe8659d61d1ae016e3ba8730f"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024D3.json",
+      "bytes": 526,
+      "sha256": "6051c74d3aa3d4c443a21fc4f82f8d57dd83b4c956908f8042dd197c3d9c5108"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC024E.json",
+      "bytes": 670,
+      "sha256": "98c29710aea01a412313edf2983a0b280e8dd66fc0803fa0b368f381c21414ee"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC025A.json",
+      "bytes": 792,
+      "sha256": "d98633e2ec1535aedd7acfda3c0607dfb1bf6711161573b19b9fda093fd4d705"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC025B.json",
+      "bytes": 880,
+      "sha256": "73dbab1cedbc0151e2cea026fb554c2992492aeda6164905031def7ab9444a1f"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC025C.json",
+      "bytes": 941,
+      "sha256": "32063745061b30d3e3a8ca76b885c5719fd7286e080252f60db9ad4325485c99"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC026A.json",
+      "bytes": 861,
+      "sha256": "2483a2261531d7c00c3ed150ba28449a51eb4e7a4fcba9f0c5fef1557b108174"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC026A1.json",
+      "bytes": 1094,
+      "sha256": "b80d370b406c867e68a8b8e3bf4816278fa1c31c7e8d508216a62fb66d74fc6a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC026B.json",
+      "bytes": 964,
+      "sha256": "b64374427bd08bca3f589a087a2bdcafa5b5c0197408cc086c573ab74db606a3"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC026C.json",
+      "bytes": 1088,
+      "sha256": "8926593d6dda22d7d61b1818b68a01aca7feddcd2220fb72c64f0645e93305c9"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC026C1.json",
+      "bytes": 953,
+      "sha256": "f8a7bf7a94603f83cf202a92fcb308fcb4a3a90ad839141593252f8d13fdc626"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027A.json",
+      "bytes": 1061,
+      "sha256": "78ff3a2c1a811d2c2847c54a03b412988d9ed36765c8f10489419fdd14bddd5a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027B.json",
+      "bytes": 1071,
+      "sha256": "e00fa7db6108ac99e6ee36fa35a09d26bf94490ada1e121cf924bce30201291d"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027C.json",
+      "bytes": 1139,
+      "sha256": "c89acee1b3b04845c6ce262f07fd99fc8fb70f79e942c1b0f5dac33ab1dfa788"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027C1.json",
+      "bytes": 818,
+      "sha256": "284a382b91ea5e97783964c71dc729f6f748701edb4942cd8fb51fa7c9e424f9"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027D.json",
+      "bytes": 947,
+      "sha256": "33dca0877b30ec762fb880d6c5e12e9948b87d56d5d7e3b20784cc9b67df504c"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027D1.json",
+      "bytes": 1315,
+      "sha256": "c496b1b7c61d789105a98d320578dae9638b2688433a40a689e220cbfd494106"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027E.json",
+      "bytes": 1341,
+      "sha256": "4b1c47a7c3e5cf6e2cbd9db61a530959de34e893e0276a555e71a6d6401a21d3"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027F.json",
+      "bytes": 1108,
+      "sha256": "6445c965f414375f1639f152afc32be86ca4f01599332503f8bff298827c95a2"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027G.json",
+      "bytes": 1163,
+      "sha256": "550488da11f52daeeb8a6fec1f48e4a80ee5f1a4e1f9958f09e0f3a5ce70dbec"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027G1.json",
+      "bytes": 1339,
+      "sha256": "416de44ce561e6513f5e069cf8ae7b84d1434135e9340017330eb90cf8e17a7a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027H.json",
+      "bytes": 965,
+      "sha256": "0a52f94518448b2db34c8cefbdbd4035d2edba6e9d5d92555909b315f7e0b7a8"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027I.json",
+      "bytes": 1229,
+      "sha256": "03543bde457f8300af811ac87e831f4a4fb3bb84e1f25deb37925dc453a849f3"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027J.json",
+      "bytes": 1466,
+      "sha256": "aa3125800db973b28525570ee3f3bdda52788eda9150fceeac21201955d2effe"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027J1.json",
+      "bytes": 1782,
+      "sha256": "9b52477874ca8e7757ca0ea6544a34b8f9d6811f92e794c40585823362aa81e5"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027J2.json",
+      "bytes": 1632,
+      "sha256": "bcb59251a989be6c79b1c1ccef015e3938b13765a2f14066688365defc97e7f7"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027K.json",
+      "bytes": 1721,
+      "sha256": "6d8e25222cef3de78ef99b054ee5f47e4df18680ff2bb9dc07515c63e789e71d"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027K1_HOTFIX2.json",
+      "bytes": 1134,
+      "sha256": "88fdea487ac99ad2b121bd9508f9c5dc5b5698795623bad2181e3958c417c616"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027K1.json",
+      "bytes": 1385,
+      "sha256": "87ef6dc00658a8f9d52425d4f286c678f6ea6092eddc676bf0d068f4af918916"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027L.json",
+      "bytes": 1432,
+      "sha256": "db0b6673a17d2245a3f786d34f187a80bbc5e27dfe9a5ee5b77727ff917cae79"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC027L1.json",
+      "bytes": 1621,
+      "sha256": "21f2d4d491b726e9f1512ecc8fb5adff2e591adab33d8865574d4f8990537ffc"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028A.json",
+      "bytes": 1218,
+      "sha256": "c356522a6c00fd8df1c59313217b7e6b32d2542993060e34737208426e05411c"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028A1.json",
+      "bytes": 1462,
+      "sha256": "6cd6c6d49942b7561bd9aff1ce5b7a47f4dc35bbccbda7995b8877bf1d8025d3"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028B1.json",
+      "bytes": 753,
+      "sha256": "0939e87fa77965433d14547e7f9b2092523697589054fb1675cf664e39712f74"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028C.json",
+      "bytes": 1110,
+      "sha256": "a51c597fb4ec088b33d4442a104ec8cb3e1099962b17a037afaf5ae510d2dabd"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028C1.json",
+      "bytes": 1118,
+      "sha256": "09ea16d205dbefc1362c8b8fe7367265864348082c9d158ce89e18ef0fefd50a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028C2.json",
+      "bytes": 1486,
+      "sha256": "0370913e5a8b30da5dde298322e87c4ba022caad1aa28b235b50cf1dc863b7af"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028D.json",
+      "bytes": 1531,
+      "sha256": "7ddf61483ae1378de26598cbf4d4c5da4c0bb3e4157b62b918ab7e935faab84d"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028D1.json",
+      "bytes": 1560,
+      "sha256": "32d4f7217c3adef296906ca40c793575de42f285ff15326ea60355b26cb97097"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028D2.json",
+      "bytes": 1755,
+      "sha256": "78e11cedf2178a8bf7fac06bbd1803285f4fdbad0503ba5b11de25d37fd64efc"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028E.json",
+      "bytes": 1555,
+      "sha256": "9471059cc3cce4cb0d2958ea81c7c89a7d13394c04349286195ff325aafca18d"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028F.json",
+      "bytes": 1692,
+      "sha256": "681ce01769a2b346ee8004f2e37bdcbcda3599bd06403ccef5cb0dfd91c5dd12"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028F1.json",
+      "bytes": 1173,
+      "sha256": "8105a159731e5983ad78b0f53ed27f2363b679905b881a30541405c55b64db96"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028G.json",
+      "bytes": 1387,
+      "sha256": "a928dc23d9f8e5ced670d192b98f5e28ad827565a256865167e79ff7674e267a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028H.json",
+      "bytes": 1565,
+      "sha256": "ba509474d0a29481f1420ce62aaf501005b303970cf72c3d0cac866fbadc9b3a"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028H1.json",
+      "bytes": 1663,
+      "sha256": "dffb7a032f9f78311955f14b2bfc08466ed3b8e4175d337cab91d1f8223f8668"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028H2.json",
+      "bytes": 232,
+      "sha256": "9ada34f3890f296ca568bfae7a7097b07245af2a3fbedb366c6621b7e9b153a4"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028I.json",
+      "bytes": 224,
+      "sha256": "96c1787bbfa54dc8990c7987c14be3f9b7ebdfc640194e63b5cc855f06bf9eae"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028I1.json",
+      "bytes": 232,
+      "sha256": "53e49d7de18f7b413820b49909f60049e5e911c1017b3325e66eee616d3dfdfd"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028J.json",
+      "bytes": 235,
+      "sha256": "adf6d4c870fb7496aa495f93800d62b2b95f704f97229d4e53e21a103c760914"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028K.json",
+      "bytes": 224,
+      "sha256": "a2ea71c51f45d07ec4665a531fef1b2b451bf71bbef99708d789f060714d3124"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028L.json",
+      "bytes": 226,
+      "sha256": "89dd1e86d59816dba099d72538f552117582cd0b5460bb0f9431e3c074dd6334"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028L1.json",
+      "bytes": 217,
+      "sha256": "646d94df08a2444d759aff091b389eaf3f994d8670312e7b94e19684a7d20bf0"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028M.json",
+      "bytes": 237,
+      "sha256": "ca0a9cc88ff5f80187b9c06f98100cf6722ca2748f0556f8006c54794bc0e564"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028M1.json",
+      "bytes": 231,
+      "sha256": "2bbdf71bb82a12a0edd845193408f71e5e090b9fd5b1f752896ea22a52a1d4ad"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028N.json",
+      "bytes": 235,
+      "sha256": "32ae6893e7d51a938b78d53f7cc5b869f6df522f640bdf44a73449c5d70ae77c"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028O.json",
+      "bytes": 215,
+      "sha256": "2ce34da187718cf6e921a0096e6d8191d5cd22394673ce783003d6acd5b558e6"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028P.json",
+      "bytes": 222,
+      "sha256": "5456631ceb2e5e2ee7aaf49feb4aae2fc8d3956427b2529e9502ac1287e67f69"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028Q.json",
+      "bytes": 238,
+      "sha256": "5ecb61833ef12de0be066bb0eafc8750c7cef7053d5ac53eeef052cbcea7b3ef"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC028R.json",
+      "bytes": 225,
+      "sha256": "ea3b2c0b79c362f75f6b7333e5ab1f05469c321bd71db4999e50674dae5116e1"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC029A.json",
+      "bytes": 237,
+      "sha256": "f2c970fd05d5391f2169a1751ac115ea0737e1caddacad6b22c904f1e0abee90"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC029B.json",
+      "bytes": 224,
+      "sha256": "fc9da4f1cba6550f41524bd0f3b06d3b3723f678de032d808a7bb4ec97343f5d"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC029C.json",
+      "bytes": 219,
+      "sha256": "3fd99dbd4554982b27023f926417a95bbca093057584dab00236866111282ef6"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC030A.json",
+      "bytes": 217,
+      "sha256": "8077276bc5895f83ef58e150e04144afd2353507eb35e6fef574d1dcf8b79e27"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC030B.json",
+      "bytes": 233,
+      "sha256": "7cabbb9850589169323412def2aa392dce9c27e3fdb1d95b8a28ebd12d88db50"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC030B1.json",
+      "bytes": 224,
+      "sha256": "232289cfe8bd16266da125e4a0c5e9e3c5b7708393d590592072f165228fac91"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC031A.json",
+      "bytes": 306,
+      "sha256": "d7495197a9fa1457bfdbba0dfe3d1058d965f2d3f7d0dab3003e2c4dde8f8dd6"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC031A1.json",
+      "bytes": 358,
+      "sha256": "007fff080afa386fb1efdc97e31359bf9e7e2d0f8db201a67a7c655390bf3198"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC031B.json",
+      "bytes": 345,
+      "sha256": "b9a8338d0fb1519a0757e77a1911fa70e30695095c7159d57292f14f4a146395"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC031C.json",
+      "bytes": 301,
+      "sha256": "d0fe18321d8ee67a04199848ab7392a193cbb25c2a2aa4ac7ea04980719be720"
+    },
+    {
+      "path": "data/build/currentBuildIdentity_HC031C1.json",
+      "bytes": 396,
+      "sha256": "30b5b596bcb258f048cc59db5b7e5cf463059dca38eedf9fdb87fa9d13d60e4e"
+    },
+    {
+      "path": "data/build/goldenInquiryBaseline01_HC027L1.json",
+      "bytes": 561,
+      "sha256": "85d720a97d6ec9d55217a4d71f804b4c54e31640fc54b345e2b1b2d63f07735e"
+    },
+    {
+      "path": "data/build/hc016aMigrationLedger.json",
+      "bytes": 2210,
+      "sha256": "853fc9b9b1c01572421227d4676cb684cabc4fa4e73b1dba3e00101f23c0cbc7"
+    },
+    {
+      "path": "data/build/hc016bStateOwnershipContract.json",
+      "bytes": 1127,
+      "sha256": "a5fed228be8e6a692c6acccd8b8013438e3b540c02ca015213aa354a63ae72b2"
+    },
+    {
+      "path": "data/build/hc016cStateOwnershipContract.json",
+      "bytes": 1517,
+      "sha256": "cfa853552067364521abf2d59672b4c9978e5a381c9e9f3e21da6a6986e56ac7"
+    },
+    {
+      "path": "data/build/hc016dStateOwnershipContract.json",
+      "bytes": 1834,
+      "sha256": "3ef691c5a963a06cdd325480885128967742359a366714aa97fd905319e11133"
+    },
+    {
+      "path": "data/build/hc016eStateOwnershipContract.json",
+      "bytes": 2345,
+      "sha256": "a05072049102c779999b2f5a471a2758e39e732c971f9dd0dbebec77bc26a560"
+    },
+    {
+      "path": "data/build/hc016fStateOwnershipContract.json",
+      "bytes": 2852,
+      "sha256": "8bd76fccb3c5a0b100e0b98de80db2a20b3dd329f2b422e25971498046e0c84c"
+    },
+    {
+      "path": "data/build/hc016fVerificationResults.json",
+      "bytes": 9992,
+      "sha256": "4c04f6beb73865fd44fd5de5c54fc81edc825f9339b6b3729e1dabc10cdedc8c"
+    },
+    {
+      "path": "data/build/hc016gStateOwnershipContract.json",
+      "bytes": 3346,
+      "sha256": "b4d1f7dda18f920608e2d58bdc6308fc88e83ca818cb45ee40bcc1c452968b35"
+    },
+    {
+      "path": "data/build/hc016gVerificationResults.json",
+      "bytes": 4524,
+      "sha256": "8546dc843aaf5298549d8da2fa2d8bc3030abbed1cdc015e2a4baa5712123c51"
+    },
+    {
+      "path": "data/build/hc016hStateOwnershipContract.json",
+      "bytes": 3822,
+      "sha256": "a221ef07c3d632d3cd93ff742b0542c0623e0f02a9f0597537ed4a18751f168b"
+    },
+    {
+      "path": "data/build/hc016hVerificationResults.json",
+      "bytes": 1040,
+      "sha256": "8ef5675ac6f87f58da9debebe95ac1d2c32fce6b2690f5fde1efb5dd656b7a48"
+    },
+    {
+      "path": "data/build/hc016iStateOwnershipContract.json",
+      "bytes": 4456,
+      "sha256": "4ed0eb27d51e6825e53cd3dcc50cf96ff81c95675f3d41d49817368b01d104a4"
+    },
+    {
+      "path": "data/build/hc016iVerificationResults.json",
+      "bytes": 1822,
+      "sha256": "e7a16816a77f4e46cb6b090b3ea4a2c2458fdd64786c8bd6f74b570642263a88"
+    },
+    {
+      "path": "data/build/hc016jStateOwnershipContract.json",
+      "bytes": 4711,
+      "sha256": "a64415b085e712b08c8f88553ec93ae7c3b5d99bbc4996807853eeb64d558538"
+    },
+    {
+      "path": "data/build/hc016jVerificationResults.json",
+      "bytes": 3774,
+      "sha256": "3369e413390ce3c2115ab695f8206ecc8de5bcf94b91c369b2ccdb860c2eddec"
+    },
+    {
+      "path": "data/build/hc016kGateReaderAudit.json",
+      "bytes": 699,
+      "sha256": "37957473607455160a16d6e085cca7817f12dad73390c73ef7c9f35aeb4edc4c"
+    },
+    {
+      "path": "data/build/hc016kStateOwnershipContract.json",
+      "bytes": 4830,
+      "sha256": "4d6c9fdefd830b519dd001b0a85de0ee2144045f76524cacb160af470cc920f9"
+    },
+    {
+      "path": "data/build/hc016kVerificationResults.json",
+      "bytes": 4040,
+      "sha256": "dd77f485e5e5cfc70890ab0a1480da29d7570968e34c0b901017dfa88eb9d7ce"
+    },
+    {
+      "path": "data/build/hc016lMutationDebtAudit.json",
+      "bytes": 2535,
+      "sha256": "c5d2869c4f8f448d25a4d7918aae0bf342391a9973ba05463e84ae50111f9d43"
+    },
+    {
+      "path": "data/build/hc016lStateOwnershipContract.json",
+      "bytes": 5344,
+      "sha256": "e306a4f3de36b87a63f74d9cba00375e3379518703dfecb105b1716b136aac16"
+    },
+    {
+      "path": "data/build/hc016lVerificationResults.json",
+      "bytes": 3079,
+      "sha256": "371b3022ab4b9415ece5bca0d4294d97a33c3e0c534ac1db91b9db122bae9cc0"
+    },
+    {
+      "path": "data/build/hc016mRuntimeBudgetAudit.json",
+      "bytes": 3650,
+      "sha256": "b22262d1f41e5983a2c255b2b57a2a0824f54632b679eb358decdbeb9bcc978b"
+    },
+    {
+      "path": "data/build/hc016mVerificationResults.json",
+      "bytes": 4787,
+      "sha256": "c12ebabab44f5c18341bf2088039fa6d19b9116633af8ad261f5b054f60d0c80"
+    },
+    {
+      "path": "data/build/hc016nVerificationResults.json",
+      "bytes": 793,
+      "sha256": "b66c3d1bd3e902ac2b5a97caf9b670a49b3b1902d4e52cdebdbafa1bfd04db0d"
+    },
+    {
+      "path": "data/build/hc016pVerificationResults.json",
+      "bytes": 1197,
+      "sha256": "cddefec8c8c7c4ce05d12ede26085079740c83b6c6c2cbafd1eb70b17c95b783"
+    },
+    {
+      "path": "data/build/hc016qVerificationResults.json",
+      "bytes": 1240,
+      "sha256": "79baff163b69427a53d9793fb0b3260338c6b2b7687119031bd8752edb1868e2"
+    },
+    {
+      "path": "data/build/hc016rR1CloseoutAndFirstMinuteAudit.json",
+      "bytes": 625,
+      "sha256": "fc99096a9dc621894395e5182b8447e47fad12c4b94180a14cdea4acc33f4d2e"
+    },
+    {
+      "path": "data/build/hc016rVerificationResults.json",
+      "bytes": 820,
+      "sha256": "fdbc091047b662dbc9b0869cd418b3032ef0d528c23544a39a99d9c7872e7c72"
+    },
+    {
+      "path": "data/build/hc016sRouteScaleSpatialAudit.json",
+      "bytes": 3666,
+      "sha256": "00e4582615bd753fb6736767453d5f71850c368d27e2968488393ecf79b83ec1"
+    },
+    {
+      "path": "data/build/hc016sVerificationResults.json",
+      "bytes": 1533,
+      "sha256": "b058395a6959ee5c1fdcc0b0e58488ee3490530bc602481f8eea716b05c99bb2"
+    },
+    {
+      "path": "data/build/hc016tVerificationResults.json",
+      "bytes": 300,
+      "sha256": "e70093da621dffc43cf325a0fef32c64a8331d4730314db44ee5514a73b85517"
+    },
+    {
+      "path": "data/build/hc016vSiltSpatialExpansionAudit.json",
+      "bytes": 688,
+      "sha256": "7a63dde520ae279d5143c013f280209e1cd9bdfa026d53aded236351d8ff71ef"
+    },
+    {
+      "path": "data/build/hc016vVerificationResults.json",
+      "bytes": 786,
+      "sha256": "8e8058f1996f453e54742dfb49752214f47dc09be7b1095b10b29bf5088b6bc2"
+    },
+    {
+      "path": "data/build/hc016wThreeRouteConvergenceAudit.json",
+      "bytes": 1312,
+      "sha256": "c1ab1116fb448792eff82de6e0517b6c69f5612b6717c982ee3ccf413a0683b9"
+    },
+    {
+      "path": "data/build/hc016wVerificationResults.json",
+      "bytes": 962,
+      "sha256": "3cb014f69dd42f172ea3b5702381babfdca132e91fc17e73ad293f02f8871bdf"
+    },
+    {
+      "path": "data/build/hc016xCoreScaleLocomotionAudit.json",
+      "bytes": 1216,
+      "sha256": "fe6a1aa0498b7ceec96b24e482ec2e9b41ca190c0f60974eb33d5c8e9448eb09"
+    },
+    {
+      "path": "data/build/hc016xVerificationResults.json",
+      "bytes": 954,
+      "sha256": "3a857f268f49f8e66344a0614a4245b0f6ad687cab3026b6d12e8170060347bd"
+    },
+    {
+      "path": "data/build/hc016yRoutePhysicalFeelAudit.json",
+      "bytes": 1843,
+      "sha256": "00efb8f033a4040b31e1f6dc510f301833a0ecaa0890d583a22b0f0802da7af4"
+    },
+    {
+      "path": "data/build/hc016yVerificationResults.json",
+      "bytes": 1064,
+      "sha256": "816b254e7f4fbdd576deff3232de4bd2dc18b23250c009c994a3be108348d9f9"
+    },
+    {
+      "path": "data/build/hc017aCoreVerbPhysicalizationAudit.json",
+      "bytes": 1469,
+      "sha256": "3341e0400108c987f62fa0625d8cc9a07ca3fe1fb78fb8f409dff739a2706770"
+    },
+    {
+      "path": "data/build/hc017aHotfix1Verification.json",
+      "bytes": 275,
+      "sha256": "4aa792c98d5dce50b67e131b3e2289e9d8946684192c7dfd1db5342fe4435bf0"
+    },
+    {
+      "path": "data/build/hc017aHotfix2VerbVisualScaleAudit.json",
+      "bytes": 429,
+      "sha256": "3269fb511e14095b7c67e5220e8a7f39f42d70497c6700eacdee5933039eb48c"
+    },
+    {
+      "path": "data/build/hc017aHotfix2Verification.json",
+      "bytes": 726,
+      "sha256": "57aca850062ac097f780ead1c30c49ed8ba3e7ef28cb34bfe424571d1a0f7090"
+    },
+    {
+      "path": "data/build/hc017aVerificationResults.json",
+      "bytes": 696,
+      "sha256": "ea80e60762447dd47d5f2245d9bfca3caa0bec60f568688b8737b7d3503a2de0"
+    },
+    {
+      "path": "data/build/hc017bVerbObjectResponseAudit.json",
+      "bytes": 708,
+      "sha256": "00a07917b59d8800bdad46d862140afbaddf30724c44856b01972145baedccc4"
+    },
+    {
+      "path": "data/build/hc017bVerification.json",
+      "bytes": 2361,
+      "sha256": "ba2e86cc80ce7e3dd4cff0a73d13b7b1fe6a7a9e5feefd88cd89d5d3435ca2e8"
+    },
+    {
+      "path": "data/build/hc017cAmbientMaterialAudit.json",
+      "bytes": 599,
+      "sha256": "c809bd414edf4ed8aecf7884c495fdff4c2d0e2909bc3d689c00e74aa21f1e73"
+    },
+    {
+      "path": "data/build/hc017cVerification.json",
+      "bytes": 1501,
+      "sha256": "da201ed70b72e7b8c348e3fed516420e891b8ea0258f017a0c6f28e06918e280"
+    },
+    {
+      "path": "data/build/hc017dRegionMaterialAudit.json",
+      "bytes": 388,
+      "sha256": "b3504c4a16b14cea47db69df20e83dddf509177935eb7d57a21cb82d028e605a"
+    },
+    {
+      "path": "data/build/hc017eEnvironmentalDensityAudit.json",
+      "bytes": 586,
+      "sha256": "7485c4828c585b5cc5919836fe4a188edfd246c884ec758d7e615b656f903d8f"
+    },
+    {
+      "path": "data/build/hc017eVerification.json",
+      "bytes": 919,
+      "sha256": "42e1812c557578e951320ccc8cc86ec7f955a673ffcbf45198a9f4f4302c270a"
+    },
+    {
+      "path": "data/build/hc018aInteractionCompositionAudit.json",
+      "bytes": 566,
+      "sha256": "59560e00d15c6ebc3827f4b27ffb123864f3ae68961078fc2c5caa80760531d2"
+    },
+    {
+      "path": "data/build/hc018aVerification.json",
+      "bytes": 739,
+      "sha256": "35ef9ed1b929281ef81e00fe83a7c5188590f1b80e6b0ac1f4c370496649f2f4"
+    },
+    {
+      "path": "data/build/hc018bMaterialStateAudit.json",
+      "bytes": 751,
+      "sha256": "35591b41e151124c09cddae9c064fbdf43a94e1d13deee18fb1ae8fb986b244e"
+    },
+    {
+      "path": "data/build/hc018bVerification.json",
+      "bytes": 894,
+      "sha256": "613d10de299e73348b918f5ff38fbefd2afd1cef43cba2f123659068e5dd0270"
+    },
+    {
+      "path": "data/build/hc018cTraversalMaterialAudit.json",
+      "bytes": 560,
+      "sha256": "2c600b98cc76e6ba0ce5cf0d131cf38d131f9dfdce73bb814569f06145cdce70"
+    },
+    {
+      "path": "data/build/hc018cVerification.json",
+      "bytes": 906,
+      "sha256": "f6878a40ea477ed84ceb0f6183ecd393e124ad54139abdafe55412b7c28922fb"
+    },
+    {
+      "path": "data/build/hc018dPersistentConsequencesAudit.json",
+      "bytes": 711,
+      "sha256": "c967a5450f890b1eca1ad0915d8a6e2c4ddb9eef8f018196ca46ecc1a74a86d5"
+    },
+    {
+      "path": "data/build/hc018dVerification.json",
+      "bytes": 889,
+      "sha256": "e6d40f9fb4aac3d64aa604e78ca1cdbc688e724f618883b81009c917e0de8d83"
+    },
+    {
+      "path": "data/build/hc018eGameplayRhythmAudit.json",
+      "bytes": 774,
+      "sha256": "0eaa8d0a07fdb87094020b5eca38492abd59d33de13e8e7ca187e13919987eaa"
+    },
+    {
+      "path": "data/build/hc018eHotfix1Audit.json",
+      "bytes": 745,
+      "sha256": "f2dc746c9f5cd75516c6b315411200535e5878b55b0e0bd76bc3dd6084fae9b2"
+    },
+    {
+      "path": "data/build/hc018eHotfix1Verification.json",
+      "bytes": 469,
+      "sha256": "a14f8cab93df6eb42ec4802bda245b1798ac1c1d86089147fcf6aa0213b4d951"
+    },
+    {
+      "path": "data/build/hc018eVerification.json",
+      "bytes": 1019,
+      "sha256": "209a0cad810ab13fdb59373e52f14bbf552248745ed7265d13cac52d266cd873"
+    },
+    {
+      "path": "data/build/hc019aRouteAuthorityEvidence.json",
+      "bytes": 31416,
+      "sha256": "c398f156a9bd0678a369d38981913896b8858d494212a41d295abf92560ab184"
+    },
+    {
+      "path": "data/build/hc019aRouteStateAudit.json",
+      "bytes": 2976,
+      "sha256": "9d0ca6bb5bcaafc892e390843f2328a99e7de37fd98e01ab8b73ee1e3f328b20"
+    },
+    {
+      "path": "data/build/hc019aRuntimeLock.json",
+      "bytes": 11479,
+      "sha256": "8492a16bde8f8901ed5d582a1aaf8b65ec9856553d562c0423dc5dc5ceaa4caa"
+    },
+    {
+      "path": "data/build/hc019aVerification.json",
+      "bytes": 378,
+      "sha256": "0a9c9510df753c6f874e072f62053879243f99d27b2f8c33c35c75be867b6de5"
+    },
+    {
+      "path": "data/build/hc019bMatterStateConversionAudit.json",
+      "bytes": 715,
+      "sha256": "2be8f78899c573c5b4917e43205e043b4d70b3afc43adcf289764a45e88ad2ee"
+    },
+    {
+      "path": "data/build/hc019bVerification.json",
+      "bytes": 856,
+      "sha256": "3b093c9af5da041951e8df2dfe4e253412fd9b4f27eac9556c2c1a0f0ed9dbeb"
+    },
+    {
+      "path": "data/build/hc019cReadabilityAudit.json",
+      "bytes": 526,
+      "sha256": "71ac719f8e4753839e227fd9b342adb76e8cc410f5033032070afb12d5d1aa81"
+    },
+    {
+      "path": "data/build/hc019cVerification.json",
+      "bytes": 794,
+      "sha256": "37c71c3a722fb011b60b8489736807f4e0ad51aed9172dfd46ba7875354a666d"
+    },
+    {
+      "path": "data/build/hc019dContinuousFieldAudit.json",
+      "bytes": 619,
+      "sha256": "7d54d662bff8a0f15826c7d25cf51a3d07aac70f4ab740290b15530e84ce0094"
+    },
+    {
+      "path": "data/build/hc019dVerification.json",
+      "bytes": 903,
+      "sha256": "6cfd55513973b50851515d8e757d42e20719e4cf74ab46c76da9f2facd29efff"
+    },
+    {
+      "path": "data/build/hc019eCausalityAudit.json",
+      "bytes": 915,
+      "sha256": "05bd6943255b9dcf5ce8c45730a1865c33ed7a79e8ef0a1f409815a904779479"
+    },
+    {
+      "path": "data/build/hc019eVerification.json",
+      "bytes": 909,
+      "sha256": "efa472599781fa605e64b88d178b2b59af34c270de53e21a29048f65004009f1"
+    },
+    {
+      "path": "data/build/hc020aDesignFramework.json",
+      "bytes": 3373,
+      "sha256": "bf180ec7d4d3f6492da14998485280e4a2e9d21050b1f2c7b1f0157deba9a487"
+    },
+    {
+      "path": "data/build/hc020aPlaythroughScorecard.json",
+      "bytes": 1872,
+      "sha256": "6ded190821ff9eb8c0db082f99a3ec9b37055d458394876efc9011b3d7540548"
+    },
+    {
+      "path": "data/build/hc020aSystemCapabilityMap.json",
+      "bytes": 18421,
+      "sha256": "f2a4a59ae277bd21066b5fbeecd04b3a0ad9927cb27510d4ccba388ed65cbbca"
+    },
+    {
+      "path": "data/build/hc020aVerification.json",
+      "bytes": 432,
+      "sha256": "7be5df39044dfcbdc202eabb2abf3d1494927226d04e06e41bfd68c4250e58a6"
+    },
+    {
+      "path": "data/build/hc020bReadableVerbGrammarAudit.json",
+      "bytes": 1371,
+      "sha256": "4bf7bc290b017f9920cbe6e01fe85bd218155a2e14778ee03acded607a561fd1"
+    },
+    {
+      "path": "data/build/hc020bVerification.json",
+      "bytes": 1201,
+      "sha256": "f6dc5df930773af5bd2b277912e8a7c67acf028114fe1958e39b93ffe0daa899"
+    },
+    {
+      "path": "data/build/hc021aVerification.json",
+      "bytes": 856,
+      "sha256": "1f6dcf8d0d640f4f99ebe1f5589c9ae8fb5f0fa6fdfaf3b8178d3740a91fe611"
+    },
+    {
+      "path": "data/build/hc023aCodePlatformAudit.json",
+      "bytes": 9091,
+      "sha256": "7cc98867fede6ecf26eccb393be0cdcf36ddfd09985d0dd509a9191cc9bc234c"
+    },
+    {
+      "path": "data/build/hc023aGameplayDensityMap.json",
+      "bytes": 2426,
+      "sha256": "a1dab8fb4961e5c9bb3d0b559f2045e91b6c5559580a1b0bba6c4a001b5bd0f1"
+    },
+    {
+      "path": "data/build/hc023bSurfaceLivingStateContract.json",
+      "bytes": 1603,
+      "sha256": "d4c4533a0dd79eb241952d74555a617ad32e8963d18ea39989e49f51b7633aef"
+    },
+    {
+      "path": "data/build/hc023cGuideLivingStateContinuityContract.json",
+      "bytes": 1438,
+      "sha256": "e1d48bc033c110ebc0626f76b7091ffb27615d8bbc0a686babd4ed1cfdaa45f5"
+    },
+    {
+      "path": "data/build/hc023dHotfix1DynamicDebugRestoreAudit.json",
+      "bytes": 958,
+      "sha256": "852c3ff1f81aa89aac074943afe2ca3440a4edf48ea44551b1dfa96b60abfee1"
+    },
+    {
+      "path": "data/build/hc023dHubLivingStateMemoryEchoContract.json",
+      "bytes": 1582,
+      "sha256": "a14a83494471ec3b7f857f5813ac6c50d565208c9d0a1956baa5c8f627095a18"
+    },
+    {
+      "path": "data/build/hc024aCoreInspectionContract.json",
+      "bytes": 2350,
+      "sha256": "a8a5134620330d8d17e479c4f32b2285c2bc4efc753b2bfcaf2fc551fc2a724a"
+    },
+    {
+      "path": "data/build/hc024bGuideCoreWorkContract.json",
+      "bytes": 3976,
+      "sha256": "9c4b045dd6e3fe8be438a56498d7130d01b8498a9afed3873057bd88e6dd2c4d"
+    },
+    {
+      "path": "data/build/hc024c1CoreWorkReadabilityContract.json",
+      "bytes": 1523,
+      "sha256": "e314de291138f6aa3299e4550edcd8ea02c48baf0b8764aed508f09374f90aac"
+    },
+    {
+      "path": "data/build/hc024c2RetainedAnatomyManipulationContract.json",
+      "bytes": 1952,
+      "sha256": "66fd1b4b266c75e679fe91784083645d2ecc157601ef2242b28124952488a5a9"
+    },
+    {
+      "path": "data/build/hc024cPhysicalCorePieceManipulationContract.json",
+      "bytes": 4821,
+      "sha256": "fd7b9559efc72836403777ea1de636eae58bf2e5dd0649c8bea40335f8b65244"
+    },
+    {
+      "path": "data/build/hc024d0aAButtonContextOwnershipContract.json",
+      "bytes": 603,
+      "sha256": "5bbef810137169c6596b432b541d9e8245ed57399eea0567ad783ae698d22486"
+    },
+    {
+      "path": "data/build/hc024d0b1GuideHonePrecisionContract.json",
+      "bytes": 1163,
+      "sha256": "a03cb170add1fde80b9945eca530954df0f5e5e3ae94bdec569779ad7b954372"
+    },
+    {
+      "path": "data/build/hc024d0bTargetOwnedAAndGuideHoneContract.json",
+      "bytes": 992,
+      "sha256": "7dfd322076757d1af2df93c66b3071f9ce6ba90f16fd4e043b9d6bf7e7b31eb7"
+    },
+    {
+      "path": "data/build/hc024d0cIntentionalCoreWorkEntryContract.json",
+      "bytes": 1365,
+      "sha256": "3f7a9ba1d6b59f0cc512ea2e6af45d60a6ff40e00020870a025f97ca9f5f8ad9"
+    },
+    {
+      "path": "data/build/hc024d0CoreWorkQuickTestbedContract.json",
+      "bytes": 904,
+      "sha256": "4c48fc0c08d7b52421d5b5b66b1cf73b33627807b5fcaed01be7d247387062a6"
+    },
+    {
+      "path": "data/build/hc024d1BodyTopologyChemistryContract.json",
+      "bytes": 3951,
+      "sha256": "686c1583c4ed3b52308e9d7fd0372dcf71eca4ad08c1c7fe99af6a32f1315b0c"
+    },
+    {
+      "path": "data/build/hc024d2TopologyVisualReadabilityContract.json",
+      "bytes": 5273,
+      "sha256": "b8c6f3027958ce6c44480e28ceeab42dd3f16018fb28a539f8417685d670410c"
+    },
+    {
+      "path": "data/build/hc024d3TelemetryPatternRecognitionContract.json",
+      "bytes": 2900,
+      "sha256": "353fc33841b991131359912fcd1fc4b75c25939a0189db958c95807012edaa2f"
+    },
+    {
+      "path": "data/build/hc024eHostChemistryResponseContract.json",
+      "bytes": 832,
+      "sha256": "5e140c2a6eaf0a40d0a6c4d16052a3e1a5fb7adbe587c39bac8dc9d165789b7f"
+    },
+    {
+      "path": "data/build/hc025aContactLanguageContract.json",
+      "bytes": 869,
+      "sha256": "1fcfe3e7bf9865b3e2db9c31b22251a7bce8bc3b951856d6fde2e9af102679e7"
+    },
+    {
+      "path": "data/build/hc025bChemistryDrivenAttachmentContract.json",
+      "bytes": 1447,
+      "sha256": "750ca9491719bc6ee20194174e998b9f208873734c8612a54f6ec4379a0cf371"
+    },
+    {
+      "path": "data/build/hc025cContactSurfaceCoverageContract.json",
+      "bytes": 1733,
+      "sha256": "198cdba6c2dfdb0d89acfdd95333144247a19b6ae6a36e05ea5ab15aa4049538"
+    },
+    {
+      "path": "data/build/hc026a1HubMacroSpatialExaggerationContract.json",
+      "bytes": 1049,
+      "sha256": "752baaa866a5173796da086dd9112060f6c089310b20b45b56c423560767b55a"
+    },
+    {
+      "path": "data/build/hc026aHubCoreSpatialMirrorContract.json",
+      "bytes": 932,
+      "sha256": "7ecf7a2bf9af937f8cb40c0bdfec04bf763f90dc382918bc53f6c46b2d52baca"
+    },
+    {
+      "path": "data/build/hc026bReturnTraversalContract.json",
+      "bytes": 1293,
+      "sha256": "d05fd7097767690ca2514ae852c7765a4800fdc1424d9ada4910d7f6cdb173b2"
+    },
+    {
+      "path": "data/build/hc026c1LandmarkContinuityContract.json",
+      "bytes": 1029,
+      "sha256": "421cdceb48ed276c550fffa07f4dc5430e73eebf716a6a2b44978f3b890dc7df"
+    },
+    {
+      "path": "data/build/hc026cSpatialMemoryLandmarksContract.json",
+      "bytes": 1320,
+      "sha256": "e5f6ddcebc48811ea3d30b981e261a4b6e4e7152d2ad98291e92cdb9fc4ae126"
+    },
+    {
+      "path": "data/build/hc027aEventAnchoredAudioContract.json",
+      "bytes": 775,
+      "sha256": "7a37b7d6138ad5499d2a1267583199acc8da17dbd3911277dbfd3d7c7268f645"
+    },
+    {
+      "path": "data/build/hc027bTriadicCoreEngineContract.json",
+      "bytes": 1556,
+      "sha256": "497f18e711d5ae068b2cbab69e95a31048b440222e80b0c2001b2457c09383d9"
+    },
+    {
+      "path": "data/build/hc027c1PlaytestAudioReliabilityContract.json",
+      "bytes": 1428,
+      "sha256": "1d8da91c42a3bb527030c2af61e7dd23f16f43bbe65c9e3ddda914807768489b"
+    },
+    {
+      "path": "data/build/hc027cRadialPerformanceContract.json",
+      "bytes": 2242,
+      "sha256": "f0fbee3e6302abb383ff4a5fe15e61c1e65039f88e512ef9ece0f236fd024bdc"
+    },
+    {
+      "path": "data/build/hc027d1AudioReferenceDynamicRangeContract.json",
+      "bytes": 1896,
+      "sha256": "8c9ea2a4e856b0bd1a1f9684bba9b6f1f332ca70d4fd978aacfefea679fba25b"
+    },
+    {
+      "path": "data/build/hc027dCoreSensoryPhysiologyContract.json",
+      "bytes": 1980,
+      "sha256": "71a0482ae5a92e485eb31fefa117bd702456145032cdc87b96c3c8f3bd3e6af4"
+    },
+    {
+      "path": "data/build/hc027eConsequenceRhythmContract.json",
+      "bytes": 1888,
+      "sha256": "9b014f1a4b69c4e46d4d65429437ae2b27c768c6dbcda07e41dc1f0ae086b4cb"
+    },
+    {
+      "path": "data/build/hc027fHostAnswerMemoryTraversalInquiryContract.json",
+      "bytes": 1593,
+      "sha256": "ae3cedb09622b0abd75e361b1992dfbf777adc4d73a580f7b23ceb2995efb93d"
+    },
+    {
+      "path": "data/build/hc027g1EightMinuteTestPlatformHarnessContract.json",
+      "bytes": 2682,
+      "sha256": "ccb05aee3fb9d0cb16a44889fa1868ca527cefe1a2d69c8999b19c97ffd73f78"
+    },
+    {
+      "path": "data/build/hc027gHostMaterialReplyGrammarContract.json",
+      "bytes": 1711,
+      "sha256": "85832765d6befe574e880ca8e4becd8b3f257cf9e1662992e109bad1e6968180"
+    },
+    {
+      "path": "data/build/hc027hTraversalIntentionArchitectureContract.json",
+      "bytes": 1191,
+      "sha256": "f8a2aba2dc0291dc4b121e38e86832e840eba4c7fa94aaaae1c62a1e544ee4b8"
+    },
+    {
+      "path": "data/build/hc027iEmbodiedVerbAffordanceContract.json",
+      "bytes": 1805,
+      "sha256": "4649989b25844be570b470bf15add14b8eb9fe8809f618cfd04cee88e864ad89"
+    },
+    {
+      "path": "data/build/hc027j1VerbHierarchyPulseReachabilityContract.json",
+      "bytes": 2412,
+      "sha256": "1e20c4419928357e5ff99554b6c072d9ebd20c72831b73b735ffba78a83f3930"
+    },
+    {
+      "path": "data/build/hc027j2VerbPowerCostPhysiologyContract.json",
+      "bytes": 1436,
+      "sha256": "f9adb62df43703d1302728f80cc91986a5ac24361dac495824bbc9ad5cbaa01f"
+    },
+    {
+      "path": "data/build/hc027jPersistentLocalConsequenceContract.json",
+      "bytes": 2152,
+      "sha256": "bf9e5ed3300328a9e5145cbd7b6be3dd89a98a904f6da5bf2d400c20ebeb7f78"
+    },
+    {
+      "path": "data/build/hc027k1Hotfix2PlaytestHudReadabilityContract.json",
+      "bytes": 1111,
+      "sha256": "61e15c2bb9a30c6d5333c0786a98172d506393ed8f4f8613397bf008ff900bce"
+    },
+    {
+      "path": "data/build/hc027k1PlaytestInputInstrumentationContract.json",
+      "bytes": 1442,
+      "sha256": "21087882b8cf5b14f1290f04678ccb0ed3fc1a522f14574b379fea39e81d5fd5"
+    },
+    {
+      "path": "data/build/hc027kConsequenceCreatesNextQuestionContract.json",
+      "bytes": 2309,
+      "sha256": "45ae5abb4835eb9b73dc19c2d50f55f8e0153b8790ae52163a1bb6bb2638c85e"
+    },
+    {
+      "path": "data/build/hc027l1LockedOwnerHashes.json",
+      "bytes": 1093,
+      "sha256": "70ae4ce51cf4b711f66f0c9c9bd40bb3db967424e05b4427c2b08b3910a37af6"
+    },
+    {
+      "path": "data/build/hc027l1RhythmCompressionGrammarReinforcementContract.json",
+      "bytes": 2097,
+      "sha256": "1acf8209942679a1985f6dafd02430803719cf31f1b1be86506c53b897a4f85c"
+    },
+    {
+      "path": "data/build/hc027lFirstEightMinuteRhythmLockContract.json",
+      "bytes": 1515,
+      "sha256": "ee03abae3999c5615c524138d4fba5b7b1b9ea3875fe2695494ebc44f3fe7fca"
+    },
+    {
+      "path": "data/build/hc028a1LockedGoldenInquiryHashes.json",
+      "bytes": 1743,
+      "sha256": "a8f675073010c86920787063cf5949d126f0d8712a179465dce914e85b4126b6"
+    },
+    {
+      "path": "data/build/hc028a1TelemetryCalibrationConfusionContract.json",
+      "bytes": 1940,
+      "sha256": "fb5096ec88f0668a7e9acb6c5427541cf1b26ca80b3b7d9a1b12dc87999e8a88"
+    },
+    {
+      "path": "data/build/hc028aLockedGoldenInquiryHashes.json",
+      "bytes": 1653,
+      "sha256": "33de325f9cf3d574d5d2c11f30b933ab93f980806f342ee93e388bf0678a5dfd"
+    },
+    {
+      "path": "data/build/hc028aStructuredSessionTelemetryContract.json",
+      "bytes": 1267,
+      "sha256": "1073e56eb2cc2c99038870fd4fd31a9b8d598ddfc30cc831c4255a0c7f0938a1"
+    },
+    {
+      "path": "data/build/hc028b1TransitionResolutionConvergenceContract.json",
+      "bytes": 734,
+      "sha256": "b6e3d7ea79b7227b8ab42d3386620ec5097c257e3a04648d2f4d52aa619007d1"
+    },
+    {
+      "path": "data/build/hc028c1LockedOwnerHashes.json",
+      "bytes": 733,
+      "sha256": "077382e7e904d294960663bb989a9b72a1a729c4132f72f368e1e748f8dee3f3"
+    },
+    {
+      "path": "data/build/hc028c1PhaseArchitectureReadabilityContract.json",
+      "bytes": 1071,
+      "sha256": "59bf6d54e6db38b2ee4e79ba30f7880bbdb1a25d2b24f8b8857fb761a2a51339"
+    },
+    {
+      "path": "data/build/hc028c2GyroPhaseAccentGrammarContract.json",
+      "bytes": 2332,
+      "sha256": "e72991f8746b62a561681302482faf88709ab150dcdfa1bf39b16fdd8ebb458e"
+    },
+    {
+      "path": "data/build/hc028c2LockedOwnerHashes.json",
+      "bytes": 833,
+      "sha256": "0aa7eb1f8e54a35dab37bf6f980ec5b3d9cbe17730d82f79d5c4f1cfe415dda6"
+    },
+    {
+      "path": "data/build/hc028cWorldCompositionGrammarContract.json",
+      "bytes": 1535,
+      "sha256": "ba63d1b147531af022e5c33d42c46af7f3efe3d33e55d267959cadc11f379b8d"
+    },
+    {
+      "path": "data/build/hc028d1LockedOwnerHashes.json",
+      "bytes": 1386,
+      "sha256": "08fd1f34060b819d76d7aace369714a849864e42e685525baf8483d2e4c02eb6"
+    },
+    {
+      "path": "data/build/hc028d1VerbEngineCouplingContract.json",
+      "bytes": 785,
+      "sha256": "c352f5e24d18c1d2748c791af52b8e1891f16a4bfed8cbe7bbc7e735727a550a"
+    },
+    {
+      "path": "data/build/hc028d2DeliberateCommitmentGrammarContract.json",
+      "bytes": 940,
+      "sha256": "6f34c887054861300da1e57a9ea3b47c01dba5f1f6c3dcf971cd8f3dae8e5670"
+    },
+    {
+      "path": "data/build/hc028d2LockedOwnerHashes.json",
+      "bytes": 1303,
+      "sha256": "4d4de15df5a8ac796abc484b4be9073b3cd1a266348c719aa22f39341c13534b"
+    },
+    {
+      "path": "data/build/hc028dCoreWorldResonanceContract.json",
+      "bytes": 1203,
+      "sha256": "213b49e5830f6301e74cef90569ff4eb9b305a0620d20188fbc9f2db7d8940b7"
+    },
+    {
+      "path": "data/build/hc028dLockedOwnerHashes.json",
+      "bytes": 1037,
+      "sha256": "5b16d80f8f09a95d8c8d8570150860540f6d65b6c2956cfca142313bdcb6a873"
+    },
+    {
+      "path": "data/build/hc028eLockedOwnerHashes.json",
+      "bytes": 1283,
+      "sha256": "c5b17a326236748ae7973be383481e89ff8c1a1e9429c514062436fbf2a0c638"
+    },
+    {
+      "path": "data/build/hc028eRegionalCompositionTriadContract.json",
+      "bytes": 1239,
+      "sha256": "64839e1b8e3ddbdf4039a57e0a3d0558e0c1b41c9694fc3f487f48ff09c5edca"
+    },
+    {
+      "path": "data/build/hc028f1HubDeliberateRouteCommitContract.json",
+      "bytes": 1344,
+      "sha256": "7f825c0e3c3627fe0352f85db2f73b9007e171a51850ba3471b5f5c3909146df"
+    },
+    {
+      "path": "data/build/hc028f1LockedOwnerHashes.json",
+      "bytes": 2103,
+      "sha256": "c1b5d200e77cf4f29003af46c9dca3bdea6dd0d9800374e491e996b22119eadb"
+    },
+    {
+      "path": "data/build/hc028fAllBuiltRegionCompositionEmbodimentContract.json",
+      "bytes": 2105,
+      "sha256": "f73d7e92d3104cae20dcf3074d3f8ee5bc4c03a60bd8d48a171f48eecbbf567f"
+    },
+    {
+      "path": "data/build/hc028fLockedOwnerHashes.json",
+      "bytes": 2096,
+      "sha256": "3bb42ae5638e7b4930be1188c7ad8a251d751b8426c4c882994398c388765e9b"
+    },
+    {
+      "path": "data/build/hc028gLockedOwnerHashes.json",
+      "bytes": 3140,
+      "sha256": "cfe93c4b3ca1d46e77cf0e7df02ea9ca0fc414e1674e6071efd10cc7205e6188"
+    },
+    {
+      "path": "data/build/hc028gVerbVisualLiftFieldReadabilityContract.json",
+      "bytes": 1192,
+      "sha256": "5585d9894e82f849e39ec7713ca48ad2b1e5976501475a4ebb80b22c0bb82cb0"
+    },
+    {
+      "path": "data/build/hc028h1LockedOwnerHashes.json",
+      "bytes": 3489,
+      "sha256": "cfa9a1bc08638e667531b36fbd41d7d5305cd3898825e2f0bfe9c7193ec31770"
+    },
+    {
+      "path": "data/build/hc028h1TopologyConditionedEnvironmentalHandlingContract.json",
+      "bytes": 1096,
+      "sha256": "bb70bef99909035ef4401a2b6e60c68da7559a33bf56b042d84e278de5401f81"
+    },
+    {
+      "path": "data/build/hc028h2LockedOwnerHashes.json",
+      "bytes": 3141,
+      "sha256": "bd1dced454c881019f417733af54d2b7c88ddd8738488e83ca5f704f5be9959d"
+    },
+    {
+      "path": "data/build/hc028h2TopologyConditionedVerbCharacterContract.json",
+      "bytes": 1284,
+      "sha256": "073dfcbb3ce0e2959280ef247a391e99e6c7a9f59f0da006570825d8dc0326bc"
+    },
+    {
+      "path": "data/build/hc028hCoreTopologyResonanceContract.json",
+      "bytes": 1287,
+      "sha256": "48c16d34b8b1e82d6941ad107071e76f35a1059825ee3bdaf32c0d25b7f5fb40"
+    },
+    {
+      "path": "data/build/hc028hLockedOwnerHashes.json",
+      "bytes": 3261,
+      "sha256": "9efc63a4dcdfd3ba524455e0dc8bbeadcea841f765af534a0b029602a8225697"
+    },
+    {
+      "path": "data/build/hc028i1CombReentryReturnArmingContract.json",
+      "bytes": 958,
+      "sha256": "472d81c4d7b632cb92d47f2997714e0b25e76ce17efdaf1b20a7101648d4f60f"
+    },
+    {
+      "path": "data/build/hc028i1LockedOwnerHashes.json",
+      "bytes": 11544,
+      "sha256": "e8d0eae7e9183f547019040ff01a4aee5d4c699d9eff01e82d64d709fd0d97a4"
+    },
+    {
+      "path": "data/build/hc028iEcologyResonanceFoundationContract.json",
+      "bytes": 1235,
+      "sha256": "2358fe9bb9e3c51fa76123eec7fb47d0b0ef3e7025b44fc214c5b9977b2b1295"
+    },
+    {
+      "path": "data/build/hc028iLockedOwnerHashes.json",
+      "bytes": 4267,
+      "sha256": "2f0bfd9ceefa7746fea8ac4dfc6b0ac1dda89aed98ba029d1d9acab9bddd7eb6"
+    },
+    {
+      "path": "data/build/hc028jEntityRelationshipGrammarContract.json",
+      "bytes": 1395,
+      "sha256": "c65d65faca4d782bc73e0294277d4e4c13c8e39f9bfc6288d262dcfb8592979e"
+    },
+    {
+      "path": "data/build/hc028jLockedOwnerHashes.json",
+      "bytes": 11366,
+      "sha256": "f3637e2aff997a0cc81184acfba45ff7312dcd20f561674875925bcb88ea4e09"
+    },
+    {
+      "path": "data/build/hc028kLockedOwnerHashes.json",
+      "bytes": 11455,
+      "sha256": "e27849c8fb7510a9cef0517800b87b205d1c586404e16fdb8c500a5f8d951206"
+    },
+    {
+      "path": "data/build/hc028kReciprocalEcologicalMemoryContract.json",
+      "bytes": 1297,
+      "sha256": "894346ba88531aa68ffb718c65cc3d31dca9a2960f1a3a6f8425630e9a1117b4"
+    },
+    {
+      "path": "data/build/hc028l1LockedOwnerHashes.json",
+      "bytes": 11909,
+      "sha256": "d1fbe4a3f5b3c31d1a9fb1a94fdfe0eb5b9d8ac73004da710de2c074ce420979"
+    },
+    {
+      "path": "data/build/hc028l1StartupScopeHotfixContract.json",
+      "bytes": 1105,
+      "sha256": "d8c3316cbdaf6ece3c045a34269ce3cb0538772057e82c1bdb0a617cdc888260"
+    },
+    {
+      "path": "data/build/hc028lLockedOwnerHashes.json",
+      "bytes": 11598,
+      "sha256": "8dcf233f3c73d13fcc03356d6dd238b1b334d3e4977be3f438f26f680311e990"
+    },
+    {
+      "path": "data/build/hc028lReciprocalEcologicalBehaviorContract.json",
+      "bytes": 1402,
+      "sha256": "a3385e1557becf6f0d6b844e92e2e0fe7490998e21572b9bdac30fde00f91557"
+    },
+    {
+      "path": "data/build/hc028m1EcologicalConsequenceReadabilityContract.json",
+      "bytes": 1579,
+      "sha256": "81d2265f536c1218e9c4368c51bbfa481a28d0393465e58736fd0f98c9b2527f"
+    },
+    {
+      "path": "data/build/hc028m1LockedOwnerHashes.json",
+      "bytes": 11867,
+      "sha256": "931dbf872e04adc8f7a7668d5ae0ecb3c162e19c8ab900456b5987a0d32d4ea4"
+    },
+    {
+      "path": "data/build/hc028mLockedOwnerHashes.json",
+      "bytes": 11702,
+      "sha256": "0423f7cd592efac186ccb0c370b1df98083427d3b9ed9b7a85f5ec2b32b479e9"
+    },
+    {
+      "path": "data/build/hc028mReciprocalEcologyLocalMatterCouplingContract.json",
+      "bytes": 1986,
+      "sha256": "897cca1fa4a613a041dfaaa0fbd8fdc82c8feb569d22580fcdb33e36dbd4ff78"
+    },
+    {
+      "path": "data/build/hc028nEcologicalResidueLocalHostMemoryContract.json",
+      "bytes": 1835,
+      "sha256": "12a10962aa5599c05050051bcb8caa95752b26b15167357d93c3214d34c695bd"
+    },
+    {
+      "path": "data/build/hc028nLockedOwnerHashes.json",
+      "bytes": 11988,
+      "sha256": "9611dc2af537cf16ed07ac75d776dbafecfd79ca6f26b5a3531931b3a78840b7"
+    },
+    {
+      "path": "data/build/hc028oLockedOwnerHashes.json",
+      "bytes": 12109,
+      "sha256": "7a05ceefe8e177d36b5911d3746556ed95816be1b73018bdbef5615caf1821c9"
+    },
+    {
+      "path": "data/build/hc028oResidueRecognitionContract.json",
+      "bytes": 2392,
+      "sha256": "60d5a41f0958f59df8ca907909d37e76c65f35e9d939c933d7a6facf2f3ab914"
+    },
+    {
+      "path": "data/build/hc028pEcologicalCrossInfluenceContract.json",
+      "bytes": 2403,
+      "sha256": "76874240206685e188dbf963ebcc24fbd321a273f8783c325f7dbb1d163a51df"
+    },
+    {
+      "path": "data/build/hc028pLockedOwnerHashes.json",
+      "bytes": 12302,
+      "sha256": "1783c9bd5f5316ec2d43dfce2f8c66b602fecbb27100b9d7d673fdc97e8277f5"
+    },
+    {
+      "path": "data/build/hc028qLockedOwnerHashes.json",
+      "bytes": 12027,
+      "sha256": "6cc87c0d645f85a788f70108437aa92034e25f479606a07bef176be09c433e08"
+    },
+    {
+      "path": "data/build/hc028qThirdOrganismProofContract.json",
+      "bytes": 1941,
+      "sha256": "8698b7eb271b9bf803b361bd0f9978c9f7e1e2c9a026702de5248546a54d5e23"
+    },
+    {
+      "path": "data/build/hc028rLockedOwnerHashes.json",
+      "bytes": 11324,
+      "sha256": "304a95483671dcab92416e82a51ddea805f1dc2b0f0e2c391b3a309165edfed7"
+    },
+    {
+      "path": "data/build/hc028rRegionalEcologyDistributionContract.json",
+      "bytes": 1288,
+      "sha256": "290430843f2a3822a7fa49b53fbf70f5de600e3d65a3c4e1576f84c78a06c4dd"
+    },
+    {
+      "path": "data/build/hc029aLockedOwnerHashes.json",
+      "bytes": 12145,
+      "sha256": "705b4248f2f02585d895d5d27c8af6e84e6b8277d4f8c578a84624a2998f782b"
+    },
+    {
+      "path": "data/build/hc029aRelationshipTargetingContract.json",
+      "bytes": 1902,
+      "sha256": "beb218c12cf02d6d50185a70e1d830f37107ddbdbe8c9070d0d9afc88b52ab4b"
+    },
+    {
+      "path": "data/build/hc029bLockedOwnerHashes.json",
+      "bytes": 12291,
+      "sha256": "a1769ebee6f53082565130437886f920aa69662d1025a684fe92f0aed74c3c63"
+    },
+    {
+      "path": "data/build/hc029bRelationshipEffectOwnershipContract.json",
+      "bytes": 1770,
+      "sha256": "154021d7b9e82bc4b1da8ec35f8edddbf48093d569f4e2f3c0205fe14477c597"
+    },
+    {
+      "path": "data/build/hc029cLockedOwnerHashes.json",
+      "bytes": 12136,
+      "sha256": "6a2a40b2c89ae32d54803ada8471f97b6f8b854e8b5094310989b73d9c0f9f62"
+    },
+    {
+      "path": "data/build/hc029cVerbCompositionGrammarContract.json",
+      "bytes": 2467,
+      "sha256": "e2025c89f653096c7c715d2c514b835aa2fe4f7a5e066f13c1f7e7ef59362468"
+    },
+    {
+      "path": "data/build/hc030aLockedOwnerHashes.json",
+      "bytes": 12394,
+      "sha256": "7bdd0c06c8fa34c03c59e106735d10c31f7da57cb750a75ad2c197b49624bb1e"
+    },
+    {
+      "path": "data/build/hc030aReactiveStateGrammarContract.json",
+      "bytes": 2574,
+      "sha256": "e76c78d52b4b0c395051789c8a2acd9566431ab20cb8a16da9051886b57fc7bc"
+    },
+    {
+      "path": "data/build/hc030b1LockedOwnerHashes.json",
+      "bytes": 12878,
+      "sha256": "7a4e4fc616944cc9ce9dc53dafdd37a6a9713610c89fc4b1616554ebb3ed75a8"
+    },
+    {
+      "path": "data/build/hc030b1VisualHierarchyCompressionContract.json",
+      "bytes": 1837,
+      "sha256": "49323a13eac099d18f4741577c9557b310ee2a720b5deb5af66e61284fa6f690"
+    },
+    {
+      "path": "data/build/hc030bLockedOwnerHashes.json",
+      "bytes": 12526,
+      "sha256": "9427542e36cf0e44be84a8a41a3576ac6d247ac805090391e57f6e655869b53e"
+    },
+    {
+      "path": "data/build/hc030bResponsePersonalityContract.json",
+      "bytes": 2815,
+      "sha256": "b1340f9687e139699c3c93b252cb533c6d907bbec66d2f88962d56ec081f1efc"
+    },
+    {
+      "path": "data/build/hc031a1GraveIIOctaveResonanceContract.json",
+      "bytes": 1267,
+      "sha256": "58590e2334155017b41df9422869c7aff0301fc87016ca2f9e0b0788a8ee7c82"
+    },
+    {
+      "path": "data/build/hc031a1LockedParentOwnerHashes.json",
+      "bytes": 12615,
+      "sha256": "a63cb86b85a1b012d80bb5fb576ac68007f6c8b04710b175bfd1ebf924aa4598"
+    },
+    {
+      "path": "data/build/hc031aLockedOwnerHashes.json",
+      "bytes": 12788,
+      "sha256": "cf499b89bec47ca77aeee6e1555d0ccf9328015f3882934016688fd001e264f1"
+    },
+    {
+      "path": "data/build/hc031aReturnRegionEngineContract.json",
+      "bytes": 1052,
+      "sha256": "ca0c813107d09c50967993699e00f74383601b5ca2257016238d2c72f62ead08"
+    },
+    {
+      "path": "data/build/hc031bGraveIIResonanceGameplayContract.json",
+      "bytes": 1850,
+      "sha256": "4ea2e288a508deb1799caa2f7b2c9fa3a8b07ec23d51d038d4618efa9dd50e6f"
+    },
+    {
+      "path": "data/build/hc031bLockedParentOwnerHashes.json",
+      "bytes": 13034,
+      "sha256": "a50a6daecda07d727ceacc96890714f58b068ddbc54ee75ae261e82ab4985cbb"
+    },
+    {
+      "path": "data/build/hc031c1FragmentHarvestHandoffContract.json",
+      "bytes": 1622,
+      "sha256": "2796a190faea37127c10cea954b8ee0954c23a66b7a263e3eb37bc0e86781a13"
+    },
+    {
+      "path": "data/build/hc031c1LockedParentOwnerHashes.json",
+      "bytes": 13312,
+      "sha256": "fa43059dedd873668b4d9c6b1013bdc8adc2454a039467809399332a6161f7ab"
+    },
+    {
+      "path": "data/build/hc031cLockedParentOwnerHashes.json",
+      "bytes": 13226,
+      "sha256": "2b9b404e187b84a45214adccc231d76982fcdd40f3bca4efb5eaf2bcb02f0831"
+    },
+    {
+      "path": "data/build/hc031cRuptureHarvestV1Contract.json",
+      "bytes": 2222,
+      "sha256": "66ba0f60c85378a98705058bbe16a5bba53603898bd03e328cf76325303f4ff5"
+    },
+    {
+      "path": "data/build/hc031e1LockedParentHashes.json",
+      "bytes": 1802,
+      "sha256": "144a32a9394d695f8150e6d02b92d0a38a7896a5c3f47a67e6804f3f947fcee5"
+    },
+    {
+      "path": "data/build/hc031e1SuctionContactReadabilityContract.json",
+      "bytes": 1898,
+      "sha256": "6be10b9f2942d62369855415d74c76f279ad2ab9d74f8c141a0794ac4a119956"
+    },
+    {
+      "path": "data/build/hc031e2LockedParentHashes.json",
+      "bytes": 1933,
+      "sha256": "903f5c412f7bd2235f72f3e1193f04ac619ad8531ff61476dde26a501be29d69"
+    },
+    {
+      "path": "data/build/hc031e2UnifiedTendrilLanguageContract.json",
+      "bytes": 2490,
+      "sha256": "6d340f24afb9b32765436d3112e6f4d61fcb63d6bd81a97eb8276b0b13262efd"
+    },
+    {
+      "path": "data/build/hc031eLockedParentHashes.json",
+      "bytes": 1569,
+      "sha256": "d78aea36f5d690f6cb7217a23eea3363ada5e6b3390be1b1dca593b348532939"
+    },
+    {
+      "path": "data/build/hc031f1aLockedParentHashes.json",
+      "bytes": 2042,
+      "sha256": "9b054dcecc06fd5445cd576bf7cf36da86f08d64835ff88643535b801de35289"
+    },
+    {
+      "path": "data/build/hc031f1aSurfaceTruthPullReadabilityContract.json",
+      "bytes": 2340,
+      "sha256": "b5cbebce9dbdea4879bb885a5d2465584e2df92ed6bb0d034e885fa3b1793e2c"
+    },
+    {
+      "path": "data/build/hc031f1AttachedPullPrototypeContract.json",
+      "bytes": 2847,
+      "sha256": "f73563e7daaff687a27eefe645008c6e38c237f8d4213f691f109ce8ae7dbc9c"
+    },
+    {
+      "path": "data/build/hc031f1bCrawlableSurfaceAuthorityContract.json",
+      "bytes": 1741,
+      "sha256": "3f549d6d904bfa8ac381da97e86a5154fabb484cebb0e2a255dc89cd2ff45c67"
+    },
+    {
+      "path": "data/build/hc031f1bLockedParentHashes.json",
+      "bytes": 1935,
+      "sha256": "8e7e2f6e43a5821e21e928af68716f803056303fff57fb350ae1b65f567ff4c0"
+    },
+    {
+      "path": "data/build/hc031f1LockedParentHashes.json",
+      "bytes": 2206,
+      "sha256": "82304f4aeff33c4f3dd37bc950c1e86ee7d286865e5c7286165ae487d852ee9d"
+    },
+    {
+      "path": "data/build/hc031gLockedParentHashes.json",
+      "bytes": 2140,
+      "sha256": "55a02e37252d6d41c021423dd7d94393f209414980663ed11cc52b70e0e6298e"
+    },
+    {
+      "path": "data/build/hc031gStabilizedProjectionContract.json",
+      "bytes": 1678,
+      "sha256": "c36513bfb74176b9f47f851ecd09ef8ca39fcfa0b5a17e2094fdbb064638103b"
+    },
+    {
+      "path": "data/build/hc031h1LockedParentHashes.json",
+      "bytes": 2488,
+      "sha256": "f151d3765069f6a1f74891cfe3b3bf12e8e947cb2742cf3ec4630e46ad7344ed"
+    },
+    {
+      "path": "data/build/hc031h1UnifiedPhysicalContactAuthorityContract.json",
+      "bytes": 2461,
+      "sha256": "9ee7b1edef1cfb8483f874dc5b3add4fc276b4b2bda7cd46a18edad43e1c1f68"
+    },
+    {
+      "path": "data/build/hc031h2AnchorCarriedSurfaceIdentityContract.json",
+      "bytes": 1052,
+      "sha256": "a3ea8219c98b01bf0129f575eb7bec8ea43fb1e3dad87fb03cbebf8dfc946d7d"
+    },
+    {
+      "path": "data/build/hc031h2LockedParentHashes.json",
+      "bytes": 2467,
+      "sha256": "7af94ddfda523d08b3579773a360348dfcb336abbae6b737b7aac0299b5bc5f7"
+    },
+    {
+      "path": "data/build/hc031h3BraceContinuityContract.json",
+      "bytes": 1948,
+      "sha256": "826a5c6c83d5a24717cb1eb87364fa41e1fdd70cc9a6c06d232d054de6a3ea45"
+    },
+    {
+      "path": "data/build/hc031h3LockedParentHashes.json",
+      "bytes": 2935,
+      "sha256": "9e34d67975a2bbb41236ba1ecbbdb0a2f6a2ffc820a6ff8c8067eae07b9c7b7c"
+    },
+    {
+      "path": "data/build/hc031hLockedParentHashes.json",
+      "bytes": 2487,
+      "sha256": "f2540914dfa32757b84f06ee1fb485a125d5bbac5040c6a2e1a3cdd64e2685af"
+    },
+    {
+      "path": "data/build/hc031hPlantedContactSupportContract.json",
+      "bytes": 1941,
+      "sha256": "ee35bf65868400644793fa70f9c53b212b4716badf944442e741ee2931b8d2c6"
+    },
+    {
+      "path": "data/build/hc031i1ContactEcologyEntryVisualLockContract.json",
+      "bytes": 1056,
+      "sha256": "300f9603639a13afb1c6460ee6fac36b85cbd0432932e25eaaa1792667029261"
+    },
+    {
+      "path": "data/build/hc031i2EntrySequenceResidueCoherenceLockContract.json",
+      "bytes": 985,
+      "sha256": "836af2ec7d072834f4f67dfcec7e82d3bcec1dadef5507b42ad0c3256e86ff89"
+    },
+    {
+      "path": "data/build/hc031i3ResidueAttemptConfirmationLockContract.json",
+      "bytes": 1122,
+      "sha256": "b91286bf632f37974ca77b086a08cd7b41a4cf63c084931120ece5a626334698"
+    },
+    {
+      "path": "data/build/hc031i4ResidueContactBridgeLockContract.json",
+      "bytes": 1371,
+      "sha256": "d50018de00731275161352f9d0f7c2b3631b152f3d3c8d4f9631b6e4d8a69cd7"
+    },
+    {
+      "path": "data/build/hc031iHostContactEcologyContinuationContract.json",
+      "bytes": 1960,
+      "sha256": "49cb9763a88bbfdab4cbc757e963f43363c10f7ce2178f4ae872ff44a6b8bbeb"
+    },
+    {
+      "path": "data/build/hc031iLockedParentHashes.json",
+      "bytes": 2844,
+      "sha256": "3760d83f9e804d9158cd3b7d7c3bcb8042df1694364bc6effe622b4568f94dba"
+    },
+    {
+      "path": "data/build/hc031j1LockedParentHashes.json",
+      "bytes": 880,
+      "sha256": "7a26e5e9620a97d54fbf101011ba2a3497d2ebfb83c5e02652b74765342c68ae"
+    },
+    {
+      "path": "data/build/hc031j1SurfaceDetachmentHandoffContract.json",
+      "bytes": 1286,
+      "sha256": "6e6dbe53d7808920a53210f5cce5027210279d124b7ab34e0be364b1dad9a7d7"
+    },
+    {
+      "path": "data/build/hc031jContactVerbSymbolGrammarLockContract.json",
+      "bytes": 1221,
+      "sha256": "4265f7460bd22ef3b637b74d77de2027f12e47c2565eda6c1b8d4a169b2d2c82"
+    },
+    {
+      "path": "data/build/hc031k1LockedHashes.json",
+      "bytes": 1207,
+      "sha256": "484de3dd4e31d04736a17559da3d730fce93def20c06f2aff7b01adf7a30866d"
+    },
+    {
+      "path": "data/build/hc031k1SurfaceFreeMomentumHandoffContract.json",
+      "bytes": 2078,
+      "sha256": "4df439fb8411cfce16e4425b5c6d82eb915a043e8bee2346b227aad63083bae1"
+    },
+    {
+      "path": "data/build/hc031kHF1ContactLockClosureContract.json",
+      "bytes": 1422,
+      "sha256": "85ee383780a5a829a16e3dd578e9b133b9cce0b3badea09c4c886335d03e079e"
+    },
+    {
+      "path": "data/build/hc031kHF1LockedHashes.json",
+      "bytes": 1203,
+      "sha256": "1a3274038c7605bfbe6f50486e38465906ec7a31ed1ef26da8897acaa56dac24"
+    },
+    {
+      "path": "data/build/hc031lLockedHashes.json",
+      "bytes": 1662,
+      "sha256": "75a2bc3ac083b28227d54e5fbae097231a1941bc9c44554d79a43a4f5e515977"
+    },
+    {
+      "path": "data/build/hc031lMovementVerbPhysicalGrammarContract.json",
+      "bytes": 2139,
+      "sha256": "1254543cab4c8ae70b26ceee498e4bddd54746727d533004ef17d0acb76afb99"
+    },
+    {
+      "path": "data/build/hc031mLockedHashes.json",
+      "bytes": 1854,
+      "sha256": "69b5400a5d5ee91371951e5ee59ad4f616f27eb4f9a258bfe500dd4c814dd4f4"
+    },
+    {
+      "path": "data/build/hc031mTargetingAttentionOwnershipContract.json",
+      "bytes": 2377,
+      "sha256": "1c152ce82964741b71d7439f4684043dbdf2bf2fd91e0995dd3110b0fcf86860"
+    },
+    {
+      "path": "data/build/hc031n1LockedHashes.json",
+      "bytes": 2166,
+      "sha256": "e3e8da5680695dcbabc9d6c348b4c9d258e68d2723c8f3a7b01bf6e300070ba5"
+    },
+    {
+      "path": "data/build/hc031n1PhysicalLanguageCausalContinuityContract.json",
+      "bytes": 2669,
+      "sha256": "5681caeb2d53c9b81295228dccfad5d22acf2d8848be84b2821171b23c243505"
+    },
+    {
+      "path": "data/build/hc031n2LockedHashes.json",
+      "bytes": 2067,
+      "sha256": "2710744b674de9a1516cef776181ee05c397c1b150c0b88db29c121170e21cf5"
+    },
+    {
+      "path": "data/build/hc031n2ReacquireClosureContract.json",
+      "bytes": 2509,
+      "sha256": "a9d6f3a3fd542e996f8c1c4b749dc2958922e8efad5a396d4712ab6043643c48"
+    },
+    {
+      "path": "data/build/hc031nFirstPhysicalLanguageValidationContract.json",
+      "bytes": 2213,
+      "sha256": "67e099ae59599f91ad3f7f653a7b3f60fdf14dd2db4096207e908a5eee41c1ac"
+    },
+    {
+      "path": "data/build/hc031nLockedHashes.json",
+      "bytes": 2125,
+      "sha256": "771ae152dbe7c77162639a80cf8929aa013b58c6b392f40ecf18c46455e1f081"
+    },
+    {
+      "path": "data/build/hc031o1HostContinuationDirectionalReadContract.json",
+      "bytes": 2468,
+      "sha256": "4810b8a52c986e78b2469086522263a9dde9bfe76b3ace33864613531655c9e5"
+    },
+    {
+      "path": "data/build/hc031o1LockedHashes.json",
+      "bytes": 2465,
+      "sha256": "b6415d859d556d53938c6a26359a9966c467817113e0df8ba2fb126fe5407a21"
+    },
+    {
+      "path": "data/build/hc031oHostContinuationContract.json",
+      "bytes": 3013,
+      "sha256": "e0187f3708ed1b5951d36cc3f820dbe19d1ea7afce785af0f9ad396a14f78d25"
+    },
+    {
+      "path": "data/build/hc031oLockedHashes.json",
+      "bytes": 1999,
+      "sha256": "d61327d4aa35f98cee5b2a53d7cda5d50d35485e83b838b3c1da2cf176e59295"
+    },
+    {
+      "path": "data/build/hc031p1FirstDestinationCommitmentUnblockContract.json",
+      "bytes": 2147,
+      "sha256": "ac8c1b62cbcd7f80b21593a98fefc9c09c005284c9c702a8753544178fbf222d"
+    },
+    {
+      "path": "data/build/hc031p1hf1DestinationCommitLatchContract.json",
+      "bytes": 1004,
+      "sha256": "d6417f9396447f140c984285bd4f145627eaf327aa99c845dce7d4ffc655d331"
+    },
+    {
+      "path": "data/build/hc031p1hf1LockedHashes.json",
+      "bytes": 2549,
+      "sha256": "e6d9b377295b2424c082189f0105dbcb044a32ecbb6cbec1b8bee4da6a07ad1b"
+    },
+    {
+      "path": "data/build/hc031p1LockedHashes.json",
+      "bytes": 2096,
+      "sha256": "63c99043a4adfc3c0550b347b0adb719682ef212a43912f6fcb3fcb331fc89bc"
+    },
+    {
+      "path": "data/build/hc031pFirstHostDestinationCommitmentContract.json",
+      "bytes": 1579,
+      "sha256": "355d0b5b37aae2644f838b1ea77cc1cbba8df4bf7c372a626c1038ebf78f246b"
+    },
+    {
+      "path": "data/build/hc031pLockedHashes.json",
+      "bytes": 2332,
+      "sha256": "9e6970902cea62e4eb6d74661c000b0b74d7600f66e806bbc85a87f5aca074e2"
+    },
+    {
+      "path": "data/build/hc031qLockedHashes.json",
+      "bytes": 2396,
+      "sha256": "01c6fa3a7de4459601310926c26adb2a1a91ac379ca96abdc5bce7264811b764"
+    },
+    {
+      "path": "data/build/hc031qReturnConsequenceCanonicalizationContract.json",
+      "bytes": 1622,
+      "sha256": "3e20129961b5a6a818b0c239d0a892e2c4b2a446d4d3cb2cd8f5162372f9e217"
+    },
+    {
+      "path": "data/build/hc031rLockedHashes.json",
+      "bytes": 2159,
+      "sha256": "6b76c1f5b27a03c837f2b8a70b636908df3321c8409b9edde82f205806a8dc1a"
+    },
+    {
+      "path": "data/build/hc031rVascularRelationshipCurrentizationContract.json",
+      "bytes": 3127,
+      "sha256": "e908019ac591ca58f7bdfcee38268428f04200146e5919477bcb5afe065b8706"
+    },
+    {
+      "path": "data/build/hc031sLockedHashes.json",
+      "bytes": 2279,
+      "sha256": "2186247ba61447495c5f27a6ff9b13e61967ee8b63a7e5722becd2302d72e31b"
+    },
+    {
+      "path": "data/build/hc031sSiltPressureRelationshipCurrentizationContract.json",
+      "bytes": 2477,
+      "sha256": "bc402bcc86fb5371ea6586848ccc223413355d714b97d72d78f49812a83dc947"
+    },
+    {
+      "path": "data/build/hc031t1AdjacentTerritoryAccessDetachmentTruthContract.json",
+      "bytes": 3864,
+      "sha256": "597842e5d2963853a748b60565437b944bec549672c0505c19780e8db22c25a9"
+    },
+    {
+      "path": "data/build/hc031t1LockedHashes.json",
+      "bytes": 2969,
+      "sha256": "60c0abd19e74ba37c581cf824af80732707cbb967e70d3c956bfefa1f77191a2"
+    },
+    {
+      "path": "data/build/hc031t2CanonicalApertureWorldAnchorContract.json",
+      "bytes": 2337,
+      "sha256": "65be6d3f2e03f22698d3b4457c1d6e3539aa9d42551069b433b4156e78d9bf6b"
+    },
+    {
+      "path": "data/build/hc031t2LockedHashes.json",
+      "bytes": 2859,
+      "sha256": "6249df92a42ee49a0dc07195693e693a7c9f029396ee06e31e05bb95aecf6de0"
+    },
+    {
+      "path": "data/build/hc031t3LockedHashes.json",
+      "bytes": 661,
+      "sha256": "d0226544cb02f86fe7ae7b249a652dd5f03babc95478db6f664dc7fc0209300b"
+    },
+    {
+      "path": "data/build/hc031t3MembraneRidgeWorldReleaseContract.json",
+      "bytes": 2007,
+      "sha256": "cc35bc1cec425a7598d13507a3bf6f31217ea8db382d3c1462c4b22859e22571"
+    },
+    {
+      "path": "data/build/hc031tLockedHashes.json",
+      "bytes": 2626,
+      "sha256": "a8d6dd129a1fc1a5e8319580215a2db5fdf3bd6b9d470e430fdb58ea62fc3148"
+    },
+    {
+      "path": "data/build/hc031tOpenTerritoryAdjacentHostProofContract.json",
+      "bytes": 2690,
+      "sha256": "d950904a2096fadf698772f8567c33d8028a5a14049b77748bc9f51a0718443a"
+    },
+    {
+      "path": "data/build/hc031u21RelationshipIntentLatchContract.json",
+      "bytes": 1292,
+      "sha256": "ba392f273ccf9eb4c103575411f15052039ef5c4b2dc752bd84860d683103319"
+    },
+    {
+      "path": "data/build/hc031u2LockedParentHashes.json",
+      "bytes": 1103,
+      "sha256": "ad67f01ed797d15d6533609c7edc9e4ef9a95fc117d00a2eabbaae1d7cc068c5"
+    },
+    {
+      "path": "data/build/hc031u2PersistentLivingEcologyContract.json",
+      "bytes": 1305,
+      "sha256": "07465055bf771c9a52cad288ca816f15d07429982888e863b71aca69dda833ac"
+    },
+    {
+      "path": "data/build/hc031uGatheringGroundAlivePass1Contract.json",
+      "bytes": 2237,
+      "sha256": "a70e77406fd60a3ac08d0d88fecd925e9cf8fe570607acccd6d21140b7cb0f0e"
+    },
+    {
+      "path": "data/build/hc031uLockedParentHashes.json",
+      "bytes": 1110,
+      "sha256": "b3f8e3959e1c9ea04e3fffbc229c929309e8fe49eda7bc5675540984ae2d7d6d"
+    },
+    {
+      "path": "data/build/hc031vLivingResponseTelemetryTruthContract.json",
+      "bytes": 1561,
+      "sha256": "e70ceb09a4558078533a082c622dc5b4e6d2aa2738a184ee34c94db8d3f6af9c"
+    },
+    {
+      "path": "data/build/hc031w1StabilizedAimLocalContactContract.json",
+      "bytes": 3429,
+      "sha256": "b9c491b2b0856320b6758419b318636a5b116915625f91b366a0b7c4eca57413"
+    },
+    {
+      "path": "data/build/hc031wControllerTargetingSurfaceAuditContract.json",
+      "bytes": 2848,
+      "sha256": "78ac3711226575a7dbea5fe5ed082ec533057e697ca762f110a1d14099392da3"
+    },
+    {
+      "path": "data/camera/firstSliceCameraProfiles_HC006I.json",
+      "bytes": 3022,
+      "sha256": "20573f268a2b79d7d5f9917c1bf6a087afa7387e644f3f9393ad7a0863818978"
+    },
+    {
+      "path": "data/camera/inspectionCameraProfiles.json",
+      "bytes": 22628,
+      "sha256": "7fe66425dbf66bb8b6487956bcc32232987227ad1cb9edd6ea9bfb0b7aa70846"
+    },
+    {
+      "path": "data/camera/signalChorusInspectionCameraRecipes.json",
+      "bytes": 2529,
+      "sha256": "cd535d212a2a6ca29d6140cf99d479541b0b1037fd163ab18e6fcaa19ce40ca4"
+    },
+    {
+      "path": "data/chemistry/bondRecipes.json",
+      "bytes": 4115,
+      "sha256": "fbf8b76bc3ca10cd0ef4d20345764d8b8c3410c90045de16a75c0a901d9674f2"
+    },
+    {
+      "path": "data/chemistry/chemicalDomains.json",
+      "bytes": 1985,
+      "sha256": "d0b44743a95b73b340e5b68028d583c94365d2f2afeef553c3bfb463bb696f4c"
+    },
+    {
+      "path": "data/chemistry/chemObjectRecipes.json",
+      "bytes": 58373,
+      "sha256": "a7a5a501c34c00e7f24fb03e269e8ea779d69ff9b92d105b5c880c0bf6201dc2"
+    },
+    {
+      "path": "data/chemistry/matterStates.json",
+      "bytes": 1948,
+      "sha256": "e2880f426e96b18cd4577410e4a6ace37883867e0af4708d80bf54c2884baf7d"
+    },
+    {
+      "path": "data/cinematic/cinematicAwakeningBeat_HC003D.json",
+      "bytes": 2107,
+      "sha256": "c5c23bc3dd401423a6621736e590fbb4f78050a35168a3b62f8cf816925ea15e"
+    },
+    {
+      "path": "data/core/firstSliceCohesion_HC007E.json",
+      "bytes": 2021,
+      "sha256": "4bdeca7e3da16d1fb1023022661197e30acdbae6fef0ae0f4b835b33ded0fdcb"
+    },
+    {
+      "path": "data/core/firstVisibleCoreGrowth_HC009D.json",
+      "bytes": 3110,
+      "sha256": "e7c6a28007954de7f6e729aa1486166160ebbf1a7c9b38ebfdc993c70d4f6660"
+    },
+    {
+      "path": "data/ecology/entityRecipes.json",
+      "bytes": 12054,
+      "sha256": "7c500c71470abee7f1618b8f32694f66b816999f0884510fb746500a1caf8ef0"
+    },
+    {
+      "path": "data/ecology/functionRecipes.json",
+      "bytes": 2761,
+      "sha256": "28e67a047e2afecfb8a251f1cb4d8757b5ec58169a3996327e7c7fe4e951ac1c"
+    },
+    {
+      "path": "data/gates/firstSliceGates_HC006I.json",
+      "bytes": 10577,
+      "sha256": "f854531eb847b1beea9e530f39f3520caf77386809e7949b01038e40e16f7ece"
+    },
+    {
+      "path": "data/guide/guidePromptRecipes.json",
+      "bytes": 31326,
+      "sha256": "c2b6f700f5859330df927b8b5c3ce60d27488d1be56ba7c9c1b93133e234b7df"
+    },
+    {
+      "path": "data/hosts/HOST_ALPHA_WOUNDED_NURSERY.json",
+      "bytes": 1683,
+      "sha256": "d928afb56be048d34c402d8e27b79d78414384d36b830f06d2c3b464c768dd0f"
+    },
+    {
+      "path": "data/hub/hubChamberFoundation_HC006J.json",
+      "bytes": 4887,
+      "sha256": "e971746cb6e703c66b03d2b8df07fb5377a78301fa20c12cfa55b5431194adf0"
+    },
+    {
+      "path": "data/hub/hubChamberPresentationLock_HC006JA.json",
+      "bytes": 7356,
+      "sha256": "a8438b2091f3bbf9b10fb93dee7359aaa5e91a6201e60a45706057dc52aa5e75"
+    },
+    {
+      "path": "data/hub/hubInvestigationGameplay_HC007C.json",
+      "bytes": 3706,
+      "sha256": "689d2a78836e771dbbc4ee51145b289b2c037a7e586ce443077f31e3173674f9"
+    },
+    {
+      "path": "data/input/controllerOnboardingTuning_HC003I.json",
+      "bytes": 3935,
+      "sha256": "3479ac52fd82c1712877f5834eb72e0f53edc1877d8b76cc667299ca953b9e4f"
+    },
+    {
+      "path": "data/lock/graveRouteLockState_HC004R.json",
+      "bytes": 2989,
+      "sha256": "ea6982bcf03fca00cc312b938d33b5f765174eb88a39f5dd6c859083bac01c88"
+    },
+    {
+      "path": "data/lock/hc001LockState.json",
+      "bytes": 1025,
+      "sha256": "432ee1d64a678e428cdc6d807971b429f3d3da31f0a9304a2dd870ed724c5860"
+    },
+    {
+      "path": "data/lock/hc002FourCellChainLockState.json",
+      "bytes": 3243,
+      "sha256": "5727ef6038418b670beb6cfcabaed6be25d4b1f65b32786a108c9d9b296433cf"
+    },
+    {
+      "path": "data/lock/hc003FirstPlayableMinuteLockState.json",
+      "bytes": 3309,
+      "sha256": "e4b8c1cf00693a499ce493a1880bb0a0e66310160239b2156566ff672e0d050c"
+    },
+    {
+      "path": "data/lock/hc003OpeningSliceGoldCandidate.json",
+      "bytes": 655,
+      "sha256": "ea8c5501cbae7bb8cb36574bf4cc391feb9d0858f45fc4a29612bb908fbccd4c"
+    },
+    {
+      "path": "data/morph/bloomResidueInteractionRecipes.json",
+      "bytes": 2186,
+      "sha256": "17d3f20380e0ddbaf8cfc0ca9a34bde265aaf7b3a66da12a7d2ece2d8307c187"
+    },
+    {
+      "path": "data/morph/graveBedPostSeamResponseRecipes.json",
+      "bytes": 3827,
+      "sha256": "a05abaa990fae73a97a0d2a0615c5ac1e001576e36088e1d937bfbe085b2dbe7"
+    },
+    {
+      "path": "data/morph/graveReadBeforeAbsorbRecipes.json",
+      "bytes": 5213,
+      "sha256": "cff504b0779793a26f09c0d62f6efc977e25c1214931434f5854f1deafeeffd0"
+    },
+    {
+      "path": "data/morph/graveReturnContinuityRecipes.json",
+      "bytes": 3861,
+      "sha256": "aeeb4ae837f0d33f15a9d9c83ae8c18a888dd86fcaeb9f0714a22fd56ff7be75"
+    },
+    {
+      "path": "data/morph/graveRouteMorphPlans.json",
+      "bytes": 2857,
+      "sha256": "c994754a228f3131bef5e0dca3510edf513718f7c612ab12084a058708b6f16b"
+    },
+    {
+      "path": "data/morph/graveScarMemorySeamFirstReadRecipes.json",
+      "bytes": 2962,
+      "sha256": "4216ccb5a38f8a46cb352d1a6adb00d6942edaba5e55eb487c13e42b49afb50b"
+    },
+    {
+      "path": "data/morph/graveSeamContinuityMicroExitRecipes.json",
+      "bytes": 3387,
+      "sha256": "bcf5dd183bada88a97b6b235f9d52a1fd566b7379d9cc6c842870a17d9641249"
+    },
+    {
+      "path": "data/morph/guideThresholdGameplayRecipes.json",
+      "bytes": 3344,
+      "sha256": "5c4261d620f97c9e9af93f9d5dad76e2724b68c1f2fee9d36413438ee8880896"
+    },
+    {
+      "path": "data/morph/guideThresholdLayeredInteractionRecipes.json",
+      "bytes": 5841,
+      "sha256": "bf1e0123a7b18d97a8d6b881cf21356a2fabfb918d8c20e0c382a205cbf1b172"
+    },
+    {
+      "path": "data/morph/localCellMorphPlans.json",
+      "bytes": 3523,
+      "sha256": "ce5a0a302de9a865c4f9b85a7680aebab86051882094afc607d91bfd85552101"
+    },
+    {
+      "path": "data/morph/morphCompletionHookRecipes.json",
+      "bytes": 1661,
+      "sha256": "44db5be26fa59603353078d3a1d9f0c91af0679f748820b650423171af40fae4"
+    },
+    {
+      "path": "data/morph/scarFlowExitReadinessRules.json",
+      "bytes": 1119,
+      "sha256": "a56e79300d557fda9769adc148cad1c58052ee1f4844a9e737b8835f8c20d662"
+    },
+    {
+      "path": "data/morph/scarFlowInteractionRecipes.json",
+      "bytes": 1676,
+      "sha256": "0fad8152dcf4a5b2fbc92cd976147fc9afa84f29255cc7c73fcbf1f0ced5b5f9"
+    },
+    {
+      "path": "data/morph/secondLocalCellMorphPlans.json",
+      "bytes": 2465,
+      "sha256": "e7ad14f1487377c5f0810a0ed9c70d18769380ffa1ee8deec2baee83555aea47"
+    },
+    {
+      "path": "data/morph/signalChorusExitReadinessRules.json",
+      "bytes": 1431,
+      "sha256": "f752f63cc6d6f0358685295db035494613e345daed2e5f90563be8e0afee65c3"
+    },
+    {
+      "path": "data/morph/signalChorusInteractionRecipes.json",
+      "bytes": 1806,
+      "sha256": "3628f984f01592dbe636760ec2849d2f25010ab2d628d72657f036d5cbb82a2e"
+    },
+    {
+      "path": "data/morph/signalChorusLayeredInteractionRecipes.json",
+      "bytes": 4489,
+      "sha256": "2bb0ae3fe9de66ea43435484994206da9d7f44702667c808b2692c95b8c3ca09"
+    },
+    {
+      "path": "data/morph/signalChorusNextRoutePressureRecipes.json",
+      "bytes": 2384,
+      "sha256": "0267bad95df975ddf624b1aacb52a60c5d3dfbacfbf072d293ba741f027fdda1"
+    },
+    {
+      "path": "data/morph/signalChorusReturnStateRecipes.json",
+      "bytes": 3168,
+      "sha256": "38a65fba263a82a3ebe927b8135a36416e86a3e6411e42a353c2b900f1b00fd0"
+    },
+    {
+      "path": "data/morph/thirdLocalCellMorphPlans.json",
+      "bytes": 2891,
+      "sha256": "adda6511dff4eb6762dabd48516f34872fbfe9895080916e7bf6fc2aa62af3aa"
+    },
+    {
+      "path": "data/objectives/firstSliceObjectives_HC006I.json",
+      "bytes": 4693,
+      "sha256": "765bab4d1148665006f57e8c0ccceb7afb67d9e4fae76d21c799426e76ba25d3"
+    },
+    {
+      "path": "data/opening/surfaceWakeEcologicalCausality_HC008B.json",
+      "bytes": 2467,
+      "sha256": "e56a30a028ef00f691c955df737b13fbc13632696b7ac9e059b0bf843a726a9c"
+    },
+    {
+      "path": "data/opening/surfaceWakeGameplayRecipes.json",
+      "bytes": 3744,
+      "sha256": "d4edb0f848839b0c273ef9218587f18ef5c1f23981328d782601fed357a3c6d1"
+    },
+    {
+      "path": "data/opening/surfaceWakeLayeredInteractionRecipes.json",
+      "bytes": 4326,
+      "sha256": "dc08040552fbbf659de792c4ebb6588dbb05f677c7d7fc8978a7427eecc77c9b"
+    },
+    {
+      "path": "data/opening/surfaceWakeLivingCircuit_HC009C.json",
+      "bytes": 4372,
+      "sha256": "7239ea0bd23507bd225e618298966e2833876685862f66670bcd067c6a89dd40"
+    },
+    {
+      "path": "data/orbiters/orbiterRecipes.json",
+      "bytes": 1524,
+      "sha256": "f93eb5f1fbe781bd2bf8f9147566c707d27998ce6d759d5e50a749442ecd750e"
+    },
+    {
+      "path": "data/pacing/openingFlowTuning_HC003C.json",
+      "bytes": 1496,
+      "sha256": "a1dbff6e0939a09d578687a7948c214be06a8c380a2b371f03f9c8d0700e07c2"
+    },
+    {
+      "path": "data/planning/blueprintTranslationLayer_HC003F.json",
+      "bytes": 8393,
+      "sha256": "6fd587ee5b79799dfbb0c8caff8f5eb09921717d45549cbbf3a3c5c4eadb90a8"
+    },
+    {
+      "path": "data/planning/firstPlayableMinuteDesignLock_HC003A.json",
+      "bytes": 3360,
+      "sha256": "a54a3b4bc610f1c693e5816558083a28e0345333e716191f42a73b9f655352f7"
+    },
+    {
+      "path": "data/planning/firstRouteChoicePlanning_HC003G.json",
+      "bytes": 5767,
+      "sha256": "a4da27eeb5cc5e43e0dc18325eae0ccb76f58665e62f6e514ecc848896abd0ec"
+    },
+    {
+      "path": "data/planning/graveArrivalReadability_HC004E.json",
+      "bytes": 3125,
+      "sha256": "b8c627bfea8ad991112d1f7d8606f1729a7d00cbc667bdc68e13c7c3beb0b61d"
+    },
+    {
+      "path": "data/planning/graveExitReadinessPrototype_HC004H.json",
+      "bytes": 3851,
+      "sha256": "b64919266d2809da4ae65c7fb2814154f80bd2c55eda44a34ef052a404c9cbbf"
+    },
+    {
+      "path": "data/planning/graveLoopStabilityAndExitReadiness_HC004G.json",
+      "bytes": 3742,
+      "sha256": "2a165fa2f933d933d4a3d573bfef750a3c82369d075c8cd6443c3ce156fa76fb"
+    },
+    {
+      "path": "data/planning/graveRouteContinuityPlanning_HC004I.json",
+      "bytes": 6124,
+      "sha256": "d9d8d3d98b4c4d5ec1d12c0296564d03a90995bf64693b447027f817e2a34ee4"
+    },
+    {
+      "path": "data/planning/graveRouteMorphPrototype_HC004D.json",
+      "bytes": 2468,
+      "sha256": "b32142c1f6a3eb6f7e62314a0d5fc3039b224b9109a2fb3a664294266679d3d6"
+    },
+    {
+      "path": "data/planning/graveRouteRecipePack_HC004B.json",
+      "bytes": 4671,
+      "sha256": "db44f7d2d94ecf3f35df88cde31434bd8dc40a13f21ed33f058e63a0475891ce"
+    },
+    {
+      "path": "data/planning/graveRouteRuntimePlanning_HC004A.json",
+      "bytes": 10031,
+      "sha256": "277d61b57cb7e213d1ac3596ed79cecdbff094dba72bd425e172733eefb8af0c"
+    },
+    {
+      "path": "data/planning/graveRouteVisualComposerSupport_HC004C.json",
+      "bytes": 3840,
+      "sha256": "cf96dc63869d4ee06efbc1aab997bb4c4e4f422eee9035c0ed0a1f3fc6e75fa4"
+    },
+    {
+      "path": "data/planning/graveScarMemorySeamArrivalPlanning_HC004L.json",
+      "bytes": 5002,
+      "sha256": "af63ea1b917df4e0619f0634e0065db56a7eaefc9c7c44cac200a33d0b701050"
+    },
+    {
+      "path": "data/planning/graveScarMemorySeamRecipePack_HC004J.json",
+      "bytes": 3893,
+      "sha256": "7a6160f07a13f922292d4efa30e3742ba1ad2bc3bc2e6b56529e883b42d63a33"
+    },
+    {
+      "path": "data/planning/graveScarMemorySeamRuntimeArrival_HC004M.json",
+      "bytes": 4669,
+      "sha256": "03f5b1f24deb1022c200b5e44a4cf6525af78c789edc02945701cb9cd84b5550"
+    },
+    {
+      "path": "data/planning/graveScarMemorySeamVisualComposerSupport_HC004K.json",
+      "bytes": 4122,
+      "sha256": "84f42148f3d1bb20ba230350caf83afa92226ef6b3f62b3d577cdf06aaf70b9d"
+    },
+    {
+      "path": "data/planning/guidePromptPlan_HC003A.json",
+      "bytes": 1752,
+      "sha256": "edfde183bbd777df448dd7c5c726a73c43df490c22f46f353ff4263fbf2ae472"
+    },
+    {
+      "path": "data/player/microVerbReadability_HC022B.json",
+      "bytes": 480,
+      "sha256": "c09e128bc6a16a15e549446f29ebb8954da2bfb80a09ca17f1d01c5fa43f2792"
+    },
+    {
+      "path": "data/player/regionalRhythmAnatomy_HC021F.json",
+      "bytes": 985,
+      "sha256": "d5897490971dc1b55dbdbac3d4f99e64f57577d08ccab2ab263b01cc26f59933"
+    },
+    {
+      "path": "data/routes/act1RouteContracts_HC010G.json",
+      "bytes": 3121,
+      "sha256": "51fa892a09d93f7cf0cd9dc62f14c724c566087d868668fb2dcb806d9cbf6a99"
+    },
+    {
+      "path": "data/routes/act1RouteContracts_HC011A.json",
+      "bytes": 3642,
+      "sha256": "4d10dfc85475956b9eb61faed500dae482f79d16afd733b133360ee5ff07a139"
+    },
+    {
+      "path": "data/routes/act1RouteContracts_HC012A.json",
+      "bytes": 4945,
+      "sha256": "0a697975fa4de0b7c96bb8d16eb745fec795931533d23f72883048742054f15f"
+    },
+    {
+      "path": "data/routes/graveMemoryRouteCircuit_HC010B.json",
+      "bytes": 8928,
+      "sha256": "32a8ebd844fe2969acb0bb4aa4ce150477cd8309b643e614303f3f3c1b1c6287"
+    },
+    {
+      "path": "data/routes/graveMemoryRoutePreview_HC010A.json",
+      "bytes": 3705,
+      "sha256": "a816d41a3e2b62bc46ef49dcc61d77f865cbf43bbf7de612208f1699b225982f"
+    },
+    {
+      "path": "data/routes/returnRegionGrammar_HC031A.json",
+      "bytes": 1403,
+      "sha256": "c0f6e582caa1800fb86646cdcd920a83a2929301e60b99624dbb3aaea6266253"
+    },
+    {
+      "path": "data/routes/returnRegionGrammar_HC031A1.json",
+      "bytes": 2167,
+      "sha256": "f96881c980b3c721e2d1a223eb8de31fdc0d795ef1bd244b75cb3c5116851755"
+    },
+    {
+      "path": "data/routes/siltPressureReturnConsequence_HC012B.json",
+      "bytes": 2556,
+      "sha256": "cf091f19fbbef6e12da0ef613cecee5e012e14e4958f4544017ac5190572c3af"
+    },
+    {
+      "path": "data/routes/siltPressureRouteCircuit_HC012A.json",
+      "bytes": 11722,
+      "sha256": "b1a2fb31bb63eb5d4b49bb3c9972333825a60a12ac19e20f6eff65c20f7efb4e"
+    },
+    {
+      "path": "data/routes/vascularRhythmReturnConsequence_HC011B.json",
+      "bytes": 2371,
+      "sha256": "e28f75d7356cc92d3868278477bfd55a1b9e7c5d00685c28d58a6ea0f7df24c1"
+    },
+    {
+      "path": "data/routes/vascularRhythmRouteCircuit_HC011A.json",
+      "bytes": 3620,
+      "sha256": "358d1dc9e2cfda99e1b1348f2209cf25b1df463c4ba005f5ff5de5e82d47b33a"
+    },
+    {
+      "path": "data/routes/vascularRhythmRouteCircuit_HC011A1.json",
+      "bytes": 5798,
+      "sha256": "c1fa63e08fec20b6c0bf40372e3278a25b5e6b280ca608803aa22e32b7559429"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010A.json",
+      "bytes": 9259,
+      "sha256": "b96caaff56b6bd406f6a044f3ed3f65f51cdc7641b96f5503bda6655732827d4"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010B.json",
+      "bytes": 10490,
+      "sha256": "de91209ce3471957d61e8a457e8165b7b6a16dbdc8215b0d4f7ba54de77ec09c"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010C.json",
+      "bytes": 11817,
+      "sha256": "4e787229977165f3bb3558ea32442361492293ca77d14699ff72a9a7f2a40b62"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010D.json",
+      "bytes": 12575,
+      "sha256": "c3dfed9c0a6a16d18bd6569c1096313162a2d0662947a8c4d4d39e5ebdb0a7ee"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010E.json",
+      "bytes": 13723,
+      "sha256": "9c0f999314b47561b0b6bbf0f101d6266dc45d6c0c21f11aad3b881d918c718f"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010F.json",
+      "bytes": 14975,
+      "sha256": "43518338f7db25c4ec6201fc429505ea927d86a0c9f2cc5e0e093407b6de5410"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC010G.json",
+      "bytes": 17719,
+      "sha256": "bc73eb7bce8311f84e38c74446cac1f1a79bb851e1f59d27319ab446d18c4524"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC011A.json",
+      "bytes": 19775,
+      "sha256": "932f73c6620bb79012daaa329912798ac420b7d3054e8fbfd0c1fdd42b868c80"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC011A1.json",
+      "bytes": 20008,
+      "sha256": "fb8f7caf03124790a778627098706c0e65a15091c6e966a283d7007e08319dc2"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC011B.json",
+      "bytes": 21108,
+      "sha256": "521caceb6026845ed60976b98b6308e7088bb15bc9fb9ac5fb130af63c61767d"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC012A.json",
+      "bytes": 22665,
+      "sha256": "75748dd0772b07a782bffe1a6b6179864e989bdac63a8180824d16515020b3b8"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC012B.json",
+      "bytes": 23454,
+      "sha256": "22785100dd42597502b87566cc5cf2c30d01e4760656828207e98e6b520bba72"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC012C.json",
+      "bytes": 24727,
+      "sha256": "a74a15069c07966f37cb845ad94a354b0c797372f560df348fbd9ea77665d5b3"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC013A.json",
+      "bytes": 26769,
+      "sha256": "1199eacdd66d3178fea187714cf63b587267f3789be2b6e7cfad48e62ee85b9a"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC013B.json",
+      "bytes": 28452,
+      "sha256": "c1e22a7b00408cc1e6a27aa95582433a11ad3b1b00dd793adbd78d54b23a80a8"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC013C.json",
+      "bytes": 28658,
+      "sha256": "d0af34b95fbe4dc63321529e2dc48a1a61bfc9033edc0f284a8b99e8ea160783"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC013D.json",
+      "bytes": 29041,
+      "sha256": "239664d735b52c607bccb260200d7600e8d27db46efc18aa7191b207e80a5ed8"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014A.json",
+      "bytes": 30367,
+      "sha256": "ca47ae955aefb98e32563569dad28f9b2fbbfdf8fdf22abee711121da00fea00"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014B.json",
+      "bytes": 30367,
+      "sha256": "aa9fbd2916a63cbd976363952cca32b3be799223783763c8ebd8382b723078a8"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014C.json",
+      "bytes": 30367,
+      "sha256": "e6a46221f04a37b4d26b747ff4a0f3a7296c7f9695516273604d2ac680970f41"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014D.json",
+      "bytes": 30358,
+      "sha256": "25503cdeade8b365d79cf8a67346726c295e3caa9a910b65e085cdd08cd9686a"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014E.json",
+      "bytes": 30344,
+      "sha256": "48419765f696e87c813de9dc222748df7598332e8f917c0ff1c1ba88185f2f6f"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014F.json",
+      "bytes": 30359,
+      "sha256": "1284eefd0f750f24f781dfc60b05435bb763ca0cfe1e69617076dd557053cbd8"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014G.json",
+      "bytes": 30365,
+      "sha256": "093ef9295da97652dcee406b397c6dd75f3d47dcd0d1d079df66961c467089fb"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014H.json",
+      "bytes": 30733,
+      "sha256": "17b12efd8ed5de4c4657fb5a3e53aec9b915aa59fc824675eb966bc791d2a59e"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014I.json",
+      "bytes": 30738,
+      "sha256": "f802b2efb28a8d161791b3b58050291afea2a2f339a470fcff2cec19502604cf"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014J.json",
+      "bytes": 31173,
+      "sha256": "06cf392b572767081b77f4c92507b139b8dbbac7f3b0268c2312be74bd66ca73"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014K.json",
+      "bytes": 31173,
+      "sha256": "1dfdd501ba7ded38a64c662e25aee59069b5a60d99493712a7f01383340dba58"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC014L.json",
+      "bytes": 31173,
+      "sha256": "d124c67c18def2d07ce165c622f05aebf54ba5887325ba21a25e2184843948ed"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015A.json",
+      "bytes": 31652,
+      "sha256": "e690d2313877c685db3c36e839712caec907c38292d3a3068243e4756847d4fd"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015B.json",
+      "bytes": 31652,
+      "sha256": "508f052a12a1862d43c4b0c9a3615f745c0cf2ade248baad9713fae796d48dc2"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015C.json",
+      "bytes": 31654,
+      "sha256": "e847ede0fb60143169d8e0d7340bf9c9deaefd1614987804800e243bf503c6dd"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015E.json",
+      "bytes": 31654,
+      "sha256": "b633f2c4a0e3a061ffc1b35cd6ff388c21aefd363a0eb76f79d936100a81c178"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015F.json",
+      "bytes": 31654,
+      "sha256": "62b8c5d7d0197dc8cf369601e304bb3a6f015a747f46fbcc222c8d548c38487c"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015G.json",
+      "bytes": 31654,
+      "sha256": "6cab92c3433848d0b14801bac0706e4167829870c976e8b407db97bf64047ed7"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015J.json",
+      "bytes": 31655,
+      "sha256": "1de59249f078aa06da9219a0338342f37160785248c9f613f259279bdd039c87"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015K.json",
+      "bytes": 31655,
+      "sha256": "c39843cef64ad613c61cf12ec49e7de01bafad4c01725258fc3e6b0c268e557a"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015L.json",
+      "bytes": 31655,
+      "sha256": "c4f6b776485159c99c9407735bc57cc5532e6b88fe0e7271bce5a4dccff13fc2"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015M.json",
+      "bytes": 31655,
+      "sha256": "cc7eda866da04122cfd3592cba80dc179f83124c0c2deefad8ef5ff106776eff"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC015N.json",
+      "bytes": 31655,
+      "sha256": "dc2f2ad227274f58850f135d30b538729507e9e4cf5f45c8bc712c1301030f71"
+    },
+    {
+      "path": "data/runtime/act1RuntimeProfile_HC016M.json",
+      "bytes": 32139,
+      "sha256": "2ed2afb735418292ab2bd7ffb31ae69fa0d038f64e216024275f8089e5aa1cae"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009A.json",
+      "bytes": 4627,
+      "sha256": "a3140f15023f4a0c94ff5c2a9124dd145309655ec8346e1941685e781c29dc0c"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009B.json",
+      "bytes": 4761,
+      "sha256": "6766c8b43cf7c216c718d13d63c3d17569a0b8e493d6310372ea4160c7653c95"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009D.json",
+      "bytes": 4844,
+      "sha256": "bcf7ad2fa280eaa2a6707f1d7e3561dd3396f6e47c8142f4fbe40b39afc5ca67"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009E.json",
+      "bytes": 5261,
+      "sha256": "7b0c8bf18b0b27a41c9bebcf74088f91bb85f98137f514da2f5ef0eef45a9db3"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009F.json",
+      "bytes": 6201,
+      "sha256": "6d9034a8505e827b10958c9957f8c2c95bf2b5975ad71ef8c64440761503a718"
+    },
+    {
+      "path": "data/runtime/firstSliceRuntimeProfile_HC009G.json",
+      "bytes": 7593,
+      "sha256": "d5830135542d4fbf9a9dc6bd88e44fc506bffbae77f1f1e42fd4a5c74b95bad5"
+    },
+    {
+      "path": "data/targeting/targetFocusRules.json",
+      "bytes": 6580,
+      "sha256": "4cb291cab883408e4d5f667599474da8d0ceceb27f81f1747f8a8f9ce5430745"
+    },
+    {
+      "path": "data/thresholds/combThresholdFoundation_HC013A.json",
+      "bytes": 3830,
+      "sha256": "29055fe49d04d4ac122220ab9838c33546f5556fd66bb52237fcbd233db613d3"
+    },
+    {
+      "path": "data/thresholds/combThresholdPlayable_HC013B.json",
+      "bytes": 3312,
+      "sha256": "da71465b4f306d1e674cd7e02fbffb225478c8f9742975cd9fedc2d4d795d4de"
+    },
+    {
+      "path": "data/ui/debugHiddenPlaytestMode_HC003L.json",
+      "bytes": 2836,
+      "sha256": "537b6b0c62a5ba129aad0e6364d4fc6f073b3086dcf468f6ff4df7aacb688d70"
+    },
+    {
+      "path": "data/ui/openingObjectivePromptLock_HC003K.json",
+      "bytes": 2824,
+      "sha256": "8afb7fa94a3b40fafe820f72e6df9379e115606c8bc989ad428e91ed1e6047a7"
+    },
+    {
+      "path": "data/ui/promptStackRules_HC003EA.json",
+      "bytes": 984,
+      "sha256": "1f36018a582067b513ccec0bf7f24b41f87b688cad3ffe2abcbbd39710a8e2a6"
+    },
+    {
+      "path": "data/visual/firstMinuteVisualReadabilityPolish_HC003M.json",
+      "bytes": 3916,
+      "sha256": "efe0e97a79d84af73671f1d4d4b89287f7967cd3315017a5124c3c8b8724d07b"
+    },
+    {
+      "path": "data/visual/firstSliceVisualLanguages_HC006I.json",
+      "bytes": 4019,
+      "sha256": "f749dbe2795318fb9c2ee93305945eb8660ffec59a9926aa7d852a60af286e6a"
+    },
+    {
+      "path": "data/visual/p0VisualLockReplacements_HC003J.json",
+      "bytes": 1849,
+      "sha256": "3c90d077a9268844e5f8431b61e459141c20a81cd8049084b30e8658e0a81d3a"
+    },
+    {
+      "path": "data/visual/placeholderReplacementRecipes.json",
+      "bytes": 28129,
+      "sha256": "7511ec1c717edce619e79c00056a391be0050f76a54802d4e2cf8dc343927957"
+    },
+    {
+      "path": "data/visual/placeholderVisualTriage_HC003H.json",
+      "bytes": 5095,
+      "sha256": "5423115fefe73368a048f4e8477fe007d0491aa16b7a662c5744a9dd37e6aaa8"
+    },
+    {
+      "path": "data/visual/placeholderVisualTriage_HC003J.json",
+      "bytes": 4782,
+      "sha256": "0b5e8e4d3bf7396eb118c6c9588c6c0090e082e279f78d4359f54a0a5226fe53"
+    },
+    {
+      "path": "data/visual/signalChorusVisualIdentity_HC006A.json",
+      "bytes": 2777,
+      "sha256": "3fcf81cffe58e75ce23fa6b2ca17d87f1e2856b5c63a578ab3be456a33c2dbf4"
+    },
+    {
+      "path": "data/visual/visualCompositionRecipes.json",
+      "bytes": 42498,
+      "sha256": "5a98ac4be2a2de76bd206a5c98c301c342340e7757f7105b58ce5e187c4927aa"
+    },
+    {
+      "path": "data/world/anatomyRecipes.json",
+      "bytes": 808,
+      "sha256": "10791ccabd8c45fc4fbbacf9fd711f124b7fd5e4a30784fd3807aeafd3b4305b"
+    },
+    {
+      "path": "data/world/firstSliceRegions_HC006I.json",
+      "bytes": 8908,
+      "sha256": "fe55f64de6a9f9874d39b90c594e2941aa87b51d068c35d36d897f780f719220"
+    },
+    {
+      "path": "data/world/localCellRecipes.json",
+      "bytes": 31812,
+      "sha256": "2ac226af91fb9a1de90446133c06fb01fe4a5aeb8156a5e4c19bc06d3184cfcc"
+    },
+    {
+      "path": "data/world/plannedLocalCells_HC002A.json",
+      "bytes": 1995,
+      "sha256": "9df7384b35e9bb7b103b883143936d45fc1d615720005737eaca88bb3360853a"
+    },
+    {
+      "path": "data/world/plannedLocalCells_HC002B.json",
+      "bytes": 2071,
+      "sha256": "1d1173c2c07f70beac33c3c8c6b6fd006a5eebaaa5509c186ce629d50b6834d7"
+    },
+    {
+      "path": "data/world/plannedLocalCells_HC002J.json",
+      "bytes": 300,
+      "sha256": "8cff595c89fe75bc636403f2a9d5a5b321ca97e3187e3f28b3f0618091f76e1b"
+    },
+    {
+      "path": "data/world/plannedLocalCells_HC002O.json",
+      "bytes": 1795,
+      "sha256": "3650d2982b9c06b9ca9c9f448c82099fb59b53575dc2185f9c1276a84f5e4512"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2184,
+      "sha256": "ed032d84bb3b6545c111574fee172a93e0a6e28b948cff8f96cb9918275307cc"
+    }
+  ]
+}

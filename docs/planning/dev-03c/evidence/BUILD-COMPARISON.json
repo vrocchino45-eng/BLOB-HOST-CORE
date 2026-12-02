@@ -1,0 +1,23 @@
+{
+  "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+  "candidateCodeCommit": "471e972a7eb41807dd079180669aa16f7aea6bff",
+  "runtimeEnvironment": {
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "lockSha256": "140ebe81458d2f8c0f3bc4e369967d08fc02225682a47786a6c476849a0e79d6"
+  },
+  "full": {
+    "outputFiles": 541,
+    "outputBytes": 5536183,
+    "fileListSha256": "6547a700a1559f887ccdcc5b04b2989bb0ddad5e1c00344d6495bd8bed9b24d1",
+    "buildElapsedMs": 41401
+  },
+  "sparse": {
+    "outputFiles": 541,
+    "outputBytes": 5536183,
+    "fileListSha256": "6547a700a1559f887ccdcc5b04b2989bb0ddad5e1c00344d6495bd8bed9b24d1",
+    "buildElapsedMs": 39775
+  },
+  "identical": true,
+  "pathLevelComparison": true
+}

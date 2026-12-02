@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-03C",
+  "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
+  "codeCheckpoint": "471e972a7eb41807dd079180669aa16f7aea6bff",
+  "candidateBranch": "docs/dev-03c-candidate",
+  "changes": [
+    {
+      "path": "package.json",
+      "change": "Run the focused undefined-method regression tests before the existing audit."
+    },
+    {
+      "path": "scripts/auditUndefinedThisMethods.mjs",
+      "change": "Recognize only constructor-injected properties proven assigned from constructor bindings and callable at every in-tree construction site; preserve unrelated findings."
+    },
+    {
+      "path": "scripts/auditUndefinedThisMethods.test.mjs",
+      "change": "Add eight positive/negative regression fixtures for callable injection, missing/non-callable values, all call sites, unrelated methods, template-expression calls, and assignment provenance."
+    },
+    {
+      "path": "docs/planning/dev-03c/DIRECTOR-REPORT.md",
+      "change": "Consolidated DEV-03C qualification report and Director decisions."
+    },
+    {
+      "path": "docs/planning/dev-03c/DEPENDENCY-REGISTER.md",
+      "change": "Dependency classes and KEEP/UNRESOLVED dispositions."
+    },
+    {
+      "path": "docs/planning/dev-03c/CONTRACT-RECONCILIATION.md",
+      "change": "Version-aware HC-031W1 and Silt-flow contract proposal with exact historical references."
+    },
+    {
+      "path": "docs/planning/dev-03c/ARCHIVE-READINESS.md",
+      "change": "Read-only release readiness, limits, integrity, cost/retention blockers, and retrieval procedure."
+    },
+    {
+      "path": "docs/planning/dev-03c/MEASUREMENTS.json",
+      "change": "Exact environment, builds, sparse materialization, gates, archive checksums, and available AI usage telemetry."
+    },
+    {
+      "path": "docs/planning/dev-03c/CHANGED-FILES.json",
+      "change": "This path-specific changed-file manifest."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/BUILD-COMPARISON.json",
+      "change": "Path-level full/sparse output equality evidence."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/BUILD-MANIFEST-FULL.json",
+      "change": "Full-worktree build output paths, sizes, and hashes."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/BUILD-MANIFEST-SPARSE.json",
+      "change": "Sparse-worktree build output paths, sizes, and hashes."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/WORKSPACE-MATERIALIZATION.json",
+      "change": "Full/sparse tracked-file and materialized-byte measurements."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/DEV01-PREFLIGHT.txt",
+      "change": "Full-worktree DEV-01 preflight test output on Python 3.12.10."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/DEV01-PREFLIGHT-SPARSE.txt",
+      "change": "Sparse-worktree DEV-01 preflight test output on Python 3.12.10."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/C62-BASELINE.json",
+      "change": "Pre-correction C62 result identifying the original parser findings and unchanged contract failure."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/C62-FULL.json",
+      "change": "Post-correction full-worktree C62 result."
+    },
+    {
+      "path": "docs/planning/dev-03c/evidence/C62-SPARSE.json",
+      "change": "Post-correction sparse-worktree C62 result."
+    }
+  ],
+  "unchangedOrProhibited": [
+    "src/input/InputSystem.js and the HC-031W1 historical contract",
+    "CoreFlowSystem.js, GameRuntime.js, gameplay implementations, and runtime behavior",
+    "tools/connection62/ qualification gates and CI workflows",
+    "package-lock.json and dependency versions",
+    "original checkout, protected refs, previous worktrees, and both prior stashes",
+    "historical evidence, archives, and source identities"
+  ],
+  "operationsNotPerformed": [
+    "No file deletion or cleanup",
+    "No archive upload or migration",
+    "No release or tag creation",
+    "No production merge or gameplay modification",
+    "No history rewrite, ref pruning, CI change, or root instruction adoption"
+  ]
+}
