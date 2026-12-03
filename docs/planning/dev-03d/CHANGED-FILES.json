@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-03D",
+  "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+  "candidateBranch": "docs/dev-03d-candidate",
+  "fileCount": 12,
+  "hashAlgorithm": "SHA-256 over LF-normalized worktree content; self hash omitted",
+  "files": [
+    {
+      "path": "docs/planning/dev-03d/CHANGED-FILES.json",
+      "status": "A",
+      "description": "This manifest; its self hash is omitted to avoid circularity."
+    },
+    {
+      "path": "docs/planning/dev-03d/CONTRACT-RECONCILIATION.md",
+      "normalizedSha256": "8741e48660e64eb13fd8bb419fa35d3c61959518f8d1dd6d749c80228a047355",
+      "status": "A",
+      "description": "Historical and current source ownership/authorization analysis."
+    },
+    {
+      "path": "docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json",
+      "normalizedSha256": "f8e1a1ed2f7b7f0cf11b6d5edd005ec848b3f77fc6d2ed9ffd6251fd0854ee43",
+      "status": "A",
+      "description": "Versioned current Silt-flow contract pinned to DEV-03C."
+    },
+    {
+      "path": "docs/planning/dev-03d/DEVELOPMENT-REENTRY.md",
+      "normalizedSha256": "a2b829c2128ef447bc8137b07a8eb0d941f72f388a82f983803cd2372a58d1b6",
+      "status": "A",
+      "description": "Qualification status, blockers, owners, and re-entry recommendation."
+    },
+    {
+      "path": "docs/planning/dev-03d/DIRECTOR-REPORT.md",
+      "normalizedSha256": "3c28d1df73301e7289a7921e1c49e7e90c977757ee4a9b5be4f3fda55ad733ba",
+      "status": "A",
+      "description": "Consolidated DEV-03D decision report."
+    },
+    {
+      "path": "docs/planning/dev-03d/evidence/BUILD-MANIFEST-FULL.json",
+      "normalizedSha256": "6dcc866ebbb10f4ed8450480305fa912a31c5f57022b735d5963070bcfacb37b",
+      "status": "A",
+      "description": "Path-level full production build hashes."
+    },
+    {
+      "path": "docs/planning/dev-03d/evidence/BUILD-MANIFEST-SPARSE.json",
+      "normalizedSha256": "4a7a740adab6181b7d6446320708882c5c865d1699863d421c139b048b8a577d",
+      "status": "A",
+      "description": "Path-level sparse production build hashes."
+    },
+    {
+      "path": "docs/planning/dev-03d/QUALIFICATION.json",
+      "normalizedSha256": "b0b725ab51870b089ecc98c90e9ee0445ac1697457d6a0c9bd9333f1796b4189",
+      "status": "A",
+      "description": "Commands, exit codes, hashes, measurements, and blockers."
+    },
+    {
+      "path": "scripts/auditUndefinedThisMethods.mjs",
+      "normalizedSha256": "1e1083006cbaa8516f444797cf97f9a420e23432cc4308f2455f29c2553474aa",
+      "status": "M",
+      "description": "Conservative callback assignment and ownership resolution; external allowlist unchanged."
+    },
+    {
+      "path": "scripts/auditUndefinedThisMethods.test.mjs",
+      "normalizedSha256": "3ba6cb2f6f9c02a682523bc2ff80e624ea2d3c3ab204135f07db03985aa7593e",
+      "status": "M",
+      "description": "Retains eight prior fixtures and adds ten adversarial fixtures."
+    },
+    {
+      "path": "scripts/validateCurrentSiltFlowContract.mjs",
+      "normalizedSha256": "9230fd306afe4a8a46027c13b09bb7296c40e6654d6679be6513c5f30d24520d",
+      "status": "A",
+      "description": "Explicit current contract/build/source selection and provenance validator."
+    },
+    {
+      "path": "scripts/validateCurrentSiltFlowContract.test.mjs",
+      "normalizedSha256": "03a9b25da1e9f4f09ab40edfdb9bc6b4c5c805560af280c17bad6cdd44e70d19",
+      "status": "A",
+      "description": "Positive and negative contract selection, record, ancestry, and dependency tests."
+    }
+  ]
+}

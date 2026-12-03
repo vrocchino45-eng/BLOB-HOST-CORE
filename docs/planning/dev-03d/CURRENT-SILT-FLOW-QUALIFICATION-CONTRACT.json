@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.0",
+  "contractId": "CURRENT-SILT-FLOW-DEV03C-v1",
+  "buildId": "HC-SILT-DEV03C",
+  "qualificationStatus": "isolated-candidate-only",
+  "authorizedSource": {
+    "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "requiredAncestor": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "historicalBaseline": "8e95e3a1d67fb55686183576628760ec577b88ce",
+    "wc01Overlay": {
+      "commit": "a23981a17e2fbaf5a40c3ec97a06c56d8b555c87",
+      "capturedInputSystemSha256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+      "disposition": "ancestor-captured-but-not-approved-as-historical-contract-supersession"
+    }
+  },
+  "scope": {
+    "purpose": "Qualify the current Silt-flow input and directed material launch contract at the exact DEV-03C source snapshot.",
+    "includedOwners": [
+      "InputSystem emits siltLaunchCharge after physical pulse, held-grip, stabilization, context, and charge checks.",
+      "TargetingSystem provides fresh Silt-flow target and launch aim state.",
+      "SiltPressureRouteSystem validates the held material, charge, aim, and route state before directed release.",
+      "SiltTrajectoryMemory records the held and released material trajectory.",
+      "CoreRadialPerformanceSystem and CoreFlowSystem consume flow and launch state under GameRuntime registration."
+    ],
+    "excluded": [
+      "Any production integration or gameplay change.",
+      "Any approval of all source differences between HC-031W1 and DEV-03C.",
+      "Any approval of the WC01 overlay or source changes not represented by the exact pinned files below.",
+      "Any replacement, relabeling, or global retirement of HC-031W1."
+    ]
+  },
+  "sourceOwnership": [
+    {
+      "path": "src/input/InputSystem.js",
+      "role": "input producer; emits the current Silt launch-charge record",
+      "contentSha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+      "normalizedSha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc"
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "role": "keyboard and gamepad input mapping",
+      "contentSha256": "97aa4b95d202e79efa5da8a75bf65be6dfad055a71dc0aa5bba95639aa0c9397",
+      "normalizedSha256": "97aa4b95d202e79efa5da8a75bf65be6dfad055a71dc0aa5bba95639aa0c9397"
+    },
+    {
+      "path": "src/interaction/SiltFlowContract.js",
+      "role": "Silt-flow eligibility, identity, aim, and step contract",
+      "contentSha256": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade",
+      "normalizedSha256": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "role": "held and released trajectory ownership",
+      "contentSha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2",
+      "normalizedSha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "role": "authoritative held-material and directed-launch owner",
+      "contentSha256": "756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd",
+      "normalizedSha256": "1e78fe2cde0d552385419be5bee50d77d5b6440e11e7a45532e9e6d687e07f53"
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "role": "Silt target and launch-aim producer",
+      "contentSha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "normalizedSha256": "b8c277581871d563ddfbf1f5e0aeb1b35986df6278804553078ec563ced4a68d"
+    },
+    {
+      "path": "src/player/CoreRadialPerformanceSystem.js",
+      "role": "current input and radial flow consumer",
+      "contentSha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+      "normalizedSha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7"
+    },
+    {
+      "path": "src/player/CoreFlowSystem.js",
+      "role": "flow simulation owner",
+      "contentSha256": "b395b2506dca0b0bafeb859414ccb81468469646ddc0e3ace303df2956e039b2",
+      "normalizedSha256": "b395b2506dca0b0bafeb859414ccb81468469646ddc0e3ace303df2956e039b2"
+    },
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "role": "flow-region and contact-provider dependency",
+      "contentSha256": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+      "normalizedSha256": "bef7e2cfb4e04bc48f764ecca2f92da9f3d007b1326fed03fe4d9498b01f01a1"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "role": "runtime system ownership and registration order",
+      "contentSha256": "ad1b2eaae073386d7f9689e821adf63e7f2a9bcec6156d95618dc80d25594c68",
+      "normalizedSha256": "b3cf123054f477bbc9215b568eed5fd413361d999394283ba3cd7376e109c626"
+    },
+    {
+      "path": "src/interaction/VerbCompositionSystem.js",
+      "role": "interaction input composition dependency",
+      "contentSha256": "fabc539f047bbe7d6e29ce78867fa23119853d608a04c00673a92f3db5aa8a95",
+      "normalizedSha256": "fabc539f047bbe7d6e29ce78867fa23119853d608a04c00673a92f3db5aa8a95"
+    }
+  ],
+  "runtimeDependencies": [
+    {
+      "path": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+      "role": "Silt pressure route and directed-launch test fixture",
+      "contentSha256": "e0acdd6fe6a5d1f8fc7000cc87ccb36336c02de42f9c885e049cb6a3315b615c",
+      "normalizedSha256": "e0acdd6fe6a5d1f8fc7000cc87ccb36336c02de42f9c885e049cb6a3315b615c"
+    },
+    {
+      "path": "package.json",
+      "role": "locked build and test commands",
+      "contentSha256": "7064f456c9a3f139705dffce9a5ac8e533126cf9501393fd04bb1dd780037e5a",
+      "normalizedSha256": "7064f456c9a3f139705dffce9a5ac8e533126cf9501393fd04bb1dd780037e5a"
+    },
+    {
+      "path": "package-lock.json",
+      "role": "exact dependency graph; unchanged during DEV-03D",
+      "contentSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65",
+      "normalizedSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65"
+    }
+  ],
+  "regressionFiles": [
+    {
+      "path": "scripts/testPI02DirectedSiltLaunch.mjs",
+      "contentSha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+      "normalizedSha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86"
+    },
+    {
+      "path": "scripts/testF1SiltFlow.mjs",
+      "contentSha256": "0596bfaf5050bbdf478bcade81cfb2c70689cc81e5b226a43767760c8ecad683",
+      "normalizedSha256": "0596bfaf5050bbdf478bcade81cfb2c70689cc81e5b226a43767760c8ecad683"
+    }
+  ],
+  "historicalContract": {
+    "path": "public/data/build/hc031w1StabilizedAimLocalContactContract.json",
+    "buildId": "HC-031W1",
+    "sourceCommit": "8e95e3a1d67fb55686183576628760ec577b88ce",
+    "contentSha256": "22f489f8ce575dee84303238e3f225c19a58f186def3d2811e2f8f913122248b",
+    "preservedHistoricalInputSystemSha256": "5117dc831d6dcc5be0fd9f38fc58c6a8eb125dd6f30a34c910d6ea07e669c0f1"
+  },
+  "authorizedDifferences": [
+    {
+      "path": "src/input/InputSystem.js",
+      "historicalSha256": "5117dc831d6dcc5be0fd9f38fc58c6a8eb125dd6f30a34c910d6ea07e669c0f1",
+      "currentSha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+      "supersession": "Only the HC-031W1 unchanged-file requirement for this path is superseded by this isolated current-build contract."
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "sourceCommit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "currentSha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2",
+      "disposition": "Current Silt-flow dependency pinned to DEV-03C; no independent historical invariant is retired."
+    },
+    {
+      "path": "src/player/CoreRadialPerformanceSystem.js",
+      "sourceCommit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "currentSha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+      "disposition": "Current Silt-flow dependency pinned to DEV-03C; no independent historical invariant is retired."
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "sourceCommit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "currentSha256": "756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd",
+      "disposition": "Current Silt-flow dependency pinned to DEV-03C; no independent historical invariant is retired."
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "sourceCommit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "currentSha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "disposition": "Current Silt-flow dependency pinned to DEV-03C; no independent historical invariant is retired."
+    },
+    {
+      "path": "scripts/testPI02DirectedSiltLaunch.mjs",
+      "sourceCommit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "currentSha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+      "disposition": "Regression evidence introduced with the directed-launch source; required by this isolated contract."
+    }
+  ],
+  "preservedInvariants": [
+    "The HC-031W1 contract record and historical build identity remain unchanged.",
+    "All HC-031W1 method hashes and every other applicable historical file invariant remain governed by the unchanged historical record and C62 manifests.",
+    "Historical C62 execution remains available and continues to fail when current InputSystem source is evaluated against its historic unchanged-file hash.",
+    "No method, source, or behavioral invariant is weakened to obtain a pass."
+  ],
+  "mandatoryQualification": [
+    "DEV-01 workflow preflight.",
+    "Undefined-method audit and its adversarial regression fixtures.",
+    "Historical HC-031W1/C62 validation, reported separately and without changing its expected failure.",
+    "Explicit current-contract selection and provenance validation.",
+    "Directed Silt launch and Silt-flow/input regression suites.",
+    "Production build comparison between full and accepted sparse materializations under the same runtime and lockfile."
+  ],
+  "supersessionScope": {
+    "appliesOnlyTo": [
+      "The current Silt-flow contract identified by CURRENT-SILT-FLOW-DEV03C-v1 and HC-SILT-DEV03C.",
+      "The exact source and dependency snapshot pinned above, descended from the authorized 2f90256 source history."
+    ],
+    "doesNotApplyTo": [
+      "The HC-031W1 historical contract, its records, or historical validation behavior.",
+      "The WC01 overlay as an independently approved source baseline.",
+      "Any source differences not pinned to the DEV-03C commit.",
+      "Production adoption or gameplay authorization."
+    ]
+  },
+  "reversibleValidation": {
+    "historical": "python tools/connection62/run_gate.py <repository-root> (expected historical InputSystem provenance failure on current source)",
+    "current": "node scripts/validateCurrentSiltFlowContract.mjs --contract CURRENT-SILT-FLOW-DEV03C-v1 --build-id HC-SILT-DEV03C --source-commit e776bcd513e283f6f80bf2c07322e9253b4907b5 --root <repository-root>",
+    "rollback": "Remove only the isolated current-contract JSON, validator, validator tests, npm script alias, and DEV-03D documentation; leave HC-031W1 and C62 files untouched."
+  }
+}
