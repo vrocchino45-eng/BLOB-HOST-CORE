@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-04A",
+  "recordedDate": "2026-12-03",
+  "runtimeSource": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+  "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+  "contract": "CURRENT-SILT-FLOW-DEV03C-v1",
+  "buildId": "HC-SILT-DEV03C",
+  "worktree": "/tmp/blob-host-core-dev04a-source",
+  "environment": {
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "python": "3.12.3",
+    "qualifiedPythonPreviouslyRecorded": "3.12.10",
+    "nodeModulesPresent": false,
+    "lockSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65"
+  },
+  "freshChecks": [
+    {
+      "name": "current contract provenance",
+      "command": "node scripts/validateCurrentSiltFlowContract.mjs --contract CURRENT-SILT-FLOW-DEV03C-v1 --build-id HC-SILT-DEV03C --source-commit e776bcd513e283f6f80bf2c07322e9253b4907b5 --root /tmp/blob-host-core-dev04a-source",
+      "result": "PASS",
+      "detail": "17 files; static identity/provenance only"
+    },
+    {
+      "name": "current contract selection and provenance tests",
+      "command": "node --test scripts/validateCurrentSiltFlowContract.test.mjs",
+      "result": "PASS",
+      "detail": "9/9"
+    },
+    {
+      "name": "undefined-method audit fixtures",
+      "command": "node --test scripts/auditUndefinedThisMethods.test.mjs",
+      "result": "PASS",
+      "detail": "18/18"
+    },
+    {
+      "name": "undefined-method source scan",
+      "command": "node scripts/auditUndefinedThisMethods.mjs",
+      "result": "PASS"
+    },
+    {
+      "name": "DEV-01 workflow preflight",
+      "command": "python docs/planning/dev-01/tools/test-workflow-preflight.py",
+      "result": "PASS",
+      "detail": "10/10 under Python 3.12.3"
+    },
+    {
+      "name": "fresh clean dependency install",
+      "command": "npm ci --no-audit --no-fund",
+      "result": "BLOCKED",
+      "detail": "Lockfile-configured private Artifactory host returned ENOTFOUND; lockfile and registry configuration were not changed."
+    },
+    {
+      "name": "directed Silt launch suite",
+      "command": "node --test scripts/testPI02DirectedSiltLaunch.mjs",
+      "result": "BLOCKED",
+      "detail": "ERR_MODULE_NOT_FOUND: package three; test body did not execute."
+    },
+    {
+      "name": "Silt-flow and input suite",
+      "command": "node --test scripts/testF1SiltFlow.mjs",
+      "result": "BLOCKED",
+      "detail": "ERR_MODULE_NOT_FOUND: package three; test body did not execute."
+    },
+    {
+      "name": "installed authored-route harness",
+      "command": "node SILT_INSTALLED_INTEGRATION1.mjs",
+      "result": "BLOCKED",
+      "detail": "ERR_MODULE_NOT_FOUND: package three; test body did not execute."
+    },
+    {
+      "name": "production build",
+      "command": "npm run build",
+      "result": "BLOCKED",
+      "detail": "Cannot find node_modules/vite/bin/vite.js after the failed dependency install."
+    },
+    {
+      "name": "C62 historical gate",
+      "command": "python tools/connection62/run_gate.py /tmp/blob-host-core-dev04a-source",
+      "result": "EXPECTED HISTORICAL FAILURE",
+      "detail": "8/9 provenance checks; historical_unchanged:src/input/InputSystem.js is false. Undefined-method audit passes; dependency probe reports ERR_MODULE_NOT_FOUND; build probe not run."
+    },
+    {
+      "name": "HC-031W1 historical validator",
+      "command": "npm run validate:hc031w1",
+      "result": "HISTORICAL FAILURE",
+      "detail": "Validator stops at locked method drift: TargetingSystem.scoreCandidate."
+    },
+    {
+      "name": "HC-031W1 smoke",
+      "command": "npm run smoke:hc031w1",
+      "result": "BLOCKED",
+      "detail": "ERR_MODULE_NOT_FOUND: package three."
+    },
+    {
+      "name": "optional controller-pulse validator",
+      "command": "npm run validate:controller-pulse-input",
+      "result": "BLOCKED",
+      "detail": "Cannot load package three; validator imports absent src/morph/SignalChorusArrivalSystem.js. No bypass attempted."
+    }
+  ],
+  "priorAcceptedEvidenceNotFreshlyExecuted": {
+    "sourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "directedSiltLaunch": {
+      "command": "node --test scripts/testPI02DirectedSiltLaunch.mjs",
+      "result": "PASS",
+      "passed": 11,
+      "total": 11,
+      "evidenceType": "deterministic subsystem test"
+    },
+    "siltFlowAndInput": {
+      "command": "node --test scripts/testF1SiltFlow.mjs",
+      "result": "PASS",
+      "passed": 22,
+      "total": 22,
+      "evidenceType": "deterministic subsystem test"
+    },
+    "acceptedFullSparseBuildManifest": {
+      "files": 541,
+      "bytes": 5536183,
+      "fileListSha256": "311a1da4720d91e9003a8fcffc394a1046c5a06948a42fe7c4895ded0059d0c8",
+      "fullSparsePathEquality": true,
+      "evidenceType": "prior accepted production build comparison"
+    },
+    "historicalValidatorRecordedFinding": "GatheringGroundAliveSystem.updateReactiveEncounters hash drift; not reproduced by direct current-source comparison in this checkout."
+  },
+  "runtimeGameplayRehearsal": {
+    "completed": false,
+    "fullGameRuntimeSession": false,
+    "browserOrDeviceInputSession": false,
+    "recordedSeedReplay": false,
+    "humanSession": false
+  }
+}

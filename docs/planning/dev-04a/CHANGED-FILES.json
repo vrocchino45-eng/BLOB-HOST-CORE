@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-04A",
+  "runtimeChanges": false,
+  "configurationOrLockfileChanges": false,
+  "files": [
+    {
+      "path": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "purpose": "Disposition, verified references, results, blockers, and Director follow-up."
+    },
+    {
+      "path": "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+      "purpose": "Fourteen-scenario matrix separating fresh evidence, prior unit receipts, and runtime gaps."
+    },
+    {
+      "path": "docs/planning/dev-04a/BOT-RECEIPTS.json",
+      "purpose": "Fresh command outcomes and clearly labeled prior accepted evidence."
+    },
+    {
+      "path": "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+      "purpose": "Source-based event-flow and system-ownership boundaries."
+    },
+    {
+      "path": "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+      "purpose": "Available instrumentation, absence of runtime measurements, and interpretation boundaries."
+    },
+    {
+      "path": "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
+      "purpose": "Draft launch and observation package explicitly not authorized to run."
+    },
+    {
+      "path": "docs/planning/dev-04a/CHANGED-FILES.json",
+      "purpose": "Manifest of this documentation-only candidate; does not include itself."
+    }
+  ],
+  "notChanged": [
+    "Runtime source and gameplay",
+    "Current or historical contract files and validators",
+    "package.json and package-lock.json",
+    "CI configuration",
+    "Original checkout and protected refs"
+  ]
+}
