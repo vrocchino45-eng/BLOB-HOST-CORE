@@ -119,6 +119,36 @@
       "archiveMigrationExecuted": false,
       "productionMergeExecuted": false,
       "historyRewritten": false
+    },
+    {
+      "id": "DEV-03D",
+      "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "status": "completed; published; pending Director review",
+      "candidateBranch": "docs/dev-03d-candidate",
+      "candidateCommit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+      "publication": "Fresh GitHub retrieval verified the Director report, qualification results, changed-files manifest, corrected contract, and candidate branch HEAD.",
+      "evidenceReferences": [
+        "docs/planning/dev-03d/DIRECTOR-REPORT.md",
+        "docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json",
+        "docs/planning/dev-03d/CONTRACT-RECONCILIATION.md",
+        "docs/planning/dev-03d/DEVELOPMENT-REENTRY.md",
+        "docs/planning/dev-03d/QUALIFICATION.json",
+        "docs/planning/dev-03d/CHANGED-FILES.json",
+        "docs/planning/dev-03d/evidence/BUILD-MANIFEST-FULL.json",
+        "docs/planning/dev-03d/evidence/BUILD-MANIFEST-SPARSE.json"
+      ],
+      "qualification": "Preflight 10/10 in both worktrees; callback audit 18/18 and source scan pass; current contract selection/provenance 9/9 with explicit validator pass; directed Silt launch 11/11; Silt-flow/input 22/22; full/sparse builds match 541 outputs by path and SHA-256.",
+      "blockers": [
+        "Historical C62 and HC-031W1 remain unqualified against current source",
+        "Director review of the versioned Silt-flow contract and callback-audit hardening",
+        "Human and bot regression rehearsal remains required before integration",
+        "Optional controller-pulse validator remains blocked by a missing dependency"
+      ],
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false
     }
   ]
 }

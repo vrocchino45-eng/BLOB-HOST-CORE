@@ -1,18 +1,13 @@
-# DEV-03C — Coordination Checkpoint
+# DEV-03D — Coordination Checkpoint
 
-- **Source baseline:** `690f7e059a82bb8cd5a5c00cd24bc3d6921982d1`
-- **Candidate:** [`docs/dev-03c-candidate`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/docs/dev-03c-candidate) at [`e776bcd513e283f6f80bf2c07322e9253b4907b5`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/e776bcd513e283f6f80bf2c07322e9253b4907b5)
-- **Code checkpoint:** `471e972a7eb41807dd079180669aa16f7aea6bff`
-- **Status:** Published; pending Director review.
+- **Source baseline:** `e776bcd513e283f6f80bf2c07322e9253b4907b5`
+- **Candidate:** [`docs/dev-03d-candidate`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/docs/dev-03d-candidate) at [`7861b09efbc3a80155317c6a7b0f63b7fa5969a5`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/7861b09efbc3a80155317c6a7b0f63b7fa5969a5)
+- **Status:** Published; pending Director review. No production adoption or follow-on assignment is requested.
 
-Node `v22.23.5` / npm `10.9.9` and Python `3.12.10` were qualified side-by-side. Clean `npm ci` preserved the lockfile hash. DEV-01 preflight passed 10/10 in both worktrees; full and sparse builds matched all 541 output paths, sizes, and hashes; the focused undefined-method tests passed 8/8 in both worktrees.
+The isolated current Silt-flow contract passed explicit source/build/contract validation and 9 selection/provenance tests. Callback-audit hardening retained the eight prior fixtures, added ten adversarial fixtures, passed 18/18, and the full source scan passed. DEV-01 preflight passed 10/10 in both worktrees; directed Silt launch passed 11/11; Silt-flow/input regressions passed 22/22. Full and sparse builds matched all 541 output paths and hashes (5,536,183 bytes).
 
-C62 remains **FAIL** in both worktrees only because the current `InputSystem.js` violates the unchanged-file hash in the historical HC-031W1 contract. That historical contract and all gate expectations remain unchanged. The candidate proposes separate version-aware Silt-flow qualification only if authorized by the Director.
+Historical HC-031W1 and C62 remain unqualified: the unchanged historical InputSystem hash fails, and `validate:hc031w1` still reports `GatheringGroundAliveSystem.updateReactiveEncounters` hash drift. The optional controller-pulse validator remains blocked by missing `src/morph/SignalChorusArrivalSystem.js`. Human/bot regression remains required before integration.
 
-The sparse worktree materialized 2,852 / 9,667 tracked files (70.498% fewer) and 21,211,584 / 713,529,336 bytes (97.027% fewer), excluding dependencies, build output, and Git storage. Build output was 5,536,183 bytes per worktree. These are local Windows materialization measurements, not Git storage measurements.
+Director review is requested for the narrow current-contract supersession boundary and callback-audit correction. No gameplay, CI, lockfile, historical contract, protected ref, archive, or original checkout was changed. No production merge, cleanup, history rewrite, or subsequent wave was initiated. IN05 remains protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened.
 
-The BOT1D11L archive remains checksum-identical and unuploaded. Release immutability, billing/retention, and write permissions remain unverified. Optional dependency closure and runtime resource headroom remain unresolved.
-
-No original file deletion, archive migration, gameplay, CI, production merge, protected-ref change, or history rewrite occurred. The original checkout remains at `d7517ee78361bed2c50dc726472b9a2aa099331a`, with both prior stashes preserved. IN05 remains protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened. Historical HC, LS1, Connection, Bot, Wave, AR, MF, and DD identities remain preserved.
-
-The complete report and evidence paths are in `CURRENT.json` and `OUTBOX.json`.
+Canonical evidence: [DEV-03D Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/DIRECTOR-REPORT.md), [qualification](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/QUALIFICATION.json), [current contract](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json), [contract reconciliation](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CONTRACT-RECONCILIATION.md), [development re-entry](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/DEVELOPMENT-REENTRY.md), and [changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CHANGED-FILES.json).

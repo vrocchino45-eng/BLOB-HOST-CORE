@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
+    "branch": "docs/dev-03d-candidate",
+    "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "status": "completed; published; pending Director review",
+    "publication": "Candidate commit, Director report, qualification results, changed-files manifest, and corrected contract freshly retrieved from GitHub.",
+    "qualification": "Preflight 10/10 in both worktrees; callback audit 18/18 and source scan pass; current contract selection/provenance 9/9 with explicit validator pass; directed Silt launch 11/11; Silt-flow/input 22/22; full/sparse builds match 541 outputs by path and SHA-256."
+  },
+  "previousCandidate": {
     "branch": "docs/dev-03c-candidate",
     "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "codeCheckpoint": "471e972a7eb41807dd079180669aa16f7aea6bff",
@@ -19,24 +27,26 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03C update published; all five records freshly retrieved from GitHub",
-    "baselineCommit": "b16ca08a973d3a7d8e20a2de9415291e7bff1094"
+    "status": "DEV-03D update published; all five records freshly retrieved from GitHub",
+    "baselineCommit": "bc4c65dcb2cb04449b461dbd7085dcdae8c3ae10"
   },
   "blockers": [
-    "C62 remains unqualified because the historical HC-031W1 InputSystem unchanged-file invariant fails; no authorized supersession was found",
-    "Director must decide whether to authorize a distinct version-aware Silt-flow contract and accept the isolated audit correction",
-    "GitHub Release immutability, write access, billing, and durable retention are unverified; no archive migration is authorized",
-    "Optional dependency closure remains incomplete, including two missing optional script entrypoints",
-    "Runtime CPU/memory/device headroom and controlled administrative/AI savings were not measured"
+    "Historical HC-031W1/C62 conformance remains open: the current InputSystem hash and GatheringGroundAliveSystem.updateReactiveEncounters method hash still fail historical validators",
+    "Director review remains pending for the isolated current Silt-flow contract and callback-audit correction",
+    "Human and bot Silt-flow/input rehearsal remains required before integration",
+    "The optional controller-pulse validator remains blocked by missing src/morph/SignalChorusArrivalSystem.js ownership",
+    "Optional dependency closures, runtime resource headroom, and controlled AI/administrative savings remain unqualified",
+    "Archive migration remains unauthorized; provider retention, immutability, billing, and write permissions remain unverified"
   ],
   "unfinishedWork": [
-    "Director review of published DEV-02A/B, DEV-03A, DEV-03B, and DEV-03C candidates",
-    "Director review of the DEV-03C callback-audit correction",
-    "Director disposition of C62 InputSystem contract drift and any version-aware Silt-flow contract",
-    "Approve any durable archive provider and run an independent retrieval/restore before migration",
+    "Director review of the published DEV-03D candidate and isolated audit correction",
+    "Resolve the historical HC-031W1/C62 contract findings without changing historical hashes or weakening gates",
+    "Complete human and bot Silt-flow/input regression rehearsal before any integration",
+    "Resolve ownership of the optional controller-pulse validator dependency or keep it explicitly blocked",
+    "Keep optional historical dependency closure deferred unless separately authorized",
     "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
   ],
-  "executionNote": "DEV-03C used isolated candidate and coordination worktrees; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a.",
+  "executionNote": "DEV-03D used an isolated candidate worktree; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a, both prior stashes remain present, and no production integration or cleanup occurred.",
   "protectedStatus": {
     "IN05": "protected",
     "IN06": "isolated-only",
