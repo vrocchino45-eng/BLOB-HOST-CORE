@@ -2,21 +2,29 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-03D versioned contract qualification and development re-entry readiness",
-    "branch": "docs/dev-03d-candidate",
-    "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "kind": "DEV-04A Silt-flow integration rehearsal continuation",
+    "branch": "docs/dev-04a-candidate",
+    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
     "reportPaths": [
-      "docs/planning/dev-03d/DIRECTOR-REPORT.md",
-      "docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json",
-      "docs/planning/dev-03d/CONTRACT-RECONCILIATION.md",
-      "docs/planning/dev-03d/DEVELOPMENT-REENTRY.md",
-      "docs/planning/dev-03d/QUALIFICATION.json",
-      "docs/planning/dev-03d/CHANGED-FILES.json",
-      "docs/planning/dev-03d/evidence/BUILD-MANIFEST-FULL.json",
-      "docs/planning/dev-03d/evidence/BUILD-MANIFEST-SPARSE.json"
+      "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+      "docs/planning/dev-04a/BOT-RECEIPTS.json",
+      "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+      "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+      "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
+      "docs/planning/dev-04a/CHANGED-FILES.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json"
     ]
   },
   "previousPublishedCheckpoint": {
+    "kind": "DEV-03D versioned contract qualification and development re-entry readiness",
+    "branch": "docs/dev-03d-candidate",
+    "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "status": "bounded acceptance; historical HC-031W1 and C62 remain unqualified"
+  },
+  "earlierPublishedCheckpoint": {
     "kind": "DEV-03C mandatory qualification and contract reconciliation",
     "branch": "docs/dev-03c-candidate",
     "commit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
@@ -24,12 +32,12 @@
   },
   "activeBaseline": {
     "commit": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
-    "status": "Published DEV-03B baseline; DEV-03C and DEV-03D remain isolated qualification candidates with no production adoption"
+    "status": "Published DEV-03B baseline; DEV-03C and DEV-03D remain isolated qualification candidates, and DEV-04A remains an isolated rehearsal candidate; no production adoption"
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03D communication update published; all five records freshly retrieved from GitHub",
-    "priorVerifiedCommit": "bc4c65dcb2cb04449b461dbd7085dcdae8c3ae10"
+    "status": "DEV-04A continuation update published; all five records freshly retrieved from GitHub",
+    "priorVerifiedCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03"
   },
   "previousCandidateResult": {
     "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
@@ -48,6 +56,27 @@
     ]
   },
   "latestCandidateResult": {
+    "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "branch": "docs/dev-04a-candidate",
+    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "publication": "Published as a fast-forward continuation of 47a9500; candidate and communication records freshly retrieved from GitHub; pending Director review.",
+    "remoteRef": "refs/heads/docs/dev-04a-candidate",
+    "reportPaths": [
+      "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+      "docs/planning/dev-04a/BOT-RECEIPTS.json",
+      "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+      "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+      "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
+      "docs/planning/dev-04a/CHANGED-FILES.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+      "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json"
+    ],
+    "qualification": "Current contract and regressions passed; full/sparse builds matched; real-browser input/contact receipts captured. Complete Silt-flow player loop remains unqualified; historical C62/HC-031W1 and optional controller-pulse blockers remain open."
+  },
+  "previousLatestCandidateResult": {
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "branch": "docs/dev-03d-candidate",
     "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",

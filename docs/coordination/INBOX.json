@@ -154,6 +154,32 @@
       ],
       "resultReference": "docs/planning/dev-03d/DIRECTOR-REPORT.md",
       "reviewStatus": "pending Director review"
+    },
+    {
+      "id": "DEV-04A",
+      "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Recover the previously qualified Windows Node 22/Python 3.12 environment and reuse verified dependencies without changing package-lock.json",
+        "Compare raw, LF-normalized, and Git-content lockfile hashes",
+        "Explain the Windows/Linux historical validator first-failure discrepancy without modifying contracts or validators",
+        "Run the existing current-contract, callback, preflight, Silt regression, and full/sparse build checks",
+        "Execute available real-browser bot harnesses and clearly separate runtime evidence from subsystem fixtures",
+        "Append results to the existing DEV-04A candidate and update the five-file coordination bridge",
+        "Stop at Director review; do not run human testing or initiate DEV-04B"
+      ],
+      "authorizationStatus": "approved",
+      "status": "completed",
+      "acceptanceCriteria": [
+        "Original checkout and both stashes remain unchanged; candidate baseline 47a9500 is preserved",
+        "Lockfile and historical contracts/validators remain unchanged",
+        "Build equivalence and exact runtime versions are recorded",
+        "Bot receipts distinguish actual browser sessions, focused contact tests, and unexecuted directed-flow scenarios",
+        "Historical and optional dependency failures remain explicit; no gameplay, CI, or protected-ref changes",
+        "Candidate and bridge commits are published and freshly retrieved from GitHub"
+      ],
+      "resultReference": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending Director review"
     }
   ]
 }

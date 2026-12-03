@@ -2,12 +2,19 @@
   "schemaVersion": 1,
   "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
+    "branch": "docs/dev-04a-candidate",
+    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+    "status": "DEV-04A continuation complete; published; pending Director review",
+    "publication": "Candidate and evidence indexes were freshly retrieved from GitHub after publication.",
+    "qualification": "Current contract 17 files; selection 9/9; callback audit 18/18; preflight 10/10; directed/input suites 33/33; installed route 9/9; selection harness 12/12; full/sparse builds identical at 541 files and 5,536,183 bytes. BOT1 3/3 surface captures and D11O 16/16 focused contact captures do not establish the directed Silt-flow loop."
+  },
+  "previousLatestCandidate": {
     "branch": "docs/dev-03d-candidate",
     "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
-    "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
-    "status": "completed; published; pending Director review",
-    "publication": "Candidate commit, Director report, qualification results, changed-files manifest, and corrected contract freshly retrieved from GitHub.",
-    "qualification": "Preflight 10/10 in both worktrees; callback audit 18/18 and source scan pass; current contract selection/provenance 9/9 with explicit validator pass; directed Silt launch 11/11; Silt-flow/input 22/22; full/sparse builds match 541 outputs by path and SHA-256."
+    "status": "bounded acceptance; historical HC-031W1/C62 remain unqualified"
   },
   "previousCandidate": {
     "branch": "docs/dev-03c-candidate",
@@ -27,26 +34,25 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-03D update published; all five records freshly retrieved from GitHub",
-    "baselineCommit": "bc4c65dcb2cb04449b461dbd7085dcdae8c3ae10"
+    "status": "DEV-04A continuation update published; all five records freshly retrieved from GitHub",
+    "baselineCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03"
   },
   "blockers": [
-    "Historical HC-031W1/C62 conformance remains open: the current InputSystem hash and GatheringGroundAliveSystem.updateReactiveEncounters method hash still fail historical validators",
-    "Director review remains pending for the isolated current Silt-flow contract and callback-audit correction",
-    "Human and bot Silt-flow/input rehearsal remains required before integration",
+    "Full directed Silt-flow player loop remains unqualified: live target/charge/launch/recovery and repeated-cycle scenarios were not reached",
+    "Historical C62 InputSystem invariant remains failing; HC-031W1 validator remains raw-line-ending-sensitive and historical records remain unchanged",
+    "SILT_RELEASE_INTEGRATION1 fixture omits constructor-owned collaborators and fails before assertions; no gameplay defect established",
+    "Human rehearsal is not authorized before Director review",
     "The optional controller-pulse validator remains blocked by missing src/morph/SignalChorusArrivalSystem.js ownership",
-    "Optional dependency closures, runtime resource headroom, and controlled AI/administrative savings remain unqualified",
-    "Archive migration remains unauthorized; provider retention, immutability, billing, and write permissions remain unverified"
+    "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
-    "Director review of the published DEV-03D candidate and isolated audit correction",
-    "Resolve the historical HC-031W1/C62 contract findings without changing historical hashes or weakening gates",
-    "Complete human and bot Silt-flow/input regression rehearsal before any integration",
-    "Resolve ownership of the optional controller-pulse validator dependency or keep it explicitly blocked",
-    "Keep optional historical dependency closure deferred unless separately authorized",
-    "Do not remove or consolidate any original file without a path-specific Director-approved allowlist"
+    "Director review of the published DEV-04A continuation and bot receipts",
+    "If separately authorized after review, qualify the full directed Silt-flow player loop and resolve the test-fixture setup",
+    "Keep C62/HC-031W1 historical findings open unless Director supplies version-aware disposition",
+    "Keep optional controller-pulse dependency blocked until ownership is resolved",
+    "Do not initiate human testing, DEV-04B, gameplay remediation, or production integration"
   ],
-  "executionNote": "DEV-03D used an isolated candidate worktree; the original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a, both prior stashes remain present, and no production integration or cleanup occurred.",
+  "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",
     "IN06": "isolated-only",
@@ -64,6 +70,7 @@
     "MF",
     "DD"
   ],
+  "workspaceResultScope": "The following tracked workspace figures are the previously accepted DEV-03C result, not a new DEV-04A storage measurement.",
   "workspaceResult": {
     "sourceTrackedFiles": 9667,
     "sourceTrackedBytes": 713529336,

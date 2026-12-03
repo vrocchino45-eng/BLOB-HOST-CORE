@@ -11,3 +11,22 @@ Historical HC-031W1 and C62 remain unqualified: the unchanged historical InputSy
 Director review is requested for the narrow current-contract supersession boundary and callback-audit correction. No gameplay, CI, lockfile, historical contract, protected ref, archive, or original checkout was changed. No production merge, cleanup, history rewrite, or subsequent wave was initiated. IN05 remains protected; IN06 isolated-only; M01 unqualified; Wave 15 v19 gated; Wave 16 unopened.
 
 Canonical evidence: [DEV-03D Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/DIRECTOR-REPORT.md), [qualification](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/QUALIFICATION.json), [current contract](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json), [contract reconciliation](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CONTRACT-RECONCILIATION.md), [development re-entry](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/DEVELOPMENT-REENTRY.md), and [changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7861b09efbc3a80155317c6a7b0f63b7fa5969a5/docs/planning/dev-03d/CHANGED-FILES.json).
+
+## DEV-04A continuation — Director review requested
+
+- **Authorized source:** `e776bcd513e283f6f80bf2c07322e9253b4907b5`
+- **Qualification tooling:** `7861b09efbc3a80155317c6a7b0f63b7fa5969a5`
+- **Contract:** `CURRENT-SILT-FLOW-DEV03C-v1`
+- **Preserved initial blocker report:** `docs/dev-04a-candidate` at `47a9500ef034a2985882293215cab18c9c07e701`
+- **Updated candidate:** `docs/dev-04a-candidate` at `8c8f1d3831962130aa6269e89ee023971ad36235`
+- **Coordination baseline:** `coordination/blob-current` at `e12203aa8c5e90903b5d0a53c90f74f2179a8d03`
+
+The accepted Windows environment was recovered (Node 22.23.5, npm 10.9.9, Python 3.12.10); raw, LF-normalized, and Git-content lockfile hashes were reconciled without changing the lockfile. Current-contract validation, callback audit (18/18), DEV-01 preflight (10/10), directed/input subsystem suites (33/33), installed-route (9/9), selection (12/12), and full/sparse production builds passed. Full and sparse builds matched 541 outputs and 5,536,183 bytes.
+
+Real Edge browser evidence consists of BOT1 surface-input sessions (3/3 captured) and a focused D11O attachment/contact matrix (16/16 captured across two rounds). D11O recorded 9 `deliberate_away_input` detach reasons and 3 `none` among 12 preconditioned inputs, but both browser harness families recorded zero Silt route decisions. They do **not** establish the requested directed Silt target/charge/launch/recovery loop. No human session was run or requested.
+
+The Windows/Linux HC-031W1 diagnostic discrepancy is explained by raw CRLF hashing: Windows `core.autocrlf=true` first fails on the converted LF `GatheringGroundAliveSystem` method; the pinned `TargetingSystem.scoreCandidate` Git blob itself contains CRLF and fails on an LF-preserving checkout. All eight methods match expected hashes after LF normalization, but the historical validator still fails and remains unchanged. C62 still fails its historical `InputSystem.js` invariant. The optional controller-pulse validator remains blocked by missing `SignalChorusArrivalSystem.js`; the separate release harness fixture also fails before its assertions.
+
+**Disposition requested:** Director review of DEV-04A continuation only. Keep historical findings open; do not begin human testing, DEV-04B, gameplay remediation, production integration, cleanup, or history changes.
+
+Evidence: [DEV-04A report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/8c8f1d3831962130aa6269e89ee023971ad36235/docs/planning/dev-04a/DIRECTOR-REPORT.md), [scenario coverage](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/8c8f1d3831962130aa6269e89ee023971ad36235/docs/planning/dev-04a/SCENARIO-COVERAGE.md), [bot receipts](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/8c8f1d3831962130aa6269e89ee023971ad36235/docs/planning/dev-04a/BOT-RECEIPTS.json), and [raw JSON receipt manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/8c8f1d3831962130aa6269e89ee023971ad36235/docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json).

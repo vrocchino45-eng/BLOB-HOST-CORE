@@ -149,6 +149,43 @@
       "productionMergeExecuted": false,
       "historyRewritten": false,
       "protectedRefChanges": false
+    },
+    {
+      "id": "DEV-04A",
+      "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+      "status": "completed; published; pending Director review",
+      "candidateBranch": "docs/dev-04a-candidate",
+      "candidateCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+      "preservedBlockerReportCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+      "publication": "Candidate published as a fast-forward append; fresh GitHub readback verifies the candidate report, receipts, and indexes.",
+      "evidenceReferences": [
+        "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+        "docs/planning/dev-04a/BOT-RECEIPTS.json",
+        "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+        "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+        "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
+        "docs/planning/dev-04a/CHANGED-FILES.json",
+        "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+        "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+        "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json"
+      ],
+      "qualification": "Exact Node/npm/Python versions recovered; current contract, preflight, callback audit, 33 subsystem tests, 9 installed-route checks, 12 selection checks and full/sparse build comparison passed. BOT1 captured 3/3 surface sessions and D11O 16/16 focused contact sessions. The full directed Silt-flow player loop remains unqualified.",
+      "blockers": [
+        "No live directed Silt-flow target/charge/launch/recovery loop was completed",
+        "Release integration harness fixture fails before assertions because constructor-owned collaborators are omitted",
+        "Historical HC-031W1 raw hash validator and C62 InputSystem invariant remain failing; no historical record was changed",
+        "Optional controller-pulse validator remains blocked by missing SignalChorusArrivalSystem.js",
+        "Human playtest remains unauthorized"
+      ],
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false,
+      "humanTestingStarted": false,
+      "dev04bStarted": false
     }
   ]
 }
