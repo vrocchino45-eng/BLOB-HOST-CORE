@@ -19,7 +19,7 @@
     },
     {
       "path": "docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json",
-      "normalizedSha256": "f8e1a1ed2f7b7f0cf11b6d5edd005ec848b3f77fc6d2ed9ffd6251fd0854ee43",
+      "normalizedSha256": "266676cc22c9310fa010e713b1b4bde35c6db2983f1a6fcc1d703af170a62782",
       "status": "A",
       "description": "Versioned current Silt-flow contract pinned to DEV-03C."
     },
@@ -67,7 +67,7 @@
     },
     {
       "path": "scripts/validateCurrentSiltFlowContract.mjs",
-      "normalizedSha256": "9230fd306afe4a8a46027c13b09bb7296c40e6654d6679be6513c5f30d24520d",
+      "normalizedSha256": "33d80b05eb9c6ee608ea2f620cf9cfed3f6a7fe525c2ec0298e14f70440dcb9b",
       "status": "A",
       "description": "Explicit current contract/build/source selection and provenance validator."
     },

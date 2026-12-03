@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const CONTRACT_PATH = "docs/planning/dev-03d/CURRENT-SILT-FLOW-QUALIFICATION-CONTRACT.json";
-const CONTRACT_SHA256 = "f8e1a1ed2f7b7f0cf11b6d5edd005ec848b3f77fc6d2ed9ffd6251fd0854ee43";
+const CONTRACT_SHA256 = "266676cc22c9310fa010e713b1b4bde35c6db2983f1a6fcc1d703af170a62782";
 const CONTRACT_ID = "CURRENT-SILT-FLOW-DEV03C-v1";
 const BUILD_ID = "HC-SILT-DEV03C";
 const SOURCE_COMMIT = "e776bcd513e283f6f80bf2c07322e9253b4907b5";

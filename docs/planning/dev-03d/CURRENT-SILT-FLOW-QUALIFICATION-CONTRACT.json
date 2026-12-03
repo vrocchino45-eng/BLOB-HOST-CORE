@@ -203,6 +203,6 @@
   "reversibleValidation": {
     "historical": "python tools/connection62/run_gate.py <repository-root> (expected historical InputSystem provenance failure on current source)",
     "current": "node scripts/validateCurrentSiltFlowContract.mjs --contract CURRENT-SILT-FLOW-DEV03C-v1 --build-id HC-SILT-DEV03C --source-commit e776bcd513e283f6f80bf2c07322e9253b4907b5 --root <repository-root>",
-    "rollback": "Remove only the isolated current-contract JSON, validator, validator tests, npm script alias, and DEV-03D documentation; leave HC-031W1 and C62 files untouched."
+    "rollback": "Remove only the isolated current-contract JSON, validator, validator tests, and DEV-03D documentation; leave HC-031W1 and C62 files untouched."
   }
 }
