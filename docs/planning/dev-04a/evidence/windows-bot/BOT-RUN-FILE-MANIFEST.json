@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-04A",
+  "evidenceType": "Windows Edge real-game browser BOT1 and D11O JSON receipts",
+  "rawOutputsRetainedOutsideRepository": true,
+  "includedInRepository": [
+    "BOT1_RUN_INDEX.json",
+    "BOT1D11O_RUN_INDEX.json"
+  ],
+  "screenshotsIncluded": false,
+  "files": [
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_explorer_s11/REC1.json",
+      "bytes": 368835,
+      "sha256": "d26410ae1da1c98ee832dafc0de8f50fd1fede3fbddc55897082ff6cd8fa6fba"
+    },
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_explorer_s11/RUN.json",
+      "bytes": 94904,
+      "sha256": "23a162acb011b4a1a6aa3afde7736ef97e4cc93de0d704a55ba803d12b707d80"
+    },
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_reader_s11/REC1.json",
+      "bytes": 387231,
+      "sha256": "8a2f3825f32ff2a1272b67c6699791dcd9519ecf7b24654e1961df3954740f13"
+    },
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_reader_s11/RUN.json",
+      "bytes": 126697,
+      "sha256": "20bf4f5d34c8d36552cabfec740a46cdcc8c3c47827bf49164b4af53e3a17d21"
+    },
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_stress_s11/REC1.json",
+      "bytes": 368285,
+      "sha256": "57c4ee8cfb32e4e88c83a1da231c4b6645d36456ef0a9679263a6cd0918ba040"
+    },
+    {
+      "source": "BOT1/BOT1_20261203T182230Z_first_slice_stress_s11/RUN.json",
+      "bytes": 103372,
+      "sha256": "8237c965b3de7840fb6366becfc8959c5ef2adc9d113adf077f5062eafcfc3a1"
+    },
+    {
+      "source": "BOT1/BOT1_RUN_INDEX.json",
+      "bytes": 896,
+      "sha256": "2f62bbdd1d280b4968ac0c2db20d2300867cdaa2f99906e2090b0196b0ebd14b"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182627Z_r01_01_host_positive_control_control/D11C_TRACE.json",
+      "bytes": 972052,
+      "sha256": "3a1a22cc38dbfc3ac614f363fef24a4abdeb67e5832813ebdebe52188633c9eb"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182627Z_r01_01_host_positive_control_control/REC1.json",
+      "bytes": 205104,
+      "sha256": "6922f3d5aaef0a2b6ebfad132958a892011870143ba22928315fb893f781fab5"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182627Z_r01_01_host_positive_control_control/RUN.json",
+      "bytes": 1926,
+      "sha256": "24f549dd716866db15f4b2a662f4663a3701d964f74f6238457a04636c21c46d"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182659Z_r01_02_away_control_control_control/D11C_TRACE.json",
+      "bytes": 905433,
+      "sha256": "08fa5128e760929be91beb86db79541108647aec90781a32409dbd98df9ae32d"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182659Z_r01_02_away_control_control_control/REC1.json",
+      "bytes": 255163,
+      "sha256": "05d2eef5e20719b9dd8c22c83fc9ad3ff58c04e70cba808a984719da12db2160"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182659Z_r01_02_away_control_control_control/RUN.json",
+      "bytes": 2780,
+      "sha256": "ef89bffc6cc5d681a696b99fecdc20e20405a4ae3a81d0a9e256fd39aadeed3d"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182728Z_r01_03_natural_reference_control_control/D11C_TRACE.json",
+      "bytes": 1297801,
+      "sha256": "783a8785a5fd7d9ca99c970cc47491332d727dd0151249be6215430cb5f012e4"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182728Z_r01_03_natural_reference_control_control/REC1.json",
+      "bytes": 313137,
+      "sha256": "d35074038cb72cab75a1f0a0c40a18d5d0d2a545ddcb662109e04893defc233e"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182728Z_r01_03_natural_reference_control_control/RUN.json",
+      "bytes": 3622,
+      "sha256": "4b5243e64c7a5ed08dcf9fd631466f806d2e1c1215c72920da42bb9ac621b167"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182759Z_r01_04_natural_feather_control_control/D11C_TRACE.json",
+      "bytes": 1240909,
+      "sha256": "d849c21d71e28efd04cc7c6c73d12dffa10eba1d6d277cc8c95546ec88cd5f91"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182759Z_r01_04_natural_feather_control_control/REC1.json",
+      "bytes": 306872,
+      "sha256": "9ce0e7ad84be2610866498330ad3aa8de41d01a5a478187ad06277ebf2bba64a"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182759Z_r01_04_natural_feather_control_control/RUN.json",
+      "bytes": 3624,
+      "sha256": "627a673104f342487204d4a1a956accf36237071eb4885896fb6f6db5ef4ca3a"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182830Z_r01_05_natural_brake_tangential_up_c/D11C_TRACE.json",
+      "bytes": 1553716,
+      "sha256": "bcd1d65446a927c1181e1d714db2b26c513545b64f4fd3578bf9180f41be6833"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182830Z_r01_05_natural_brake_tangential_up_c/REC1.json",
+      "bytes": 349067,
+      "sha256": "1975d87be3f0bb3e2b5177892a6a8d45f0cc8840819dce1533c093854fc46117"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182830Z_r01_05_natural_brake_tangential_up_c/RUN.json",
+      "bytes": 3757,
+      "sha256": "0a88321b46c5f8f68616041794959505c37fd7347b38eb54806006268c2bad1c"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182904Z_r01_06_natural_brake_tangential_up_left_ca/D11C_TRACE.json",
+      "bytes": 1509236,
+      "sha256": "3aa9aa56342e0c4d0ee60c6df366d7a7f1abe0d002018bfa3076af6471448efc"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182904Z_r01_06_natural_brake_tangential_up_left_ca/REC1.json",
+      "bytes": 338617,
+      "sha256": "7427d95c6b18420487a332ad377797511ffe19cfaf68170615be6de557d4b450"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182904Z_r01_06_natural_brake_tangential_up_left_ca/RUN.json",
+      "bytes": 3785,
+      "sha256": "a04fcc51d954065a01db928d0999031a2652a58cfc28e8a51ffad3ff5bdd6221"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182937Z_r01_07_natural_brake_tangential_up_right_cd/D11C_TRACE.json",
+      "bytes": 1560915,
+      "sha256": "0b5286797bb4dc7f8ced0fa3b427061c63b62a811051a56ce2dbce031c6623d3"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182937Z_r01_07_natural_brake_tangential_up_right_cd/REC1.json",
+      "bytes": 350989,
+      "sha256": "d7b288f0d333a7c48ae72fca929aaedbe5256de30fb1531269851db466dedcfc"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T182937Z_r01_07_natural_brake_tangential_up_right_cd/RUN.json",
+      "bytes": 3785,
+      "sha256": "7fce6f136c4f67427234e08efe010a6946761a3b85dfa1a3500e9d572129708e"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183010Z_r01_08_natural_brake_neutral_dwell_up_left_ca/D11C_TRACE.json",
+      "bytes": 1572323,
+      "sha256": "a8fc644dde8ed51b8bac70c9cfb02585b57babdf7d11089e8e38ef33e7020c02"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183010Z_r01_08_natural_brake_neutral_dwell_up_left_ca/REC1.json",
+      "bytes": 353114,
+      "sha256": "0fa64cdebb9b234a69f24b1c8e7abf8803d356741349e6bec67fac6b04bb9ca7"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183010Z_r01_08_natural_brake_neutral_dwell_up_left_ca/RUN.json",
+      "bytes": 3777,
+      "sha256": "8cee5959bb9b93d62ec67a4868fa21103c37665fc3f6e956f37bfce7d9965ab6"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183043Z_r01_09_natural_brake_neutral_dwell_up_right_cd/D11C_TRACE.json",
+      "bytes": 1494760,
+      "sha256": "483ad1cf471d1477d4cfccb2ee9cca527597aa4edfdb641304e6094dbfb3a27d"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183043Z_r01_09_natural_brake_neutral_dwell_up_right_cd/REC1.json",
+      "bytes": 345433,
+      "sha256": "8bc22e52e3b23881663f5a352c5ed338e97124f36241fffb5e4aa31980905795"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183043Z_r01_09_natural_brake_neutral_dwell_up_right_cd/RUN.json",
+      "bytes": 3776,
+      "sha256": "5bc7b1e2e9fa0ba41ae937b8e11d69fc5450cf57c266704291e282b5702d88e2"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183118Z_r01_10_natural_brake_neutral_dwell_up_c/D11C_TRACE.json",
+      "bytes": 1521416,
+      "sha256": "3ccd10c21efff61f13d497d4ada2501317caa899def5d7e38bfa83556f5ed958"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183118Z_r01_10_natural_brake_neutral_dwell_up_c/REC1.json",
+      "bytes": 346280,
+      "sha256": "4d6799043cd717de4b26c41fe059a076d3132f25d355d44295a2e7a1dc295273"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183118Z_r01_10_natural_brake_neutral_dwell_up_c/RUN.json",
+      "bytes": 3745,
+      "sha256": "6f4810dade5bc76a70bb051f838cc21d543073bfa69ed03d53af2712561574ee"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183151Z_r02_11_natural_brake_neutral_dwell_up_left_ca/D11C_TRACE.json",
+      "bytes": 1514046,
+      "sha256": "57fb613ee68dc4d49ac60562b38f0985c723c994d0ec9fb6c66696d73a0065df"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183151Z_r02_11_natural_brake_neutral_dwell_up_left_ca/REC1.json",
+      "bytes": 350656,
+      "sha256": "4eede135c4befbaf772b9929332d28451c87851fd71b52c1ab853ad409d450ec"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183151Z_r02_11_natural_brake_neutral_dwell_up_left_ca/RUN.json",
+      "bytes": 3775,
+      "sha256": "bfefc259586ceca49f449433902559289f80c45feeb033db05a7d82f15723f7c"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183225Z_r02_12_natural_brake_neutral_dwell_up_right_cd/D11C_TRACE.json",
+      "bytes": 1608167,
+      "sha256": "0b860e520e9b72a9856e0a4f395237a2832d3be441932505bedb953a9a7cabbc"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183225Z_r02_12_natural_brake_neutral_dwell_up_right_cd/REC1.json",
+      "bytes": 367464,
+      "sha256": "4bd8e42c2fc0a284b831596fed59a40e9a2e4460aadf0546b4e6b13b661aeadb"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183225Z_r02_12_natural_brake_neutral_dwell_up_right_cd/RUN.json",
+      "bytes": 3775,
+      "sha256": "b0a431d17fbbe7fd8db62db0cd7026ff37714e43a033cf8978e8561bff7c860b"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183300Z_r02_13_natural_brake_neutral_dwell_up_c/D11C_TRACE.json",
+      "bytes": 1551153,
+      "sha256": "43283d3e9fd817e53926f808385dc74df7866016b54cf76010300414f77bc451"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183300Z_r02_13_natural_brake_neutral_dwell_up_c/REC1.json",
+      "bytes": 348160,
+      "sha256": "48c219f156f1f2a2fe1362c3a72ba97d2376a7796218472461e36b5629e32c6e"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183300Z_r02_13_natural_brake_neutral_dwell_up_c/RUN.json",
+      "bytes": 3744,
+      "sha256": "10613fefd13138100f82371040cb65bb445aebcbefe505252aebe9907652b459"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183333Z_r02_14_natural_brake_tangential_up_right_cd/D11C_TRACE.json",
+      "bytes": 1641484,
+      "sha256": "4309b7eb47e34bffe67c695d543b54188316162352449874c4601ee3682e8fe5"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183333Z_r02_14_natural_brake_tangential_up_right_cd/REC1.json",
+      "bytes": 363537,
+      "sha256": "0fda124dd878345931d51a5324f9cb49170b7c9da1a19153242e5f3f382bd95f"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183333Z_r02_14_natural_brake_tangential_up_right_cd/RUN.json",
+      "bytes": 3789,
+      "sha256": "8f059d86ad6932ff72617ef0bf3a9f9b3fcea60ef28f31ab7c38339f9234c33b"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183406Z_r02_15_natural_brake_tangential_up_c/D11C_TRACE.json",
+      "bytes": 1498496,
+      "sha256": "d26dad93338167055aef81daa44d58f7a90536276fb483080e5c6127dfa32417"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183406Z_r02_15_natural_brake_tangential_up_c/REC1.json",
+      "bytes": 334448,
+      "sha256": "79d50b355aa4286f4982740e238e81ce371d3dda2563eeffe22e4a4bde6c8734"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183406Z_r02_15_natural_brake_tangential_up_c/RUN.json",
+      "bytes": 3756,
+      "sha256": "7445224033930bb53a6a7e700a586e7de56a7e4664cebcf68e5f6d32bd89a394"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183439Z_r02_16_natural_brake_tangential_up_left_ca/D11C_TRACE.json",
+      "bytes": 1506668,
+      "sha256": "b373681effaf758c16a43054046d4477efb7505ad2a4e2e2644736787d46e563"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183439Z_r02_16_natural_brake_tangential_up_left_ca/REC1.json",
+      "bytes": 349451,
+      "sha256": "f31391937ab69ff2b1e2c0deefac9d1845cf2dcd82182dfa20e4a090d7a7183b"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_20261203T183439Z_r02_16_natural_brake_tangential_up_left_ca/RUN.json",
+      "bytes": 3785,
+      "sha256": "388e7f3f28d967f82c90e8fef2ed6a5e77e378d72d6907662e5e54d3f8b4cc18"
+    },
+    {
+      "source": "BOT1D11O/BOT1D11O_RUN_INDEX.json",
+      "bytes": 7410,
+      "sha256": "3b2c8283fed1282ea22cb29d77fdd8e9b92b10d6e6d05cdcf08d6839e05e35d9"
+    }
+  ]
+}

@@ -126,10 +126,180 @@
     "historicalValidatorRecordedFinding": "GatheringGroundAliveSystem.updateReactiveEncounters hash drift; not reproduced by direct current-source comparison in this checkout."
   },
   "runtimeGameplayRehearsal": {
+    "asOfPublishedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
     "completed": false,
     "fullGameRuntimeSession": false,
     "browserOrDeviceInputSession": false,
     "recordedSeedReplay": false,
     "humanSession": false
+  },
+  "continuationExecution": {
+    "date": "2026-12-03",
+    "preservedPublishedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+    "runtimeSource": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+    "contract": "CURRENT-SILT-FLOW-DEV03C-v1",
+    "environment": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "python": "3.12.10",
+      "playwright": "1.65.3",
+      "browser": "Microsoft Edge, Playwright channel msedge"
+    },
+    "lockfile": {
+      "rawSha256": "140ebe81458d2f8c0f3bc4e369967d08fc02225682a47786a6c476849a0e79d6",
+      "lfNormalizedSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65",
+      "gitContentSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65",
+      "gitBlob": "f90cb4467940e26a50e2636bd4d2ffddbce027a3",
+      "changed": false
+    },
+    "dependencies": {
+      "packages": {
+        "three": "0.179.1",
+        "vite": "7.1.0"
+      },
+      "source": "Previously qualified DEV-03D worktree dependency installation",
+      "materialization": "Ignored node_modules directory junctions in isolated full and sparse DEV-04A worktrees",
+      "cleanNpmCiPerformed": false,
+      "registryOverridePerformed": false
+    },
+    "freshChecks": {
+      "currentContract": {
+        "result": "PASS",
+        "checkedFiles": 17
+      },
+      "contractSelectionTests": {
+        "result": "PASS",
+        "passed": 9,
+        "total": 9
+      },
+      "callbackAuditFixtures": {
+        "result": "PASS",
+        "passed": 18,
+        "total": 18
+      },
+      "callbackAuditSourceScan": "PASS",
+      "dev01Preflight": {
+        "result": "PASS",
+        "passed": 10,
+        "total": 10
+      },
+      "directedLaunchAndSiltFlowInputSuites": {
+        "result": "PASS",
+        "passed": 33,
+        "total": 33,
+        "evidenceType": "deterministic subsystem tests"
+      },
+      "installedRouteHarness": {
+        "result": "PASS",
+        "passed": 9,
+        "total": 9,
+        "evidenceType": "controlled route updates, not full GameRuntime scheduling"
+      },
+      "selectionHarness": {
+        "result": "PASS",
+        "passed": 12,
+        "total": 12,
+        "evidenceType": "controlled route-method fixtures"
+      },
+      "releaseHarness": {
+        "result": "FAIL",
+        "passed": 0,
+        "total": 8,
+        "detail": "Fixture omits constructor-owned returnRoundTrip and unmount collaborators, so prototype calls throw before assertions. No gameplay defect established; no changes made."
+      },
+      "hc031w1Smoke": "PASS",
+      "hc031w1HistoricalValidator": {
+        "result": "FAIL",
+        "firstMethod": "GatheringGroundAliveSystem.updateReactiveEncounters",
+        "detail": "Raw method hashing is line-ending-sensitive; historical contract and validator were unchanged."
+      },
+      "c62": {
+        "result": "EXPECTED HISTORICAL FAILURE",
+        "passed": 8,
+        "total": 9,
+        "finding": "historical_unchanged:src/input/InputSystem.js"
+      },
+      "optionalControllerPulseValidator": {
+        "result": "BLOCKED",
+        "missingDependency": "src/morph/SignalChorusArrivalSystem.js"
+      }
+    },
+    "fullSparseBuild": {
+      "result": "PASS",
+      "filesEach": 541,
+      "bytesEach": 5536183,
+      "manifestDigest": "5429b1d6d2cae95685dd773c1e3fb4cdec3b2ab72462792b16cb2794acd61c75",
+      "manifestDefinition": "SHA-256 of sorted path, byte-size, and per-file SHA-256 rows",
+      "seconds": {
+        "full": 51.18,
+        "sparse": 53.80
+      }
+    },
+    "browserRuns": {
+      "runtimeBrowserExecution": {
+        "fullGameRuntimeSession": true,
+        "browserInputSession": true,
+        "completeSiltFlowPlayerLoop": false,
+        "humanSession": false
+      },
+      "bot1": {
+        "result": "3/3 REC1 captures; surface baseline only",
+        "profiles": [
+          "explorer",
+          "reader",
+          "stress"
+        ],
+        "seed": 11,
+        "requestedSecondsPerRun": 25,
+        "rec1Events": {
+          "explorer": 275,
+          "reader": 276,
+          "stress": 344
+        },
+        "droppedEventDetails": 0,
+        "pageErrors": 0,
+        "finalCell": "CELL_MEMBRANE_NURSERY_001",
+        "siltRouteDecisions": 0,
+        "indexPath": "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+        "indexSha256": "2f62bbdd1d280b4968ac0c2db20d2300867cdaa2f99906e2090b0196b0ebd14b"
+      },
+      "d11o": {
+        "result": "16/16 recorder captures across two rounds; focused attachment/contact experiment",
+        "rec1Events": 3133,
+        "droppedEventDetails": 0,
+        "runnerErrors": 0,
+        "sampledSupportPreconditionsMet": 12,
+        "predeclaredReleaseInputsAttempted": 12,
+        "detachReasons": {
+          "deliberate_away_input": 9,
+          "none": 3
+        },
+        "siltRouteDecisions": 0,
+        "siltTrajectoryOutcome": "none",
+        "indexPath": "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+        "indexSha256": "3b2c8283fed1282ea22cb29d77fdd8e9b92b10d6e6d05cdcf08d6839e05e35d9"
+      },
+      "rawJsonReceiptManifest": {
+        "path": "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json",
+        "jsonFiles": 56,
+        "sha256": "dd71b2c39ad7014f6edddb74026c70b93c3dfb1715ea32d85b388a4d902db101",
+        "screenshotsCommitted": false
+      },
+      "completeSiltFlowPlayerLoop": false,
+      "humanSession": false
+    },
+    "historicalValidatorLineEndingAnalysis": {
+      "resolvedDiagnosticDifference": true,
+      "windowsConfig": "core.autocrlf=true",
+      "windowsFirstFailure": "GatheringGroundAliveSystem.updateReactiveEncounters",
+      "linuxReportedFailure": "TargetingSystem.scoreCandidate",
+      "targetingRawSha256": "1b87020e55c244ceac7aafe556ba8cac4c4882758dac0dd7f1c746fbd34e0c00",
+      "targetingLfNormalizedExpectedSha256": "731cf308531882f12cd70c8273d2901cae4af27d24614746b9626e9030b946d3",
+      "allEightLfNormalizedMethodHashesMatch": true,
+      "historicalContractChanged": false,
+      "historicalValidatorChanged": false
+    },
+    "qualificationDisposition": "Silt-flow integration remains open; stop for Director review. Do not initiate human testing or DEV-04B."
   }
 }

@@ -14,7 +14,7 @@
     },
     {
       "path": "docs/planning/dev-04a/BOT-RECEIPTS.json",
-      "purpose": "Fresh command outcomes and clearly labeled prior accepted evidence."
+      "purpose": "Initial blocker evidence and additive Windows continuation qualification and bot receipts."
     },
     {
       "path": "docs/planning/dev-04a/OWNERSHIP-MAP.md",
@@ -31,6 +31,18 @@
     {
       "path": "docs/planning/dev-04a/CHANGED-FILES.json",
       "purpose": "Manifest of this documentation-only candidate; does not include itself."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+      "purpose": "Index of three real-game Edge BOT1 surface-input sessions."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+      "purpose": "Index of the repeated focused D11O attachment/contact browser matrix."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json",
+      "purpose": "SHA-256 and size manifest for 56 raw browser-run JSON receipts."
     }
   ],
   "notChanged": [

@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-03T18:24:48.546+00:00",
+  "resultType": "browser controller exercise, NOT computer-vision proof",
+  "url": "http://127.0.0.1:5173/?flow=1",
+  "sessionTag": "20261203T182230Z",
+  "evidenceKind": "REAL_GAME_BROWSER",
+  "inputProfiles": [
+    "explorer",
+    "reader",
+    "stress"
+  ],
+  "seeds": [
+    11
+  ],
+  "runs": [
+    {
+      "runId": "BOT1_20261203T182230Z_first_slice_explorer_s11",
+      "status": "CAPTURED",
+      "events": 275,
+      "elapsed": 44.62,
+      "errors": []
+    },
+    {
+      "runId": "BOT1_20261203T182230Z_first_slice_reader_s11",
+      "status": "CAPTURED",
+      "events": 276,
+      "elapsed": 37.44,
+      "errors": []
+    },
+    {
+      "runId": "BOT1_20261203T182230Z_first_slice_stress_s11",
+      "status": "CAPTURED",
+      "events": 344,
+      "elapsed": 37.12,
+      "errors": []
+    }
+  ]
+}

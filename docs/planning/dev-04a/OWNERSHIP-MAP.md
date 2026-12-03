@@ -35,3 +35,7 @@ This is a source-based ownership map, not a claim that the flow was observed in 
 - Interruption, remount, context changes, stale aim, and held-generation changes need live confirmation that charge, trajectory, reserve, and ordinary movement return coherently.
 - Launch trajectory, contact geometry, territory receipt, and visual cues must be checked together; subsystem success alone does not establish presentation/runtime agreement.
 - Telemetry is an observer. Do not treat a telemetry snapshot or synthetic call as proof that a player-facing transition occurred.
+
+## Continuation runtime observation boundary
+
+The fresh BOT1 Edge sessions exercised real browser input and recorded ordinary movement/ability events at `CELL_MEMBRANE_NURSERY_001`; they did not enter the Silt route. The D11O sessions used the existing focused debug start and captured attachment/contact owner frames in the Silt cell, but their REC1 summaries contained zero Silt route decisions and no Silt trajectory outcome. Consequently, this execution does not verify the live ownership handoffs among `InputSystem`, `TargetingSystem`, `SiltPressureRouteSystem`, `CoreRadialPerformanceSystem`, `CoreFlowSystem`, territory expansion, and `GameRuntime`. The map above remains source-derived; no runtime ownership conflict or resolution is inferred.
