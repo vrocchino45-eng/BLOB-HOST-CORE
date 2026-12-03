@@ -1,36 +1,34 @@
 import {SiltPressureRouteSystem} from './src/routes/SiltPressureRouteSystem.js';
+import * as THREE from 'three';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {SiltGripAuthority} from './src/contact/SiltGripAuthority.js';
 import {SiltCompressionContact} from './src/contact/SiltCompressionContact.js';
-import {SiltPlateSeat} from './src/contact/SiltPlateSeat.js';
-import {SiltTrajectoryMemory} from './src/contact/SiltTrajectoryMemory.js';
 import {MaterialIdentityLedger} from './src/ecology/MaterialIdentityLedger.js';
 import {HostConnectionReceiptLedger} from './src/core/HostConnectionReceiptLedger.js';
 const source=readFileSync(new URL('./src/routes/SiltPressureRouteSystem.js',import.meta.url),'utf8');
-const methods={updateSiltGrip:SiltPressureRouteSystem.prototype.updateSiltGrip,
- flushHeldAbsorbMotion:SiltPressureRouteSystem.prototype.flushHeldAbsorbMotion,
- recordSiltDecision:SiltPressureRouteSystem.prototype.recordSiltDecision,
- onRuntimeUnmount:SiltPressureRouteSystem.prototype.onRuntimeUnmount};
 const checks=[];function check(name,fn){try{fn();checks.push({name,status:'PASS'});}catch(e){checks.push({name,status:'FAIL',error:String(e.stack||e)});}}
 function fixture({imprint=false}={}){
- const id='silt-grain-01',unit={id,phase:'settled',mass:1};
- const r={...methods,elapsed:10,transactionSequence:0,transactionTrace:[],siltGrip:new SiltGripAuthority(),
-  siltContact:new SiltCompressionContact({position:[0,0,0]}),siltPlateSeat:new SiltPlateSeat(),
-  siltTrajectory:new SiltTrajectoryMemory(),hostConnectionReceiptLedger:new HostConnectionReceiptLedger(),
-  materialIdentity:new MaterialIdentityLedger({originRegion:'silt',originSignature:'fixture'}),
-  livingCycle:{active:true,units:[unit]},camera:null,heldAbsorbReportDistance:0,heldAbsorbReportSeconds:0,
-  heldAbsorbId:null,siltAimLockedId:id,heldPulsePending:false,active:true,
-  siltSeatVisualStartedAt:null,siltGripLocalOffset:{length:()=>.5},
-  setVisible(v){this.fixtureVisible=v;},publish(f,v){this.fixturePublished=v;}};
+ const id='silt-grain-01',unit={id,generation:1,phase:'settled',mass:1};
+ const f={frame:1,activeHostId:'host-fixture',activeCellId:'CELL_SILT_PRESSURE_ROUTE_001',
+  runtimeSimulationSubstepIndex:0,input:{stabilizeHeld:false},
+  firstSliceRuntimeMount:{activeRuntimeCellId:'CELL_SILT_PRESSURE_ROUTE_001',mountSequence:1,
+   activeSystemIds:['siltPressureRouteSystem']},
+  inspectionCamera:{active:false,coreWorkActive:false},tightInspectionCamera:{active:false,coreWorkActive:false},
+  statusPage:{open:false},siltMaterialAim:{candidateId:'silt-grain-02'}};
+ const r=new SiltPressureRouteSystem({recipeDataSystem:{},scene:new THREE.Scene(),
+  playerRoot:new THREE.Object3D(),frameState:f,camera:null,
+  hostConnectionReceiptLedger:new HostConnectionReceiptLedger()});
+ r.elapsed=10;r.materialIdentity=new MaterialIdentityLedger({originRegion:'silt',originSignature:'fixture'});
+ r.siltContact=new SiltCompressionContact({position:[0,0,0]});
+ r.livingCycle={active:true,units:[unit]};r.siltAimLockedId=id;r.active=true;
+ r.setVisible=function(v){this.fixtureVisible=v;};
+ r.publish=function(frameState,visible){this.fixturePublished=visible;};
  r.materialIdentity.register({id,mass:1});r.materialIdentity.transfer(id,'grip','individual');
  assert.equal(r.siltGrip.tryGrip({unit,unitPosition:[.2,.1,0],corePosition:[0,0,0],stabilizeHeld:true,aPressed:true}),true);
  r.siltTrajectory.beginHold(id,r.siltGrip.position);
  if(imprint)for(let i=0;i<2;i++)r.siltContact.update({dt:0,heldId:id,heldPosition:r.siltGrip.position,
   corePosition:[0,0,0],braceHeld:true,bracedPulse:true});
- const f={frame:1,activeCellId:'CELL_SILT_PRESSURE_ROUTE_001',input:{stabilizeHeld:false},
-  siltMaterialAim:{candidateId:'silt-grain-02'}};
  return {r,f,id};
 }
 check('Free deliberate release preserves held ID and creates one Host observation',()=>{
@@ -77,7 +75,22 @@ check('Unmount repairs stale grip ledger owners within the same ledger only',()=
  const {r,f}=fixture();r.materialIdentity.register({id:'silt-grain-02',mass:1});r.materialIdentity.transfer('silt-grain-02','grip','individual');
  r.onRuntimeUnmount(f);assert.ok([...r.materialIdentity.records.values()].every(e=>e.owner==='environment'));assert.equal(r.materialIdentity.totalMass(),2);
 });
-const report={pass:'SILT-RELEASE-INTEGRATION1',scope:'full production route module import and real prototype methods with real helpers; controlled release/unmount fixtures; presentation callbacks stubbed',
+check('Mismatched held-generation charge is rejected without releasing the grain',()=>{
+ const {r,f,id}=fixture();const unit=r.livingCycle.units[0];
+ const step={hostId:f.activeHostId,cellId:f.activeCellId,mountSequence:1,frame:f.frame,substep:f.runtimeSimulationSubstepIndex};
+ f.input={stabilizeHeld:true,pulseHeld:true,pulsePressed:false,
+  siltLaunchCharge:{...step,unitId:id,generation:unit.generation+1,sequence:1,
+   validCharge:true,charge01:.75,commitPressed:true}};
+ f.targeting={active:true,targetId:'silt_porosity_shelf',attentionActive:true,
+  attentionTargetId:'silt_porosity_shelf',siltLaunchAim:{...step,direction:[0,0,1]}};
+ const rejection=r.readMaterialLaunch(f,unit);
+ assert.equal(rejection.ready,false);assert.equal(rejection.validCharge,false);
+ assert.equal(rejection.rejectionReason,'charge_unavailable');
+ r.updateSiltGrip(f,.05);
+ assert.equal(r.siltGrip.heldId,id);assert.equal(r.siltTrajectory.free.has(id),false);
+ assert.equal(r.hostConnectionReceiptLedger.acceptedTotal,0);assert.equal(r.lastMaterialLaunch,null);
+});
+const report={pass:'SILT-RELEASE-INTEGRATION1',scope:'production route constructor and prototype methods with constructor-owned dependencies and real helper ledgers; controlled release/unmount fixtures; presentation callbacks stubbed',
  sourceRouteSHA256:createHash('sha256').update(source).digest('hex'),checks,
  summary:{passed:checks.filter(c=>c.status==='PASS').length,failed:checks.filter(c=>c.status==='FAIL').length},
  notVerified:['camera-based acquisition or seated extraction','full update scheduling and post-grip ledger reconciliation','actual authored recipe and geometry','live controls, camera, audio, feel','intermittent disappearance']};

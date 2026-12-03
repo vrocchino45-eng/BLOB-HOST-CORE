@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "assignment": "DEV-04A-Continuation-2",
+  "integrity": "SHA-256 of raw file bytes; paths are repository-relative",
+  "runs": [
+    {
+      "runId": "DEV04A-SA1_debug_s4105_20261203T191420Z",
+      "classification": "exploratory_iteration",
+      "scenario": "debug",
+      "seed": 4105,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "SCENARIO_STOPPED_AT_BOUNDED_POLICY",
+      "stopReason": "no_eligible_candidate_observed",
+      "verifiedCycles": 0,
+      "actionCount": 6,
+      "rec1FinalEventCount": 228,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/debug-start.png",
+          "bytes": 228982,
+          "sha256": "819b3ae7f657781ac7605d7bea680a6d1fe55af8d666a459c17415ff13e7eaf3"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/end.png",
+          "bytes": 243880,
+          "sha256": "4352e534531d0e419dfb3f44c15891b3e215d6ca86663c7f8283018a0da4b1aa"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/REC1-01-baseline.json",
+          "bytes": 74118,
+          "sha256": "0c5175081986fbf26b67e3396abd378ce67edf9ac6c5c95df359cb116cace883"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/REC1-02-final.json",
+          "bytes": 291374,
+          "sha256": "d2ae818971f7bbc92fe61b20e854ce625fcdda4b2032db095c178783ee649015"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/RUN.json",
+          "bytes": 592624,
+          "sha256": "6bb979d368bf775755e395bb9be41b713f6ea177a7274ebc165488e6d2bd7751"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/start.png",
+          "bytes": 135718,
+          "sha256": "855d314f0b366dedc31af07854790431d7d8326b765582cdf5067a9a7c649bb0"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_debug_s4106_20261203T204335Z",
+      "classification": "exploratory_iteration",
+      "scenario": "debug",
+      "seed": 4106,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "SCENARIO_STOPPED_AT_BOUNDED_POLICY",
+      "stopReason": "no_eligible_candidate_observed",
+      "verifiedCycles": 0,
+      "actionCount": 11,
+      "rec1FinalEventCount": 393,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/debug-start.png",
+          "bytes": 224119,
+          "sha256": "434ce024fb0b3495f4f75daa5adc265ff9364f0999ece0a87b39167a723fcec4"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/end.png",
+          "bytes": 245542,
+          "sha256": "1e8a0d8bd8047f2486d884b1694f91998f442f924eaa750d7b33f2e155486160"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/REC1-01-baseline.json",
+          "bytes": 74116,
+          "sha256": "d83dcda45204f2dd1d764378d392195ee6cebf6d92231f4794240c62a5ad9b61"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/REC1-02-final.json",
+          "bytes": 487349,
+          "sha256": "ce6eebea24ead237da4688503614cbd46113234a4d0d0220e0d3f6954fc66da7"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/RUN.json",
+          "bytes": 1182055,
+          "sha256": "87c2ca31128cb39b6b14c35d7dd8c7e61242c89ae09e381e35db0989e96017bd"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/start.png",
+          "bytes": 135686,
+          "sha256": "aa741619bf361e79740cca1cabffa6d9657ee0a3fd4dcefbd7300e3c171898b4"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_debug_s4107_20261203T204801Z",
+      "classification": "exploratory_iteration",
+      "scenario": "debug",
+      "seed": 4107,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "SCENARIO_STOPPED_AT_BOUNDED_POLICY",
+      "stopReason": "no_eligible_candidate_observed",
+      "verifiedCycles": 0,
+      "actionCount": 11,
+      "rec1FinalEventCount": 374,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/debug-start.png",
+          "bytes": 224837,
+          "sha256": "5ec3a15a6226497a2841d4d0269b1b83b738e5123518bbb25c33031b5ec2cf2a"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/end.png",
+          "bytes": 246325,
+          "sha256": "66942e732554d8d3d4d92baad99d80934364dfa86ee37879b22d654939968275"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/REC1-01-baseline.json",
+          "bytes": 74111,
+          "sha256": "d14433b54ffff9ca581ac62239599e389d9526768bcaf92bf54034d6c8aa8270"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/REC1-02-final.json",
+          "bytes": 459301,
+          "sha256": "1b16d6dce67d9e1e06cdab49ae8c6d7eb30731c8406ec87f0bfee60144a03260"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/RUN.json",
+          "bytes": 270039,
+          "sha256": "381c6b2a47dbf31b0a0da0f797f3daf91851236b304c5aa14689b8ad3c3e10ba"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/start.png",
+          "bytes": 135704,
+          "sha256": "2878e19ccb5fa48d827d3f2d5fb5a71228889a958fb3ea0e8ad79542ec08ef46"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_debug_s4107_20261203T205441Z",
+      "classification": "final_debug_assisted_attempt",
+      "scenario": "debug",
+      "seed": 4107,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "SCENARIO_STOPPED_AT_BOUNDED_POLICY",
+      "stopReason": "no_eligible_candidate_observed",
+      "verifiedCycles": 0,
+      "actionCount": 11,
+      "rec1FinalEventCount": 363,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/debug-start.png",
+          "bytes": 224267,
+          "sha256": "64965314d8235ea6e05f01adfd3a662cf60e4c241a40720dfb56cdf8bf19e537"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/end.png",
+          "bytes": 242700,
+          "sha256": "4ae0c58207cee2e835dc7b667c7e47ef1992622c6904fe2af10dc903d77919da"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/REC1-01-baseline.json",
+          "bytes": 74112,
+          "sha256": "05e52322a13bbbc3643b41fd2c10cb8b8ed82bfb925335ad7f4a223aa6c9f962"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/REC1-02-final.json",
+          "bytes": 443813,
+          "sha256": "71af579ff4d1c2bb45664bd8fcb6fad2ea5e7087dc7e9bb0bca235ad93155736"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/RUN.json",
+          "bytes": 225355,
+          "sha256": "fa6ca7d169933a0dd7217ec4dc4280b9e12e60441f316635b9525990d9c92765"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/start.png",
+          "bytes": 135686,
+          "sha256": "9b6599d448337f9c32a915cece01321115d32717880c90ae1afef4122c764825"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_natural_s4104_20261203T191234Z",
+      "classification": "exploratory_iteration",
+      "scenario": "natural",
+      "seed": 4104,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "NATURAL_ROUTE_NOT_REACHED_WITHIN_BOUND",
+      "stopReason": null,
+      "verifiedCycles": 0,
+      "actionCount": 21,
+      "rec1FinalEventCount": 617,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/end.png",
+          "bytes": 220668,
+          "sha256": "e2aa8de9a815302eded6e1318985da5adb579f68c9851c44aad078be3c83e33d"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/REC1-01-baseline.json",
+          "bytes": 74112,
+          "sha256": "ff8fb4734f4eea7320227daa526b498a9c53e8417377cf5a3ac7d31d61230392"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/REC1-02-final.json",
+          "bytes": 675299,
+          "sha256": "d8cf3d197729120835386bc229dbf3d9bc032990235cab3d193b216ca42cbaa3"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/RUN.json",
+          "bytes": 1992054,
+          "sha256": "b88cc53bfd6d47ccc25567eca93e1cbc645d6ac9f80a525cea869dec9e0d504e"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/start.png",
+          "bytes": 135708,
+          "sha256": "d8a1c18ecd759379e5cd4b9733403f1053981d7175eac068b1b57d3b673b01d6"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_natural_s4104_20261203T204946Z",
+      "classification": "exploratory_iteration",
+      "scenario": "natural",
+      "seed": 4104,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "NATURAL_ROUTE_NOT_REACHED_WITHIN_BOUND",
+      "stopReason": null,
+      "verifiedCycles": 0,
+      "actionCount": 24,
+      "rec1FinalEventCount": 660,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/end.png",
+          "bytes": 208782,
+          "sha256": "0cb9abffd68fb5ea0df835a62e4f5d7cc74f133e24301503be9d96fecf7afb71"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/REC1-01-baseline.json",
+          "bytes": 74112,
+          "sha256": "96d01b1e7941b5c4e6f9e7df6e8a477ce9001c8ed386d0da89b709c1fa623678"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/REC1-02-final.json",
+          "bytes": 703726,
+          "sha256": "fa314dc0e400d23f76d27548317e2930c40b93fe1a36f321e9fe5de93b5c045b"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/RUN.json",
+          "bytes": 419749,
+          "sha256": "54185bae1b72503f71a9a6e0c4498e1dca41c536ffa153f5ab1e178d421693ce"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/start.png",
+          "bytes": 135707,
+          "sha256": "0cf0fb1c108bb16bdeaaf46d7661c49dbd678d8e90e88f7df826a3035e95f4e1"
+        }
+      ]
+    },
+    {
+      "runId": "DEV04A-SA1_natural_s4104_20261203T205312Z",
+      "classification": "final_natural_route_attempt",
+      "scenario": "natural",
+      "seed": 4104,
+      "browserBuildId": "HC-031W1",
+      "browserBuildMatchesContract": false,
+      "status": "NATURAL_ROUTE_NOT_REACHED_WITHIN_BOUND",
+      "stopReason": null,
+      "verifiedCycles": 0,
+      "actionCount": 27,
+      "rec1FinalEventCount": 686,
+      "pageErrors": [],
+      "files": [
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/end.png",
+          "bytes": 214199,
+          "sha256": "c36c15c50f4a8440305dbf852acee043b7e57d8259ec34e84a91dc1e311dbb66"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/REC1-01-baseline.json",
+          "bytes": 74115,
+          "sha256": "5c6939423f05073da4395f72d5dae758b9f4bf747d4614e6d612fead19a2f489"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/REC1-02-final.json",
+          "bytes": 712273,
+          "sha256": "f594d625acc659b0ccafe0c7019c797193f5b540ae068d660786146c46d3630d"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/RUN.json",
+          "bytes": 210513,
+          "sha256": "e373fe85bc9982b2b804463a7205775f9e3efdaa77827e8b019aa33e758bff24"
+        },
+        {
+          "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/start.png",
+          "bytes": 135699,
+          "sha256": "a6dfc28805b084ed0cb4bad7e9851c980290a2cd0e688e93d1823b133f7066d5"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runDirectories": 7,
+    "files": 39,
+    "bytes": 12658529,
+    "exploratoryRuns": 5,
+    "finalRuns": 2
+  }
+}

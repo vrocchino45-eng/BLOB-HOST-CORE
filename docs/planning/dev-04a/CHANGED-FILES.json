@@ -1,55 +1,292 @@
 {
-  "schemaVersion": 1,
-  "assignment": "DEV-04A",
+  "schemaVersion": 2,
+  "assignment": "DEV-04A Continuation 2",
+  "baselineCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+  "candidateBaseCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
   "runtimeChanges": false,
+  "testHarnessChanges": true,
   "configurationOrLockfileChanges": false,
+  "manifestExcludesSelf": true,
   "files": [
     {
-      "path": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
-      "purpose": "Disposition, verified references, results, blockers, and Director follow-up."
+      "path": "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/silt_state_aware_browser.py",
+      "changeType": "added",
+      "purpose": "Playwright state-aware browser runner reusing BOT1, D11O, F8 Census, and REC1."
     },
     {
-      "path": "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
-      "purpose": "Fourteen-scenario matrix separating fresh evidence, prior unit receipts, and runtime gaps."
+      "path": "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/state_aware_cycle.py",
+      "changeType": "added",
+      "purpose": "Observation parsing, bounded scenario policy, and state/receipt-based acceptance evaluators."
+    },
+    {
+      "path": "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/test_state_aware_cycle.py",
+      "changeType": "added",
+      "purpose": "Focused state-aware policy/evaluator regression tests."
+    },
+    {
+      "path": "SILT_RELEASE_INTEGRATION1.mjs",
+      "changeType": "modified",
+      "purpose": "Repaired test-only release fixture using the production constructor and constructor-owned collaborators; retained eight original assertions and added a negative generation case."
     },
     {
       "path": "docs/planning/dev-04a/BOT-RECEIPTS.json",
-      "purpose": "Initial blocker evidence and additive Windows continuation qualification and bot receipts."
+      "changeType": "modified",
+      "purpose": "Qualification, fixture, browser-run, build, and resource receipts."
     },
     {
-      "path": "docs/planning/dev-04a/OWNERSHIP-MAP.md",
-      "purpose": "Source-based event-flow and system-ownership boundaries."
-    },
-    {
-      "path": "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
-      "purpose": "Available instrumentation, absence of runtime measurements, and interpretation boundaries."
+      "path": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "changeType": "modified",
+      "purpose": "DEV-04A Director report with initial blocker snapshot and Continuation 2 results."
     },
     {
       "path": "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
-      "purpose": "Draft launch and observation package explicitly not authorized to run."
+      "changeType": "modified",
+      "purpose": "Human rehearsal instructions and explicit not-authorized/readiness blockers."
     },
     {
-      "path": "docs/planning/dev-04a/CHANGED-FILES.json",
-      "purpose": "Manifest of this documentation-only candidate; does not include itself."
+      "path": "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+      "changeType": "modified",
+      "purpose": "Source ownership map and test-bot responsibility boundaries."
     },
     {
-      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
-      "purpose": "Index of three real-game Edge BOT1 surface-input sessions."
+      "path": "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+      "changeType": "modified",
+      "purpose": "Build and uncontrolled browser resource observations with limitations."
     },
     {
-      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
-      "purpose": "Index of the repeated focused D11O attachment/contact browser matrix."
+      "path": "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+      "changeType": "modified",
+      "purpose": "Fourteen-scenario matrix separating subsystem, browser, debug-assisted, and unqualified evidence."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+      "changeType": "added",
+      "purpose": "Raw-byte SHA-256 index of all state-aware browser receipts and screenshots."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/debug-start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/end.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4105_20261203T191420Z/start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/debug-start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/end.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4106_20261203T204335Z/start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/debug-start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/end.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T204801Z/start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/debug-start.png",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/end.png",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_debug_s4107_20261203T205441Z/start.png",
+      "changeType": "added",
+      "purpose": "Final debug-assisted attempt evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/end.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T191234Z/start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/end.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T204946Z/start.png",
+      "changeType": "added",
+      "purpose": "Preserved exploratory state-aware browser iteration evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/REC1-01-baseline.json",
+      "changeType": "added",
+      "purpose": "Final natural-route attempt evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/REC1-02-final.json",
+      "changeType": "added",
+      "purpose": "Final natural-route attempt evidence. REC1 telemetry export."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/RUN.json",
+      "changeType": "added",
+      "purpose": "Final natural-route attempt evidence. Includes decisions, inputs, observations, and execution classification."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/end.png",
+      "changeType": "added",
+      "purpose": "Final natural-route attempt evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/DEV04A-SA1_natural_s4104_20261203T205312Z/start.png",
+      "changeType": "added",
+      "purpose": "Final natural-route attempt evidence. Screenshot artifact."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json",
+      "changeType": "added",
+      "purpose": "Fresh nine-check repaired release fixture result."
     },
     {
       "path": "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json",
-      "purpose": "SHA-256 and size manifest for 56 raw browser-run JSON receipts."
+      "changeType": "modified",
+      "purpose": "Preserved Continuation 1 browser receipt/index evidence."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
+      "changeType": "modified",
+      "purpose": "Preserved Continuation 1 browser receipt/index evidence."
+    },
+    {
+      "path": "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
+      "changeType": "modified",
+      "purpose": "Preserved Continuation 1 browser receipt/index evidence."
     }
   ],
   "notChanged": [
-    "Runtime source and gameplay",
-    "Current or historical contract files and validators",
+    "Production gameplay/runtime implementations",
+    "Current and historical contracts or validators",
     "package.json and package-lock.json",
     "CI configuration",
-    "Original checkout and protected refs"
-  ]
+    "Protected refs",
+    "Original checkout and its branch",
+    "Historical evidence at or before the preserved blocker commit"
+  ],
+  "qualificationBoundary": "Test-only work and partial browser evidence; full directed Silt-flow player-loop qualification was not achieved."
 }

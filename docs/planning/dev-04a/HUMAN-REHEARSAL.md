@@ -59,14 +59,16 @@ The source state model distinguishes hidden/open/candidate/locked material aim, 
 
 ## Limitations
 
-- No full gameplay bot run, recorded-seed replay, or human observation exists for DEV-04A.
+- No complete directed Silt-flow player-loop bot run, repeated valid cycle, recorded-seed player-loop replay, or human observation exists for DEV-04A. Partial browser sessions are documented in the continuation receipts.
 - Deterministic unit tests and controlled-position harnesses are not live gameplay.
 - The controller-pulse optional validator is blocked and its `SignalChorusArrivalSystem` import target is missing.
 - No fresh CPU/memory or session-stability data exists.
 - Human assessment is required for intentionality, responsiveness, readability, and feel; mechanical receipts cannot substitute.
 
-## Windows continuation readiness — not authorized to run
+## Windows automated execution status — human rehearsal not authorized
 
 The earlier environment blocker is resolved for isolated automated execution: the accepted Node `22.23.5`, npm `10.9.9`, and Python `3.12.10` tools were recovered, and the existing qualified `three@0.179.1` / `vite@7.1.0` dependency tree was reused without modifying the lockfile. The isolated Vite page started successfully at `http://127.0.0.1:5173/?flow=1`; fresh Edge BOT1 and D11O receipts are summarized in the continuation report.
 
-This only establishes local launch readiness. The complete directed Silt-flow loop remains unqualified, the controller-pulse validator remains blocked, and no human playtest is authorized. Keep the 25-minute maximum, normal surface start, separate labeling of debug warps, and all existing stop conditions. Do not invite participants or run this draft before Director approval.
+Continuation 2 added a bounded state-aware natural-route attempt and a separately classified debug-assisted approach. Neither observed an eligible candidate or held grain, and both browser sessions reported build label `HC-031W1` rather than the authorized contract build `HC-SILT-DEV03C`. This does not establish current-contract player-loop readiness. The controller-pulse validator remains blocked, and no human playtest is authorized.
+
+If a later Director-approved human run is authorized, first resolve the browser build identity mismatch and rerun required checks against the exact authorized source/contract. Retain the 25-minute maximum, normal surface start, separate labeling of debug warps, and all existing stop conditions. Do not invite participants or run this draft before explicit Director approval.

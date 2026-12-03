@@ -300,6 +300,174 @@
       "historicalContractChanged": false,
       "historicalValidatorChanged": false
     },
-    "qualificationDisposition": "Silt-flow integration remains open; stop for Director review. Do not initiate human testing or DEV-04B."
+    "qualificationDisposition": "Silt-flow integration remains open; stop for Director review. Do not initiate human testing or DEV-04B.",
+    "directedBotQualification": {
+      "candidateBaseCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+      "runtimeSource": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+      "contract": "CURRENT-SILT-FLOW-DEV03C-v1",
+      "contractBuildId": "HC-SILT-DEV03C",
+      "environment": {
+        "node": "22.23.5",
+        "npm": "10.9.9",
+        "python": "3.12.10",
+        "playwright": "1.65.3",
+        "browser": "Microsoft Edge via Playwright msedge channel"
+      },
+      "implementation": {
+        "architecture": [
+          "ObservationAdapter reads HUD and the existing F8 World Object Census; telemetry is recorded for evidence and resource observation, not used as a decision-state mutation path.",
+          "InputAdapter sends bounded Playwright keyboard events through existing browser input handling.",
+          "ScenarioPolicy replans from observations and caps execution at three cycles, four camera scans, and two acquisition retries.",
+          "AcceptanceEvaluator distinguishes attempted input from observed state change and requires exactly one authoritative REC1 launch receipt with matching ID and generation.",
+          "Evidence recorder saves action, objective, input, before/after state, failure classification, REC1 exports, and screenshots."
+        ],
+        "reusedComponents": [
+          "BOT1 ReaderPolicy for visible surface objectives",
+          "D11O predeclared approach policy for focused debug-assisted movement",
+          "Existing F8 World Object Census",
+          "Existing REC1 observation/export"
+        ],
+        "newFiles": [
+          "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/state_aware_cycle.py",
+          "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/silt_state_aware_browser.py",
+          "BLOB_BOT1_REAL_INPUT_HARNESS/scripts/test_state_aware_cycle.py"
+        ],
+        "controllerPathQualified": false,
+        "directRuntimeStateMutation": false
+      },
+      "freshChecks": {
+        "stateAwarePolicyAndEvaluator": {
+          "result": "PASS",
+          "passed": 10,
+          "total": 10
+        },
+        "releaseFixture": {
+          "result": "PASS",
+          "passed": 9,
+          "total": 9,
+          "originalAssertionsPreserved": 8,
+          "negativeCasesAdded": [
+            "Mismatched held-generation charge is rejected without releasing the grain."
+          ],
+          "reportPath": "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json",
+          "reportSha256": "0088ed163c121a5ad89a9be9d25a489ae3464f7a8dcd80548ba245c9b905f44f",
+          "reportHashBasis": "Git content SHA-256 (LF-normalized file bytes)"
+        },
+        "directedLaunchAndSiltFlowInputSubsystemSuites": {
+          "result": "PASS",
+          "passed": 33,
+          "total": 33,
+          "evidenceType": "deterministic subsystem tests; not live gameplay"
+        },
+        "contractSelectionAndCallbackAuditTests": {
+          "result": "PASS",
+          "passed": 27,
+          "total": 27,
+          "evidenceType": "9 contract selection/provenance tests plus 18 callback-audit tests"
+        },
+        "dev01WorkflowPreflight": {
+          "result": "PASS",
+          "passed": 10,
+          "total": 10,
+          "python": "3.12.10"
+        },
+        "currentContractValidator": {
+          "result": "PASS",
+          "checkedFiles": 17,
+          "contract": "CURRENT-SILT-FLOW-DEV03C-v1",
+          "buildId": "HC-SILT-DEV03C",
+          "sourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5"
+        },
+        "fullSparseProductionBuilds": {
+          "result": "PASS",
+          "filesEach": 541,
+          "bytesEach": 5536183,
+          "node": "22.23.5",
+          "npm": "10.9.9",
+          "fullSeconds": 61.05,
+          "sparseSeconds": 52.16,
+          "fullVsSparsePathSizeSha256Identical": true,
+          "fullMatchesAcceptedDev03dFullManifest": true,
+          "sparseMatchesAcceptedDev03dSparseManifest": true,
+          "comparisonMethod": "Exact path-keyed equality of every output path, byte size, and per-file SHA-256.",
+          "existingViteLargeChunkAdvisory": true
+        }
+      },
+      "browserRuns": {
+        "natural": {
+          "runId": "DEV04A-SA1_natural_s4104_20261203T205312Z",
+          "seed": 4104,
+          "classification": "natural_player_route_with_diagnostic_observation",
+          "browserBuildId": "HC-031W1",
+          "browserBuildMatchesContract": false,
+          "status": "NATURAL_ROUTE_NOT_REACHED_WITHIN_BOUND",
+          "actions": 27,
+          "rec1Events": 686,
+          "droppedEventDetails": 0,
+          "pageErrors": 0,
+          "siltRouteDecisions": 0,
+          "acceptedTrajectories": 0,
+          "verifiedCycles": 0,
+          "frameCallbacks": 897,
+          "callbackRateHz": 16.433,
+          "maxCallbackGapMs": 2681,
+          "longGapsOver250ms": 5,
+          "finalUsedJsHeapBytes": 62057997
+        },
+        "debugAssisted": {
+          "runId": "DEV04A-SA1_debug_s4107_20261203T205441Z",
+          "seed": 4107,
+          "classification": "debug_assisted_browser_scenario",
+          "startingCondition": "Existing Shift+6 controlled D11N pre-approach start; subsequent approach used normal D11O keyboard inputs.",
+          "browserBuildId": "HC-031W1",
+          "browserBuildMatchesContract": false,
+          "status": "SCENARIO_STOPPED_AT_BOUNDED_POLICY",
+          "stopReason": "no_eligible_candidate_observed",
+          "actions": 11,
+          "rec1Events": 363,
+          "droppedEventDetails": 0,
+          "pageErrors": 0,
+          "finalAttachmentSurface": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "candidateId": null,
+          "heldId": null,
+          "siltRouteDecisions": 0,
+          "acceptedTrajectories": 0,
+          "verifiedCycles": 0,
+          "frameCallbacks": 419,
+          "callbackRateHz": 10.231,
+          "maxCallbackGapMs": 4117.2,
+          "longGapsOver250ms": 8,
+          "finalUsedJsHeapBytes": 74097634
+        },
+        "exploratoryRunsPreserved": 5,
+        "browserServerNodeVersionRecorded": false,
+        "controllerInput": "Not tested; keyboard/mouse Playwright input is not controller qualification."
+      },
+      "evidenceManifest": {
+        "path": "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+        "sha256": "3faaead843a6c3b61b6a867fc65b60d7bf8754b43292e26bad10b0603abf59f5",
+        "runDirectories": 7,
+        "files": 39,
+        "bytes": 12658529,
+        "includesRawByteSha256AndScreenshots": true
+      },
+      "acceptanceDisposition": {
+        "directedSiltLaunchDemonstrated": false,
+        "exactlyOnceLiveLaunchVerified": false,
+        "invalidOrStaleLiveInteractionRejected": false,
+        "chargeInterruptionAndRecoveryLive": false,
+        "threeRepeatedLiveCycles": false,
+        "ordinaryMovementAfterSilt": false,
+        "humanRehearsalAuthorized": false,
+        "reason": "No eligible candidate or held grain was observed; browser build label HC-031W1 does not match the authorized HC-SILT-DEV03C contract build."
+      },
+      "historicalBlockers": [
+        "C62 historical InputSystem.js invariant remains failing and unchanged.",
+        "HC-031W1 raw-hash validator remains failing; the Windows/Linux diagnostic discrepancy is explained by line-ending-sensitive hashes only.",
+        "Optional controller-pulse validator remains blocked by missing src/morph/SignalChorusArrivalSystem.js."
+      ],
+      "disposition": "Partial bot evidence only; stop at Director review. Do not initiate human testing, DEV-04B, gameplay remediation, or production integration."
+    }
   }
 }

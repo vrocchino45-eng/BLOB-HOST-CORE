@@ -1,6 +1,6 @@
 # DEV-04A Silt-flow ownership and event flow
 
-This is a source-based ownership map, not a claim that the flow was observed in a live session. Roles follow the pinned current contract and runtime registration. No implementation was modified.
+This is a source-based game-system ownership map, not a claim that a complete Silt-flow transition was observed. Roles follow the pinned current contract and runtime registration. The continuation adds test-only bot policy/observation code; no runtime implementation was modified.
 
 ## Event path
 
@@ -30,7 +30,7 @@ This is a source-based ownership map, not a claim that the flow was observed in 
 
 ## Unverified risks (not findings of observed runtime defects)
 
-- Live update ordering and event ownership have not been observed because no runtime harness could start.
+- No successful directed-flow transition occurred, so the live update ordering and ownership handoffs for target, charge, release, resource settlement, and trajectory/contact remain unverified.
 - A route can retain a held material while ordinary targeting changes focus; existing subsystem tests cover retargeting/flow ownership, but no live interaction was recorded.
 - Interruption, remount, context changes, stale aim, and held-generation changes need live confirmation that charge, trajectory, reserve, and ordinary movement return coherently.
 - Launch trajectory, contact geometry, territory receipt, and visual cues must be checked together; subsystem success alone does not establish presentation/runtime agreement.
@@ -38,4 +38,18 @@ This is a source-based ownership map, not a claim that the flow was observed in 
 
 ## Continuation runtime observation boundary
 
-The fresh BOT1 Edge sessions exercised real browser input and recorded ordinary movement/ability events at `CELL_MEMBRANE_NURSERY_001`; they did not enter the Silt route. The D11O sessions used the existing focused debug start and captured attachment/contact owner frames in the Silt cell, but their REC1 summaries contained zero Silt route decisions and no Silt trajectory outcome. Consequently, this execution does not verify the live ownership handoffs among `InputSystem`, `TargetingSystem`, `SiltPressureRouteSystem`, `CoreRadialPerformanceSystem`, `CoreFlowSystem`, territory expansion, and `GameRuntime`. The map above remains source-derived; no runtime ownership conflict or resolution is inferred.
+The earlier BOT1 Edge sessions exercised real browser input at the surface; the D11O sessions captured focused attachment/contact frames. The Continuation 2 state-aware browser runner then made a bounded natural-route attempt and a debug-assisted shelf approach. The natural attempt did not reach Silt; the debug run observed attachment to `SILT_ENTRY_SEDIMENT_SHELF_D11B` but no eligible candidate or held grain. Both REC1 reports contained zero Silt route decisions and zero trajectory outcomes. Thus, none of these sessions verifies a live ownership handoff among `InputSystem`, `TargetingSystem`, `SiltPressureRouteSystem`, `CoreRadialPerformanceSystem`, `CoreFlowSystem`, territory expansion, and `GameRuntime`; no conflict or resolution is inferred.
+
+## Test-bot responsibility map
+
+| Test responsibility | Owner | Evidence boundary |
+|---|---|---|
+| Visible surface objective selection | Existing BOT1 `ReaderPolicy` | Decides from the visible HUD; does not establish route completion by itself. |
+| Focused approach inputs | Existing D11O approach policy, called by the DEV-04A runner | Reuses the bounded predeclared sequence; debug-assisted start is recorded separately from natural progression. |
+| Scenario observation | New `ObservationAdapter` | Reads HUD and the existing F8 World Object Census for candidate/held IDs. Runtime telemetry is recorded for receipts/resource observations, not used to mutate game state. |
+| Player input | New `InputAdapter` | Sends Playwright keyboard events through existing browser input handling. No production input changes and no controller qualification. |
+| Objective/retry bounds | New `ScenarioPolicy` | Stops after at most three cycles, four camera scans, and two acquisition retries; the final runs verified zero cycles. |
+| Acceptance decision | New `AcceptanceEvaluator` | Requires matching observed candidate/held identity, unchanged held state for interruption, or exactly one authoritative REC1 launch receipt with matching ID/generation. Input attempts alone are not successes. |
+| Evidence and telemetry | Existing REC1 plus new runner | Records scenario, seed, input, before/after state, decision result, retry count, export, and screenshots. The runner reports the browser build label mismatch rather than relabeling it. |
+
+This separation qualifies the test harness's observation and evidence behavior only. It does not qualify gameplay, change owner authority, or prove that the mapped runtime systems produced a complete player-facing transition.
