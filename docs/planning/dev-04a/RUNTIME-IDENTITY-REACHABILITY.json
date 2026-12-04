@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "measuredAtUtc": "2026-12-04T03:41:49.5546679Z",
+  "sourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+  "candidateCommitTested": "eb65d4db043859433cd269d35cd83a06de787625",
+  "contract": {
+    "name": "CURRENT-SILT-FLOW-DEV03C-v1",
+    "expectedBuildIdentity": "HC-SILT-DEV03C"
+  },
+  "staticIdentity": {
+    "sourceFile": "src/main.js",
+    "buildId": "HC-031W1",
+    "buildLabel": "Stabilized Aim + Local Contact Proof",
+    "htmlTitle": "BLOB: HOST CORE HC-028A — Structured Session Telemetry Foundation",
+    "identityAlignedWithContract": false
+  },
+  "localBrowserSmoke": {
+    "server": "Vite development server bound to 127.0.0.1:5187",
+    "browser": "Microsoft Edge via Playwright 1.65.3",
+    "gameplayInputSent": false,
+    "responseStatus": 200,
+    "pageTitle": "BLOB: HOST CORE HC-028A — Structured Session Telemetry Foundation",
+    "canvasCount": 1,
+    "canvas": {
+      "width": 1280,
+      "height": 720,
+      "clientWidth": 1280,
+      "clientHeight": 720
+    },
+    "pageErrors": 0,
+    "repeatPass": {
+      "responseStatus": 200,
+      "badResponses": 0,
+      "failedRequests": 0,
+      "pageErrors": 0
+    },
+    "initialPassNote": "One generic console resource 404 was reported on the first pass; a repeat pass observed no failing response or request. The 404 was not reproduced or attributed to a resource."
+  },
+  "result": "Local runtime page reachability is demonstrated. Build identity is not: the HTML title says HC-028A, src/main.js declares HC-031W1, and the authorized contract expects HC-SILT-DEV03C.",
+  "qualificationBoundary": "No player input, target acquisition, Silt interaction, gameplay result, controller path, performance measurement, or contract qualification was performed. The temporary server was stopped and its port verified closed."
+}

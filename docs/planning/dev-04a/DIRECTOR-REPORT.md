@@ -156,3 +156,39 @@ The historical C62 `InputSystem.js` invariant and HC-031W1 raw-hash validator fi
 ### Director disposition requested
 
 Review the isolated test-harness implementation, fixture repair, exact receipts, and remaining contract-build mismatch. Do not treat this partial result as directed gameplay qualification. Human rehearsal, DEV-04B, gameplay remediation, production integration, protected-ref changes, history rewriting, and cleanup remain unauthorized.
+
+## DEV-04A Continuation 3A — runtime identity and storage/recovery audit
+
+**Disposition requested:** Director review only. The base Continuation 3 assignment referenced by the supplied 3A context was not present in the available checkpoint or repository. This section reports only the explicit Continuation 3A scope and does not infer extra requirements.
+
+### Runtime identity and reachability
+
+A no-input local Edge smoke against candidate `eb65d4db043859433cd269d35cd83a06de787625` returned HTTP 200, loaded one 1280x720 canvas, and recorded no page errors. A repeat pass observed no failed requests. The first pass reported one generic console resource 404 that did not reproduce and was not attributed. The temporary Vite server was stopped, and the port was verified closed.
+
+The smoke revealed a three-way identity mismatch: the browser document title is `HC-028A`, `src/main.js` declares build ID `HC-031W1`, and the authorized qualification contract expects `HC-SILT-DEV03C`. This is a release/qualification blocker, not evidence to relabel the app or alter the contract. No gameplay input was sent; the smoke proves page reachability only.
+
+### Repository, local workspace, and remote storage
+
+- GitHub readback reports 72 branches, 13 tags, 13 mutable releases, 34 release assets / 38,419,742 bytes, and repository size metadata of 214,095 KB. Mutable release assets are not treated as durable archival storage.
+- The local shared object database contains 4 packs / 11,346 packed objects / 214,140 KiB and no reported garbage. No GC or pruning was run.
+- MF-03 at `708ebd5` has 9,607 tracked paths / 700,399,073 bytes / 7,040 unique blobs. Candidate `eb65d4d` has 9,746 / 715,565,784 / 7,179. The difference is 139 paths / 15,166,711 bytes / 139 unique blobs. This is a Git-tree comparison, not a local disk or GitHub quota estimate.
+- Local C: worktree/storage sizes, shared dependencies/caches, and volume headroom are in `STORAGE-MEASUREMENTS.json`. The original checkout remains at `d7517ee`; the two stashes remain present.
+- E: has 56 root-level and 12 user-folder BLOB snapshots; no direct `E:\BLOB-HOST-CORE` worktree was found. E: has 2,538,775,691,264 free bytes. A recursive per-folder scan made no CPU progress for 1,188 seconds and was stopped; its folder-size/hash inventory is incomplete. Do not infer per-folder recoverability or select cleanup targets from names.
+
+### Local-only and retained evidence
+
+The unpublished `9721c416383e5b8cecbf82f29f74332ca68028e8` commit and dirty E: recovery/PI02 snapshots remain local-only and untouched. The DEV03D sparse worktree contains an untracked Python bytecode cache; it was preserved. `LOCAL-ONLY-CRITICAL.md` records these items, including an E: recovery checkout with 19 content-diff files and an unresolved 5,981-entry porcelain-status discrepancy.
+
+The 82-entry BOT1D11L archive and sidecar match their recorded hashes: 48 entries match Git blobs byte-for-byte, 34 after newline normalization, with no mismatch. The archive is local-only, and a separate scratch extraction was not performed. C2's 56 JSON receipts match their published manifest; 46 screenshots (9,115,995 bytes) are local-only and not listed in that JSON manifest. No bulk evidence was uploaded.
+
+### Classification and approval boundary
+
+The dependency-aware register classifies active runtime/tests and protected refs as **KEEP**; generated build outputs/caches as **REGENERATE** only after qualification; historical evidence as **KEEP / ARCHIVE** with path/provenance retention; repeated documents as **CONSOLIDATE** only by reviewed append; and unresolved E: snapshots, mutable releases, and unique local-only material as **UNRESOLVED**. **DELETE: none recommended or approved.**
+
+`STORAGE-OWNERSHIP-PROPOSAL.md` describes a path-preserving archive index, on-demand hash-verified scratch retrieval, candidate ignore rules, and a scoped qualification/rollback sequence. It is a proposal only. No files were deleted/moved, no archive was migrated, no refs were rewritten, no gameplay or CI was changed, and no cleanup was executed.
+
+Actual AI context tokens and controlled runtime CPU/memory/frame-time headroom were not measured. Prior sparse-tree percentages are historical same-source DEV-03C measurements and are not represented as a new C2 result.
+
+Evidence: [E: inventory](E-DRIVE-INVENTORY.json), [local/remote reconciliation](LOCAL-REMOTE-RECONCILIATION.json), [local-only register](LOCAL-ONLY-CRITICAL.md), [evidence retention](EVIDENCE-RETENTION-REGISTER.json), [recovery dependency map](RECOVERY-DEPENDENCY-MAP.md), [storage measurements](STORAGE-MEASUREMENTS.json), [storage ownership proposal](STORAGE-OWNERSHIP-PROPOSAL.md), and [runtime identity/reachability receipt](RUNTIME-IDENTITY-REACHABILITY.json).
+
+**Stop at Director review.** Do not initiate human testing, DEV-04B, gameplay remediation, production integration, cleanup, archive migration, or publication of local-only raw evidence without separate authorization.

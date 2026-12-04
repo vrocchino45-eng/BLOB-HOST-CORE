@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "measuredAtUtc": "2026-12-04T03:41:49.5546679Z",
+  "measurementMethod": {
+    "fileCount": "Recursive file enumeration with reparse points skipped.",
+    "logicalBytes": "Sum of file EOF lengths.",
+    "allocatedBytes": "Windows FILE_STANDARD_INFO AllocationSize per file.",
+    "junctionPolicy": "Directory reparse points were not followed or double-counted.",
+    "errors": 0
+  },
+  "volumes": [
+    {
+      "drive": "C:",
+      "capacityBytes": 248787775488,
+      "usedBytes": 207900676096,
+      "freeBytes": 40887099392
+    },
+    {
+      "drive": "E:",
+      "capacityBytes": 3000457228288,
+      "usedBytes": 461681537024,
+      "freeBytes": 2538775691264,
+      "projectDirectoryBreakdown": "UNRESOLVED; see E-DRIVE-INVENTORY.json"
+    }
+  ],
+  "registeredWorktrees": [
+    {
+      "name": "BLOB-HOST-CORE",
+      "files": 9387,
+      "logicalBytes": 1062407696,
+      "allocatedBytes": 1080260288,
+      "reparseSkipped": 0
+    },
+    {
+      "name": "BLOB-HOST-CORE-COORDINATION",
+      "files": 6,
+      "logicalBytes": 48496,
+      "allocatedBytes": 61544,
+      "reparseSkipped": 0
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV02-CANDIDATE",
+      "files": 10196,
+      "logicalBytes": 718495468,
+      "allocatedBytes": 738277512,
+      "reparseSkipped": 1
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03A-CANDIDATE",
+      "files": 3385,
+      "logicalBytes": 26207790,
+      "allocatedBytes": 33239672,
+      "reparseSkipped": 1
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03B-CANDIDATE",
+      "files": 2852,
+      "logicalBytes": 21198476,
+      "allocatedBytes": 27174256,
+      "reparseSkipped": 0
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03C-CANDIDATE",
+      "files": 11567,
+      "logicalBytes": 770958796,
+      "allocatedBytes": 793357456,
+      "reparseSkipped": 0
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03C-SPARSE-QUALIFICATION",
+      "files": 3394,
+      "logicalBytes": 26747884,
+      "allocatedBytes": 33792640,
+      "reparseSkipped": 1
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03D-CANDIDATE",
+      "files": 11581,
+      "logicalBytes": 775831990,
+      "allocatedBytes": 798244368,
+      "reparseSkipped": 0
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV03D-SPARSE-QUALIFICATION",
+      "files": 3410,
+      "logicalBytes": 27006201,
+      "allocatedBytes": 34079600,
+      "reparseSkipped": 1
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV04A-CANDIDATE",
+      "files": 10288,
+      "logicalBytes": 732398006,
+      "allocatedBytes": 752359800,
+      "reparseSkipped": 1
+    },
+    {
+      "name": "BLOB-HOST-CORE-DEV04A-SPARSE",
+      "files": 3426,
+      "logicalBytes": 27278167,
+      "allocatedBytes": 34378592,
+      "reparseSkipped": 1
+    }
+  ],
+  "sharedStores": [
+    {
+      "name": "DEV03D shared node_modules target",
+      "files": 1347,
+      "logicalBytes": 56270510,
+      "allocatedBytes": 58844312,
+      "owner": "BLOB-HOST-CORE-DEV03D-CANDIDATE\\node_modules",
+      "junctionsExcludedFromWorktreeTotals": true
+    },
+    {
+      "name": "DEV03C toolchain",
+      "files": 5513,
+      "logicalBytes": 328810279,
+      "allocatedBytes": 338642816
+    },
+    {
+      "name": "DEV04A Python/Playwright virtual environment",
+      "files": 1329,
+      "logicalBytes": 133966356,
+      "allocatedBytes": 136498864
+    },
+    {
+      "name": "npm cache",
+      "files": 707,
+      "logicalBytes": 530479449,
+      "allocatedBytes": 532184144,
+      "sharedAcrossProjects": true
+    },
+    {
+      "name": "Playwright browser cache",
+      "files": 611,
+      "logicalBytes": 735145016,
+      "allocatedBytes": 735582072,
+      "sharedAcrossProjects": true
+    },
+    {
+      "name": "DEV04A raw results",
+      "files": 102,
+      "logicalBytes": 38856893,
+      "allocatedBytes": 39043072
+    }
+  ],
+  "gitStorage": {
+    "sharedWorktreeCount": 11,
+    "packFiles": 4,
+    "packedObjects": 11346,
+    "packedSizeKiB": 214140,
+    "looseObjects": 2,
+    "garbageObjects": 0,
+    "garbageCollectionRun": false
+  },
+  "trackedTreeReference": {
+    "mf03": {
+      "commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+      "files": 9607,
+      "bytes": 700399073,
+      "uniqueBlobs": 7040
+    },
+    "dev04aCandidate": {
+      "commit": "eb65d4db043859433cd269d35cd83a06de787625",
+      "files": 9746,
+      "bytes": 715565784,
+      "uniqueBlobs": 7179
+    },
+    "priorAcceptedDev03CFullSparsePair": {
+      "fullFiles": 9667,
+      "fullBytes": 713529336,
+      "sparseFiles": 2852,
+      "sparseBytes": 21211584,
+      "trackedFileReductionPercent": 70.498,
+      "trackedByteReductionPercent": 97.027,
+      "qualification": "Historical same-source pair; not a new qualification of the C2 candidate's sparse worktree."
+    }
+  },
+  "contextAndRuntimeLimits": {
+    "actualAiContextTokens": "Not measured; file count and bytes are only repository-input proxies.",
+    "controlledRuntimeCpuMemoryFrameTiming": "Not measured in this storage pass.",
+    "browserSmoke": "Reachability only; see RUNTIME-IDENTITY-REACHABILITY.json.",
+    "resourceHeadroomClaim": "No optimization or runtime headroom improvement is claimed."
+  }
+}

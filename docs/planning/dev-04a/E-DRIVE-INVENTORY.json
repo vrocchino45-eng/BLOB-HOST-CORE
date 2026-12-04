@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "auditScope": "Read-only inventory of BLOB-labeled E: folders, known Git snapshots, and volume capacity.",
+  "measuredAtUtc": "2026-12-04T03:41:49.5546679Z",
+  "volume": {
+    "drive": "E:",
+    "fileSystemLabel": "HDD Disk",
+    "capacityBytes": 3000457228288,
+    "usedBytes": 461681537024,
+    "freeBytes": 2538775691264
+  },
+  "directoryInventory": {
+    "rootBlobFolderCount": 56,
+    "userFolderBlobSnapshotCount": 12,
+    "directProjectWorktreePresent": false,
+    "recursiveSizeInventory": {
+      "status": "incomplete",
+      "result": "No complete per-folder file or byte totals were obtained.",
+      "attemptedDurationSeconds": 1188,
+      "terminationReason": "The read-only recursive walk produced no output and its process CPU time was unchanged over a five-second observation. The walk was stopped; no files were changed.",
+      "reparsePoints": "The attempted walker skipped reparse points.",
+      "classification": "UNRESOLVED"
+    },
+    "rootBlobFolders": [
+      "BLOB_C1_CORE_GUIDE_SOURCE_RECONSTRUCTION_HC031C_frames",
+      "BLOB_C1B_GAMEPLAY_SILHOUETTE_LOCK_HC031C_frames",
+      "BLOB_C1C_CANONICAL_TENDRIL_RESOLUTION_HC031C_frames",
+      "BLOB_C2_SURFACE_WAKE_CANONICAL_RECONSTRUCTION_HC031C_frames",
+      "BLOB_C3_GUIDE_THRESHOLD_CANONICAL_RECONSTRUCTION_HC031C_frames",
+      "BLOB_C3_GUIDE_THRESHOLD_CONTINUOUS_TISSUE_TOPOLOGY_HC031C_frames",
+      "BLOB-AR05-W15",
+      "BLOB-CC01-A1",
+      "BLOB-CC01-I1",
+      "BLOB-CC01-I2",
+      "BLOB-CC01-I3",
+      "BLOB-CH02-P1",
+      "BLOB-CH03-I1",
+      "BLOB-CH03-P1",
+      "BLOB-DIRECTOR-EVIDENCE-PUBLICATION",
+      "BLOB-FR01-A1",
+      "BLOB-GIT01",
+      "BLOB-MF01-AUDIT",
+      "BLOB-PARALLEL-AUDIT-WAVE-01",
+      "BLOB-PARALLEL-CONVERGENCE-WAVE-02",
+      "BLOB-PARALLEL-CONVERGENCE-WAVE-03",
+      "BLOB-PARALLEL-CONVERGENCE-WAVE-04",
+      "BLOB-PARALLEL-CONVERGENCE-WAVE-05",
+      "BLOB-PARALLEL-CONVERGENCE-WAVE-06",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-07",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-08",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-09",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-10",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-11",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-12",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-13",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-14",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V18",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8",
+      "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9",
+      "BLOB-PI01-A1",
+      "BLOB-PI02-I1",
+      "BLOB-W15-DEV01",
+      "BLOB-W15-MF02",
+      "BLOB-W15-MF03",
+      "BLOB-W15-V18-RESTART"
+    ],
+    "userFolderSnapshots": [
+      "BLOB_CLEAN_REFERENCE_FOLDER_PASS2",
+      "BLOB_SANDBOX_V1_OPENWORLD",
+      "BLOB_SANDBOX_V1_OPENWORLD_STABLE",
+      "BLOB_SANDBOX_V2",
+      "BLOB_SANDBOX_V2_CURRENT",
+      "BLOB_SANDBOX_V3",
+      "BLOB_SANDBOX_V3_WORKBOOK_FULL_BUILD",
+      "BLOB_V1_Current_Project",
+      "BLOB_V3_STABLE_REFERENCE_HUD",
+      "BLOB_V3_Starter",
+      "BLOB_v4",
+      "BLOB_v4_REFERENCE"
+    ]
+  },
+  "knownGitSnapshots": [
+    {
+      "path": "E:\\BLOB-DIRECTOR-EVIDENCE-PUBLICATION\\repository",
+      "head": "84fa88d75285652f0b90378ac61dc0ee77905b4a",
+      "branch": "evidence/director-reviews",
+      "trackedChanges": 0,
+      "classification": "KEEP"
+    },
+    {
+      "path": "E:\\BLOB-GIT01\\fresh-remote",
+      "head": "2ced7acdb5a3f6a30629c0a824e97890abcc52b8",
+      "branch": null,
+      "trackedChanges": 0,
+      "classification": "KEEP"
+    },
+    {
+      "path": "E:\\BLOB-GIT01\\recovery-replay",
+      "head": "d7517ee78361bed2c50dc726472b9a2aa099331a",
+      "branch": null,
+      "porcelainV2WorktreeEntries": 5981,
+      "contentDiffFiles": 19,
+      "contentDiffInsertions": 1117,
+      "contentDiffDeletions": 183,
+      "stagedDiffFiles": 0,
+      "containsGameplayChanges": true,
+      "classification": "KEEP / UNRESOLVED"
+    },
+    {
+      "path": "E:\\BLOB-AR05-W15\\registration-checkout",
+      "head": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8",
+      "branch": null,
+      "trackedChanges": 0,
+      "classification": "KEEP"
+    },
+    {
+      "path": "E:\\BLOB-PI02-I1\\repository",
+      "head": "8a15b59530733fdccc61118b4d8f14174f49566a",
+      "contentDiffFiles": 5,
+      "containsGameplayChanges": true,
+      "classification": "KEEP / UNRESOLVED"
+    },
+    {
+      "path": "E:\\BLOB-GIT01\\comparison.git",
+      "repositoryType": "bare",
+      "classification": "KEEP / UNRESOLVED"
+    },
+    {
+      "path": "E:\\BLOB-PI01-A1\\remote-verification.git",
+      "repositoryType": "bare",
+      "classification": "KEEP / UNRESOLVED"
+    }
+  ],
+  "classificationBoundary": "Root names and selected Git metadata are inventoried. Folder content, per-folder sizes, duplicate hashes, and complete recoverability on E: remain unresolved. No E: content is approved for deletion, movement, compression, or archive migration."
+}

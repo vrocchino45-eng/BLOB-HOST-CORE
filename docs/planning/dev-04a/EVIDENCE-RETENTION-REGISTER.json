@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "measuredAtUtc": "2026-12-04T03:41:49.5546679Z",
+  "records": [
+    {
+      "id": "DEV02-BOT1D11L-results-archive",
+      "location": "Copilot session files area; local-only",
+      "archiveBytes": 7508160,
+      "archiveSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+      "manifestBytes": 39283,
+      "manifestSha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2",
+      "entryCount": 82,
+      "rawGitBlobMatches": 48,
+      "newlineNormalizedGitBlobMatches": 34,
+      "mismatches": 0,
+      "published": false,
+      "restorationQualification": "Archive and sidecar consistency validated; a separate extract-to-scratch restoration was not executed in this audit.",
+      "classification": "ARCHIVE / KEEP"
+    },
+    {
+      "id": "DEV04A-C2-json-receipts",
+      "location": "Local DEV04A results area",
+      "fileCount": 56,
+      "bytes": 29740898,
+      "publishedManifestMatches": 56,
+      "missing": 0,
+      "mismatched": 0,
+      "unlisted": 0,
+      "classification": "KEEP"
+    },
+    {
+      "id": "DEV04A-C2-screenshots",
+      "location": "Local DEV04A results area",
+      "fileCount": 46,
+      "bytes": 9115995,
+      "listedInPublishedC2Manifest": false,
+      "sha256ComputedLocally": true,
+      "publishedContentCopyConfirmed": false,
+      "classification": "KEEP / UNRESOLVED"
+    },
+    {
+      "id": "DEV04A-SA1-browser-evidence",
+      "location": "Candidate evidence tree",
+      "fileCount": 39,
+      "manifestMatches": 39,
+      "mismatches": 0,
+      "classification": "KEEP"
+    },
+    {
+      "id": "github-release-assets",
+      "location": "GitHub releases",
+      "assetCount": 34,
+      "bytes": 38419742,
+      "releasesMutable": true,
+      "immutableArchiveGuarantee": false,
+      "classification": "KEEP / UNRESOLVED"
+    }
+  ],
+  "retrievalAndRestorationInstructions": [
+    "Retrieve the ZIP and sidecar only from their known local/session owner; no remote archive location is established.",
+    "Before any future restore, validate the archive SHA-256 and sidecar SHA-256, enumerate all 82 entries, and reject absolute paths, parent traversal, or entries outside the manifest.",
+    "Restore only into a new empty scratch directory, never over a historical path or active checkout.",
+    "Verify every restored raw-byte SHA-256 against the sidecar. Where a manifest explicitly documents newline normalization, preserve the original bytes and record that normalized comparison separately.",
+    "Do not claim restoration qualification until an approved scratch restore completes with exact paths and hashes."
+  ],
+  "retentionBoundary": "No evidence was deleted, moved, compressed, uploaded, or migrated during this audit."
+}

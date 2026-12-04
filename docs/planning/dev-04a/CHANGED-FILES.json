@@ -288,5 +288,65 @@
     "Original checkout and its branch",
     "Historical evidence at or before the preserved blocker commit"
   ],
-  "qualificationBoundary": "Test-only work and partial browser evidence; full directed Silt-flow player-loop qualification was not achieved."
+  "qualificationBoundary": "Test-only work and partial browser evidence; full directed Silt-flow player-loop qualification was not achieved.",
+  "continuation3A": {
+    "assignment": "DEV-04A Continuation 3A — runtime identity and storage/recovery audit",
+    "candidateBaseCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "runtimeChanges": false,
+    "gameplayChanges": false,
+    "cleanupOrArchiveMigration": false,
+    "files": [
+      {
+        "path": "docs/planning/dev-04a/E-DRIVE-INVENTORY.json",
+        "changeType": "added",
+        "purpose": "Bounded E: BLOB-folder inventory, capacity, selected snapshot refs/status, and explicit incomplete recursive-size limitation."
+      },
+      {
+        "path": "docs/planning/dev-04a/LOCAL-REMOTE-RECONCILIATION.json",
+        "changeType": "added",
+        "purpose": "GitHub refs/releases/storage metadata, local object store, exact MF-03/C2 tree counts, and local-only commit classification."
+      },
+      {
+        "path": "docs/planning/dev-04a/LOCAL-ONLY-CRITICAL.md",
+        "changeType": "added",
+        "purpose": "Preserved stash/ref/worktree/evidence register including dirty local-only snapshots."
+      },
+      {
+        "path": "docs/planning/dev-04a/EVIDENCE-RETENTION-REGISTER.json",
+        "changeType": "added",
+        "purpose": "Archive, JSON receipts, screenshot, SA1, and release-asset hashes/counts with restoration limits."
+      },
+      {
+        "path": "docs/planning/dev-04a/RECOVERY-DEPENDENCY-MAP.md",
+        "changeType": "added",
+        "purpose": "Source/toolchain/dependency/evidence recovery requirements and exact qualification sequence."
+      },
+      {
+        "path": "docs/planning/dev-04a/STORAGE-MEASUREMENTS.json",
+        "changeType": "added",
+        "purpose": "C:/E: capacity, 11 worktree file/logical/allocated measurements, shared caches, and Git storage."
+      },
+      {
+        "path": "docs/planning/dev-04a/STORAGE-OWNERSHIP-PROPOSAL.md",
+        "changeType": "added",
+        "purpose": "Path-preserving archive-index/retrieval design, classifications, ignore-rule proposal, and approval/rollback plan."
+      },
+      {
+        "path": "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+        "changeType": "added",
+        "purpose": "No-input Edge page-reachability smoke and HC-028A/HC-031W1/HC-SILT-DEV03C identity discrepancy."
+      },
+      {
+        "path": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+        "changeType": "modified",
+        "purpose": "Continuation 3A results, unresolved inventory limits, classification boundary, and Director stop condition."
+      },
+      {
+        "path": "docs/planning/dev-04a/CHANGED-FILES.json",
+        "changeType": "modified",
+        "purpose": "Append-only path-level manifest for Continuation 3A."
+      }
+    ],
+    "qualificationBoundary": "Storage/runtime reachability audit only. E: recursive sizes remain incomplete; no directed gameplay, deletion, archive restoration, migration, or local-only raw-evidence publication was performed."
+  }
 }

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "measuredAtUtc": "2026-12-04T03:41:49.5546679Z",
+  "repository": "vrocchino45-eng/BLOB-HOST-CORE",
+  "githubReadback": {
+    "repositorySizeKB": 214095,
+    "branches": 72,
+    "tags": 13,
+    "releases": 13,
+    "releaseAssets": 34,
+    "releaseAssetBytes": 38419742,
+    "immutableReleases": 0,
+    "mutableReleases": 13,
+    "candidateBranch": {
+      "ref": "refs/heads/docs/dev-04a-candidate",
+      "headBeforeThisAuditUpdate": "eb65d4db043859433cd269d35cd83a06de787625"
+    },
+    "coordinationBranch": {
+      "ref": "refs/heads/coordination/blob-current",
+      "headBeforeThisAuditUpdate": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13"
+    }
+  },
+  "localSharedGitObjectStore": {
+    "worktrees": 11,
+    "packFiles": 4,
+    "packedObjects": 11346,
+    "packedSizeKiB": 214140,
+    "looseObjectCount": 2,
+    "looseSizeKiB": 0,
+    "garbageObjects": 0,
+    "cleanupOrGarbageCollectionRun": false
+  },
+  "treeComparison": {
+    "mf03Commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+    "mf03TrackedFiles": 9607,
+    "mf03TrackedBytes": 700399073,
+    "mf03UniqueGitBlobs": 7040,
+    "dev04aCandidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "dev04aTrackedFiles": 9746,
+    "dev04aTrackedBytes": 715565784,
+    "dev04aUniqueGitBlobs": 7179,
+    "deltaTrackedFiles": 139,
+    "deltaTrackedBytes": 15166711,
+    "deltaUniqueGitBlobs": 139,
+    "repeatedBlobPathReferences": 2567,
+    "scope": "Git-tree comparison only. The C2 candidate adds test/evidence/documentation paths; this is not a local disk or GitHub quota calculation."
+  },
+  "uniqueLocalCommit": {
+    "commit": "9721c416383e5b8cecbf82f29f74332ca68028e8",
+    "subject": "Wave 1 Verb Interaction",
+    "branch": "feature/w1-verb-interaction",
+    "remoteReachability": "No remote-tracking ref contains this commit in the current local ref snapshot.",
+    "disposition": "KEEP; unpublished critical work; do not push, rewrite, rebase, or discard without Director approval."
+  },
+  "alreadyRemoteReachableLocalCommit": {
+    "abbreviatedCommit": "a1d676d",
+    "disposition": "The commit is reachable from remote refs although local branch BLOB-BOT0 is ahead of its configured tracking ref. Do not infer the branch tip itself is published."
+  },
+  "archiveAndReleaseReconciliation": {
+    "bot1d11lZip": {
+      "publishedAsReleaseAsset": false,
+      "localSha256": "57d1f2cd7b7f0490bd8b6a9a0e74918bd6e0db96ac12c013d8043d8a9ea42c09",
+      "localBytes": 7508160,
+      "manifestSha256": "6bb64edf712dc11a62d1374b939c5c6f7426443792108b6b8e26f1f2eb346da2",
+      "manifestBytes": 39283,
+      "entriesValidated": 82,
+      "rawGitBlobMatches": 48,
+      "newlineNormalizedMatches": 34,
+      "contentMismatches": 0
+    },
+    "releaseDurability": "All 13 observed GitHub releases are mutable. A release asset is not treated as an immutable archival copy."
+  },
+  "reconciliationLimitations": [
+    "GitHub repository size is provider metadata and is not directly interchangeable with local pack bytes.",
+    "The full E: recursive inventory did not complete; local folder-to-remote content equivalence remains partial.",
+    "No local-only commit was published, no refs were changed, and no archive was uploaded."
+  ]
+}
