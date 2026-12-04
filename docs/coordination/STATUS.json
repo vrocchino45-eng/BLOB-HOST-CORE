@@ -3,13 +3,14 @@
   "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
     "branch": "docs/dev-04a-candidate",
-    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "commit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "continuedFromCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
-    "status": "DEV-04A continuation complete; published; pending Director review",
-    "publication": "Candidate and evidence indexes were freshly retrieved from GitHub after publication.",
-    "qualification": "Current contract 17 files; selection 9/9; callback audit 18/18; preflight 10/10; directed/input suites 33/33; installed route 9/9; selection harness 12/12; full/sparse builds identical at 541 files and 5,536,183 bytes. BOT1 3/3 surface captures and D11O 16/16 focused contact captures do not establish the directed Silt-flow loop."
+    "status": "DEV-04A Continuation 2 complete; published; pending Director review",
+    "publication": "Candidate published as eb65d4d; fresh remote readback pending.",
+    "qualification": "State-aware bot tests 10/10; repaired release fixture 9/9; contract 17 files; Silt subsystem regressions 33/33; contract/audit tests 27/27; preflight 10/10; exact Node 22 full/sparse builds match all 541 output paths, sizes, and hashes. Natural/debug-assisted browser attempts produced no eligible candidate or held grain, zero Silt decisions/trajectories, and zero verified cycles; the browser reports HC-031W1 rather than authorized HC-SILT-DEV03C."
   },
   "previousLatestCandidate": {
     "branch": "docs/dev-03d-candidate",
@@ -39,20 +40,21 @@
   },
   "blockers": [
     "Full directed Silt-flow player loop remains unqualified: live target/charge/launch/recovery and repeated-cycle scenarios were not reached",
+    "Browser build identity mismatch: observed HC-031W1, expected HC-SILT-DEV03C; do not treat these sessions as current-contract gameplay evidence",
     "Historical C62 InputSystem invariant remains failing; HC-031W1 validator remains raw-line-ending-sensitive and historical records remain unchanged",
-    "SILT_RELEASE_INTEGRATION1 fixture omits constructor-owned collaborators and fails before assertions; no gameplay defect established",
     "Human rehearsal is not authorized before Director review",
     "The optional controller-pulse validator remains blocked by missing src/morph/SignalChorusArrivalSystem.js ownership",
     "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
-    "Director review of the published DEV-04A continuation and bot receipts",
-    "If separately authorized after review, qualify the full directed Silt-flow player loop and resolve the test-fixture setup",
+    "Director review of the published DEV-04A Continuation 2 candidate and evidence",
+    "Before any future bot/human run, establish why the browser build reports HC-031W1 instead of HC-SILT-DEV03C and requalify the exact build identity",
+    "If separately authorized after review, qualify the full directed Silt-flow player loop",
     "Keep C62/HC-031W1 historical findings open unless Director supplies version-aware disposition",
     "Keep optional controller-pulse dependency blocked until ownership is resolved",
     "Do not initiate human testing, DEV-04B, gameplay remediation, or production integration"
   ],
-  "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
+  "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",
     "IN06": "isolated-only",

@@ -186,6 +186,41 @@
       "protectedRefChanges": false,
       "humanTestingStarted": false,
       "dev04bStarted": false
+    },
+    {
+      "id": "DEV-04A-CONTINUATION-2",
+      "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+      "continuedFromCandidateCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+      "preservedBlockerReportCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+      "status": "completed; candidate published; pending Director review",
+      "candidateBranch": "docs/dev-04a-candidate",
+      "candidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+      "publication": "Published as a normal commit; fresh remote readback pending.",
+      "resultReference": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "evidenceReferences": [
+        "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+        "docs/planning/dev-04a/BOT-RECEIPTS.json",
+        "docs/planning/dev-04a/OWNERSHIP-MAP.md",
+        "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
+        "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
+        "docs/planning/dev-04a/CHANGED-FILES.json",
+        "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+        "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json"
+      ],
+      "qualification": "State-aware tests 10/10; release fixture 9/9; current contract 17 files; Silt subsystem regressions 33/33; contract/audit 27/27; preflight 10/10; exact Node 22 full/sparse builds identical at 541 files and 5,536,183 bytes. Browser attempts did not observe a candidate/held grain or launch, and the reported browser build label differs from the authorized contract.",
+      "blockers": [
+        "Directed Silt-flow player loop remains unqualified.",
+        "Browser reported HC-031W1 instead of authorized HC-SILT-DEV03C.",
+        "C62 and HC-031W1 historical failures remain open; optional controller-pulse dependency remains missing."
+      ],
+      "cleanupExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false,
+      "humanTestingStarted": false,
+      "dev04bStarted": false
     }
   ]
 }

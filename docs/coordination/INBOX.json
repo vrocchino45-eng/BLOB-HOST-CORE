@@ -169,7 +169,7 @@
         "Stop at Director review; do not run human testing or initiate DEV-04B"
       ],
       "authorizationStatus": "approved",
-      "status": "completed",
+      "status": "completed; Continuation 2 delivered; pending Director review",
       "acceptanceCriteria": [
         "Original checkout and both stashes remain unchanged; candidate baseline 47a9500 is preserved",
         "Lockfile and historical contracts/validators remain unchanged",
@@ -179,7 +179,45 @@
         "Candidate and bridge commits are published and freshly retrieved from GitHub"
       ],
       "resultReference": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
-      "reviewStatus": "pending Director review"
+      "reviewStatus": "pending Director review",
+      "continuation2": {
+        "authorizationStatus": "approved",
+        "continuedFromCandidateCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+        "candidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+        "scope": [
+          "Implement a state-aware browser bot by extending BOT1/D11O and existing telemetry; do not mutate runtime state.",
+          "Repair SILT_RELEASE_INTEGRATION1 using production constructor ownership, preserve all eight assertions, and add negative coverage.",
+          "Run bounded natural and debug-assisted Silt scenarios with attempted inputs distinguished from observed outcomes.",
+          "Verify exact Node/Python toolchains, contract, regressions, and full/sparse builds.",
+          "Publish the candidate and update all five coordination records; stop at Director review."
+        ],
+        "results": {
+          "stateAwareBotTests": "PASS 10/10",
+          "releaseFixture": "PASS 9/9; eight original assertions retained",
+          "directedAndSiltInputSubsystemTests": "PASS 33/33",
+          "contractAuditTests": "PASS 27/27",
+          "dev01Preflight": "PASS 10/10",
+          "fullSparseBuilds": "PASS; 541 files and 5,536,183 bytes each, path/size/per-file-SHA-256 identical",
+          "browserRuns": "Natural route did not reach Silt; debug-assisted run found no eligible candidate; zero live launches/cycles."
+        },
+        "blockers": [
+          "The browser page reported HC-031W1 instead of authorized build HC-SILT-DEV03C.",
+          "No live target, held-grain, charge, directed launch, repeated cycle, or post-Silt recovery was established.",
+          "Historical HC-031W1 and C62 failures remain open; optional controller-pulse dependency remains missing."
+        ],
+        "evidenceReferences": [
+          "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+          "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
+          "docs/planning/dev-04a/BOT-RECEIPTS.json",
+          "docs/planning/dev-04a/CHANGED-FILES.json",
+          "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+          "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json"
+        ],
+        "humanTestingStarted": false,
+        "gameplayModified": false,
+        "productionIntegrationStarted": false,
+        "remoteReadback": "pending"
+      }
     }
   ]
 }

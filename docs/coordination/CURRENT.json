@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-04A Silt-flow integration rehearsal continuation",
+    "kind": "DEV-04A Continuation 2 directed gameplay bot qualification",
     "branch": "docs/dev-04a-candidate",
-    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "commit": "eb65d4db043859433cd269d35cd83a06de787625",
     "reportPaths": [
       "docs/planning/dev-04a/DIRECTOR-REPORT.md",
       "docs/planning/dev-04a/SCENARIO-COVERAGE.md",
@@ -13,10 +13,18 @@
       "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
       "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
       "docs/planning/dev-04a/CHANGED-FILES.json",
+      "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+      "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json"
     ]
+  },
+  "previousDev04aCheckpoint": {
+    "kind": "DEV-04A Windows execution evidence",
+    "branch": "docs/dev-04a-candidate",
+    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "status": "Published; preserved as the base for Continuation 2."
   },
   "previousPublishedCheckpoint": {
     "kind": "DEV-03D versioned contract qualification and development re-entry readiness",
@@ -36,7 +44,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A continuation update published; all five records freshly retrieved from GitHub",
+    "status": "DEV-04A Continuation 2 update in progress; remote readback pending",
     "priorVerifiedCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03"
   },
   "previousCandidateResult": {
@@ -59,8 +67,8 @@
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "branch": "docs/dev-04a-candidate",
-    "commit": "8c8f1d3831962130aa6269e89ee023971ad36235",
-    "publication": "Published as a fast-forward continuation of 47a9500; candidate and communication records freshly retrieved from GitHub; pending Director review.",
+    "commit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "publication": "Published as a normal continuation of 8c8f1d3; fresh remote readback pending; pending Director review.",
     "remoteRef": "refs/heads/docs/dev-04a-candidate",
     "reportPaths": [
       "docs/planning/dev-04a/DIRECTOR-REPORT.md",
@@ -70,11 +78,13 @@
       "docs/planning/dev-04a/RESOURCE-OBSERVATIONS.md",
       "docs/planning/dev-04a/HUMAN-REHEARSAL.md",
       "docs/planning/dev-04a/CHANGED-FILES.json",
+      "docs/planning/dev-04a/evidence/DEV04A-SA1-RUN-MANIFEST.json",
+      "docs/planning/dev-04a/evidence/SILT_RELEASE_INTEGRATION1_CONTINUATION2.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT1_RUN_INDEX.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT1D11O_RUN_INDEX.json",
       "docs/planning/dev-04a/evidence/windows-bot/BOT-RUN-FILE-MANIFEST.json"
     ],
-    "qualification": "Current contract and regressions passed; full/sparse builds matched; real-browser input/contact receipts captured. Complete Silt-flow player loop remains unqualified; historical C62/HC-031W1 and optional controller-pulse blockers remain open."
+    "qualification": "State-aware bot tests 10/10; repaired release fixture 9/9; current contract 17 files; subsystem regressions 33/33; contract/audit tests 27/27; preflight 10/10; fresh Node 22 full/sparse builds match all 541 output paths, sizes, and hashes. Natural and debug-assisted browser attempts produced no eligible candidate, held grain, or launch; observed browser build label HC-031W1 does not match HC-SILT-DEV03C. Complete player loop remains unqualified."
   },
   "previousLatestCandidateResult": {
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
