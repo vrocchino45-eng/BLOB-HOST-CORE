@@ -44,8 +44,18 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Continuation 2 update in progress; remote readback pending",
-    "priorVerifiedCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03"
+    "status": "DEV-04A Continuation 2 bridge published and freshly read back",
+    "priorVerifiedCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03",
+    "verifiedCandidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "verifiedBridgeCommit": "f5f020a73c87049685ebd1cafd0ac981048835dd",
+    "candidateChangedPathsVerified": 55,
+    "bridgeRecordsVerified": [
+      "docs/coordination/CURRENT.json",
+      "docs/coordination/INBOX.json",
+      "docs/coordination/OUTBOX.json",
+      "docs/coordination/STATUS.json",
+      "docs/coordination/DIRECTOR-REPORT.md"
+    ]
   },
   "previousCandidateResult": {
     "sourceBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
@@ -68,7 +78,7 @@
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "branch": "docs/dev-04a-candidate",
     "commit": "eb65d4db043859433cd269d35cd83a06de787625",
-    "publication": "Published as a normal continuation of 8c8f1d3; fresh remote readback pending; pending Director review.",
+    "publication": "Published as a normal continuation of 8c8f1d3; fresh readback verified candidate commit eb65d4d (55 changed-path blobs) and all five bridge records at f5f020a; pending Director review.",
     "remoteRef": "refs/heads/docs/dev-04a-candidate",
     "reportPaths": [
       "docs/planning/dev-04a/DIRECTOR-REPORT.md",

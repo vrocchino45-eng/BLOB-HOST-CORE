@@ -9,7 +9,7 @@
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
     "status": "DEV-04A Continuation 2 complete; published; pending Director review",
-    "publication": "Candidate published as eb65d4d; fresh remote readback pending.",
+    "publication": "Candidate eb65d4d published; fresh readback verified all 55 changed candidate paths and the five bridge records at coordination commit f5f020a.",
     "qualification": "State-aware bot tests 10/10; repaired release fixture 9/9; contract 17 files; Silt subsystem regressions 33/33; contract/audit tests 27/27; preflight 10/10; exact Node 22 full/sparse builds match all 541 output paths, sizes, and hashes. Natural/debug-assisted browser attempts produced no eligible candidate or held grain, zero Silt decisions/trajectories, and zero verified cycles; the browser reports HC-031W1 rather than authorized HC-SILT-DEV03C."
   },
   "previousLatestCandidate": {

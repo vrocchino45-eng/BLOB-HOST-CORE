@@ -216,7 +216,19 @@
         "humanTestingStarted": false,
         "gameplayModified": false,
         "productionIntegrationStarted": false,
-        "remoteReadback": "pending"
+        "remoteReadback": {
+          "result": "PASS",
+          "candidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+          "candidateChangedPathsVerified": 55,
+          "bridgeCommit": "f5f020a73c87049685ebd1cafd0ac981048835dd",
+          "bridgeRecordsVerified": [
+            "docs/coordination/CURRENT.json",
+            "docs/coordination/INBOX.json",
+            "docs/coordination/OUTBOX.json",
+            "docs/coordination/STATUS.json",
+            "docs/coordination/DIRECTOR-REPORT.md"
+          ]
+        }
       }
     }
   ]

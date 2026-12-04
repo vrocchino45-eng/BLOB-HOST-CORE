@@ -34,6 +34,7 @@ Evidence: [DEV-04A report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blo
 ## DEV-04A Continuation 2 — Director review only
 
 - **Candidate:** [`docs/dev-04a-candidate`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/docs/dev-04a-candidate) at [`eb65d4db043859433cd269d35cd83a06de787625`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/eb65d4db043859433cd269d35cd83a06de787625), continued normally from `8c8f1d3831962130aa6269e89ee023971ad36235`.
+- **Fresh remote readback:** verified all 55 candidate changed-path blobs at `eb65d4db043859433cd269d35cd83a06de787625` and all five coordination records at `f5f020a73c87049685ebd1cafd0ac981048835dd`.
 - **Preserved blocker report:** `47a9500ef034a2985882293215cab18c9c07e701`.
 - **Authorized source / tooling / contract:** `e776bcd513e283f6f80bf2c07322e9253b4907b5` / `7861b09efbc3a80155317c6a7b0f63b7fa5969a5` / `CURRENT-SILT-FLOW-DEV03C-v1` (`HC-SILT-DEV03C`).
 - **Test-only changes:** state-aware BOT1/D11O-compatible browser runner and policy tests; repaired `SILT_RELEASE_INTEGRATION1` fixture. No gameplay, contract, validator, package manifest, lockfile, CI, or protected-ref changes.

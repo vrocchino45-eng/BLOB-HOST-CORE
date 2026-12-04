@@ -196,7 +196,7 @@
       "status": "completed; candidate published; pending Director review",
       "candidateBranch": "docs/dev-04a-candidate",
       "candidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
-      "publication": "Published as a normal commit; fresh remote readback pending.",
+      "publication": "Published candidate eb65d4d and freshly read back all 55 changed candidate paths plus all five bridge records at coordination commit f5f020a.",
       "resultReference": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
       "evidenceReferences": [
         "docs/planning/dev-04a/DIRECTOR-REPORT.md",
