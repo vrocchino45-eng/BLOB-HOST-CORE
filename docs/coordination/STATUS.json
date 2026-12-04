@@ -3,14 +3,55 @@
   "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
     "branch": "docs/dev-04a-candidate",
-    "commit": "eb65d4db043859433cd269d35cd83a06de787625",
-    "continuedFromCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
+    "commit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "previousContinuation2Commit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "continuedFromCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "continuation2ContinuedFromCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
-    "status": "DEV-04A Continuation 2 complete; published; pending Director review",
-    "publication": "Candidate eb65d4d published; fresh readback verified all 55 changed candidate paths and the five bridge records at coordination commit f5f020a.",
-    "qualification": "State-aware bot tests 10/10; repaired release fixture 9/9; contract 17 files; Silt subsystem regressions 33/33; contract/audit tests 27/27; preflight 10/10; exact Node 22 full/sparse builds match all 541 output paths, sizes, and hashes. Natural/debug-assisted browser attempts produced no eligible candidate or held grain, zero Silt decisions/trajectories, and zero verified cycles; the browser reports HC-031W1 rather than authorized HC-SILT-DEV03C."
+    "status": "DEV-04A Continuation 3A complete; candidate published; bridge readback pending; pending Director review",
+    "publication": "Candidate 785b185 published as a normal fast-forward continuation of eb65d4d. Candidate ref read back at the exact commit; five-record bridge update is in progress.",
+    "qualification": "Continuation 2 evidence remains preserved. Continuation 3A added no-input Edge reachability (HTTP 200, one 1280x720 canvas, no page errors) and storage/recovery measurements. The page title HC-028A, source build ID HC-031W1, and contract build ID HC-SILT-DEV03C disagree. C: worktree/store measurements and GitHub metadata are recorded. E: recursive folder sizing is incomplete; local-only dirty snapshots and evidence remain preserved. No gameplay, cleanup, archive migration, or local-only raw evidence publication."
+  },
+  "continuation3A": {
+    "authorizationStatus": "approved",
+    "continuedFromCandidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "status": "completed; candidate published; bridge readback pending; pending Director review",
+    "evidenceReferences": [
+      "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-04a/E-DRIVE-INVENTORY.json",
+      "docs/planning/dev-04a/LOCAL-REMOTE-RECONCILIATION.json",
+      "docs/planning/dev-04a/LOCAL-ONLY-CRITICAL.md",
+      "docs/planning/dev-04a/EVIDENCE-RETENTION-REGISTER.json",
+      "docs/planning/dev-04a/RECOVERY-DEPENDENCY-MAP.md",
+      "docs/planning/dev-04a/STORAGE-MEASUREMENTS.json",
+      "docs/planning/dev-04a/STORAGE-OWNERSHIP-PROPOSAL.md",
+      "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+      "docs/planning/dev-04a/CHANGED-FILES.json"
+    ],
+    "blockers": [
+      "Browser title HC-028A, source build ID HC-031W1, and authorized contract build ID HC-SILT-DEV03C are inconsistent.",
+      "E: recursive per-folder file/byte/hash inventory did not complete.",
+      "The 82-entry historical archive remains local-only and has not undergone a separate scratch extraction.",
+      "Full directed Silt-flow player-loop qualification and human rehearsal remain unauthorized/unqualified."
+    ],
+    "cleanupExecuted": false,
+    "archiveMigrationExecuted": false,
+    "gameplayModified": false,
+    "humanTestingStarted": false,
+    "remoteReadback": {
+      "status": "pending",
+      "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+      "bridgeRecords": [
+        "docs/coordination/CURRENT.json",
+        "docs/coordination/INBOX.json",
+        "docs/coordination/OUTBOX.json",
+        "docs/coordination/STATUS.json",
+        "docs/coordination/DIRECTOR-REPORT.md"
+      ]
+    }
   },
   "previousLatestCandidate": {
     "branch": "docs/dev-03d-candidate",
@@ -47,8 +88,9 @@
     "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
-    "Director review of the published DEV-04A Continuation 2 candidate and evidence",
-    "Before any future bot/human run, establish why the browser build reports HC-031W1 instead of HC-SILT-DEV03C and requalify the exact build identity",
+    "Director review of the published DEV-04A Continuation 3A candidate and evidence",
+    "Complete a bounded per-folder E: inventory without modifying historical snapshots, after resolving the stalled recursive scan approach",
+    "Before any future bot/human run, resolve why the page title is HC-028A, source build ID HC-031W1, and contract build ID HC-SILT-DEV03C, then requalify exact build identity",
     "If separately authorized after review, qualify the full directed Silt-flow player loop",
     "Keep C62/HC-031W1 historical findings open unless Director supplies version-aware disposition",
     "Keep optional controller-pulse dependency blocked until ownership is resolved",

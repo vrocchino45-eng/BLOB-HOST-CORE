@@ -221,6 +221,55 @@
       "protectedRefChanges": false,
       "humanTestingStarted": false,
       "dev04bStarted": false
+    },
+    {
+      "id": "DEV-04A-CONTINUATION-3A",
+      "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+      "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
+      "continuedFromCandidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+      "preservedBlockerReportCommit": "47a9500ef034a2985882293215cab18c9c07e701",
+      "status": "completed; candidate published; bridge readback pending; pending Director review",
+      "candidateBranch": "docs/dev-04a-candidate",
+      "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+      "publication": "Published as a normal fast-forward continuation of eb65d4d. Candidate ref read back at 785b185; five-record bridge readback pending.",
+      "resultReference": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "evidenceReferences": [
+        "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a/E-DRIVE-INVENTORY.json",
+        "docs/planning/dev-04a/LOCAL-REMOTE-RECONCILIATION.json",
+        "docs/planning/dev-04a/LOCAL-ONLY-CRITICAL.md",
+        "docs/planning/dev-04a/EVIDENCE-RETENTION-REGISTER.json",
+        "docs/planning/dev-04a/RECOVERY-DEPENDENCY-MAP.md",
+        "docs/planning/dev-04a/STORAGE-MEASUREMENTS.json",
+        "docs/planning/dev-04a/STORAGE-OWNERSHIP-PROPOSAL.md",
+        "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+        "docs/planning/dev-04a/CHANGED-FILES.json"
+      ],
+      "qualification": "No-input Edge smoke reached the candidate but exposed a three-way HC-028A / HC-031W1 / HC-SILT-DEV03C identity mismatch. Storage evidence separates local working trees, shared caches/object storage, GitHub metadata, and the incomplete E: folder scan. No gameplay or cleanup.",
+      "blockers": [
+        "Page title HC-028A, src/main.js build ID HC-031W1, and authorized contract build ID HC-SILT-DEV03C disagree.",
+        "E: recursive size/hash inventory remains incomplete.",
+        "Local-only Wave 1 commit, dirty E: recovery/PI02 snapshots, and screenshots remain preserved and unresolved."
+      ],
+      "cleanupExecuted": false,
+      "archiveMigrationExecuted": false,
+      "productionMergeExecuted": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false,
+      "gameplayModified": false,
+      "humanTestingStarted": false,
+      "dev04bStarted": false,
+      "remoteReadback": {
+        "status": "pending",
+        "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+        "bridgeRecords": [
+          "docs/coordination/CURRENT.json",
+          "docs/coordination/INBOX.json",
+          "docs/coordination/OUTBOX.json",
+          "docs/coordination/STATUS.json",
+          "docs/coordination/DIRECTOR-REPORT.md"
+        ]
+      }
     }
   ]
 }

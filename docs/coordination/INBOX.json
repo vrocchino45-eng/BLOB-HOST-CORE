@@ -169,7 +169,7 @@
         "Stop at Director review; do not run human testing or initiate DEV-04B"
       ],
       "authorizationStatus": "approved",
-      "status": "completed; Continuation 2 delivered; pending Director review",
+      "status": "completed; Continuations 2 and 3A delivered; pending Director review",
       "acceptanceCriteria": [
         "Original checkout and both stashes remain unchanged; candidate baseline 47a9500 is preserved",
         "Lockfile and historical contracts/validators remain unchanged",
@@ -222,6 +222,58 @@
           "candidateChangedPathsVerified": 55,
           "bridgeCommit": "f5f020a73c87049685ebd1cafd0ac981048835dd",
           "bridgeRecordsVerified": [
+            "docs/coordination/CURRENT.json",
+            "docs/coordination/INBOX.json",
+            "docs/coordination/OUTBOX.json",
+            "docs/coordination/STATUS.json",
+            "docs/coordination/DIRECTOR-REPORT.md"
+          ]
+        }
+      },
+      "continuation3A": {
+        "authorizationStatus": "approved",
+        "continuedFromCandidateCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+        "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+        "status": "completed; candidate published; bridge readback pending; pending Director review",
+        "scope": [
+          "Run a no-input local browser identity/reachability smoke against the exact DEV-04A candidate; do not claim gameplay qualification.",
+          "Reconcile local worktrees, E: snapshots, GitHub refs/releases/assets, shared Git storage, retained evidence, and local-only critical work without modifying or deleting them.",
+          "Measure local C:/E: capacity, registered worktree bytes/files, shared dependencies/caches, and repository object storage separately.",
+          "Propose a path-preserving archive index, on-demand hash-verified retrieval, ownership boundaries, and qualified rollback order.",
+          "Update the candidate and five-file coordination bridge; stop for Director review with no human testing or gameplay work."
+        ],
+        "results": {
+          "browserSmoke": "PASS for page reachability only: HTTP 200, one 1280x720 canvas, no page errors; document title HC-028A, src/main.js build ID HC-031W1, and contract build ID HC-SILT-DEV03C disagree.",
+          "githubMetadata": "72 branches, 13 tags, 13 mutable releases, 34 assets / 38,419,742 bytes; repository size metadata 214,095 KB.",
+          "localStorage": "All 11 registered C: worktrees, shared dependencies/caches, and C:/E: volume capacity measured. E: recursive folder sizing remains incomplete after an 1,188-second stalled scan.",
+          "evidence": "82-entry local BOT1D11L archive matches its sidecar; 56 JSON receipts match the published manifest; 46 screenshots remain local-only/unindexed."
+        },
+        "blockers": [
+          "Three-way page-title/source/contract identity mismatch.",
+          "Incomplete E: folder-by-folder size/hash inventory.",
+          "Local-only Wave 1 commit and dirty E: recovery/PI02 snapshots require preservation and Director disposition.",
+          "No separate scratch archive extraction was performed; full directed Silt gameplay remains unqualified."
+        ],
+        "evidenceReferences": [
+          "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+          "docs/planning/dev-04a/E-DRIVE-INVENTORY.json",
+          "docs/planning/dev-04a/LOCAL-REMOTE-RECONCILIATION.json",
+          "docs/planning/dev-04a/LOCAL-ONLY-CRITICAL.md",
+          "docs/planning/dev-04a/EVIDENCE-RETENTION-REGISTER.json",
+          "docs/planning/dev-04a/RECOVERY-DEPENDENCY-MAP.md",
+          "docs/planning/dev-04a/STORAGE-MEASUREMENTS.json",
+          "docs/planning/dev-04a/STORAGE-OWNERSHIP-PROPOSAL.md",
+          "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+          "docs/planning/dev-04a/CHANGED-FILES.json"
+        ],
+        "cleanupExecuted": false,
+        "archiveMigrationExecuted": false,
+        "gameplayModified": false,
+        "humanTestingStarted": false,
+        "remoteReadback": {
+          "status": "pending",
+          "candidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+          "bridgeRecords": [
             "docs/coordination/CURRENT.json",
             "docs/coordination/INBOX.json",
             "docs/coordination/OUTBOX.json",
