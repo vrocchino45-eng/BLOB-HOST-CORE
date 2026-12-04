@@ -169,7 +169,7 @@
         "Stop at Director review; do not run human testing or initiate DEV-04B"
       ],
       "authorizationStatus": "approved",
-      "status": "completed; Continuations 2 and 3A delivered; pending Director review",
+      "status": "completed; Continuations 2, 3A, and 3B delivered; pending Director review",
       "acceptanceCriteria": [
         "Original checkout and both stashes remain unchanged; candidate baseline 47a9500 is preserved",
         "Lockfile and historical contracts/validators remain unchanged",
@@ -283,6 +283,50 @@
             "docs/coordination/DIRECTOR-REPORT.md"
           ]
         }
+      },
+      "continuation3B": {
+        "authorizationStatus": "user-directed read-only audit continuation",
+        "continuedFromCandidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+        "candidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+        "status": "completed; candidate published and read back; pending Director review",
+        "scope": [
+          "Preserve and verify local-only recovery material without publishing raw archives or modifying protected state.",
+          "Execute one bounded natural-route browser input attempt and report only observed reachability/state.",
+          "Audit toolchain currency, advisories, compatibility, extensions, hardware/storage, and context/resource limits without upgrades.",
+          "Keep gameplay locked; do not initiate human testing, DEV-04B, cleanup, archive migration, or production integration."
+        ],
+        "results": {
+          "preservation": "Local-only 171,361,305-byte bundle SHA-256 verified; three commit identities and 33 changed-path contents restored in a separate scratch repository.",
+          "eDrive": "Incremental scan completed 27 of 68 registered directories; 41 remain incomplete.",
+          "browser": "Natural surface Space input recorded 45 telemetry events and 231 movement samples; no Silt target or held grain, so no directed launch was attempted.",
+          "toolchain": "Qualified Node 22.23.5/npm 10.9.9/Python 3.12.10 identified; raw, normalized, and Git lock hashes match recorded values.",
+          "registry": "36 of 64 root lockfile resolutions point to a non-public mirror; BOT1 has 3 of 3 public npm resolutions. Mirror access and clean-install reproducibility remain unresolved.",
+          "security": "OSV returned 30 exact-version matches across five package/version pairs; no fixes or tool updates were applied.",
+          "contextAndResources": "Actual AI context use and controlled runtime CPU/memory/frame headroom remain unmeasured; historical build and process observations are clearly separated."
+        },
+        "blockers": [
+          "Directed Silt-flow player-loop qualification remains incomplete; the browser attempt stopped before target acquisition.",
+          "Document/source/contract identity remains HC-028A / HC-031W1 / HC-SILT-DEV03C.",
+          "Clean installation through the root lockfile's non-public mirror remains unverified.",
+          "E: directory inventory is incomplete; Windows 10 ESU and Playwright's Windows 11+ requirement remain compatibility concerns."
+        ],
+        "evidenceReferences": [
+          "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+          "docs/planning/dev-04a/CHANGED-FILES.json",
+          "docs/planning/dev-04a/C3B-PRESERVATION-RESTORE.md",
+          "docs/planning/dev-04a/E-DRIVE-INVENTORY-PROGRESS.json",
+          "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+          "docs/planning/dev-04a/TOOLCHAIN-INVENTORY.json",
+          "docs/planning/dev-04a/SECURITY-SUPPORT-REGISTER.md",
+          "docs/planning/dev-04a/VERSION-CURRENCY-MATRIX.md",
+          "docs/planning/dev-04a/MODERNIZATION-TEST-PLAN.md"
+        ],
+        "gameplayModified": false,
+        "toolchainChanged": false,
+        "cleanupExecuted": false,
+        "archiveMigrationExecuted": false,
+        "humanTestingStarted": false,
+        "dev04bStarted": false
       }
     }
   ]

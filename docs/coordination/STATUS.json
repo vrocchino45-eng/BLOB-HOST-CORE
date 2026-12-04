@@ -3,16 +3,16 @@
   "activeBaseline": "690f7e059a82bb8cd5a5c00cd24bc3d6921982d1",
   "candidate": {
     "branch": "docs/dev-04a-candidate",
-    "commit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "commit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
     "previousContinuation2Commit": "eb65d4db043859433cd269d35cd83a06de787625",
-    "continuedFromCommit": "eb65d4db043859433cd269d35cd83a06de787625",
+    "continuedFromCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
     "continuation2ContinuedFromCommit": "8c8f1d3831962130aa6269e89ee023971ad36235",
     "sourceBaseline": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
-    "status": "DEV-04A Continuation 3A complete; candidate and bridge published/read back; pending Director review",
-    "publication": "Candidate 785b185 published as a normal fast-forward continuation of eb65d4d. Ten candidate blobs and all five bridge records matched their local Git blobs at the recorded remote refs.",
-    "qualification": "Continuation 2 evidence remains preserved. Continuation 3A added no-input Edge reachability (HTTP 200, one 1280x720 canvas, no page errors) and storage/recovery measurements. The page title HC-028A, source build ID HC-031W1, and contract build ID HC-SILT-DEV03C disagree. C: worktree/store measurements and GitHub metadata are recorded. E: recursive folder sizing is incomplete; local-only dirty snapshots and evidence remain preserved. No gameplay, cleanup, archive migration, or local-only raw evidence publication."
+    "status": "DEV-04A Continuation 3B complete; candidate published; pending Director review",
+    "publication": "Candidate 079fbff published as a normal fast-forward continuation of 785b185. Fresh GitHub readback verified all 15 candidate changed paths; coordination bridge refresh is in progress.",
+    "qualification": "Continuation 3B adds restoration proof, a bounded natural-route surface input attempt, and a read-only toolchain/security/support audit. No directed Silt-loop qualification resulted. The root lockfile has 36 of 64 resolved URLs using a non-public mirror; clean-install access is unresolved. Runtime/document/contract identity remains HC-031W1 / HC-028A / HC-SILT-DEV03C. No gameplay, upgrade, cleanup, archive migration, or human testing."
   },
   "continuation3A": {
     "authorizationStatus": "approved",
@@ -55,6 +55,50 @@
       ]
     }
   },
+  "continuation3B": {
+    "authorizationStatus": "user-directed supplemental read-only audit",
+    "continuedFromCandidateCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "candidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+    "status": "completed; candidate published and verified; pending Director review",
+    "evidenceReferences": [
+      "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+      "docs/planning/dev-04a/CHANGED-FILES.json",
+      "docs/planning/dev-04a/C3B-PRESERVATION-RESTORE.md",
+      "docs/planning/dev-04a/E-DRIVE-INVENTORY-PROGRESS.json",
+      "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+      "docs/planning/dev-04a/TOOLCHAIN-INVENTORY.json",
+      "docs/planning/dev-04a/SECURITY-SUPPORT-REGISTER.md",
+      "docs/planning/dev-04a/VERSION-CURRENCY-MATRIX.md",
+      "docs/planning/dev-04a/MODERNIZATION-TEST-PLAN.md"
+    ],
+    "results": {
+      "preservation": "Local bundle SHA-256 verified; three commit identities and 33 changed-path contents restored in scratch.",
+      "eDrive": "27 of 68 registered directories completed; 41 remain incomplete.",
+      "browser": "Natural surface Space input recorded 45 events and 231 movement samples; no Silt target/held grain and no launch attempt.",
+      "toolchain": "Qualified Node/npm/Python tuple preserved; all recorded raw, LF-normalized, and Git-content lock hashes verified.",
+      "registry": "36/64 root lock URLs use a non-public mirror; BOT1 3/3 use public npm. Clean-install mirror access unresolved.",
+      "security": "30 OSV advisory records across five exact package/version pairs; no package/tool changes.",
+      "resources": "AI context overhead and controlled runtime CPU/memory/frame headroom remain unmeasured."
+    },
+    "blockers": [
+      "Directed Silt-loop and human rehearsal remain unqualified/not authorized.",
+      "HC-028A / HC-031W1 / HC-SILT-DEV03C identity mismatch remains.",
+      "Root lockfile non-public mirror access and clean-install reproducibility remain unresolved.",
+      "E: directory inventory is incomplete; Windows 10 ESU and Playwright's Windows 11+ requirement remain open."
+    ],
+    "cleanupExecuted": false,
+    "archiveMigrationExecuted": false,
+    "gameplayModified": false,
+    "toolchainChanged": false,
+    "humanTestingStarted": false,
+    "dev04bStarted": false,
+    "remoteReadback": {
+      "candidateStatus": "PASS",
+      "candidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+      "candidateChangedPathsVerified": 15,
+      "bridgeStatus": "pending"
+    }
+  },
   "previousLatestCandidate": {
     "branch": "docs/dev-03d-candidate",
     "commit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
@@ -78,8 +122,8 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A continuation update published; all five records freshly retrieved from GitHub",
-    "baselineCommit": "e12203aa8c5e90903b5d0a53c90f74f2179a8d03"
+    "status": "DEV-04A Continuation 3B bridge update in progress",
+    "baselineCommit": "74f7a78b85a08c2585478a7b3a2e7057fd1cb735"
   },
   "blockers": [
     "Full directed Silt-flow player loop remains unqualified: live target/charge/launch/recovery and repeated-cycle scenarios were not reached",
@@ -90,7 +134,7 @@
     "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
-    "Director review of the published DEV-04A Continuation 3A candidate and evidence",
+    "Director review of the published DEV-04A Continuation 3B candidate and evidence",
     "Complete a bounded per-folder E: inventory without modifying historical snapshots, after resolving the stalled recursive scan approach",
     "Before any future bot/human run, resolve why the page title is HC-028A, source build ID HC-031W1, and contract build ID HC-SILT-DEV03C, then requalify exact build identity",
     "If separately authorized after review, qualify the full directed Silt-flow player loop",
