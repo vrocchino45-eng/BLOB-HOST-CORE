@@ -36,6 +36,37 @@
     },
     "initialPassNote": "One generic console resource 404 was reported on the first pass; a repeat pass observed no failing response or request. The 404 was not reproduced or attributed to a resource."
   },
-  "result": "Local runtime page reachability is demonstrated. Build identity is not: the HTML title says HC-028A, src/main.js declares HC-031W1, and the authorized contract expects HC-SILT-DEV03C.",
-  "qualificationBoundary": "No player input, target acquisition, Silt interaction, gameplay result, controller path, performance measurement, or contract qualification was performed. The temporary server was stopped and its port verified closed."
+  "continuation3BAttempt": {
+    "observedDateUtc": "2026-12-04",
+    "candidateCommitTested": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "sourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "contract": "CURRENT-SILT-FLOW-DEV03C-v1",
+    "browser": "Integrated browser tool; engine and version not reported.",
+    "server": "Vite development server from the isolated candidate; local port not recorded.",
+    "initialRequest": "First HTTP request timed out during startup; a subsequent request returned HTTP 200.",
+    "routeClassification": "Natural surface-route attempt; no debug start used.",
+    "startingState": "Surface; no eligible Silt target or held grain observed.",
+    "inputSequence": ["Space"],
+    "inputSent": true,
+    "telemetry": {
+      "sessionId": "63f4acb6-febb-4962-925d-4de8bbe60238",
+      "eventCount": 45,
+      "movementSampleCount": 231,
+      "runtimeBuildId": "HC-031W1"
+    },
+    "observations": {
+      "eligibleSiltCandidate": false,
+      "heldGrain": false,
+      "heldObjectIdentity": null,
+      "heldObjectGeneration": null,
+      "completedSiltState": false,
+      "siltCause": null
+    },
+    "directedLaunchAttempted": false,
+    "acceptedLaunchCount": 0,
+    "result": "Stopped at the missing Silt-entry/target prerequisite; no directed interaction was attempted.",
+    "classification": "Surface browser reachability/input observation only; not Silt-loop qualification."
+  },
+  "result": "The earlier no-input smoke demonstrated page reachability. Continuation 3B sent one natural-route Space input but stopped at the missing Silt target/held-grain prerequisite. Build identity remains unaligned: the HTML title says HC-028A, src/main.js declares HC-031W1, and the authorized contract expects HC-SILT-DEV03C.",
+  "qualificationBoundary": "Neither browser observation qualifies the directed player loop. No accepted launch, Silt interaction, controller path, human playtest, or contract gameplay qualification was established. No relabeling or contract change was made."
 }

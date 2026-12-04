@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-04T05:03:10.3614435Z",
+  "scope": "Current VS Code user profile listing plus process and Marketplace observations; no updates or settings changes.",
+  "vscode": {
+    "version": "1.148.0",
+    "path": "C:\\Program Files\\Microsoft VS Code\\Code.exe",
+    "statusWorkspace": {
+      "folder": "BLOB-HOST-CORE original checkout",
+      "files": 8953,
+      "note": "The DEV-04A candidate was not the open VS Code workspace."
+    },
+    "githubCopilotExtensionListed": false,
+    "githubCopilotChatExtensionListed": false,
+    "copilotSdkRuntimeProcessObserved": true
+  },
+  "extensions": [
+    {
+      "id": "christian-kohler.npm-intellisense",
+      "installedProfileVersion": "1.4.5",
+      "onDiskVersions": ["1.4.5"],
+      "latestMarketplaceVersionVerified": "1.4.5",
+      "updateAvailable": false,
+      "purpose": "Autocomplete npm modules in JS/TS import statements.",
+      "activationEvents": ["onLanguage:typescript", "onLanguage:javascript", "onLanguage:javascriptreact", "onLanguage:typescriptreact", "onCommand:npm-intellisense.import"],
+      "projectRelevance": "Optional convenience for JS/TS authoring; not required to build or run BLOB.",
+      "overlap": "No material functional overlap; can add language activation work.",
+      "resourceAttribution": "Not individually measured."
+    },
+    {
+      "id": "ms-vscode.powershell",
+      "installedProfileVersion": "2025.4.0",
+      "onDiskVersions": ["2025.4.0"],
+      "latestMarketplaceVersionVerified": "2026.1.2",
+      "updateAvailable": true,
+      "purpose": "PowerShell language support, IntelliSense, linting and debugging.",
+      "activationEvents": ["onLanguage:powershell", "onDebugResolve:PowerShell", "PowerShell commands"],
+      "projectRelevance": "Useful for this Windows audit and scripts; not a BLOB runtime dependency.",
+      "overlap": "No direct overlap; extension-host resource cost not separable.",
+      "resourceAttribution": "Loaded PowerShell Editor Services process observed; whole extension host snapshot only."
+    },
+    {
+      "id": "openai.chatgpt",
+      "displayName": "Codex – OpenAI's coding agent",
+      "installedProfileVersion": "26.51123.101703",
+      "onDiskVersions": ["26.1120.50957", "26.51120.50957", "26.51123.101703", "26.51123.91003"],
+      "latestMarketplaceVersionVerified": "26.51123.101703",
+      "updateAvailable": false,
+      "activeProcessVersionObserved": "26.51120.50957",
+      "purpose": "Coding-agent extension.",
+      "activationEvents": ["onStartupFinished", "onUri"],
+      "projectRelevance": "Current development-agent integration, not a game dependency.",
+      "overlap": "The VS Code window also hosts a separate Microsoft Copilot SDK native runtime; these are distinct processes.",
+      "resourceAttribution": "Codex process observed at about 141 MiB working set; no tokens or per-task cost measured."
+    },
+    {
+      "id": "openai.codex-audio",
+      "installedProfileVersion": "26.1123.101703",
+      "onDiskVersions": ["26.1120.50957", "26.1123.101703", "26.1123.91003", "26.1123.92249"],
+      "latestMarketplaceVersionVerified": null,
+      "updateAvailable": null,
+      "purpose": "Local microphone support for Codex dictation.",
+      "activationEvents": ["onCommand:_codex.microphone.available"],
+      "projectRelevance": "Optional; not required for BLOB.",
+      "overlap": "No gameplay tooling overlap.",
+      "resourceAttribution": "No separate active process observed."
+    },
+    {
+      "id": "ritwickdey.LiveServer",
+      "installedProfileVersion": "5.7.10",
+      "onDiskVersions": ["5.7.10"],
+      "latestMarketplaceVersionVerified": "5.7.10",
+      "updateAvailable": false,
+      "purpose": "Local web server with live reload.",
+      "activationEvents": ["onStartupFinished"],
+      "projectRelevance": "Optional; the project uses Vite through npm scripts.",
+      "overlap": "Overlaps Vite's local development-server purpose but is not used by project scripts.",
+      "resourceAttribution": "Not individually measured."
+    }
+  ],
+  "resourceSnapshots": {
+    "capturedAtUtc": "2026-12-04T05:03:10.3614435Z",
+    "extensionHostWorkingSetBytes": 313204736,
+    "agentHostWorkingSetBytes": 201293824,
+    "codexExtensionProcessWorkingSetBytes": 140570624,
+    "copilotSdkRuntimeWorkingSetBytes": 777777152,
+    "codeWindowProcessWorkingSetBytes": 1217773568,
+    "measurementLimit": "One process snapshot; these are not controlled extension costs, token usage, or proof of a performance bottleneck."
+  },
+  "recommendation": "Do not remove, disable, reload, or update extensions during this audit. A dedicated BLOB profile is a reversible future experiment requiring paired resource/task measurements and user approval."
+}

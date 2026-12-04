@@ -348,5 +348,94 @@
       }
     ],
     "qualificationBoundary": "Storage/runtime reachability audit only. E: recursive sizes remain incomplete; no directed gameplay, deletion, archive restoration, migration, or local-only raw-evidence publication was performed."
+  },
+  "continuation3B": {
+    "assignment": "DEV-04A Continuation 3B — preservation, reachability, and toolchain audit",
+    "candidateBaseCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "runtimeChanges": false,
+    "gameplayChanges": false,
+    "toolchainOrDependencyChanges": false,
+    "cleanupOrArchiveMigration": false,
+    "files": [
+      {
+        "path": "docs/planning/dev-04a/C3B-PRESERVATION-RESTORE.md",
+        "changeType": "added",
+        "purpose": "Local preservation bundle, scratch restoration proof, source reconciliation, partial E: inventory, and bounded browser attempt."
+      },
+      {
+        "path": "docs/planning/dev-04a/E-DRIVE-INVENTORY-PROGRESS.json",
+        "changeType": "added",
+        "purpose": "Incremental 27-of-68 directory scan progress with explicit timeouts and incomplete-size limitations."
+      },
+      {
+        "path": "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
+        "changeType": "modified",
+        "purpose": "Appended natural surface-input observation and preserved the runtime/document/contract identity discrepancy."
+      },
+      {
+        "path": "docs/planning/dev-04a/DIRECTOR-REPORT.md",
+        "changeType": "modified",
+        "purpose": "Continuation 3B preservation, browser boundary, toolchain audit, resource observations, and Director decisions."
+      }
+    ],
+    "qualificationBoundary": "No directed Silt-loop qualification, runtime modification, clean installation, tool upgrade, cleanup, archive migration, or human testing."
+  },
+  "toolchainModernizationAudit": {
+    "assignment": "Supplemental read-only toolchain modernization audit",
+    "candidateBaseCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "configurationOrLockfileChanges": false,
+    "files": [
+      {
+        "path": "docs/planning/dev-04a/TOOLCHAIN-INVENTORY.json",
+        "changeType": "added",
+        "purpose": "Qualified executables, package inventories, exact lock hashes, and privacy-preserving registry-origin counts."
+      },
+      {
+        "path": "docs/planning/dev-04a/VERSION-CURRENCY-MATRIX.md",
+        "changeType": "added",
+        "purpose": "Installed/latest version, support, security, and compatibility comparison."
+      },
+      {
+        "path": "docs/planning/dev-04a/SECURITY-SUPPORT-REGISTER.md",
+        "changeType": "added",
+        "purpose": "OSV exact-version findings, platform support status, and non-public mirror reachability limitation."
+      },
+      {
+        "path": "docs/planning/dev-04a/VITE-MODERNIZATION-ASSESSMENT.md",
+        "changeType": "added",
+        "purpose": "Vite 7 and Vite 8 compatibility options with isolated qualification gates."
+      },
+      {
+        "path": "docs/planning/dev-04a/THREEJS-COMPATIBILITY-ASSESSMENT.md",
+        "changeType": "added",
+        "purpose": "Three.js release-span risks, scoped source scan, and staged migration criteria."
+      },
+      {
+        "path": "docs/planning/dev-04a/EXTENSION-AUDIT.json",
+        "changeType": "added",
+        "purpose": "VS Code extension versions, overlaps, and resource-attribution limitations."
+      },
+      {
+        "path": "docs/planning/dev-04a/COPILOT-EXECUTION-ASSESSMENT.md",
+        "changeType": "added",
+        "purpose": "Workspace file-count and process observations separated from unmeasured AI context usage."
+      },
+      {
+        "path": "docs/planning/dev-04a/HARDWARE-STORAGE-PROFILE.json",
+        "changeType": "added",
+        "purpose": "Hardware, volume capacity, caches, worktree locations, and incomplete inventory limits."
+      },
+      {
+        "path": "docs/planning/dev-04a/BASELINE-PERFORMANCE.json",
+        "changeType": "added",
+        "purpose": "Existing build and uncontrolled browser/host measurements with explicit non-qualification boundaries."
+      },
+      {
+        "path": "docs/planning/dev-04a/MODERNIZATION-TEST-PLAN.md",
+        "changeType": "added",
+        "purpose": "Proposed isolated modernization matrix, measurements, regression gates, and rollback criteria."
+      }
+    ],
+    "qualificationBoundary": "Read-only assessment only. No package install, tool/extension update, global setting change, runtime measurement campaign, or modernization experiment was performed."
   }
 }

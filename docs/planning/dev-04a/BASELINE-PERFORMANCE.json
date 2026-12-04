@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-04T05:03:10.3614435Z",
+  "sourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+  "environment": {
+    "os": "Windows 10 Pro 22H2 build 19045",
+    "cpu": "Intel Core i7-4790K, 4 cores/8 logical processors",
+    "ramBytes": 34305007616,
+    "gpu": "NVIDIA GeForce GTX 1070 Ti, 8 GiB VRAM, driver 581.57",
+    "qualifiedNode": "22.23.5",
+    "qualifiedNpm": "10.9.9",
+    "qualifiedPython": "3.12.10",
+    "activeBuildStorage": "C: SSD",
+    "cacheState": "Shared npm/Playwright caches exist; cold-cache state not established."
+  },
+  "builds": [
+    {
+      "date": "2026-12-03",
+      "candidate": "DEV-04A Continuation 2",
+      "fullSeconds": 61.05,
+      "sparseSeconds": 52.16,
+      "fullOutputFiles": 541,
+      "sparseOutputFiles": 541,
+      "outputBytesEach": 5536183,
+      "fullSparseManifestMatch": true,
+      "acceptedManifestMatch": true,
+      "note": "Prior qualified measurement; timings are uncontrolled wall time, not runtime performance."
+    }
+  ],
+  "runtimeObservations": [
+    {
+      "run": "Continuation 2 natural-route browser attempt",
+      "browserBuildLabel": "HC-031W1",
+      "expectedContractBuildLabel": "HC-SILT-DEV03C",
+      "frames": 897,
+      "callbackRateHz": 16.433,
+      "maxCallbackGapMs": 2681,
+      "gapsOver250ms": 5,
+      "finalJavascriptHeapBytes": 62057997,
+      "classification": "Uncontrolled browser observation; not current-contract gameplay qualification."
+    },
+    {
+      "run": "Continuation 2 debug-assisted shelf attempt",
+      "browserBuildLabel": "HC-031W1",
+      "expectedContractBuildLabel": "HC-SILT-DEV03C",
+      "frames": 419,
+      "callbackRateHz": 10.231,
+      "maxCallbackGapMs": 4117.2,
+      "gapsOver250ms": 8,
+      "finalJavascriptHeapBytes": 74097634,
+      "classification": "Uncontrolled debug-assisted browser observation; not current-contract gameplay qualification."
+    }
+  ],
+  "hostSnapshot": {
+    "capturedAtUtc": "2026-12-04T05:03:10.3614435Z",
+    "codeStatusWorkspaceFiles": 8953,
+    "processWorkingSetBytes": {
+      "codeWindow": 1217773568,
+      "extensionHost": 313204736,
+      "agentHost": 201293824,
+      "codexExtension": 140570624,
+      "copilotSdkRuntime": 777777152
+    },
+    "gpuUsedMemoryMiB": 2193,
+    "gpuUtilizationPercent": 3,
+    "measurementLimit": "Single uncontrolled host snapshot; process attribution, CPU intervals, and game-runtime resource headroom are not established."
+  },
+  "notMeasured": [
+    "Repeatable cold/warm build distribution in this audit",
+    "Development-server startup time (the prior first request timed out at the client limit; a subsequent request returned 200)",
+    "Browser startup and isolated bot wall time",
+    "Build/server process CPU and RSS over controlled intervals",
+    "Runtime CPU/memory across repeated identical player interactions",
+    "Controller timing, entity/event accumulation, or session stability",
+    "Actual Copilot context tokens, context-window use, or token-per-task comparison",
+    "Controlled browser GPU/frame-time comparison"
+  ],
+  "conclusion": "Existing measurements provide a baseline for isolated future tests only. They do not prove an optimization, resource headroom, or directed Silt-loop performance."
+}

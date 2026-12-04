@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-04T05:03:10.3614435Z",
+  "runtimeSourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+  "host": {
+    "os": "Windows 10 Pro 22H2",
+    "build": "19045",
+    "support": "Ordinary support ended 2025-10-14; ESU enrollment unknown.",
+    "cpu": {
+      "model": "Intel Core i7-4790K",
+      "physicalCores": 4,
+      "logicalProcessors": 8,
+      "reportedMaxClockMHz": 4001
+    },
+    "ramBytes": 34305007616,
+    "ramReportedFreeByCodeStatusGiB": 15.74,
+    "gpu": {
+      "model": "NVIDIA GeForce GTX 1070 Ti",
+      "vramBytes": 8589934592,
+      "driver": "581.57",
+      "sampledUsedVramMiB": 2193,
+      "sampledUtilizationPercent": 3,
+      "sampleLimit": "Single nvidia-smi sample; not an application benchmark."
+    },
+    "graphics": {
+      "vscodeGpu": "GTX 1070 Ti active; VS Code reports accelerated rendering and WebGL/WebGPU enabled.",
+      "directXFeatureLevel": "Not independently measured.",
+      "gameRendererCapability": "No current-contract game WebGL2/renderer qualification in this audit."
+    }
+  },
+  "volumes": [
+    {
+      "drive": "C:",
+      "filesystem": "NTFS",
+      "capacityBytes": 248787775488,
+      "freeBytes": 42021281792,
+      "deviceModel": "Samsung SSD 850 EVO 250GB",
+      "mediaEvidence": "Win32_DiskDrive model string identifies the SSD; WMI MediaType field itself reported generic fixed-disk media.",
+      "activeLocations": ["Original checkout", "DEV-04A candidate and coordination worktrees", "Qualified Node/Python toolchain", "Shared dependency tree", "npm cache", "pip cache", "Windows TEMP/TMP"],
+      "tempPath": "%TEMP%"
+    },
+    {
+      "drive": "E:",
+      "filesystem": "NTFS",
+      "capacityBytes": 3000457228288,
+      "freeBytes": 2538431692800,
+      "deviceModel": "WDC WD3003FZEX-00Z4SA0 3TB",
+      "mediaEvidence": "Win32_DiskDrive model string; WMI MediaType field itself reported generic fixed-disk media.",
+      "activeLocations": ["Historical BLOB snapshots", "Local preservation bundle and scratch restore", "Temporary/archived project worktrees"],
+      "inventoryStatus": "Incremental scan 27/68 registered directories completed; 41 timed out. Directory-level sizes and content equivalence remain incomplete."
+    }
+  ],
+  "cachesAndSharedDependencies": [
+    {
+      "name": "npm cache",
+      "path": "%LOCALAPPDATA%\\npm-cache",
+      "measuredBytes": 530479449,
+      "sharing": "Shared across projects; no cache integrity sweep performed."
+    },
+    {
+      "name": "pip cache",
+      "path": "%LOCALAPPDATA%\\pip\\cache",
+      "measuredBytes": null,
+      "sharing": "Path reported by qualified Python; contents not inventoried."
+    },
+    {
+      "name": "Playwright browser cache",
+      "path": "%LOCALAPPDATA%\\ms-playwright",
+      "measuredBytes": 735145016,
+      "sharing": "Exists; browser build IDs not reconciled to the current qualified browser package."
+    },
+    {
+      "name": "Shared DEV-03D node_modules target",
+      "path": "%USERPROFILE%\\Documents\\GitHub\\BLOB-HOST-CORE-DEV03D-CANDIDATE\\node_modules",
+      "measuredBytes": 56270510,
+      "sharing": "Candidate worktrees use a directory junction; counted once in storage totals."
+    },
+    {
+      "name": "Qualified DEV-03C toolchain",
+      "path": "%LOCALAPPDATA%\\BLOB-HOST-CORE\\DEV03C-toolchain",
+      "measuredBytes": 328810279
+    },
+    {
+      "name": "Previously measured DEV-04A Python/Playwright environment",
+      "path": null,
+      "measuredBytes": 133966356,
+      "qualification": "Historical storage record only. Its executable path is not identified in this audit; the directly verified Python 3.12.10 install does not contain Playwright."
+    }
+  ],
+  "workspace": {
+    "currentVsCodeWindow": "Original checkout at %USERPROFILE%\\Documents\\GitHub\\BLOB-HOST-CORE; 8953 files reported by code --status.",
+    "candidateOpenInVsCode": false,
+    "lastCandidateFilesystemMeasurement": {
+      "commit": "eb65d4db043859433cd269d35cd83a06de787625",
+      "fullWorktreeFiles": 10288,
+      "fullWorktreeLogicalBytes": 732398006,
+      "sparseWorktreeFiles": 3426,
+      "sparseWorktreeLogicalBytes": 27278167,
+      "scope": "Historical registered-worktree measurement; not remeasured at current candidate commit."
+    },
+    "activeBuildStorageAssessment": "Current checkouts, shared node_modules, and qualified tools are on C: SSD. E: is the HDD used for historical storage; no files were relocated."
+  },
+  "unresolved": ["Windows Terminal app installation", "GitHub CLI", "Blender installation outside checked locations", "DirectX feature level", "ESU enrollment", "latest NVIDIA driver", "exact Playwright venv path"]
+}

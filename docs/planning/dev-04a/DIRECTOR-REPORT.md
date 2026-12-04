@@ -192,3 +192,40 @@ Actual AI context tokens and controlled runtime CPU/memory/frame-time headroom w
 Evidence: [E: inventory](E-DRIVE-INVENTORY.json), [local/remote reconciliation](LOCAL-REMOTE-RECONCILIATION.json), [local-only register](LOCAL-ONLY-CRITICAL.md), [evidence retention](EVIDENCE-RETENTION-REGISTER.json), [recovery dependency map](RECOVERY-DEPENDENCY-MAP.md), [storage measurements](STORAGE-MEASUREMENTS.json), [storage ownership proposal](STORAGE-OWNERSHIP-PROPOSAL.md), and [runtime identity/reachability receipt](RUNTIME-IDENTITY-REACHABILITY.json).
 
 **Stop at Director review.** Do not initiate human testing, DEV-04B, gameplay remediation, production integration, cleanup, archive migration, or publication of local-only raw evidence without separate authorization.
+
+## DEV-04A Continuation 3B — preservation, reachability, and toolchain audit
+
+**Disposition requested:** Director review. No gameplay, toolchain, dependency, global setting, cleanup, or archive changes are authorized by this audit.
+
+### Baseline and preservation
+
+The candidate baseline was `docs/dev-04a-candidate` at `785b185a563baf21f4333b617dfd06603e2dd4ea`, against runtime `e776bcd513e283f6f80bf2c07322e9253b4907b5`, qualification tooling `7861b09efbc3a80155317c6a7b0f63b7fa5969a`, and `CURRENT-SILT-FLOW-DEV03C-v1`. The original checkout, two prior stashes, protected refs, runtime source, manifests, active dependencies, and historical contracts were not modified.
+
+A local-only preservation bundle was created for the Wave 1 commit and two stash commits. Its SHA-256 is `2D95319C9384B9B99EF0B1E63125A72401E2FBF82250A95E7CAEF9E4ADC1C0F6`; a separate scratch restore reproduced all three commit identities and verified 33 changed-path contents. This is local restoration evidence, not an archive migration or authorization to publish the bundle. Source reconciliation and exact paths are in `C3B-PRESERVATION-RESTORE.md`.
+
+The E: inventory remains partial: 27 of 68 registered directories completed; 41 timed out. No folder-level size, equivalence, or cleanup conclusion is supported. Two BOT1D11L ZIPs differ in size and were not presumed identical or restored. Preserve both until hash-level comparison and restoration evidence exist.
+
+### Browser attempt and qualification boundary
+
+A bounded natural surface-route attempt used one real Space input in the integrated browser. Telemetry session `63f4acb6-febb-4962-925d-4de8bbe60238` recorded 45 events and 231 movement samples. No eligible Silt target, held grain, object identity/generation, or completed Silt state was observed, so no directed launch was attempted. This demonstrates surface input/reachability only; it is not Silt-loop, controller, human, or player-loop qualification.
+
+The identity blocker remains: the document title reports `HC-028A`, runtime telemetry reports `HC-031W1`, and the scoped contract expects `HC-SILT-DEV03C`. Historical C62/HC-031W1 failures and the optional controller-pulse dependency blocker remain open. No labels, validators, contracts, or gameplay were changed.
+
+### Toolchain, security, and compatibility findings
+
+The qualified Node 22.23.5/npm 10.9.9/Python 3.12.10 environment was identified separately from shell defaults Node 24.14.0/npm 11.19.1/Python 3.14.3. The root lockfile's raw, LF-normalized, and Git-content hashes remain recorded and unchanged. Origin inspection found 36 of 64 root package resolutions use a non-public mirror, while the BOT1 lockfile has 3 of 3 public npm resolutions. The mirror host is omitted from this report. The effective npm configuration and a public registry request were successful, but neither proves access to the mirror; clean-install reproducibility remains unresolved. No install or lockfile modification was performed.
+
+The read-only OSV query returned 30 matching records across five exact package/version pairs: Vite 7.1.0, PostCSS 8.5.15, nanoid 3.3.12, source-map-js 1.2.1, and pip 25.0.1. Advisory matches do not establish exploitability or runtime reachability. Vite 7.3.8 is a same-major isolated test proposal; Three.js 0.187.0 is a separate multi-release compatibility experiment. Neither was applied. Windows 10 ordinary support has ended and ESU status is unknown; current Playwright requirements specify Windows 11+, and the recorded Python Playwright environment path was not located. See `SECURITY-SUPPORT-REGISTER.md`, `VERSION-CURRENCY-MATRIX.md`, `VITE-MODERNIZATION-ASSESSMENT.md`, and `THREEJS-COMPATIBILITY-ASSESSMENT.md`.
+
+### Storage, context, and runtime resources
+
+The measured C: SSD had about 42.0 GB free; E: had about 2.54 TB free. Existing npm and Playwright caches were measured, but pip cache contents and the incomplete E: archive inventory were not. Prior same-source full/sparse builds emitted matching 541-file, 5,536,183-byte outputs in 61.05/52.16 seconds; these are historical, uncontrolled build timings, not runtime performance. A single host snapshot observed about 778 MiB working set for the Copilot SDK runtime and 8,953 files in the *original* open VS Code workspace. These are not controlled extension costs, Codex token usage, candidate active-file counts, or actual AI-context overhead. Controlled runtime CPU/memory/frame headroom was not measured.
+
+The extension and hardware audits found no basis for disabling or updating extensions, moving worktrees, or claiming resource savings. Proposed isolated experiments and rollback gates are in `MODERNIZATION-TEST-PLAN.md`; none were run. Exact inventory, observations, and limitations are in `TOOLCHAIN-INVENTORY.json`, `EXTENSION-AUDIT.json`, `COPILOT-EXECUTION-ASSESSMENT.md`, `HARDWARE-STORAGE-PROFILE.json`, and `BASELINE-PERFORMANCE.json`.
+
+### Director decisions requested
+
+1. Keep the candidate and qualified environment unchanged; do not begin human rehearsal or DEV-04B.
+2. Resolve how clean installs should access the root lockfile's non-public mirror without exposing credentials or rewriting the accepted lockfile.
+3. If authorized, run Vite 7.3.8 as a separate, source-pinned security/compatibility candidate; do not combine Three.js, toolchain, or gameplay changes.
+4. Treat Windows support, browser requirements, unresolved Playwright recovery, runtime identity, and incomplete E: inventory as open blockers. No cleanup, deletion, archive migration, or performance claim is approved.

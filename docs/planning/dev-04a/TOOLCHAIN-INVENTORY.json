@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-12-04T05:03:10.3614435Z",
+  "baseline": {
+    "candidateBranch": "docs/dev-04a-candidate",
+    "candidateBaseCommit": "785b185a563baf21f4333b617dfd06603e2dd4ea",
+    "runtimeSourceCommit": "e776bcd513e283f6f80bf2c07322e9253b4907b5",
+    "qualificationToolingCommit": "7861b09efbc3a80155317c6a7b0f63b7fa5969a",
+    "contract": "CURRENT-SILT-FLOW-DEV03C-v1"
+  },
+  "effectiveExecutables": [
+    {
+      "name": "Node.js (qualified)",
+      "version": "22.23.5",
+      "path": "%LOCALAPPDATA%\\BLOB-HOST-CORE\\DEV03C-toolchain\\node-v22.23.5\\node-v22.23.5-win-x64\\node.exe"
+    },
+    {
+      "name": "npm (qualified)",
+      "version": "10.9.9",
+      "path": "%LOCALAPPDATA%\\BLOB-HOST-CORE\\DEV03C-toolchain\\node-v22.23.5\\node-v22.23.5-win-x64\\npm.cmd"
+    },
+    {
+      "name": "Node.js (shell default)",
+      "version": "24.14.0",
+      "path": "C:\\Program Files\\nodejs\\node.exe"
+    },
+    {
+      "name": "npm (shell default)",
+      "version": "11.19.1",
+      "path": "C:\\Program Files\\nodejs\\npm.cmd"
+    },
+    {
+      "name": "Python (qualified)",
+      "version": "3.12.10",
+      "path": "%LOCALAPPDATA%\\BLOB-HOST-CORE\\DEV03C-toolchain\\python-3.12.10-installed\\python.exe"
+    },
+    {
+      "name": "pip (qualified)",
+      "version": "25.0.1",
+      "path": "%LOCALAPPDATA%\\BLOB-HOST-CORE\\DEV03C-toolchain\\python-3.12.10-installed\\Lib\\site-packages\\pip"
+    },
+    {
+      "name": "Python (shell default)",
+      "version": "3.14.3",
+      "path": "C:\\Python314\\python.exe"
+    },
+    {
+      "name": "pip (shell default)",
+      "version": "25.3",
+      "path": "C:\\Python314\\Lib\\site-packages\\pip"
+    },
+    {
+      "name": "Python (additional registered)",
+      "version": "3.11.4",
+      "path": "%LOCALAPPDATA%\\Programs\\Python\\Python311\\python.exe"
+    },
+    {
+      "name": "Git for Windows",
+      "version": "2.55.0.windows.5",
+      "path": "C:\\Program Files\\Git\\cmd\\git.exe"
+    },
+    {
+      "name": "PowerShell",
+      "version": "7.6.10",
+      "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
+    },
+    {
+      "name": "Visual Studio Code",
+      "version": "1.148.0",
+      "path": "C:\\Program Files\\Microsoft VS Code\\Code.exe"
+    },
+    {
+      "name": "Microsoft Edge",
+      "version": "158.0.4370.45",
+      "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    }
+  ],
+  "projectTrees": [
+    {
+      "manifest": "package.json",
+      "lockfile": "package-lock.json",
+      "lockfileVersion": 3,
+      "rootPackage": "blob-host-core-rebuild",
+      "rootVersion": "0.31.54",
+      "directDependencies": {
+        "three": "^0.179.1",
+        "vite": "7.1.0"
+      },
+      "lockedPackageCount": 64,
+      "lockedPackages": [
+        {
+          "name": "@esbuild/aix-ppc64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/android-arm",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/android-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/android-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/darwin-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/darwin-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/freebsd-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/freebsd-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-arm",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-ia32",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-loong64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-mips64el",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-ppc64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-riscv64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-s390x",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/linux-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/netbsd-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/netbsd-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/openbsd-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/openbsd-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/openharmony-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/sunos-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/win32-arm64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/win32-ia32",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@esbuild/win32-x64",
+          "version": "0.25.12",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-android-arm-eabi",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-android-arm64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-darwin-arm64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-darwin-x64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-freebsd-arm64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-freebsd-x64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-arm-gnueabihf",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-arm-musleabihf",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-arm64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-arm64-musl",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-loong64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-loong64-musl",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-ppc64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-ppc64-musl",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-riscv64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-riscv64-musl",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-s390x-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-x64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-linux-x64-musl",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-openbsd-x64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-openharmony-arm64",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-win32-arm64-msvc",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-win32-ia32-msvc",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-win32-x64-gnu",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@rollup/rollup-win32-x64-msvc",
+          "version": "4.62.0",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "@types/estree",
+          "version": "1.0.9",
+          "scope": "scoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "esbuild",
+          "version": "0.25.12",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "fdir",
+          "version": "6.5.0",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "fsevents",
+          "version": "2.3.3",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "nanoid",
+          "version": "3.3.12",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "picocolors",
+          "version": "1.1.1",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "picomatch",
+          "version": "4.0.4",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "postcss",
+          "version": "8.5.15",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "rollup",
+          "version": "4.62.0",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "source-map-js",
+          "version": "1.2.1",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "three",
+          "version": "0.179.1",
+          "scope": "unscoped",
+          "direct": true,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "tinyglobby",
+          "version": "0.2.17",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "vite",
+          "version": "7.1.0",
+          "scope": "unscoped",
+          "direct": true,
+          "dev": false,
+          "optional": false,
+          "integrityPresent": true
+        }
+      ],
+      "allLockedEntriesHaveIntegrity": true
+    },
+    {
+      "manifest": "BLOB_BOT_SERIES1/package.json",
+      "lockfile": "BLOB_BOT_SERIES1/package-lock.json",
+      "lockfileVersion": 3,
+      "rootPackage": "blob-bot-series1",
+      "rootVersion": "1.0.0",
+      "directDependencies": {
+        "playwright": "1.62.1"
+      },
+      "lockedPackageCount": 3,
+      "lockedPackages": [
+        {
+          "name": "fsevents",
+          "version": "2.3.2",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": true,
+          "optional": true,
+          "integrityPresent": true
+        },
+        {
+          "name": "playwright",
+          "version": "1.62.1",
+          "scope": "unscoped",
+          "direct": true,
+          "dev": true,
+          "optional": false,
+          "integrityPresent": true
+        },
+        {
+          "name": "playwright-core",
+          "version": "1.62.1",
+          "scope": "unscoped",
+          "direct": false,
+          "dev": true,
+          "optional": false,
+          "integrityPresent": true
+        }
+      ],
+      "allLockedEntriesHaveIntegrity": true
+    }
+  ],
+  "qualifiedPythonPackages": [
+    {
+      "name": "pip",
+      "version": "25.0.1"
+    }
+  ],
+  "playwrightRecovery": {
+    "pythonRecordedVersion": "1.65.3",
+    "pythonRecordedEnvironmentPath": null,
+    "installedInVerifiedQualifiedInterpreter": false,
+    "nodeLockedVersion": "1.62.1",
+    "nodePackageInstalledInCandidate": false,
+    "browserCachePath": "%LOCALAPPDATA%\\ms-playwright",
+    "browserCacheBytes": 735145016,
+    "qualificationNote": "Historical execution records name Playwright 1.65.3 in an isolated Python environment; its executable path was not located. Do not treat the current Python install as containing Playwright."
+  },
+  "lockfileHashes": {
+    "file": "package-lock.json",
+    "rawSha256": "140ebe81458d2f8c0f3bc4e369967d08fc02225682a47786a6c476849a0e79d6",
+    "lfNormalizedSha256": "8008e989cf4e562d66bff81ce9e8465ae4e5f824ecaa910fc8dc9eac4b6eba65",
+    "gitBlob": "f90cb4467940e26a50e2636bd4d2ffddbce027a3",
+    "rootLockfileResolvedUrls": {
+      "total": 64,
+      "publicRegistry": 28,
+      "nonPublicMirror": 36,
+      "nonPublicHostDisclosure": "Omitted from this report."
+    },
+    "botLockfileResolvedUrls": {
+      "total": 3,
+      "publicRegistry": 3,
+      "nonPublicMirror": 0
+    }
+  },
+  "registry": {
+    "candidateAndBotProjectNpmrcPresent": false,
+    "effectiveNpmRegistry": "https://registry.npmjs.org/",
+    "publicRegistryHttpStatus": 200,
+    "publicRegistryPingDataShared": "No source or lockfile was submitted; only HTTP GET to a public package metadata URL.",
+    "pipGlobalIndexUrlConfigured": false,
+    "pipIndexEnvironmentOverridePresent": false,
+    "lockedRegistryOrigins": "The root lockfile has 36 of 64 resolved URLs pointing to a non-public mirror; the BOT1 lockfile has 3 of 3 public npm URLs. The mirror host is omitted from this report.",
+    "publicRegistryConnectivityDoesNotVerifyLockedMirror": true,
+    "privateRegistryHistory": "Earlier clean-install failure remains unresolved. Public npm connectivity was verified, but access to the root lockfile's non-public mirror was not tested. No credentials/config values were read or changed."
+  },
+  "dependencyState": {
+    "rootDirectDependencies": {
+      "three": "^0.179.1",
+      "vite": "7.1.0"
+    },
+    "rootLockedPackages": 64,
+    "botDirectDependency": {
+      "playwright": "1.62.1"
+    },
+    "botLockedPackages": 3,
+    "viteConfigFound": false,
+    "projectVitePluginsFound": false,
+    "packageOrLockfileModified": false,
+    "activeEnvironmentUpgraded": false
+  }
+}
