@@ -53,12 +53,12 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Continuation 3B candidate published; bridge refresh in progress",
+    "status": "DEV-04A Continuation 3B candidate and five-record bridge read back; pending Director review",
     "priorVerifiedCommit": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13",
     "verifiedCandidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
-    "verifiedBridgeCommit": "9936a76ea19b02b3b92688d767251b6ecfa4dd3c",
+    "verifiedBridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
     "candidateChangedPathsVerified": 15,
-    "readbackStatus": "Candidate commit and all 15 changed paths verified from GitHub; bridge refresh pending.",
+    "readbackStatus": "PASS; all 15 candidate changed paths and all five coordination-record blobs matched local Git blobs at the recorded refs.",
     "bridgeRecordsVerified": [
       "docs/coordination/CURRENT.json",
       "docs/coordination/INBOX.json",
@@ -88,7 +88,7 @@
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "branch": "docs/dev-04a-candidate",
     "commit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
-    "publication": "Published as a normal fast-forward continuation of 785b185. Fresh GitHub readback verified all 15 changed paths and the key audit files.",
+    "publication": "Published as a normal fast-forward continuation of 785b185. Fresh GitHub readback verified all 15 candidate changed paths and all five coordination records at bridge commit db6337c.",
     "remoteRef": "refs/heads/docs/dev-04a-candidate",
     "reportPaths": [
       "docs/planning/dev-04a/DIRECTOR-REPORT.md",

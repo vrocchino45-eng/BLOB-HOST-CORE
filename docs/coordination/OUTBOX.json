@@ -318,10 +318,10 @@
       "humanTestingStarted": false,
       "dev04bStarted": false,
       "remoteReadback": {
-        "status": "PASS for candidate; coordination branch update pending",
+        "status": "PASS; candidate and five-record coordination bridge read back from GitHub",
         "candidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
         "candidateChangedPathsVerified": 15,
-        "bridgeCommit": null,
+        "bridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
         "bridgeRecords": [
           "docs/coordination/CURRENT.json",
           "docs/coordination/INBOX.json",

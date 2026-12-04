@@ -11,7 +11,7 @@
     "qualificationTooling": "7861b09efbc3a80155317c6a7b0f63b7fa5969a5",
     "preservedBlockerCommit": "47a9500ef034a2985882293215cab18c9c07e701",
     "status": "DEV-04A Continuation 3B complete; candidate published; pending Director review",
-    "publication": "Candidate 079fbff published as a normal fast-forward continuation of 785b185. Fresh GitHub readback verified all 15 candidate changed paths; coordination bridge refresh is in progress.",
+    "publication": "Candidate 079fbff published as a normal fast-forward continuation of 785b185. Fresh GitHub readback verified all 15 candidate changed paths and all five coordination records at bridge commit db6337c.",
     "qualification": "Continuation 3B adds restoration proof, a bounded natural-route surface input attempt, and a read-only toolchain/security/support audit. No directed Silt-loop qualification resulted. The root lockfile has 36 of 64 resolved URLs using a non-public mirror; clean-install access is unresolved. Runtime/document/contract identity remains HC-031W1 / HC-028A / HC-SILT-DEV03C. No gameplay, upgrade, cleanup, archive migration, or human testing."
   },
   "continuation3A": {
@@ -96,7 +96,15 @@
       "candidateStatus": "PASS",
       "candidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
       "candidateChangedPathsVerified": 15,
-      "bridgeStatus": "pending"
+      "bridgeStatus": "PASS",
+      "bridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
+      "bridgeRecordsVerified": [
+        "docs/coordination/CURRENT.json",
+        "docs/coordination/INBOX.json",
+        "docs/coordination/OUTBOX.json",
+        "docs/coordination/STATUS.json",
+        "docs/coordination/DIRECTOR-REPORT.md"
+      ]
     }
   },
   "previousLatestCandidate": {
@@ -122,7 +130,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Continuation 3B bridge update in progress",
+    "status": "DEV-04A Continuation 3B published; all five records freshly retrieved from GitHub",
     "baselineCommit": "74f7a78b85a08c2585478a7b3a2e7057fd1cb735"
   },
   "blockers": [
