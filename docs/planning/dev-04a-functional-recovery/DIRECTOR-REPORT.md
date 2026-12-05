@@ -31,6 +31,7 @@ This is a bounded functional improvement, not a qualification or production-read
 
 **Candidate source baseline:** `2f90256a1047b748bf99f7aec39b70b2ed1aeffe`
 **Previous report-only candidate:** `883c75844610509c738f6ad39c6a6535090e742e`
+**Gameplay implementation commit:** `00441d73c336b528f2b1899b7a221a859e949110`
 **Candidate branch:** `recovery/dev04-functional`
 
 ## Disposition
