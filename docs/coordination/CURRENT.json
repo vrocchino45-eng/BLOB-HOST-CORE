@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-04A Functional Integration Recovery",
+    "kind": "DEV-04A Functional Reconnection 01",
     "branch": "recovery/dev04-functional",
-    "commit": "883c75844610509c738f6ad39c6a6535090e742e",
+    "commit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
     "reportPaths": [
       "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
       "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
@@ -25,6 +25,29 @@
       "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
       "bridgeRecordsVerified": 5,
       "bridgeCommit": "d8d2435906e49844f0793ab28c5f8c11f9504b69"
+    }
+  },
+  "functionalReconnection01": {
+    "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "historicalComparison": "e23a792bb55cc64c6fd42a9cf62bd9859c276cca",
+    "candidateBranch": "recovery/dev04-functional",
+    "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+    "implementationCommit": "00441d73c336b528f2b1899b7a221a859e949110",
+    "status": "Implementation and focused validation complete; candidate published; pending Director review",
+    "qualification": "NearWorld/CoreFlow are enabled by default in this candidate with explicit opt-outs; normal Silt flow feedback and held-grain control guidance are visible. Focused tests passed 61/61 and production build passed. No human playtest occurred.",
+    "handoffBlockers": [
+      "A usable video recording has not been verified.",
+      "Telemetry JSON generated, but a saved browser download/file has not been verified.",
+      "Natural Surface-to-Silt reachability remains unproven.",
+      "No physical gamepad was detected."
+    ],
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "remoteReadback": {
+      "status": "PASS",
+      "candidateChangedPathsVerified": 8,
+      "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+      "bridgeRecordsStatus": "awaiting publication and readback"
     }
   },
   "previousContinuation2Checkpoint": {
@@ -57,12 +80,12 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A recovery candidate and five coordination records freshly read back; pending Director review",
+    "status": "DEV-04A Functional Reconnection 01 candidate verified; five coordination records being updated",
     "priorVerifiedCommit": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13",
-    "verifiedCandidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
-    "verifiedBridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
-    "candidateChangedPathsVerified": 15,
-    "readbackStatus": "PASS; all 15 candidate changed paths and all five coordination-record blobs matched local Git blobs at the recorded refs.",
+    "verifiedCandidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+    "priorVerifiedBridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
+    "candidateChangedPathsVerified": 8,
+    "readbackStatus": "Candidate HEAD and all 8 changed-path blobs match GitHub. Coordination bridge publication/readback is pending.",
     "bridgeRecordsVerified": [
       "docs/coordination/CURRENT.json",
       "docs/coordination/INBOX.json",

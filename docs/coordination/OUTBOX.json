@@ -365,6 +365,32 @@
       }
     },
     {
+      "id": "DEV-04A-FUNCTIONAL-RECONNECTION-01",
+      "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "historicalComparison": "e23a792bb55cc64c6fd42a9cf62bd9859c276cca",
+      "status": "completed; isolated gameplay candidate published; pending Director review",
+      "candidateBranch": "recovery/dev04-functional",
+      "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+      "implementationCommit": "00441d73c336b528f2b1899b7a221a859e949110",
+      "publication": "Published normally to GitHub. Candidate HEAD and all 8 changed-path blobs were freshly read back and matched. Focused 61/61 tests and production build passed. Human testing remains stopped because usable video recording and a saved telemetry export are not verified.",
+      "resultReference": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "evidenceReferences": [
+        "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
+      ],
+      "gameplayModified": true,
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false,
+      "candidateRemoteReadback": {
+        "status": "PASS",
+        "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+        "candidateChangedPathsVerified": 8
+      },
+      "bridgeRecordsStatus": "awaiting publication and readback"
+    },
+    {
       "id": "E-DRIVE-ARCHIVE-PUBLICATION-2026-12-05",
       "archiveCommit": "edaa18ab8bede56d910475ba74c549c5667cba09",
       "repository": "https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE",

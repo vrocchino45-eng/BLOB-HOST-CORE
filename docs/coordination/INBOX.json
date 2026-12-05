@@ -352,6 +352,49 @@
           "bridgeCommit": "d8d2435906e49844f0793ab28c5f8c11f9504b69"
         }
       }
+    },
+    {
+      "id": "DEV-04A-FUNCTIONAL-RECONNECTION-01",
+      "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "historicalComparison": "e23a792bb55cc64c6fd42a9cf62bd9859c276cca",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Enable confirmed NearWorld and CoreFlow behavior in ordinary startup for this isolated candidate",
+        "Make normal Silt flow feedback and held-grain controls discoverable without changing gameplay geometry",
+        "Preserve player movement, existing manipulation mechanics, historical WC01 guidance, and opt-outs",
+        "Run focused regressions and production build; publish candidate and update coordination bridge"
+      ],
+      "authorizationStatus": "approved by user direction",
+      "status": "completed; isolated candidate published; pending Director review",
+      "candidateBranch": "recovery/dev04-functional",
+      "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+      "implementationCommit": "00441d73c336b528f2b1899b7a221a859e949110",
+      "results": {
+        "focusedTests": "61 passed, 0 failed",
+        "productionBuild": "passed",
+        "naturalSiltReachability": "unproven; no player launch was attempted",
+        "physicalController": "no gamepad detected",
+        "humanPlaytest": "not run"
+      },
+      "handoffBlockers": [
+        "MediaRecorder produced WebM chunks, but Chromium could not decode the recording; usable video is not verified.",
+        "Telemetry JSON generated with expected schema/event, but the browser harness exposed no saved-download event or file."
+      ],
+      "evidenceReferences": [
+        "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
+      ],
+      "gameplayModified": true,
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "historyRewritten": false,
+      "protectedRefChanges": false,
+      "remoteReadback": {
+        "candidateStatus": "PASS",
+        "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+        "candidateChangedPathsVerified": 8,
+        "bridgeRecordsStatus": "awaiting publication and readback"
+      }
     }
   ]
 }
