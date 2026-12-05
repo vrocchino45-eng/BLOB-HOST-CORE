@@ -79,3 +79,13 @@ The candidate and coordination bridge were freshly retrieved from GitHub. All 15
 - **Scope:** report-only; no gameplay, protected state, archive, dependency, stash, or historical ref changed. Later Wave 15 work was not merged. Stop at Director review.
 - **Evidence:** [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/883c75844610509c738f6ad39c6a6535090e742e/docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md) and [changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/883c75844610509c738f6ad39c6a6535090e742e/docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json).
 - **Fresh remote readback:** candidate commit `883c75844610509c738f6ad39c6a6535090e742e` matched both candidate file blobs; coordination commit `d8d2435906e49844f0793ab28c5f8c11f9504b69` matched all five coordination-record blobs.
+
+## E: Drive Development Archive publication
+
+The selected archival tranche was published privately and read back from GitHub.
+The archive documents its source scope and material still held locally. Current development authority and qualification are unchanged.
+
+- [Private archive repository](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE)
+- [Master archive index](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/MASTER-ARCHIVE-INDEX.md)
+- [Machine-readable index](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/MASTER-ARCHIVE-INDEX.json)
+- [Verified ZIP release](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/releases/tag/e-drive-2026-12-05)

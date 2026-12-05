@@ -363,6 +363,20 @@
           "docs/coordination/DIRECTOR-REPORT.md"
         ]
       }
+    },
+    {
+      "id": "E-DRIVE-ARCHIVE-PUBLICATION-2026-12-05",
+      "archiveCommit": "edaa18ab8bede56d910475ba74c549c5667cba09",
+      "repository": "https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE",
+      "masterIndex": "https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/MASTER-ARCHIVE-INDEX.md",
+      "machineIndex": "https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/MASTER-ARCHIVE-INDEX.json",
+      "release": "https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/releases/tag/e-drive-2026-12-05",
+      "visibility": "private GitHub access required",
+      "status": "verified selected archive publication; coverage and exclusions are recorded",
+      "verifiedZipAssets": 64,
+      "gameplayModified": false,
+      "productionMergeExecuted": false,
+      "scope": "Archive links and status only; current assignments and qualification gates unchanged."
     }
   ]
 }
