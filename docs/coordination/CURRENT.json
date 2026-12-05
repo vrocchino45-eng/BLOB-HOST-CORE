@@ -18,7 +18,14 @@
     "sourceTree": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
     "status": "Report-only recovery candidate published; DEV-04A already contains cumulative PI02 production source; pending Director review",
     "humanTestingStarted": false,
-    "productionGameplayChanged": false
+    "productionGameplayChanged": false,
+    "remoteReadback": {
+      "status": "PASS",
+      "candidateChangedPathsVerified": 2,
+      "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+      "bridgeRecordsVerified": 5,
+      "bridgeCommit": "d8d2435906e49844f0793ab28c5f8c11f9504b69"
+    }
   },
   "previousContinuation2Checkpoint": {
     "kind": "DEV-04A Continuation 2 directed gameplay bot qualification",
@@ -50,7 +57,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Continuation 3B candidate and five-record bridge read back; pending Director review",
+    "status": "DEV-04A recovery candidate and five coordination records freshly read back; pending Director review",
     "priorVerifiedCommit": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13",
     "verifiedCandidateCommit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
     "verifiedBridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",

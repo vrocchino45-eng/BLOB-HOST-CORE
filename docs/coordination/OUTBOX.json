@@ -348,7 +348,21 @@
       "gameplayModified": false,
       "humanTestingStarted": false,
       "productionMerged": false,
-      "historyRewritten": false
+      "historyRewritten": false,
+      "remoteReadback": {
+        "status": "PASS",
+        "candidateChangedPathsVerified": 2,
+        "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+        "bridgeRecordsVerified": 5,
+        "bridgeCommit": "d8d2435906e49844f0793ab28c5f8c11f9504b69",
+        "bridgeRecords": [
+          "docs/coordination/CURRENT.json",
+          "docs/coordination/INBOX.json",
+          "docs/coordination/OUTBOX.json",
+          "docs/coordination/STATUS.json",
+          "docs/coordination/DIRECTOR-REPORT.md"
+        ]
+      }
     }
   ]
 }

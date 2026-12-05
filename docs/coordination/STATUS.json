@@ -130,7 +130,7 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Functional Integration Recovery recorded; candidate and record publication verification pending",
+    "status": "DEV-04A Functional Integration Recovery candidate and five records read back from GitHub",
     "baselineCommit": "74f7a78b85a08c2585478a7b3a2e7057fd1cb735"
   },
   "functionalRecovery": {
@@ -141,7 +141,14 @@
     "finding": "DEV-04A inherited the cumulative PI02 production source; src/ is identical. No gameplay files changed.",
     "status": "published; pending Director review",
     "humanTestingStarted": false,
-    "productionMergeExecuted": false
+    "productionMergeExecuted": false,
+    "remoteReadback": {
+      "status": "PASS",
+      "candidateChangedPathsVerified": 2,
+      "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+      "bridgeRecordsVerified": 5,
+      "bridgeCommit": "d8d2435906e49844f0793ab28c5f8c11f9504b69"
+    }
   },
   "blockers": [
     "Full directed Silt-flow player loop remains unqualified: live target/charge/launch/recovery and repeated-cycle scenarios were not reached",
