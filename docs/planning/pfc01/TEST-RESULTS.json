@@ -1,0 +1,715 @@
+{
+  "environment": {
+    "os": "Windows",
+    "node": "v24.14.0",
+    "vite": "7.1.0",
+    "three": "0.179.1",
+    "dependencyMethod": "Same locally available lockfile-version-matched installation copied to both isolated checkouts"
+  },
+  "focusedPasses": 9,
+  "regressionPassesPerCheckout": 128,
+  "matchedBaseline": {
+    "role": "baseline",
+    "base": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "node": "v24.14.0",
+    "results": [
+      {
+        "name": "testPI02DirectedSiltLaunch.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testPI02DirectedSiltLaunch.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 72.96,
+        "logSHA256": "aebbce3291e1b36d2729e95366ef59bae5227aa9efc87eb381f0f6c63a7868b1",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testSiltHeldMotionReporting.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testSiltHeldMotionReporting.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 16,
+          "pass": 16,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 22.27,
+        "logSHA256": "667689e0c287ae58868e31f8dc480b9a4d743ea3469a8ac49e6a46480a23a0b4",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testBOT1D11DAuthoredContactBootstrap.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testBOT1D11DAuthoredContactBootstrap.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 3.33,
+        "logSHA256": "f1706a330cf21e73556fa943954fa46aa6177c46575f731f032b44fd05650df7",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testC63RouteReadiness.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testC63RouteReadiness.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 4.48,
+        "logSHA256": "607086dbc69c2f178e4c42196b8da864192456dc75462ec31dbe305a0d604d02",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testT1ReturnReadout.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testT1ReturnReadout.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 10,
+          "pass": 10,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 9.98,
+        "logSHA256": "4ad7f0fc9d7e0ee64d1fb7dfe4a3a323c4e286428e19b24cb13bee5776cf1610",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testWave1TargetLifecycle.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testWave1TargetLifecycle.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 9,
+          "pass": 9,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 8.42,
+        "logSHA256": "39092f316af20405ca8bd084c7a5f6bad504c342de0288a8a14783bd0eef683b",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testWave1CoreEngine.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testWave1CoreEngine.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 3,
+          "pass": 3,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 55.21,
+        "logSHA256": "6529ff41fb11c9b257edade8933f0e21392a0ba7f2cd1c6b63f685911e0531f1",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testF1SiltFlow.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testF1SiltFlow.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 22,
+          "pass": 22,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 51.38,
+        "logSHA256": "5168ce8aca35aef10b494d3ad3b3e56e730f2fdcb9ce4b0592d1b6848e027042",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testB5FlowReserveSettlement.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testB5FlowReserveSettlement.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 9,
+          "pass": 9,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 62.82,
+        "logSHA256": "3169555cdd753cf53b37248ebd52a959f4c2fbfd5a9b7a06f171b1e239afc247",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testCH02SiltShelfConsequence.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testCH02SiltShelfConsequence.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 28.64,
+        "logSHA256": "3bce974e9930c529464bd10b4eac80cda104572e2668a18531de6c9a6086b2d5",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testLocalSiltSeepExchange.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testLocalSiltSeepExchange.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 10,
+          "pass": 10,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 41.06,
+        "logSHA256": "13066975715620156a3601d13246554507cffc834438942a788dcb414834a717",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testLocalSiltEcologicalResistance.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testLocalSiltEcologicalResistance.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 28.84,
+        "logSHA256": "ac71375c8fdeb8df91e6660dd93a7adbb6f733b3f8369261d4ba64c4a8331272",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testC2ContextualLabels.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testC2ContextualLabels.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 14,
+          "pass": 14,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 3.13,
+        "logSHA256": "421947725f09f565a4ed842dfb24a7edbe90f3ca5235376c3e061548edb1c4d5",
+        "failureWitnesses": []
+      },
+      {
+        "name": "static-hub",
+        "command": [
+          "node",
+          "scripts/checkC63HubRouteAccess.mjs"
+        ],
+        "exit": 0,
+        "counts": {},
+        "seconds": 1.27,
+        "logSHA256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500",
+        "failureWitnesses": []
+      },
+      {
+        "name": "build",
+        "command": [
+          "node",
+          "node_modules/vite/bin/vite.js",
+          "build"
+        ],
+        "exit": 0,
+        "counts": {},
+        "seconds": 99.61,
+        "logSHA256": "033295d67ab2bcb100cb269c640f5a1a41c3cf5bee0e700833c1ef416989c759",
+        "failureWitnesses": [],
+        "outputs": [
+          "dist/index.html                                       2.18 kB \u2502 gzip:   0.76 kB",
+          "dist/assets/RuntimeDiagnosticSummary-Lnqmd6PF.js     10.27 kB \u2502 gzip:   3.89 kB",
+          "dist/assets/ChemistryDebugPanel-Dp_qn8qI.js          26.49 kB \u2502 gzip:   8.33 kB",
+          "dist/assets/RecipeDebugOverlay-CipxEfqk.js           45.63 kB \u2502 gzip:  14.18 kB",
+          "dist/assets/index-bbE6dZc5.js                     2,837.18 kB \u2502 gzip: 741.24 kB",
+          "\u2713 built in 1m 28s"
+        ]
+      }
+    ],
+    "missingCheckedPaths": []
+  },
+  "candidate": {
+    "role": "pi03",
+    "base": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "node": "v24.14.0",
+    "results": [
+      {
+        "name": "testPI03FreeMaterialContact.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testPI03FreeMaterialContact.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 9,
+          "pass": 9,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 18.72,
+        "logSHA256": "6d995211e78d9c039b678411332bca0b539707f934f1bfe66bfaf776e9223348",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testPI02DirectedSiltLaunch.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testPI02DirectedSiltLaunch.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 55.06,
+        "logSHA256": "91b89777323dd7820eee40c819c77a12537f134d514ea8797151637cb4b54fec",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testSiltHeldMotionReporting.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testSiltHeldMotionReporting.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 16,
+          "pass": 16,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 22.27,
+        "logSHA256": "406af99f721774393991ec57cfd2aac591a49d6c1889fe49a63fc36bff02a420",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testBOT1D11DAuthoredContactBootstrap.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testBOT1D11DAuthoredContactBootstrap.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 4.18,
+        "logSHA256": "88da910bd3c1a34418d75bb713c235ee9ed79fdab4ca52d8eea6e3b3d879ae54",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testC63RouteReadiness.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testC63RouteReadiness.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 1,
+          "pass": 1,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 4.74,
+        "logSHA256": "51702e4ce2233ec197f7a52448623f2513d324153a33d7539f3df95f1e556f04",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testT1ReturnReadout.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testT1ReturnReadout.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 10,
+          "pass": 10,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 8.65,
+        "logSHA256": "3153dcd61239bcd0af02f41ae04324ed68747cab1e4b368b4154166221b53118",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testWave1TargetLifecycle.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testWave1TargetLifecycle.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 9,
+          "pass": 9,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 10.02,
+        "logSHA256": "24df682f7b5c9808792456132e7f0486225ac964f9b52e59a71c582ecca013c1",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testWave1CoreEngine.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testWave1CoreEngine.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 3,
+          "pass": 3,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 33.16,
+        "logSHA256": "3295a18a97c8074340fc2fd3c72ea63983f7ea14e7a54f7cbf93bbda77bce166",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testF1SiltFlow.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testF1SiltFlow.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 22,
+          "pass": 22,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 34.02,
+        "logSHA256": "fa5a764920813f8328cdc356b91d1a2208230e6a85876971f64b6e26cf5a0cf5",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testB5FlowReserveSettlement.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testB5FlowReserveSettlement.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 9,
+          "pass": 9,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 33.92,
+        "logSHA256": "d3c99ab07ea32a70998fed20f3e9ab04e2f016e3c4d47ef380d999da4afad228",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testCH02SiltShelfConsequence.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testCH02SiltShelfConsequence.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 16.98,
+        "logSHA256": "76a7df2bb42e236b6274d1d4a3ca284b379ddbf0e72374d76faad91b803c9da6",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testLocalSiltSeepExchange.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testLocalSiltSeepExchange.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 10,
+          "pass": 10,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 44.91,
+        "logSHA256": "0f59ce1f010634dbe6e5bb9e6e5f3d1b1647870b46efeff4728edf5c060157b9",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testLocalSiltEcologicalResistance.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testLocalSiltEcologicalResistance.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 11,
+          "pass": 11,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 40.51,
+        "logSHA256": "e2dee520cf76dda8661d13621b945aff187ee941aaed079bb00311ece4340af8",
+        "failureWitnesses": []
+      },
+      {
+        "name": "testC2ContextualLabels.mjs",
+        "command": [
+          "node",
+          "--test",
+          "scripts/testC2ContextualLabels.mjs"
+        ],
+        "exit": 0,
+        "counts": {
+          "tests": 14,
+          "pass": 14,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "seconds": 12.11,
+        "logSHA256": "17a9273594fc6f406d2d1d4961c3597be68c38d9dfa0a874bfbf6ff2fce8d379",
+        "failureWitnesses": []
+      },
+      {
+        "name": "static-hub",
+        "command": [
+          "node",
+          "scripts/checkC63HubRouteAccess.mjs"
+        ],
+        "exit": 0,
+        "counts": {},
+        "seconds": 4.02,
+        "logSHA256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500",
+        "failureWitnesses": []
+      },
+      {
+        "name": "build",
+        "command": [
+          "node",
+          "node_modules/vite/bin/vite.js",
+          "build"
+        ],
+        "exit": 0,
+        "counts": {},
+        "seconds": 172.59,
+        "logSHA256": "2e2600d3057ff88516a670ce4c0cd3a3d7d05f3a4bf953bb49d45c39214a6ade",
+        "failureWitnesses": [],
+        "outputs": [
+          "dist/index.html                                       2.18 kB \u2502 gzip:   0.76 kB",
+          "dist/assets/RuntimeDiagnosticSummary-D8JiPERL.js     10.27 kB \u2502 gzip:   3.89 kB",
+          "dist/assets/ChemistryDebugPanel-pu0ES602.js          26.49 kB \u2502 gzip:   8.34 kB",
+          "dist/assets/RecipeDebugOverlay-CNWgkO0z.js           45.63 kB \u2502 gzip:  14.18 kB",
+          "dist/assets/index-UxcvAOZK.js                     2,839.86 kB \u2502 gzip: 742.26 kB",
+          "\u2713 built in 2m 31s"
+        ]
+      }
+    ],
+    "missingCheckedPaths": []
+  },
+  "mountedContactWitness": {
+    "canonicalSelection": "silt_porosity_shelf",
+    "coreToShelf": 2.8929396813621953,
+    "launch": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 252,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": "silt_porosity_shelf",
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.4211230782826535,
+        0.06550803439952389,
+        -0.9046347607553299
+      ],
+      "releasePosition": [
+        -0.8,
+        -0.75,
+        -1.61
+      ],
+      "releaseVelocity": [
+        -0.3572,
+        0.0556,
+        -0.7673
+      ],
+      "releaseDecisionSequence": 8
+    },
+    "delivered": {
+      "unitId": "silt-grain-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 265,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 3,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.8673749230181672,
+        -0.7359702451670441,
+        -1.8342535774182653
+      ],
+      "normal": [
+        -0.37370730429475785,
+        0.24134207248129697,
+        0.8955986013651303
+      ],
+      "incomingVelocity": [
+        -0.23533097198056818,
+        0.06648396676984591,
+        -1.1690431219796074
+      ],
+      "inwardSpeedRemoved": 0.9430031034975261,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "downstreamEndpoint": [
+      -2.45,
+      -0.54,
+      -4.85
+    ],
+    "ledgerTotal": 2,
+    "mass": 8
+  },
+  "carriedForwardOnly": [
+    "v18 native energy receiver and interlock qualification",
+    "v17 bounded settled retrieval",
+    "v18 failed from-entry manipulation attempt",
+    "PI04\u2013PI08 later qualification measurements"
+  ],
+  "notExecuted": [
+    "physical-controller experience",
+    "unassisted from-entry browser traversal",
+    "later experimental runtime suites"
+  ]
+}

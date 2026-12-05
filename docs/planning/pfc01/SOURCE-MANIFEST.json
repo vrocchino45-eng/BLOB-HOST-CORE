@@ -1,0 +1,131 @@
+{
+  "baseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "implementationCommit": "e7b368e110f2e842317cb2b835e91b84d746405b",
+  "originalPI03Commit": "1c86d1f5a2466e218bc667d4a969a24d2be08797",
+  "exactOriginalPI03Tree": "655facdcffa739352f2e897cbc407014fa09b443",
+  "implementationPaths": [
+    {
+      "path": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+      "blob": "4011d4abcab9b1732f3f847f1a0ba1882dc98010",
+      "sha256": "242cb4f8587a8d891ce08b4c0938a0b36619d0e30a0dfbe2e96ac554c4be8c4f"
+    },
+    {
+      "path": "scripts/testPI03FreeMaterialContact.mjs",
+      "blob": "3de647820380ae7dbfefb9359173730db31b2b40",
+      "sha256": "d8e6cfee7ac68299595398a98be6975d91353e6537d5647c405393577d9ea08d"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "blob": "1f7191958bd84453a1c065b7da1b01a7dd8cc10d",
+      "sha256": "01be2618b4d1d334e3735b3345151d73434342dd41a6495529b1e9c88e70c893"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "blob": "a39242159835b08c87dc6b2d2686a1f887c6f697",
+      "sha256": "ca22b30ae96938456ba5c45483b30a4b7c03f64651a0e075d3603e8c717aac22"
+    }
+  ],
+  "implementationDiffSHA256": "f062343ba6c8b5172a226c3857d6daea82188c663dd0cce25fdadfb14db451c9",
+  "protectedComparisons": {
+    "IN05": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "IN06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+  },
+  "sourceVerification": {
+    "archiveCommit": "edaa18ab8bede56d910475ba74c549c5667cba09",
+    "v17": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "v18Candidates": [
+      {
+        "group": "pi08",
+        "commit": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+        "parent": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+        "tree": "f1690a85e5c637fa3be1df042197be4ffc8a745e",
+        "files": [
+          {
+            "path": "scripts/testPI08WaitingSite.mjs",
+            "bytes": 34367,
+            "sha256": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+          }
+        ],
+        "evidence": [
+          {
+            "path": "pi08/CANDIDATE-MANIFEST.json",
+            "sha256": "94e58c4173f441ef3508b7d3904885dcd416a1a46124ce5e7efd9c292dbc816d",
+            "archivePath": "readable/94/94e58c4173f441ef3508b7d3904885dcd416a1a46124ce5e7efd9c292dbc816d.json"
+          },
+          {
+            "path": "pi08/CANDIDATE.patch",
+            "sha256": "c491f20fd778791e57ba377cc0759dc2df0dca0a229027101fa9782c832f850b",
+            "archivePath": "readable/c4/c491f20fd778791e57ba377cc0759dc2df0dca0a229027101fa9782c832f850b.patch"
+          }
+        ]
+      },
+      {
+        "group": "fl-i02",
+        "commit": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+        "parent": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+        "tree": "b798553310b5d2fb30d1b53c9b76bf6ae8d24030",
+        "files": [
+          {
+            "path": "scripts/testW15NativeFunctionalReceiver.mjs",
+            "bytes": 12086,
+            "sha256": "9fb2df21423acba6da4fd2561ac366a00ee6b65f56de8cc474422f08d523c044"
+          },
+          {
+            "path": "src/world/RegionalTerritoryExpansion.js",
+            "bytes": 53905,
+            "sha256": "eb66c8e99b8f2bc7e3158f042ef33a2ba9183c646a397faaae23d5f809ddaf85"
+          },
+          {
+            "path": "src/world/SiltShelfFunctionalReceiver.js",
+            "bytes": 3960,
+            "sha256": "6f15f48547216fa3cd24cadd8f39877547d8320c94f7147070fbeb567e70ced5"
+          }
+        ],
+        "evidence": [
+          {
+            "path": "fl-i02/CANDIDATE-MANIFEST.json",
+            "sha256": "c956c3804a51ce4e1d4cb17c6911e57e8c1624b437a3efb5a211869337de6114",
+            "archivePath": "readable/c9/c956c3804a51ce4e1d4cb17c6911e57e8c1624b437a3efb5a211869337de6114.json"
+          },
+          {
+            "path": "fl-i02/CANDIDATE.patch",
+            "sha256": "8a61cdbb2c69dd5a0470034c1371b4068e055119a5cd4e5b67729868b51e7b10",
+            "archivePath": "readable/8a/8a61cdbb2c69dd5a0470034c1371b4068e055119a5cd4e5b67729868b51e7b10.patch"
+          }
+        ]
+      }
+    ],
+    "v17V18MechanicalIdenticalRuntime": {
+      "src": "751e82b8ecf8a7aecd222e029bb620d9837e39c4",
+      "public": "9cea7d6fc92b0d1b9a50a4a1058a8dd87a2c4feb"
+    },
+    "archivedAuthority": [
+      {
+        "path": "README.md",
+        "sha256": "f1815844d5f537861338fd8301188df81b27b85a9a3da22a352724cafa155c75",
+        "archivePath": "readable/f1/f1815844d5f537861338fd8301188df81b27b85a9a3da22a352724cafa155c75.md"
+      },
+      {
+        "path": "OWNERSHIP-AND-DEPENDENCIES.md",
+        "sha256": "c08bf8b038cc92c835e9ca6c46689f2e04d8fc1d007348ab0d4c0ecbd75b5d2b",
+        "archivePath": "readable/c0/c08bf8b038cc92c835e9ca6c46689f2e04d8fc1d007348ab0d4c0ecbd75b5d2b.md"
+      },
+      {
+        "path": "pi08/MANIPULATION-RESULT.json",
+        "sha256": "1fa1f3cbb35fbd92101e1b2d9d22bc0d42dffdbbfdd881cc16ad8d0b9be0deeb",
+        "archivePath": "readable/1f/1fa1f3cbb35fbd92101e1b2d9d22bc0d42dffdbbfdd881cc16ad8d0b9be0deeb.json"
+      },
+      {
+        "path": "pi08/V17-BOUNDED-ACCEPTANCE.json",
+        "sha256": "ec6a0119983980bdd8819644783f4675dbcc7d6f8b9298fed1a2c0c2198bf3fa",
+        "archivePath": "readable/ec/ec6a0119983980bdd8819644783f4675dbcc7d6f8b9298fed1a2c0c2198bf3fa.json"
+      },
+      {
+        "path": "fl-i02/NATIVE-RECEIVER.tap",
+        "sha256": "1e09e28b0a45a20763b05768367a26295f63cf830283e43d3161f10b6ad9c687",
+        "archivePath": "readable/1e/1e09e28b0a45a20763b05768367a26295f63cf830283e43d3161f10b6ad9c687.tap"
+      }
+    ]
+  },
+  "patchReconstructedExactSourceTree": true
+}
