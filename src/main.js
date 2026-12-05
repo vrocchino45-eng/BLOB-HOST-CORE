@@ -1,4 +1,5 @@
 import { GameRuntime } from "./core/GameRuntime.js";
+import { readRuntimeFeatureOptions } from "./core/RuntimeFeatureOptions.js";
 
 // HC031W1 turns the accepted W audit into deliberate stabilized aim and local physical context.
 // LT + right-stick may steer an existing Stabilize relationship toward a centered local noun;
@@ -13,13 +14,14 @@ if (!appRoot) {
 // Use the guarded scar repair coupling in standard play. The query value 0
 // selects the original repair rate and 1 keeps the explicit trial marker.
 const coreRepairComparison = new URLSearchParams(window.location.search).get('coreRepairTrial');
+const runtimeFeatureOptions = readRuntimeFeatureOptions(window.location.search);
 if (coreRepairComparison === '1') document.title += ' [Core repair trial]';
 const runtime = new GameRuntime({
   appRoot,
   coreRepairTrial: coreRepairComparison !== '0',
-  flowExperiment: new URLSearchParams(window.location.search).get('flow') === '1',
-  nearWorldExperiment: new URLSearchParams(window.location.search).get('nearWorld') === '1',
-  siltResistanceExperiment: new URLSearchParams(window.location.search).get('b3') === '1',
+  flowExperiment: runtimeFeatureOptions.flowExperiment,
+  nearWorldExperiment: runtimeFeatureOptions.nearWorldExperiment,
+  siltResistanceExperiment: runtimeFeatureOptions.siltResistanceExperiment,
   buildId: "HC-031W1",
   buildLabel: "Stabilized Aim + Local Contact Proof"
 });

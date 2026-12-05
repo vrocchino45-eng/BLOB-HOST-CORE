@@ -2,23 +2,70 @@
   "schemaVersion": 1,
   "candidateBranch": "recovery/dev04-functional",
   "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
-  "runtimeSourceEquivalentTo": "079fbff33ad6b5dc64d62089d70f97a28496889d",
-  "runtimeSourceTree": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
-  "productionGameplayChanged": false,
+  "previousReportOnlyCandidate": "883c75844610509c738f6ad39c6a6535090e742e",
+  "preIntegrationSourceEquivalentTo": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+  "preIntegrationSourceTree": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
+  "productionGameplayChanged": true,
+  "historicalWC01StartupGuidanceModified": false,
+  "normalStartup": {
+    "nearWorld": true,
+    "coreFlow": true,
+    "explicitOptOuts": ["?nearWorld=0", "?flow=0"],
+    "siltResistance": false
+  },
+  "verification": {
+    "focusedTestsPassed": 61,
+    "focusedTestsFailed": 0,
+    "productionBuildPassed": true,
+    "playtestHudValidator": "blocked by existing malformed Windows path; focused HUD tests pass"
+  },
   "changes": [
     {
-      "path": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "path": "src/main.js",
+      "status": "modified",
+      "scope": "enable NearWorld and CoreFlow by default through parsed runtime options while preserving explicit opt-outs"
+    },
+    {
+      "path": "src/core/RuntimeFeatureOptions.js",
       "status": "added",
-      "scope": "lineage findings, F0-F6 integration matrix, test evidence, limitations, and Director recommendation"
+      "scope": "centralize runtime feature query defaults and explicit opt-outs"
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "status": "modified",
+      "scope": "document keyboard and controller Near/Far bindings"
+    },
+    {
+      "path": "src/ui/PlaytestHudSystem.js",
+      "status": "modified",
+      "scope": "show normal Silt flow feedback and contextual held-grain acquisition/push/pull controls; advertise Near/Far"
+    },
+    {
+      "path": "scripts/testRuntimeFeatureOptions.mjs",
+      "status": "added",
+      "scope": "verify normal feature activation, explicit opt-outs, and unchanged B3 opt-in"
+    },
+    {
+      "path": "scripts/testF1SiltFlow.mjs",
+      "status": "modified",
+      "scope": "verify flow feedback without debug labels and held-grain guidance"
+    },
+    {
+      "path": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "status": "modified",
+      "scope": "record authorized candidate changes, tests, human observations, and handoff blockers"
     },
     {
       "path": "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json",
-      "status": "added",
-      "scope": "this exact report-only change manifest"
+      "status": "modified",
+      "scope": "this implementation manifest and qualification status"
     }
   ],
   "protectedStateChanged": false,
   "historyRewritten": false,
   "productionMerged": false,
-  "humanTestRun": false
+  "humanTestRun": false,
+  "usableVideoVerified": false,
+  "telemetryPayloadVerified": true,
+  "telemetryDownloadFileVerified": false
 }

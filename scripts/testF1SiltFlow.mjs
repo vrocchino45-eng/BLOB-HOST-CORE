@@ -851,7 +851,7 @@ test('The existing Silt seat accepts and extracts one gripped identity without c
   assert.equal(route.materialIdentity.totalMass(), mass);
 });
 
-test('Optional labels and exports use the owner result and distinguish live delivery from history', () => {
+test('Silt flow HUD and exports use the owner result and distinguish live delivery from history', () => {
   const game = makeCircuit();
   const frame = game.frame;
   frame.quickLookInspector = { coreLabelsEnabled: true };
@@ -866,7 +866,7 @@ test('Optional labels and exports use the owner result and distinguish live deli
   assert.equal(telemetry.exportSession().developerTruth.siltFlow.result, result);
   assert.match(hud.resolveHudState(frame, true).flowLine, /Current accepted.*shelf imprint/);
   frame.quickLookInspector.coreLabelsEnabled = false;
-  assert.equal(hud.resolveHudState(frame, true).flowLine, '');
+  assert.match(hud.resolveHudState(frame, true).flowLine, /Current accepted.*shelf imprint/);
   frame.statusPage = { open: true };
   game.tick();
   assert.equal(census.snapshot().siltFlow.result, null);
@@ -878,7 +878,6 @@ test('Optional labels and exports use the owner result and distinguish live deli
 test('Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery', () => {
   const game = makeCircuit();
   const { frame, patch, playerRoot } = game;
-  frame.quickLookInspector = { coreLabelsEnabled: true };
   const hud = new PlaytestHudSystem({ recipeDataSystem: { data: {} }, frameState: frame });
   const read = () => hud.resolveHudState(frame, true).flowLine;
   frame.targeting.targetId = 'other_target';
@@ -921,6 +920,18 @@ test('Flow labels explain selection, range, alignment, obstruction and receiver-
   game.tick(0);
   assert.match(read(), /Released.*recovering/);
   assert.doesNotMatch(read(), /Current accepted/);
+});
+
+test('Silt HUD exposes held-grain acquisition and push/pull controls in the player route', () => {
+  const frame = makeFrame();
+  frame.siltPressureRoute = { safeMatterAbsorbed: true, nextAction: 'Continue deeper.' };
+  frame.siltMaterialAim = { aiming: true, candidateId: 'silt-grain-01', heldId: null };
+  const hud = new PlaytestHudSystem({ recipeDataSystem: { data: {} }, frameState: frame });
+  assert.match(hud.actionFromState(frame), /keep LT\/Q held and press A\/E to acquire/);
+
+  frame.siltMaterialAim = { aiming: true, candidateId: null, heldId: 'silt-grain-01' };
+  assert.match(hud.actionFromState(frame), /X\/Space\/left mouse pushes, RT\/right mouse pulls/);
+  assert.match(hud.actionFromState(frame), /Charge Pulse and press A\/E for directed release/);
 });
 
 test('Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity', () => {

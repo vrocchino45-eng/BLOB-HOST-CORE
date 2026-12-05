@@ -295,8 +295,7 @@ export class PlaytestHudSystem {
     // One player-facing vocabulary shared across Silt, Vascular, Grave and Hub.
     // This readout does not act as an input owner or progress/receipt signal.
     const languageRead = readHostLanguage(frameState);
-    const siltFlowLabelsOpen = Boolean(frameState.coreFlow && frameState.quickLookInspector?.coreLabelsEnabled
-      && frameState.activeCellId === SILT_FLOW_CELL);
+    const siltFlowLabelsOpen = Boolean(frameState.coreFlow && frameState.activeCellId === SILT_FLOW_CELL);
     const flowLine = siltFlowLabelsOpen && inSiltFlowWorld(frameState)
       ? describeSiltFlow(frameState.coreFlow) : '';
     const languageLine = languageRead?.lines?.join("\n") ?? '';
@@ -915,6 +914,7 @@ export class PlaytestHudSystem {
     const inspectionCamera = frameState.tightInspectionCamera ?? {};
     const coreWorkManipulation = frameState.coreWorkManipulation ?? {};
     const spatialCoreChemistry = frameState.spatialCoreChemistry ?? {};
+    const siltMaterialAim = frameState.siltMaterialAim ?? {};
 
     if (inspectionCamera.coreWorkActive) {
       if ((coreWorkManipulation.candidateCount ?? 0) <= 0) {
@@ -1074,6 +1074,14 @@ export class PlaytestHudSystem {
         ?? "Move with the charge, press X when the valve brightens, and hold LT through contraction.";
     }
     if (cellId === "CELL_SILT_PRESSURE_ROUTE_001") {
+      if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.heldId) {
+        return "Held grain · keep LT/Q held; X/Space/left mouse pushes, RT/right mouse pulls. Charge Pulse and press A/E for directed release.";
+      }
+      if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.aiming) {
+        return siltMaterialAim.candidateId
+          ? "Grain aligned · keep LT/Q held and press A/E to acquire it."
+          : "Aim at a surfaced grain with LT/Q held; press A/E when it aligns to acquire.";
+      }
       return siltPressureRoute.nextAction
         ?? "Move inside the low ribs, Pulse once, brace with LT, then hold RT only on the warm porous packet.";
     }
@@ -1126,18 +1134,18 @@ export class PlaytestHudSystem {
     }
     if (inspection.coreWorkActive) return inspectionText;
     if (isGamepad && frameState.inputSource?.pulseContext === "resonance_hold") {
-      return ["Left Stick move", "Right Stick camera", "Hold LT stabilize", "X pulse", inspectionText, "R3 reframe", "View Status"].filter(Boolean).join(" · ");
+      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "Hold LT stabilize", "X pulse", inspectionText, "R3 reframe", "View Status"].filter(Boolean).join(" · ");
     }
     if (isGamepad && frameState.inputSource?.pulseContext === "pulse_listen") {
-      return ["Left Stick move", "Right Stick camera", "X pulse-listen", inspectionText, "R3 reframe", "Back debug"].filter(Boolean).join(" · ");
+      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "X pulse-listen", inspectionText, "R3 reframe", "Back debug"].filter(Boolean).join(" · ");
     }
     if (!isGamepad && inspectionText) {
-      return `WASD move · Mouse/IJKL camera · ${inspectionText} · E interact · Left Mouse/X/Space pulse · Right Mouse absorb · Q stabilize · R reframe`;
+      return `WASD move · Mouse/IJKL camera · N Near/Far in World · ${inspectionText} · E interact · Left Mouse/X/Space pulse · Right Mouse absorb · Q stabilize · R reframe`;
     }
     if (isGamepad && inspectionText) {
-      return ["Left Stick move", "Right Stick camera", "RT absorb", "X pulse", "LT stabilize", inspectionText, "R3 reframe", "View Status"].join(" · ");
+      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "RT absorb", "X pulse", "LT stabilize", inspectionText, "R3 reframe", "View Status"].join(" · ");
     }
-    return match?.line ?? "Left Stick/WASD move · A interact · X pulse · RT absorb · LT stabilize · Y Core inspect · View/Tab Status · F1 trace · F2 systems · F3 clean";
+    return match?.line ?? "Left Stick/WASD move · Near/Far: D-Pad Left/N · A/E interact · X pulse · RT absorb · LT stabilize · Y/F Core inspect · View/Tab Status";
   }
 
   isFirstMinuteComplete(frameState) {

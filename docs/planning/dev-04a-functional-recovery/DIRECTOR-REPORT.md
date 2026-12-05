@@ -1,5 +1,38 @@
 # DEV-04A Functional Integration Recovery — Director Review
 
+## DEV-04A Functional Reconnection 01 — Candidate Update
+
+### Authorization and scope
+
+Director authorized NearWorld and CoreFlow to start enabled in this isolated candidate, with explicit URL opt-outs retained. The historical WC01 opt-in guidance remains unchanged and is superseded only for this candidate. The supplied human observations were: independent close-world camera seemed missing; blue-flow contact was difficult; geometry manipulation and push/pull seemed absent or inaccessible; and overall gameplay felt regressed.
+
+### Candidate changes
+
+- Ordinary startup now enables NearWorld and CoreFlow without query parameters. `?nearWorld=0` and `?flow=0` independently disable them for controlled comparisons; B3 resistance remains opt-in.
+- Near/Far is advertised as N / D-Pad Left in the world controls. The camera remains a render-only framing layer; existing world targeting and gameplay sightlines are preserved.
+- Flow status and receiver feedback are now shown during normal Silt play without requiring debug labels.
+- After the porous packet is absorbed, the HUD explains eligible-grain acquisition and held-grain controls: hold LT/Q, Pulse to push, Absorb to pull, and charge Pulse plus A/E to direct-release.
+- No flow geometry, reach, alignment threshold, obstruction rule, movement system, chemistry, or region transition was changed. Existing interaction owners remain responsible for contact and movement.
+
+### Focused verification
+
+- `node --test scripts/testRuntimeFeatureOptions.mjs scripts/testF1SiltFlow.mjs scripts/testB5FlowReserveSettlement.mjs scripts/testPI02DirectedSiltLaunch.mjs scripts/testSiltHeldMotionReporting.mjs`: **61 passed, 0 failed**.
+- Coverage includes default activation and explicit opt-outs; Far/Near receiver parity; independent world sightline and inspection/Core Work separation; mounted Silt approach and accepted contact; obstruction, alignment and receiver feedback; standard keyboard/gamepad fixtures; held-grain acquisition, push/pull, charge and release; region unmount/remount behavior.
+- `npm run build`: passed with the existing Vite chunk-size warning. No dependencies were installed or upgraded.
+- A normal, no-query browser startup reached Surface Wake and displayed the Near/Far keyboard hint. The browser title still says `HC-028A`; source/build provenance, not that stale title, identifies this candidate. No physical gamepad was available to the browser.
+- `npm run validate:playtest-hud` remains blocked by its existing Windows path construction (`C:\C:\...`); the focused HUD tests above pass. This unrelated validator was not changed.
+- The browser MediaRecorder emitted non-empty WebM chunks, but Chromium could not decode the resulting stream (`DEMUXER_ERROR_COULD_NOT_OPEN`). A usable video recording is therefore **not verified**.
+- Shift+T generated a valid 539,400-byte telemetry JSON payload with schema `blob.session.telemetry.v1.52` and a `telemetry.exported` event. The integrated browser did not expose a saved-download event/file, so a persisted JSON download is **not verified**.
+- No human playtest was run. Existing evidence still does not establish that the normal Surface route reaches the intended Silt interaction, or that a physical controller works on the player’s hardware.
+
+### Director disposition requested
+
+This is a bounded functional improvement, not a qualification or production-ready claim. Review the isolated candidate first. Do not hand over human controls until a usable video recording and saved telemetry export are verified; preserve the normal Surface start and report any failure to reach Silt rather than using a test-only state jump.
+
+**Candidate source baseline:** `2f90256a1047b748bf99f7aec39b70b2ed1aeffe`
+**Previous report-only candidate:** `883c75844610509c738f6ad39c6a6535090e742e`
+**Candidate branch:** `recovery/dev04-functional`
+
 ## Disposition
 
 The DEV-04A candidate already contains the cumulative PI02 production source. A direct Git comparison disproves the hypothesis that its runtime was built from an earlier or partial gameplay tree: `2f90256a1047b748bf99f7aec39b70b2ed1aeffe` is an ancestor of `079fbff33ad6b5dc64d62089d70f97a28496889d`, and both commits have the same `src/` tree (`ca6aeebcd4a0d4a08cd4a38040c8558357229ed9`). No omitted PI02 gameplay patch was found to recover.
