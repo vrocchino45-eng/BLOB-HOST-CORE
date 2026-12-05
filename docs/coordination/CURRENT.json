@@ -47,7 +47,8 @@
       "status": "PASS",
       "candidateChangedPathsVerified": 8,
       "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
-      "bridgeRecordsStatus": "awaiting publication and readback"
+      "bridgeRecordsVerified": 5,
+      "bridgeCommit": "d1f11bfb531eb7ee25a023d78d1781d6b8006523"
     }
   },
   "previousContinuation2Checkpoint": {
@@ -80,12 +81,12 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Functional Reconnection 01 candidate verified; five coordination records being updated",
+    "status": "DEV-04A Functional Reconnection 01 candidate and five-record bridge published/read back; pending Director review",
     "priorVerifiedCommit": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13",
     "verifiedCandidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
-    "priorVerifiedBridgeCommit": "db6337cc81669813d95e396c7c3c478fad507ee3",
+    "verifiedBridgeCommit": "d1f11bfb531eb7ee25a023d78d1781d6b8006523",
     "candidateChangedPathsVerified": 8,
-    "readbackStatus": "Candidate HEAD and all 8 changed-path blobs match GitHub. Coordination bridge publication/readback is pending.",
+    "readbackStatus": "Candidate HEAD and all 8 changed-path blobs match GitHub; all five coordination record blobs also match at the recorded bridge commit.",
     "bridgeRecordsVerified": [
       "docs/coordination/CURRENT.json",
       "docs/coordination/INBOX.json",

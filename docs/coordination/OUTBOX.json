@@ -388,7 +388,11 @@
         "candidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
         "candidateChangedPathsVerified": 8
       },
-      "bridgeRecordsStatus": "awaiting publication and readback"
+      "bridgeRemoteReadback": {
+        "status": "PASS",
+        "bridgeCommit": "d1f11bfb531eb7ee25a023d78d1781d6b8006523",
+        "bridgeRecordsVerified": 5
+      }
     },
     {
       "id": "E-DRIVE-ARCHIVE-PUBLICATION-2026-12-05",
