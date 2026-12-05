@@ -327,6 +327,23 @@
         "archiveMigrationExecuted": false,
         "humanTestingStarted": false,
         "dev04bStarted": false
+      },
+      "functionalIntegrationRecovery": {
+        "authorizationStatus": "approved by user direction",
+        "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+        "comparedCandidate": "docs/dev-04a-candidate@079fbff33ad6b5dc64d62089d70f97a28496889d",
+        "status": "completed; isolated report candidate published; pending Director review",
+        "candidateBranch": "recovery/dev04-functional",
+        "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+        "finding": "DEV-04A src tree is byte-identical to PI02 source; no missing cumulative gameplay patch was found. Report-only; no gameplay or human test.",
+        "resultReference": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+        "evidenceReferences": [
+          "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+          "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
+        ],
+        "gameplayModified": false,
+        "humanTestingStarted": false,
+        "productionMerged": false
       }
     }
   ]

@@ -69,3 +69,12 @@ Historical C62/HC-031W1 findings and the optional controller-pulse dependency re
 **Disposition:** Director review only. No human testing, DEV-04B, gameplay remediation, production integration, tool upgrade, dependency install, archive migration, cleanup, or history/ref modification was performed.
 
 The candidate and coordination bridge were freshly retrieved from GitHub. All 15 candidate changed-path blobs matched the published candidate commit, and all five communication records matched the published bridge commit.
+
+## DEV-04A Functional Integration Recovery — Director review
+
+- **Isolated candidate:** [`recovery/dev04-functional`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/recovery/dev04-functional) at [`883c75844610509c738f6ad39c6a6535090e742e`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/883c75844610509c738f6ad39c6a6535090e742e), based on PI02 source checkpoint `2f90256a1047b748bf99f7aec39b70b2ed1aeffe`.
+- **Lineage finding:** DEV-04A candidate `079fbff33ad6b5dc64d62089d70f97a28496889d` descends from PI02 and has the identical production `src/` tree (`ca6aeebcd4a0d4a08cd4a38040c8558357229ed9`). The suspected partial-runtime omission is disproven; no gameplay patch was recovered or needed.
+- **Results:** two builds matched at 541 outputs / 5,536,183 bytes; PI02 11/11, F1 Silt flow 22/22, CH01/02/03 24/11/29, B5 Grave/Core 7/7, B5 Flow reserve 9/9, held-motion 16/16, CC01 residual recovery 35/35, and controlled CC01 browser run 34 checks passed. These do not establish natural Silt launch or human acceptance.
+- **Limitations:** no physical controller was detected; runtime build labels remain HC-028A / HC-031W1 / HC-SILT-DEV03C; the test shell used Node 24/npm 11; no human session or actual human recording occurred. Historical validators and the optional controller dependency remain open.
+- **Scope:** report-only; no gameplay, protected state, archive, dependency, stash, or historical ref changed. Later Wave 15 work was not merged. Stop at Director review.
+- **Evidence:** [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/883c75844610509c738f6ad39c6a6535090e742e/docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md) and [changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/883c75844610509c738f6ad39c6a6535090e742e/docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json).

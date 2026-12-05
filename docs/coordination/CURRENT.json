@@ -2,26 +2,23 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-04A Continuation 3B preservation, reachability, and toolchain audit",
-    "branch": "docs/dev-04a-candidate",
-    "commit": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+    "kind": "DEV-04A Functional Integration Recovery",
+    "branch": "recovery/dev04-functional",
+    "commit": "883c75844610509c738f6ad39c6a6535090e742e",
     "reportPaths": [
-      "docs/planning/dev-04a/DIRECTOR-REPORT.md",
-      "docs/planning/dev-04a/CHANGED-FILES.json",
-      "docs/planning/dev-04a/C3B-PRESERVATION-RESTORE.md",
-      "docs/planning/dev-04a/E-DRIVE-INVENTORY-PROGRESS.json",
-      "docs/planning/dev-04a/RUNTIME-IDENTITY-REACHABILITY.json",
-      "docs/planning/dev-04a/TOOLCHAIN-INVENTORY.json",
-      "docs/planning/dev-04a/VERSION-CURRENCY-MATRIX.md",
-      "docs/planning/dev-04a/SECURITY-SUPPORT-REGISTER.md",
-      "docs/planning/dev-04a/VITE-MODERNIZATION-ASSESSMENT.md",
-      "docs/planning/dev-04a/THREEJS-COMPATIBILITY-ASSESSMENT.md",
-      "docs/planning/dev-04a/EXTENSION-AUDIT.json",
-      "docs/planning/dev-04a/COPILOT-EXECUTION-ASSESSMENT.md",
-      "docs/planning/dev-04a/HARDWARE-STORAGE-PROFILE.json",
-      "docs/planning/dev-04a/BASELINE-PERFORMANCE.json",
-      "docs/planning/dev-04a/MODERNIZATION-TEST-PLAN.md"
+      "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
     ]
+  },
+  "functionalRecovery": {
+    "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "candidateBranch": "recovery/dev04-functional",
+    "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+    "runtimeSourceEquivalentTo": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+    "sourceTree": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
+    "status": "Report-only recovery candidate published; DEV-04A already contains cumulative PI02 production source; pending Director review",
+    "humanTestingStarted": false,
+    "productionGameplayChanged": false
   },
   "previousContinuation2Checkpoint": {
     "kind": "DEV-04A Continuation 2 directed gameplay bot qualification",

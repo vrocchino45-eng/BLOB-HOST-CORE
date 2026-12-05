@@ -130,8 +130,18 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Continuation 3B published; all five records freshly retrieved from GitHub",
+    "status": "DEV-04A Functional Integration Recovery recorded; candidate and record publication verification pending",
     "baselineCommit": "74f7a78b85a08c2585478a7b3a2e7057fd1cb735"
+  },
+  "functionalRecovery": {
+    "candidateBranch": "recovery/dev04-functional",
+    "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+    "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+    "sourceTreeComparedWithDEV04A": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
+    "finding": "DEV-04A inherited the cumulative PI02 production source; src/ is identical. No gameplay files changed.",
+    "status": "published; pending Director review",
+    "humanTestingStarted": false,
+    "productionMergeExecuted": false
   },
   "blockers": [
     "Full directed Silt-flow player loop remains unqualified: live target/charge/launch/recovery and repeated-cycle scenarios were not reached",
@@ -142,6 +152,7 @@
     "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
+    "Director review of DEV-04A Functional Integration Recovery; no new gameplay implementation was justified because the current candidate already contains the cumulative PI02 source.",
     "Director review of the published DEV-04A Continuation 3B candidate and evidence",
     "Complete a bounded per-folder E: inventory without modifying historical snapshots, after resolving the stalled recursive scan approach",
     "Before any future bot/human run, resolve why the page title is HC-028A, source build ID HC-031W1, and contract build ID HC-SILT-DEV03C, then requalify exact build identity",

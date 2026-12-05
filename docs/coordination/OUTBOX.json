@@ -330,6 +330,25 @@
           "docs/coordination/DIRECTOR-REPORT.md"
         ]
       }
+    },
+    {
+      "id": "DEV-04A-FUNCTIONAL-INTEGRATION-RECOVERY",
+      "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "comparedCandidate": "docs/dev-04a-candidate@079fbff33ad6b5dc64d62089d70f97a28496889d",
+      "status": "completed; report-only candidate published; pending Director review",
+      "candidateBranch": "recovery/dev04-functional",
+      "candidateCommit": "883c75844610509c738f6ad39c6a6535090e742e",
+      "resultReference": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "evidenceReferences": [
+        "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+        "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
+      ],
+      "finding": "The DEV-04A and PI02 production src trees are identical. The suspected missing cumulative gameplay implementation is not missing; no source was changed or later Wave 15 work imported.",
+      "qualification": "Build outputs matched at 541 files / 5,536,183 bytes; focused subsystem regressions and a controlled CC01 browser run passed. Natural Silt launch, physical controller, human acceptance, and runtime resource headroom remain unqualified.",
+      "gameplayModified": false,
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "historyRewritten": false
     }
   ]
 }
