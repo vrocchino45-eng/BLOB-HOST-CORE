@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "candidateBranch": "recovery/dev04-functional",
+  "sourceBaseline": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "runtimeSourceEquivalentTo": "079fbff33ad6b5dc64d62089d70f97a28496889d",
+  "runtimeSourceTree": "ca6aeebcd4a0d4a08cd4a38040c8558357229ed9",
+  "productionGameplayChanged": false,
+  "changes": [
+    {
+      "path": "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
+      "status": "added",
+      "scope": "lineage findings, F0-F6 integration matrix, test evidence, limitations, and Director recommendation"
+    },
+    {
+      "path": "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json",
+      "status": "added",
+      "scope": "this exact report-only change manifest"
+    }
+  ],
+  "protectedStateChanged": false,
+  "historyRewritten": false,
+  "productionMerged": false,
+  "humanTestRun": false
+}
