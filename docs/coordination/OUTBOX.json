@@ -481,6 +481,21 @@
       "sharedPhysicalContract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/MATERIAL-INTERACTION-CONTRACT.md",
       "candidateHumanTestStatus": "Mounted controller fixtures passed. Human experience unexecuted.",
       "productionMerged": false
+    },
+    {
+      "id": "FUNCTIONAL-CONVERGENCE-03-C",
+      "foundationCommit": "83daf977d77f8496f9c6078eca5fb9941988d855",
+      "candidateBranch": "candidate/fc03-c-sensory",
+      "candidateCommit": "860a967996bd0c43ef45d37d0fc7bd70c4e89574",
+      "implementationCommit": "dadcd332166423a776c50e1d060a766cc733b853",
+      "status": "Isolated partial sensory candidate published; Director integration review required",
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/860a967996bd0c43ef45d37d0fc7bd70c4e89574/docs/planning/fc03-c/DIRECTOR-REPORT.md",
+      "tests": "35/35 mounted flow/contact; 14/14 directed launch; 12/12 contact export recheck; production build passed",
+      "integration": "FC03-P e39dd39 and FC03-C are separate, overlap route and telemetry owners, and have not been tested together; reconcile to one deduplicated observer.",
+      "limitations": "Rendered cue readability, audio response, physical-controller experience and controlled recording-on/off performance remain unverified.",
+      "referenceIncident": "A local fetch with prune removed two stale remote-tracking pointers; historical local branches remain, but the prior tracking values were not verified. See report.",
+      "humanTestingStarted": false,
+      "productionMerged": false
     }
   ]
 }

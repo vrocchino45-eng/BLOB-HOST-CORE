@@ -127,3 +127,22 @@ Physical controller experience, sustained support and attachment, and calibrated
 - [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/DIRECTOR-REPORT.md)
 - [Changed files and source hashes](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/SOURCE-MANIFEST.json)
 - [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/TEST-RESULTS.json)
+
+## Functional Convergence 03-C
+
+The separate FC02-based candidate adds an authoritative launch-ready hint and
+direction cue, plus bounded owner-receipt telemetry. The existing controls and
+physics owners are unchanged. Mounted flow/contact tests passed 35/35, the
+complete directed-launch suite 14/14, and the contact/export recheck 12/12; the
+production build passed. These runs overlap and are not independent acceptance
+counts. Rendered readability, audio, physical-controller feel and controlled
+recording-overhead comparison remain open.
+
+FC03-P and FC03-C have not been integrated: both touch Silt route and telemetry
+owners. Reconcile them to one observer and verify the combined result before
+human testing. A mistaken local fetch with prune removed two stale
+remote-tracking pointers; the report records surviving local historical
+branches and the unknown former pointer values. No remote branch was deleted.
+
+- [Published FC03-C candidate](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/860a967996bd0c43ef45d37d0fc7bd70c4e89574)
+- [Comparison, sensory contract, changed files, limitations and incident](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/860a967996bd0c43ef45d37d0fc7bd70c4e89574/docs/planning/fc03-c/DIRECTOR-REPORT.md)
