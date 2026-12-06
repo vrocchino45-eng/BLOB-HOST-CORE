@@ -1,0 +1,21 @@
+# FC03-P physical and Core–Host convergence
+
+FC02 remains the playable foundation at 83daf977d77f8496f9c6078eca5fb9941988d855. The shared interaction contract was independently published at 9666e7cf38cf4353921c9b6f6b8b46e48d95c566. Implementation c669548cf830f9dfe0cd4ff9f8fc03f5dac97314 connects standard mounted Silt play and the recovered PI04 pair solver to the same physical read model and normal Shift+T telemetry export. [Shared contract](MATERIAL-INTERACTION-CONTRACT.md) · [Implementation files](SOURCE-MANIFEST.json) · [Test evidence](TEST-RESULTS.json)
+
+## Runtime path
+
+Input and Targeting retain aim and charge authority. SiltPressureRouteSystem owns material eligibility, custody transitions, staged placement and native attractors. SiltTrajectoryMemory continues to advance the real released grain and resolves authored ingress. For the existing development opt-in, PI04 adds swept two-grain contact within the same trajectory owner. Fixed-surface priority, pair provenance and the original numerical admission stay in place. Both path types record actual outgoing motion and loss in their respective model units. The production build retains ordinary single-grain contact. Existing hold-tether displacements are reported as displacement, and native environment contributions as measured velocity change.
+
+Under standard-pad input in a mounted Silt fixture, stationary held displacement was 0.000 Lw. Analog movement carried the same grain 0.206713 Lw. Absorb and Pulse acted on that held identity. The launch was aimed away from the current native attractor. The solver reported a native velocity change [-0.01502542695231901, 0.005685065656513, 0.011098313493521972] with a negative projection on the existing direction of travel. The same grain was reacquired with ordinary grip controls. A separate standard-pad sequence converted held Garden pressure into an imprint, deliberately seated the grain, and extracted it. Rejected acquisition, inactive/unmount behavior, remount freshness, and telemetry catch-up were also exercised. Material stayed at eight units. No contact or seating credit was added to the Host ledger.
+
+## Results and remaining gates
+
+- Functional Reconnection 61/61, PI03 9/9, PI04 15/15, new mounted FC03-P 3/3, regional 98/98, ecology 22/22, static Hub 5/5, and production build passed.
+- PI04 keeps its original two-grain admission and development opt-in. Ordinary startup, movement, framing, established controller mappings, Core Work, progression and return, chemistry, Core grammar, and audio remain under their existing owners.
+- The existing regional Core and F1 receiver/reserve calculations remain in the observed ownership model. No new Core balance factor, fracture path, persistent attachment, or energy source/load was introduced. The V18 receiver requires a separately qualified source and sink, and V18 did not complete a from-entry manipulation loop. [V18 owner and dependency record](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/readable/c0/c08bf8b038cc92c835e9ca6c46689f2e04d8fc1d007348ab0d4c0ecbd75b5d2b.md) · [Recovered PI04 historical run](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/blob/edaa18ab8bede56d910475ba74c549c5667cba09/readable/f8/f82be3044ddf10379d857a54d13355ebd33912472a2a7918ac692b4707d74aa3.tap)
+- Placement approach is controlled by authored geometry in the fixture. The analog carry covered physical movement with current mounted authorities, and the directed release used dynamic aim derived from the native attractor. A full human traversal and repeatable player-created pair collision remain open.
+- IN05 remains protected. IN06 stays isolated. M01 remains unqualified. Wave 15 V19 remains gated and Wave 16 unopened. No production promotion.
+
+## Copilot handoff
+
+Use the versioned live view for player feedback and the recorded event receipt IDs to correlate actual impact, placement, or recovery. Leave the physical owners and bindings in place. Use ordinary Silt play and Shift+T after the Director approves the next human review. The PI04 opt-in is available only on the dev server using the existing admitted fixture IDs, equal or one-to-three. Reproduce the focused suites with the commands embedded in the evidence.

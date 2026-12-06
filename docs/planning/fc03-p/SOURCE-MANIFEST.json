@@ -1,0 +1,54 @@
+{
+  "foundation": "83daf977d77f8496f9c6078eca5fb9941988d855",
+  "contractCommit": "9666e7cf38cf4353921c9b6f6b8b46e48d95c566",
+  "implementationCommit": "c669548cf830f9dfe0cd4ff9f8fc03f5dac97314",
+  "recoveredPI04": "18c891838a1e8710e32c550b936341e42466cbe1",
+  "implementationPaths": [
+    {
+      "path": "scripts/testFC03SiltMaterialInteraction.mjs",
+      "blob": "0e04c3690e19d03cd47f4d29a05dbfbea012f067",
+      "sha256": "3e6ae7a7b35c4ec4195b81eefdec6f715272b55cc44a1bdf9e7bcfd2431d22e0"
+    },
+    {
+      "path": "scripts/testPI04SiltPairMomentum.mjs",
+      "blob": "f478b52941fb4a5d6812ce19ab134e58c77a8a28",
+      "sha256": "43bcb430c58e922f81eeee735c67e0af85dc5867640dacace638b60b27b84315"
+    },
+    {
+      "path": "src/contact/SiltPairMomentum.js",
+      "blob": "11975eb8a7086ff212b9b8bdd57c9069f8e5ab1f",
+      "sha256": "9be517818bbb97a3e6b36cc7b91a86f6cb1157307bd6dd15cbc060100015de51"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "blob": "4f698917d79ddb43f9a045d7029b722d6e4d0160",
+      "sha256": "abed2d555d9ffc61ff52ef49543d9a2ffbb2fc4d41d9370096eea7eb647a9080"
+    },
+    {
+      "path": "src/contact/siltPairAdmission.json",
+      "blob": "37bf034155682ec9941ca8baa7be5ef05bc9b824",
+      "sha256": "165ffca84f5c3bb39f792cffe1c771f6c7149b9f43221df5ba98c0f4779053c4"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "blob": "fb59704889d354699f34ab7bb8e251b5b7269402",
+      "sha256": "72b5864492cd14ed9f220dc6a261d4c17297aa3ac35d2be52f8a5b3cf070b4c3"
+    },
+    {
+      "path": "src/core/SessionTelemetrySystem.js",
+      "blob": "882c8f03759852c6bf4fd7f118d4512482cc7b16",
+      "sha256": "c34c5cf799f89055d1cedd4dc9f808b572fff3acb974467a8c9151a789df268c"
+    },
+    {
+      "path": "src/main.js",
+      "blob": "2d2e9ffa31af2aaa52b5d420c88a820d4386798d",
+      "sha256": "5320079d31767f533fe4092d393afd765eb77f495dd97d8b6263346a998fc147"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "blob": "4d9dcaa7f6851ef14d336f20ae3d8ae546b67c48",
+      "sha256": "8fd315c5d402d7df148fe286e9729b2873c5ac52a42bdf14d5f829813af2579f"
+    }
+  ],
+  "whitespaceWitnesses": []
+}

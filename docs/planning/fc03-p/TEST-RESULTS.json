@@ -1,0 +1,368 @@
+{
+  "node": "v24.14.0",
+  "results": [
+    {
+      "name": "reconnection",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testRuntimeFeatureOptions.mjs",
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testPI02DirectedSiltLaunch.mjs",
+        "scripts/testSiltHeldMotionReporting.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 61,
+        "pass": 61,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 142.62,
+      "logSHA256": "b412c14b103d35801dcbdf6ba233ff0aa92c89dab1369c34257e0c80849f5343"
+    },
+    {
+      "name": "pi03",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI03FreeMaterialContact.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 100.6,
+      "logSHA256": "281d593d6682b8299e8ba525c3ed65f7106e01e125ac652b3320db647f16384a"
+    },
+    {
+      "name": "regional",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testC63RouteReadiness.mjs",
+        "scripts/testT1ReturnReadout.mjs",
+        "scripts/testCH01VascularRecovery.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs",
+        "scripts/testCH03GraveRecoilSettling.mjs",
+        "scripts/testWave1TargetLifecycle.mjs",
+        "scripts/testC2ContextualLabels.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 98,
+        "pass": 98,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 95.79,
+      "logSHA256": "4545c7f261059501625762f9920fec7524c7ff5aee63bc6502009fbe64ad6c48"
+    },
+    {
+      "name": "pair",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 74.12,
+      "logSHA256": "d2ed3e506ecad7bfb1d9875ea01f5d1f1c7cfd5a4b647f5488937d0721e1d523"
+    },
+    {
+      "name": "interaction",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testFC03SiltMaterialInteraction.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 48.78,
+      "logSHA256": "4f5ee0d3c4da2be57851cc277d6541b6c714711ef82372573f8f4ad59a774d2b"
+    },
+    {
+      "name": "ecology",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testLocalSiltSeepExchange.mjs",
+        "scripts/testLocalSiltEcologicalResistance.mjs",
+        "scripts/testBOT1D11DAuthoredContactBootstrap.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 22,
+        "pass": 22,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 65.01,
+      "logSHA256": "0dab8d221468a761bc3d9af960067691bcd3929f32fc844a1b0e21b59958d246"
+    },
+    {
+      "name": "hub-static",
+      "command": [
+        "node",
+        "scripts/checkC63HubRouteAccess.mjs"
+      ],
+      "exit": 0,
+      "counts": {},
+      "details": [
+        "C63 static route contract: PASS (5 assertions)"
+      ],
+      "seconds": 5.47,
+      "logSHA256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500"
+    },
+    {
+      "name": "build",
+      "command": [
+        "node",
+        "node_modules/vite/bin/vite.js",
+        "build",
+        "--outDir",
+        "../qualification-certified/dist"
+      ],
+      "exit": 0,
+      "counts": {},
+      "details": [
+        "(!) Some chunks are larger than 500 kB after minification. Consider:",
+        "✓ built in 2m 10s"
+      ],
+      "seconds": 159.78,
+      "logSHA256": "616d1d54b114f6a2e6e8259f06bbc6bbac47293cd82d2b262655683a8e76266e"
+    }
+  ],
+  "mountedDelivery": {
+    "canonicalSelection": "silt_porosity_shelf",
+    "coreToShelf": 2.8929396813621953,
+    "launch": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 252,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": "silt_porosity_shelf",
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.4211230782826535,
+        0.06550803439952389,
+        -0.9046347607553299
+      ],
+      "releasePosition": [
+        -0.8,
+        -0.75,
+        -1.61
+      ],
+      "releaseVelocity": [
+        -0.3572,
+        0.0556,
+        -0.7673
+      ],
+      "releaseDecisionSequence": 8
+    },
+    "delivered": {
+      "unitId": "silt-grain-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 265,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 3,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.8673749230181672,
+        -0.7359702451670441,
+        -1.8342535774182653
+      ],
+      "normal": [
+        -0.37370730429475785,
+        0.24134207248129697,
+        0.8955986013651303
+      ],
+      "incomingVelocity": [
+        -0.23533097198056818,
+        0.06648396676984591,
+        -1.1690431219796074
+      ],
+      "inwardSpeedRemoved": 0.9430031034975261,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "downstreamEndpoint": [
+      -2.45,
+      -0.54,
+      -4.85
+    ],
+    "ledgerTotal": 2,
+    "mass": 8
+  },
+  "interactionMountedWitness": {
+    "stationary": 0,
+    "carryLw": 0.2067125668001565,
+    "unit": "silt-grain-01",
+    "launchFrame": 251,
+    "opposingDelta": [
+      -0.01502542695231901,
+      0.005685065656513,
+      0.011098313493521972
+    ],
+    "mass": 8
+  },
+  "admittedPairFixtureResults": [
+    {
+      "keys": [
+        "beforeAndAfterReceiptHashEqual",
+        "creditsAtImpact",
+        "custody",
+        "events",
+        "initial",
+        "miss",
+        "mode",
+        "progression",
+        "releases",
+        "remountRetainedHistoricalEvent",
+        "retrievals",
+        "staging"
+      ],
+      "events": 1,
+      "acceptedRecipients": [
+        [
+          "silt-grain-01",
+          "silt-grain-02"
+        ]
+      ],
+      "modelKineticEnergyLoss": [
+        0.3181967228560927
+      ]
+    },
+    {
+      "keys": [
+        "beforeAndAfterReceiptHashEqual",
+        "creditsAtImpact",
+        "custody",
+        "events",
+        "initial",
+        "miss",
+        "mode",
+        "progression",
+        "releases",
+        "remountRetainedHistoricalEvent",
+        "retrievals",
+        "staging"
+      ],
+      "events": 1,
+      "acceptedRecipients": [
+        [
+          "silt-grain-01",
+          "silt-grain-02"
+        ]
+      ],
+      "modelKineticEnergyLoss": [
+        0.47729508428413914
+      ]
+    },
+    {
+      "keys": [
+        "beforeAndAfterReceiptHashEqual",
+        "creditsAtImpact",
+        "custody",
+        "events",
+        "initial",
+        "miss",
+        "mode",
+        "progression",
+        "releases",
+        "staging"
+      ],
+      "events": 0,
+      "acceptedRecipients": [],
+      "modelKineticEnergyLoss": []
+    },
+    {
+      "keys": [
+        "beforeAndAfterReceiptHashEqual",
+        "creditsAtImpact",
+        "custody",
+        "events",
+        "initial",
+        "miss",
+        "mode",
+        "phases",
+        "progression",
+        "releases",
+        "repeat",
+        "staging"
+      ],
+      "events": 2,
+      "acceptedRecipients": [
+        [
+          "silt-grain-01",
+          "silt-grain-02"
+        ],
+        [
+          "silt-grain-01",
+          "silt-grain-02"
+        ]
+      ],
+      "modelKineticEnergyLoss": [
+        0.47729508428413914,
+        0.013815350592972266
+      ]
+    }
+  ],
+  "pairFixtureReportSHA256": "132bc9431d69442a2594c4c1dc7e89e8a3339e4139f0210c58bef9adcf717090",
+  "executedOn": "Windows, existing lockfile-matched dependencies",
+  "limits": [
+    "Mounted Silt was prepared by the existing route fixture. Carry, grip, press/release and recovery use normalized player input.",
+    "Pair tests use admitted, opt-in staged encounters with existing fixed surface priority.",
+    "No new full browser traversal or human/controller Experience acceptance.",
+    "Physical support/attachment, fracture expansion and energy commissioning remain outside this candidate."
+  ]
+}
