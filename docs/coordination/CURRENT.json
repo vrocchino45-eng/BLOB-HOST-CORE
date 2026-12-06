@@ -201,5 +201,39 @@
     "visibility": "private GitHub access required",
     "status": "verified selected archive publication; coverage and exclusions are recorded",
     "verifiedZipAssets": 64
+  },
+  "functionalConvergence02": {
+    "id": "FUNCTIONAL-CONVERGENCE-02",
+    "foundationCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+    "candidateBranch": "candidate/fc02-playable-pi03",
+    "candidateCommit": "83daf977d77f8496f9c6078eca5fb9941988d855",
+    "implementationCommit": "369027e9ff7edbd691dd5672d54e804edf52d2f8",
+    "candidateRemoteReadback": {
+      "status": "PASS",
+      "changedFilesVerified": 8
+    },
+    "implementationPaths": [
+      "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+      "scripts/testPI03FreeMaterialContact.mjs",
+      "src/contact/SiltTrajectoryMemory.js",
+      "src/routes/SiltPressureRouteSystem.js"
+    ],
+    "status": "Isolated playable candidate, awaiting Director review",
+    "testResults": {
+      "functionalReconnectionPassed": 61,
+      "PI03Passed": 9,
+      "regionalPassed": 98,
+      "staticHubAssertionsPassed": 5,
+      "productionBuild": "PASS",
+      "surfaceStartup": "PASS",
+      "headlessTelemetryFileReadback": false
+    },
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/DIRECTOR-REPORT.md",
+    "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/SOURCE-MANIFEST.json",
+    "testEvidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/TEST-RESULTS.json",
+    "controllerRunSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/PLAYTEST.md",
+    "foundationHumanEvidence": "Director reported successful controller operation, manual recording and telemetry export on Functional Reconnection 01.",
+    "candidateHumanTestStatus": "Not yet performed independently on FC02",
+    "productionMerged": false
   }
 }

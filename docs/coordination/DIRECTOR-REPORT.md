@@ -99,3 +99,17 @@ The archive documents its source scope and material still held locally. Current 
 - **Disposition:** Review the isolated functional improvement and handoff blockers. No production merge, protected-ref change, history rewrite, dependency upgrade, archive cleanup, or human test was performed.
 - **Evidence:** [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99/docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md) and [changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99/docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json).
 - **Remote readback:** Candidate HEAD `a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99` and all eight changed-path blobs match GitHub. All five coordination-record blobs match at bridge commit `d1f11bfb531eb7ee25a023d78d1781d6b8006523`.
+
+## Functional Convergence 02
+
+The Director’s accepted Functional Reconnection 01 foundation remains at a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99.
+The isolated candidate adds authored Silt grain contact through the existing route and trajectory owners.
+The mounted test observed an actual sediment hit while the Porosity Shelf remained selected. Material and receipt accounting passed.
+All 61 reconnection, 9 PI03 and 98 regional tests passed, along with the static Hub check, production build, and normal Surface Wake browser startup.
+Controller verification of the new hit and natural approach remains pending. No production merge.
+
+- [Published candidate](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/83daf977d77f8496f9c6078eca5fb9941988d855)
+- [Review report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/DIRECTOR-REPORT.md)
+- [Changed files and source hashes](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/SOURCE-MANIFEST.json)
+- [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/TEST-RESULTS.json)
+- [Surface Wake controller run sheet](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/PLAYTEST.md)
