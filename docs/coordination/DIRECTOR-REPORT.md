@@ -113,3 +113,17 @@ Controller verification of the new hit and natural approach remains pending. No 
 - [Changed files and source hashes](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/SOURCE-MANIFEST.json)
 - [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/TEST-RESULTS.json)
 - [Surface Wake controller run sheet](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/83daf977d77f8496f9c6078eca5fb9941988d855/docs/planning/fc02/PLAYTEST.md)
+
+## Functional Convergence 03-P
+
+The FC02 playable foundation remains at 83daf977d77f8496f9c6078eca5fb9941988d855.
+FC03-P connects mounted Silt acquisition, carry, launch and recovery to authoritative route state and ordinary session export.
+The recovered PI04 two-grain solver retains its original development opt-in and fixed-surface priority.
+The candidate passed its focused and carried-forward guards, regional and ecology regressions, and production build.
+Physical controller experience, sustained support and attachment, and calibrated energy admission remain separate.
+
+- [Published candidate](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/e39dd39e38656528c0f40d1ff16fa4e0db2080e8)
+- [Versioned shared material contract for Copilot](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/MATERIAL-INTERACTION-CONTRACT.md)
+- [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/DIRECTOR-REPORT.md)
+- [Changed files and source hashes](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/SOURCE-MANIFEST.json)
+- [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/TEST-RESULTS.json)

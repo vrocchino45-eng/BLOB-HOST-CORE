@@ -441,6 +441,46 @@
       "foundationHumanEvidence": "Director reported successful controller operation, manual recording and telemetry export on Functional Reconnection 01.",
       "candidateHumanTestStatus": "Not yet performed independently on FC02",
       "productionMerged": false
+    },
+    {
+      "id": "FUNCTIONAL-CONVERGENCE-03-P",
+      "foundationCommit": "83daf977d77f8496f9c6078eca5fb9941988d855",
+      "contractCommit": "9666e7cf38cf4353921c9b6f6b8b46e48d95c566",
+      "candidateBranch": "candidate/fc03-p",
+      "candidateCommit": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+      "implementationCommit": "c669548cf830f9dfe0cd4ff9f8fc03f5dac97314",
+      "candidateRemoteReadback": {
+        "status": "PASS",
+        "changedFilesVerified": 13
+      },
+      "implementationPaths": [
+        "scripts/testFC03SiltMaterialInteraction.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs",
+        "src/contact/SiltPairMomentum.js",
+        "src/contact/SiltTrajectoryMemory.js",
+        "src/contact/siltPairAdmission.json",
+        "src/core/GameRuntime.js",
+        "src/core/SessionTelemetrySystem.js",
+        "src/main.js",
+        "src/routes/SiltPressureRouteSystem.js"
+      ],
+      "status": "Isolated FC03-P candidate for Director review and Copilot coordination",
+      "testResults": {
+        "reconnection": 61,
+        "pi03": 9,
+        "regional": 98,
+        "pair": 15,
+        "interaction": 3,
+        "ecology": 22,
+        "hub-static": "PASS",
+        "build": "PASS"
+      },
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/DIRECTOR-REPORT.md",
+      "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/SOURCE-MANIFEST.json",
+      "testEvidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/TEST-RESULTS.json",
+      "sharedPhysicalContract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e39dd39e38656528c0f40d1ff16fa4e0db2080e8/docs/planning/fc03-p/MATERIAL-INTERACTION-CONTRACT.md",
+      "candidateHumanTestStatus": "Mounted controller fixtures passed. Human experience unexecuted.",
+      "productionMerged": false
     }
   ]
 }
