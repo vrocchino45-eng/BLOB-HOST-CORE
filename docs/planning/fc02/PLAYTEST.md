@@ -1,0 +1,8 @@
+# FC02 controller playtest
+
+1. Open the isolated FC02 playable folder in VS Code. On the prepared workstation, use its pinned dependencies and production build. Run **npm run preview -- --port 4173 --strictPort** there.
+2. Open http://127.0.0.1:4173/ without query flags and confirm Surface Wake. Click or press a keyboard key if audio is locked. Start the usual manual recording. D-Pad Left toggles Near and Far in world mode.
+3. Follow the normal Guide route through Scar and Hub. Commit to Silt when A is offered. Advance the existing pressure, rib and porous-packet sequence until living grains surface.
+4. Hold LT and press A to grip an eligible grain. Carry it to the entry side of the low, broad sediment shelf so the grain has a line into its side. Aim at a shallow angle into the face. Hold LT, charge X, and press A when the directed-release offer appears, while X is still held. Release X afterward. Watch whether the grain slows or slides along the face. A Porosity Shelf selected farther downrange can stay selected during the hit.
+5. Repeat from a similar position aimed just clear of the face and compare continued travel. Reacquire the grain with LT + A when eligible. Repeat in the other framing and confirm the existing Hub return if available.
+6. Use Shift+M near each comparison and Shift+T to export telemetry. Keep the recording around the release, physical outcome and reacquisition. Report the point of failure if ordinary progression or contact cannot be repeated. The exact engineering recipient is in TEST-RESULTS.json; the session telemetry export supplies time and input context.

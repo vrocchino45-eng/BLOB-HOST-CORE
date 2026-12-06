@@ -1,0 +1,30 @@
+{
+  "foundation": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+  "implementationCommit": "369027e9ff7edbd691dd5672d54e804edf52d2f8",
+  "branch": "candidate/fc02-playable-pi03",
+  "tree": "b1951a85366bed84fd00d3fb46227de4c86833fe",
+  "pfc01Implementation": "e7b368e110f2e842317cb2b835e91b84d746405b",
+  "pfc01PublishedEvidence": "13ab2b86579fe9777ed54e6c36cfa91db68ed8fc",
+  "implementationPaths": [
+    {
+      "path": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+      "gitBlob": "4011d4abcab9b1732f3f847f1a0ba1882dc98010",
+      "sha256": "242cb4f8587a8d891ce08b4c0938a0b36619d0e30a0dfbe2e96ac554c4be8c4f"
+    },
+    {
+      "path": "scripts/testPI03FreeMaterialContact.mjs",
+      "gitBlob": "3de647820380ae7dbfefb9359173730db31b2b40",
+      "sha256": "d8e6cfee7ac68299595398a98be6975d91353e6537d5647c405393577d9ea08d"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "gitBlob": "1f7191958bd84453a1c065b7da1b01a7dd8cc10d",
+      "sha256": "01be2618b4d1d334e3735b3345151d73434342dd41a6495529b1e9c88e70c893"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "gitBlob": "a39242159835b08c87dc6b2d2686a1f887c6f697",
+      "sha256": "ca22b30ae96938456ba5c45483b30a4b7c03f64651a0e075d3603e8c717aac22"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "node": "v24.14.0",
+  "results": [
+    {
+      "name": "reconnection",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testRuntimeFeatureOptions.mjs",
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testPI02DirectedSiltLaunch.mjs",
+        "scripts/testSiltHeldMotionReporting.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 61,
+        "pass": 61,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 53.78,
+      "logSHA256": "ebef18d80accb3d8f32343c98e770de55a4eec95476446a98d77aeb91a52433b"
+    },
+    {
+      "name": "pi03",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI03FreeMaterialContact.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 24.87,
+      "logSHA256": "8972d64ed7b79e6d5d712dce6b612eea1bed21c999d884b97f9b9c62098e3cd7"
+    },
+    {
+      "name": "regional",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testC63RouteReadiness.mjs",
+        "scripts/testT1ReturnReadout.mjs",
+        "scripts/testCH01VascularRecovery.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs",
+        "scripts/testCH03GraveRecoilSettling.mjs",
+        "scripts/testWave1TargetLifecycle.mjs",
+        "scripts/testC2ContextualLabels.mjs"
+      ],
+      "exit": 0,
+      "counts": {
+        "tests": 98,
+        "pass": 98,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "details": [],
+      "seconds": 28.92,
+      "logSHA256": "a3233db4e98615e77b1fb49aa6ce7a699b0c4901ac569fb4df27823c163e59c2"
+    },
+    {
+      "name": "hub-static",
+      "command": [
+        "node",
+        "scripts/checkC63HubRouteAccess.mjs"
+      ],
+      "exit": 0,
+      "counts": {},
+      "details": [
+        "C63 static route contract: PASS (5 assertions)"
+      ],
+      "seconds": 1.64,
+      "logSHA256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500"
+    },
+    {
+      "name": "build",
+      "command": [
+        "node",
+        "node_modules/vite/bin/vite.js",
+        "build"
+      ],
+      "exit": 0,
+      "counts": {},
+      "details": [
+        "(!) Some chunks are larger than 500 kB after minification. Consider:",
+        "✓ built in 51.77s"
+      ],
+      "seconds": 60.16,
+      "logSHA256": "5cd9a15d9d70d8c40e1bea9865a6a479bb93a546f2f08a7eb64af7b0396aec72"
+    }
+  ],
+  "mountedDelivery": {
+    "canonicalSelection": "silt_porosity_shelf",
+    "coreToShelf": 2.8929396813621953,
+    "launch": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 252,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": "silt_porosity_shelf",
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.4211230782826535,
+        0.06550803439952389,
+        -0.9046347607553299
+      ],
+      "releasePosition": [
+        -0.8,
+        -0.75,
+        -1.61
+      ],
+      "releaseVelocity": [
+        -0.3572,
+        0.0556,
+        -0.7673
+      ],
+      "releaseDecisionSequence": 8
+    },
+    "delivered": {
+      "unitId": "silt-grain-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 265,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 3,
+      "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+      "microstep": 0,
+      "contactPosition": [
+        -0.8673749230181672,
+        -0.7359702451670441,
+        -1.8342535774182653
+      ],
+      "normal": [
+        -0.37370730429475785,
+        0.24134207248129697,
+        0.8955986013651303
+      ],
+      "incomingVelocity": [
+        -0.23533097198056818,
+        0.06648396676984591,
+        -1.1690431219796074
+      ],
+      "inwardSpeedRemoved": 0.9430031034975261,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+    },
+    "downstreamEndpoint": [
+      -2.45,
+      -0.54,
+      -4.85
+    ],
+    "ledgerTotal": 2,
+    "mass": 8
+  },
+  "builtBrowserStartup": {
+    "status": "PASS",
+    "servedHTTP": 200,
+    "normalStartupWithoutFlags": true,
+    "title": "BLOB: HOST CORE HC-028A — Structured Session Telemetry Foundation",
+    "browser": "Edg/158.0.4370.45",
+    "build": "HC-031W1",
+    "telemetrySchema": "blob.session.telemetry.v1.52",
+    "currentCellId": "CELL_MEMBRANE_NURSERY_001",
+    "simulationSecondsAtObservation": 0.15,
+    "canvas": [
+      1248,
+      704
+    ],
+    "pageExceptions": [],
+    "surfaceWitnesses": [
+      {
+        "type": "attention.candidate.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      },
+      {
+        "type": "attention.phase.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      },
+      {
+        "type": "control.targeting_audit.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      },
+      {
+        "type": "world.surface_capability.audit_changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": "CELL_MEMBRANE_NURSERY_001"
+      },
+      {
+        "type": "attention.owner.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      },
+      {
+        "type": "attention.phase.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      },
+      {
+        "type": "control.targeting_audit.changed",
+        "cell": "cell_r8u2pc",
+        "internalCell": null
+      }
+    ],
+    "hud": "BLOB // HOST CORE // SURFACE WAKE\nMove and let the nursery notice you. Y inspects the Core / readable focus.\nSurface Wake: nursery breathing / Tender 72% · AUDIO LOCKED (not_created) · Seed Core · Reading: Dense matter\nWASD move · Mouse/IJKL camera · N Near/Far in World · F inspect Core → G Core Work · E interact · Left Mouse/X/Space pulse · Right Mouse absorb · Q stabilize · R reframe\nAUDIO LOCKED — CLICK HERE OR PRESS A KEY ONCE · context not created · controller input alone may not unlock browser audio\nTISSUE SHIFT — no gate\nThe host tissue is not ready to fold. 0%",
+    "telemetryExport": {
+      "invocation": "Shift+T via CDP",
+      "markerViaShortcut": true,
+      "diskReadback": false,
+      "bytes": 129629,
+      "sha256": "31df26ecd5151779077e84daba1d457a11bcdb3f3bddd55743a844314f4468d4",
+      "exportedEvent": true
+    },
+    "browserMode": "Headless Edge, new profile, SwiftShader, normal Surface startup. No scripted Silt entry or physical controller.",
+    "browserImageCaptured": false
+  },
+  "limits": [
+    "Mounted Silt uses staged poses and virtual pad or keyboard input.",
+    "Built browser smoke begins in Surface Wake and does not establish natural Silt traversal or physical-controller feel.",
+    "The Director reported physical-controller, manual recording and telemetry success on the previous foundation.",
+    "The historical Windows HUD validator was not rerun."
+  ]
+}
