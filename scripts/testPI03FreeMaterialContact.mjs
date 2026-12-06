@@ -4,6 +4,7 @@ import { registerHooks } from 'node:module';
 import { test } from 'node:test';
 import { Vector3 } from 'three';
 import { SiltTrajectoryMemory } from '../src/contact/SiltTrajectoryMemory.js';
+import { SessionTelemetrySystem } from '../src/core/SessionTelemetrySystem.js';
 
 const recipe = JSON.parse(readFileSync(new URL('../public/data/routes/siltPressureRouteCircuit_HC012A.json', import.meta.url)));
 const candidates = recipe.hcCrawlableSurfaceProof.surfaces.filter(site => site.freeMaterialContact);
@@ -211,6 +212,15 @@ test('the canonically selected Shelf does not override intervening sediment cont
   assert.equal(game.frame.targeting.targetId, 'silt_porosity_shelf');
   assert.equal(delivered.receiverId, site.id);
   assert.equal(delivered.unitId, unit.id);
+  const telemetry = new SessionTelemetrySystem({ frameState: game.frame });
+  telemetry.observeSiltMaterial(game.frame);
+  telemetry.observeSiltMaterial(game.frame);
+  const observed = telemetry.events.filter(event => event.type === 'silt.material.contact');
+  assert.equal(observed.length, 1);
+  assert.equal(observed[0].developer.contact.deduplicationId, delivered.deduplicationId);
+  assert.equal(observed[0].developer.contact.receiverId, site.id);
+  const exported = JSON.parse(JSON.stringify(telemetry.exportSession()));
+  assert.equal(exported.events.filter(event => event.type === 'silt.material.contact').length, 1);
   const impactPoint = new Vector3().fromArray(delivered.contactPosition);
   const beforeDestination = impactPoint.clone().sub(new Vector3().fromArray(launch.releasePosition));
   const launchUnit = new Vector3().fromArray(launch.releaseDirection);

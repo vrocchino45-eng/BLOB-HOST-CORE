@@ -28,6 +28,9 @@ export class SessionTelemetrySystem {
     this.startedAtWallMs = this.nowMs();
     this.startedAtRuntime = frameState.runtimeSeconds ?? 0;
     this.events = [];
+    this.lastSiltMaterialDecisionSequence = 0;
+    this.siltMaterialContactIds = new Set();
+    this.lastSiltLaunchRejectionKey = null;
     this.movementSamples = [];
     this.coreSnapshots = [];
     // HOST-TRACE1: bounded developer-only evidence, never perceptual events.
@@ -214,6 +217,7 @@ export class SessionTelemetrySystem {
     this.observeVascularCurrentization(frameState);
     this.observeSiltCurrentization(frameState);
     this.observeSiltFlow(frameState);
+    this.observeSiltMaterial(frameState);
     this.observeMembraneRidge(frameState);
     this.observeAdjacentTerritory(frameState);
     this.observeGatheringGroundAlive(frameState);
@@ -3321,6 +3325,54 @@ export class SessionTelemetrySystem {
     if (this.coreSnapshots.length > this.maxCoreSnapshots) this.coreSnapshots.shift();
     this.summaryDirty = true;
     this.lastCoreSnapshotAt = this.wallTime();
+  }
+
+  observeSiltMaterial(frameState) {
+    const route = frameState.siltPressureRoute;
+    if (!route) return;
+    const trace = route.transactionTrace;
+    if (Number.isSafeInteger(trace?.lastSequence) && Array.isArray(trace.events)) {
+      if (trace.lastSequence < this.lastSiltMaterialDecisionSequence) {
+        this.lastSiltMaterialDecisionSequence = 0;
+      }
+      const first = trace.events[0]?.sequence;
+      if (Number.isSafeInteger(first) && first > this.lastSiltMaterialDecisionSequence + 1) {
+        this.record("silt.material.trace_gap", "internal", { developer: {
+          afterSequence: this.lastSiltMaterialDecisionSequence, firstAvailableSequence: first
+        } });
+      }
+      for (const decision of trace.events) {
+        if (!Number.isSafeInteger(decision.sequence) || decision.sequence <= this.lastSiltMaterialDecisionSequence) continue;
+        this.lastSiltMaterialDecisionSequence = decision.sequence;
+        if (["held-material-motion", "silt-trajectory", "silt-contact", "silt-seat"].includes(decision.kind)) {
+          this.record("silt.material.decision", "internal", { developer: { decision } });
+        }
+      }
+    }
+
+    const contacts = route.siltTrajectory?.freeMaterialContacts ?? [];
+    const currentIds = new Set();
+    for (const contact of contacts) {
+      if (!contact.deduplicationId) continue;
+      currentIds.add(contact.deduplicationId);
+      if (!this.siltMaterialContactIds.has(contact.deduplicationId)) {
+        this.record("silt.material.contact", "internal", { developer: { contact } });
+      }
+    }
+    this.siltMaterialContactIds = currentIds;
+
+    const launch = route.materialLaunch;
+    if (launch?.attempted && launch.held && !launch.ready && launch.rejectionReason) {
+      const key = [launch.held.hostId, launch.held.cellId, launch.held.mountSequence, frameState.frame].join(":");
+      if (key !== this.lastSiltLaunchRejectionKey) {
+        this.lastSiltLaunchRejectionKey = key;
+        this.record("silt.material.launch_rejected", "internal", { developer: {
+          held: launch.held, reason: launch.rejectionReason,
+          chargeSequence: frameState.input?.siltLaunchCharge?.sequence ?? null,
+          frame: frameState.frame ?? null, substep: frameState.runtimeSimulationSubstepIndex ?? null
+        } });
+      }
+    }
   }
 
   observeSiltFlow(frameState) {

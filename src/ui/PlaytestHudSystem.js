@@ -1075,6 +1075,25 @@ export class PlaytestHudSystem {
     }
     if (cellId === "CELL_SILT_PRESSURE_ROUTE_001") {
       if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.heldId) {
+        const charge = frameState.input?.siltLaunchCharge;
+        const launch = siltPressureRoute.materialLaunch;
+        if (frameState.input?.pulseHeld && charge) {
+          const amount = Number.isFinite(charge.charge01)
+            ? Math.round(Math.max(0, Math.min(1, charge.charge01)) * 100)
+            : null;
+          const level = amount === null ? "" : ` ${amount}%`;
+          if (launch?.ready) {
+            return `Held grain · Pulse${level} ready · aim with camera; keep LT/Q and X/Space/left mouse held, press A/E to launch.`;
+          }
+          if (!charge.validCharge && !charge.rejectionReason) {
+            return `Held grain · charging Pulse${level} · keep LT/Q and X/Space/left mouse held; aim with camera.`;
+          }
+          const reason = launch?.rejectionReason ?? charge.rejectionReason ?? "not ready";
+          const recovery = reason === "stale_aim" || reason === "invalid_aim"
+            ? "adjust your aim"
+            : "release Pulse and charge again";
+          return `Held grain · launch unavailable (${reason}) · ${recovery}.`;
+        }
         return "Held grain · keep LT/Q held; X/Space/left mouse pushes, RT/right mouse pulls. Charge Pulse and press A/E for directed release.";
       }
       if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.aiming) {

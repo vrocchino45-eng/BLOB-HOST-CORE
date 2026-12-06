@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { buildBoundedSimulationSteps } from '../src/core/BoundedSimulationCatchUp.js';
 import { GameRuntime } from '../src/core/GameRuntime.js';
 import { HostConnectionReceiptLedger } from '../src/core/HostConnectionReceiptLedger.js';
+import { SessionTelemetrySystem } from '../src/core/SessionTelemetrySystem.js';
 import { SystemRegistry } from '../src/core/SystemRegistry.js';
 import { InputSystem } from '../src/input/InputSystem.js';
 import { VerbCompositionSystem } from '../src/interaction/VerbCompositionSystem.js';
@@ -12,6 +13,7 @@ import { CoreFlowSystem } from '../src/player/CoreFlowSystem.js';
 import { CoreRadialPerformanceSystem } from '../src/player/CoreRadialPerformanceSystem.js';
 import { SiltPressureRouteSystem } from '../src/routes/SiltPressureRouteSystem.js';
 import { TargetingSystem } from '../src/targeting/TargetingSystem.js';
+import { PlaytestHudSystem } from '../src/ui/PlaytestHudSystem.js';
 
 const SILT = 'CELL_SILT_PRESSURE_ROUTE_001';
 const HUB = 'CELL_SIGNAL_CHORUS_NERVE_001';
@@ -169,6 +171,82 @@ function charge(game, aim = LEFT, steps = 48) {
   game.steps(steps);
   assert.equal(status(game).ready, true);
 }
+
+for (const padMode of [true, false]) {
+  test(`mounted ${padMode ? 'controller' : 'keyboard'} launch guidance follows authoritative readiness`, t => {
+    const { game } = prepare(t, { padMode });
+    const hud = new PlaytestHudSystem({ recipeDataSystem: { data: {} }, frameState: game.frame });
+    const telemetry = new SessionTelemetrySystem({ frameState: game.frame });
+    telemetry.observeSiltMaterial(game.frame);
+    telemetry.observeSiltMaterial(game.frame);
+    assert.equal(telemetry.events.filter(event => event.developer.decision?.verb === 'grip').length, 1);
+    const marker = game.route.siltLaunchDirectionMarker;
+    game.aim(LEFT);
+    game.pulse(true);
+    game.steps(2);
+    assert.match(hud.actionFromState(game.frame), /charging Pulse/);
+    assert.doesNotMatch(hud.actionFromState(game.frame), /ready/);
+    assert.equal(marker.visible, false);
+    game.steps(46);
+    assert.equal(status(game).ready, true);
+    assert.match(hud.actionFromState(game.frame), /ready.*press A\/E to launch/);
+    assert.equal(marker.visible, true);
+    const line = marker.geometry.getAttribute('position');
+    const direction = new THREE.Vector3(line.getX(1) - line.getX(0), line.getY(1) - line.getY(0),
+      line.getZ(1) - line.getZ(0)).normalize();
+    const expected = vec(game.frame.targeting.siltLaunchAim.direction)
+      .transformDirection(game.route.root.matrixWorld.clone().invert());
+    assert.ok(direction.dot(expected) > 0.99999);
+    const update = game.targeting.update;
+    game.targeting.update = function (dt, frame) {
+      update.call(this, dt, frame);
+      delete frame.targeting.siltLaunchAim;
+    };
+    game.step();
+    assert.equal(status(game).ready, false);
+    assert.equal(marker.visible, false);
+    assert.match(hud.actionFromState(game.frame), /launch unavailable \(stale_aim\).*adjust your aim/);
+    game.interact(true);
+    game.step();
+    telemetry.observeSiltMaterial(game.frame);
+    telemetry.observeSiltMaterial(game.frame);
+    assert.equal(telemetry.events.filter(event => event.type === 'silt.material.launch_rejected').length, 1);
+    assert.equal(telemetry.events.find(event => event.type === 'silt.material.launch_rejected').developer.reason, 'stale_aim');
+    assert.equal(telemetry.events.filter(event => event.developer.decision?.launch).length, 0);
+    game.interact(false);
+    game.targeting.update = update;
+    game.pulse(false);
+    game.step();
+    assert.equal(marker.visible, false);
+    assert.doesNotMatch(hud.actionFromState(game.frame), /launch unavailable/);
+    charge(game);
+    commit(game);
+    telemetry.observeSiltMaterial(game.frame);
+    telemetry.observeSiltMaterial(game.frame);
+    assert.equal(telemetry.events.filter(event => event.developer.decision?.launch).length, 1);
+    game.mount(HUB);
+    game.step();
+    telemetry.observeSiltMaterial(game.frame);
+    game.mount(SILT);
+    game.step();
+    telemetry.observeSiltMaterial(game.frame);
+    assert.equal(telemetry.events.filter(event => event.developer.decision?.launch).length, 1);
+  });
+}
+
+test('telemetry reports a bounded decision-history gap once without inventing outcomes', () => {
+  const frame = { frame: 1, activeCellId: SILT, siltPressureRoute: {
+    transactionTrace: { lastSequence: 70, events: [{ sequence: 7, kind: 'other' }, { sequence: 70, kind: 'other' }] },
+    siltTrajectory: {}
+  } };
+  const telemetry = new SessionTelemetrySystem({ frameState: frame });
+  telemetry.observeSiltMaterial(frame);
+  telemetry.observeSiltMaterial(frame);
+  const gaps = telemetry.events.filter(event => event.type === 'silt.material.trace_gap');
+  assert.equal(gaps.length, 1);
+  assert.equal(gaps[0].developer.firstAvailableSequence, 7);
+  assert.equal(telemetry.events.filter(event => event.type === 'silt.material.decision').length, 0);
+});
 
 function commit(game) {
   game.interact(true);

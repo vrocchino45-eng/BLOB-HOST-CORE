@@ -63,6 +63,7 @@ export class SiltPressureRouteSystem {
     this.siltAimDirection = new THREE.Vector3();
     this.siltAimMarker = null;
     this.siltGripTether = null;
+    this.siltLaunchDirectionMarker = null;
     this.siltContact = null;
     // The first specific instance of the reusable interaction matrix:
     // earned, deliberate surface seating after the pressure imprint.
@@ -361,7 +362,7 @@ export class SiltPressureRouteSystem {
       this.recipe?.habitatFoundation?.habitats ?? []);
     this.updateSiltContact(dt, frameState);
     this.updateSiltSeatVisuals();
-    this.updateSiltAimMarker();
+    this.updateSiltAimMarker(frameState);
     this.applyDynamicPressure(frameState, sample);
     this.animate(frameState, sample);
     this.animateHabitatFoundation(frameState);
@@ -1191,6 +1192,15 @@ export class SiltPressureRouteSystem {
     this.siltGripTether.visible = false;
     this.siltGripTether.renderOrder = 19;
     this.root.add(this.siltGripTether);
+    const launchGeometry = new THREE.BufferGeometry();
+    launchGeometry.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(6), 3));
+    this.siltLaunchDirectionMarker = new THREE.Line(launchGeometry,
+      new THREE.LineBasicMaterial({ color: 0x84cfff, transparent: true, opacity: 0.8, depthWrite: false }));
+    this.siltLaunchDirectionMarker.name = 'silt_material_launch_intention';
+    this.siltLaunchDirectionMarker.userData.targetingSuppressed = true;
+    this.siltLaunchDirectionMarker.visible = false;
+    this.siltLaunchDirectionMarker.renderOrder = 19;
+    this.root.add(this.siltLaunchDirectionMarker);
   }
 
   // BOT1D11B: a single explicit HC-profile contact proof on a *new* Silt
@@ -1869,7 +1879,7 @@ export class SiltPressureRouteSystem {
     };
   }
 
-  updateSiltAimMarker() {
+  updateSiltAimMarker(frameState) {
     if (!this.siltAimMarker) return;
     const targetId = this.siltGrip.heldId ?? this.siltAimCandidateId;
     const index = this.livingCycle?.units.findIndex(unit => unit.id === targetId) ?? -1;
@@ -1878,6 +1888,10 @@ export class SiltPressureRouteSystem {
     this.siltAimMarker.visible = visible;
     const locked = Boolean(this.siltGrip.heldId);
     if (this.siltGripTether) this.siltGripTether.visible = visible && locked;
+    const unit = locked ? this.livingCycle.units[index] : null;
+    const launchReady = Boolean(visible && unit && this.readMaterialLaunch(frameState, unit).ready
+      && !this.materialLaunchRejection);
+    if (this.siltLaunchDirectionMarker) this.siltLaunchDirectionMarker.visible = launchReady;
     if (!visible) return;
     this.siltAimMarker.position.copy(mesh.body.position);
     this.siltAimMarker.quaternion.copy(this.camera.quaternion);
@@ -1893,6 +1907,7 @@ export class SiltPressureRouteSystem {
       : kind === 'absorb-inward' ? 0x89edc1
       : kind === 'outer-bound' ? 0xff917b
       : kind === 'inner-bound' ? 0xbda1ff
+      : launchReady ? 0x84cfff
       : locked ? 0xffd08b : 0x9fffd8;
     const wave = showFeedback ? Math.max(0, 1 - feedbackAge / 0.48) : 0;
     const bracketScale = !locked ? 1
@@ -1911,6 +1926,17 @@ export class SiltPressureRouteSystem {
       line.needsUpdate = true;
       this.siltGripTether.material.color.setHex(color);
       this.siltGripTether.material.opacity = (this.siltContact?.braced ? 0.59 : 0.30) + 0.22 * wave;
+    }
+    if (launchReady && this.siltLaunchDirectionMarker) {
+      this.root.updateWorldMatrix(true, false);
+      this.siltAimDirection.fromArray(frameState.targeting.siltLaunchAim.direction)
+        .transformDirection(this.root.matrixWorld.clone().invert());
+      const line = this.siltLaunchDirectionMarker.geometry.getAttribute('position');
+      const start = mesh.body.position;
+      line.setXYZ(0, start.x, start.y, start.z);
+      line.setXYZ(1, start.x + this.siltAimDirection.x * 0.8,
+        start.y + this.siltAimDirection.y * 0.8, start.z + this.siltAimDirection.z * 0.8);
+      line.needsUpdate = true;
     }
   }
 
