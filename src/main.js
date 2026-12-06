@@ -22,6 +22,7 @@ const runtime = new GameRuntime({
   flowExperiment: runtimeFeatureOptions.flowExperiment,
   nearWorldExperiment: runtimeFeatureOptions.nearWorldExperiment,
   siltResistanceExperiment: runtimeFeatureOptions.siltResistanceExperiment,
+  siltPairExperiment: import.meta.env?.DEV ? new URLSearchParams(window.location.search).get('siltPair') : null,
   buildId: "HC-031W1",
   buildLabel: "Stabilized Aim + Local Contact Proof"
 });

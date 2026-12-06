@@ -1,3 +1,4 @@
+import { siltPairIds } from '../contact/SiltPairMomentum.js';
 import * as THREE from "three";
 import { SiltReturnRoundTrip } from "./SiltReturnRoundTrip.js";
 import { SiltLivingMaterialCycle } from "./SiltLivingMaterialCycle.js";
@@ -31,7 +32,7 @@ const TETHER_PULSE_DISTANCE = 0.28;
  */
 export class SiltPressureRouteSystem {
   constructor({ recipeDataSystem, scene, playerRoot, frameState, camera, hostConnectionReceiptLedger = null,
-    flowExperiment = false, siltResistanceExperiment = false }) {
+    flowExperiment = false, siltResistanceExperiment = false, siltPairExperiment = null }) {
     this.flowExperiment = flowExperiment;
     this.siltResistanceExperiment = siltResistanceExperiment;
     if (!recipeDataSystem) throw new Error("[SiltPressureRouteSystem] recipeDataSystem is required.");
@@ -69,7 +70,7 @@ export class SiltPressureRouteSystem {
     this.siltPlateSeat = new SiltPlateSeat();
     // D2O1: independent native-path attraction for deliberately released
     // unseated units. No new material and no mutation to the LS1B phase clock.
-    this.siltTrajectory = new SiltTrajectoryMemory();
+    this.siltTrajectory = new SiltTrajectoryMemory({ pairExperiment: siltPairExperiment });
     this.siltResolvedTrajectories = new Map();
     // D2P1: read-only evidence for travel between existing Silt cavities.
     this.siltTrajectoryField = new SiltTrajectoryFieldProbe();
@@ -119,6 +120,7 @@ export class SiltPressureRouteSystem {
     this.heldAbsorbReportSeconds = 0;
     this.heldAbsorbReportDistance = 0;
     this.heldMotionLast = null;
+    this.materialInteractionAttempts = [];
     this.heldMotionSamples = [];
     this.heldMotionPulseCount = 0;
     this.heldMotionPullDistance = 0;
@@ -247,6 +249,7 @@ export class SiltPressureRouteSystem {
   }
 
   onRuntimeMount(frameState) {
+    this.materialAcquisition = null;
     this.active = true;
     this.mountCount += 1;
     this.entryAnchor.copy(this.playerRoot.position);
@@ -262,6 +265,7 @@ export class SiltPressureRouteSystem {
   }
 
   onRuntimeUnmount(frameState) {
+    if (this.siltTrajectory.pairFixture) this.siltTrajectory.clearPairContact();
     this.returnRoundTrip.suspend();
     this.gardenSeep.arrivalAt = null;
     this.animateGardenSeepBed();
@@ -1422,6 +1426,11 @@ export class SiltPressureRouteSystem {
     this.heldContactPulseAttemptedFrame = false;
     this.heldContactBracedPulseFrame = false;
     const aiming = Boolean(input.stabilizeHeld && !coreWorkSuspended);
+    const acquisitionAttempted = aiming && Boolean(input.interactPressed)
+      && !input.siltLaunchCharge?.commitPressed && !this.siltGrip.heldId;
+    this.materialAcquisition = { eligible: false, attempted: acquisitionAttempted,
+      outcome: acquisitionAttempted ? 'rejected' : null,
+      reason: coreWorkSuspended ? 'core-work' : !aiming ? 'stabilize-required' : 'material-inactive' };
     const units = this.livingCycle?.units ?? [];
     const eligible = new Set(["veins", "garden_transit", "settled"]);
     if (!this.livingCycle?.active) {
@@ -1464,6 +1473,12 @@ export class SiltPressureRouteSystem {
       }
     }
     this.siltAimCandidateId = best?.unit.id ?? null;
+    this.materialAcquisition = { ...this.materialAcquisition,
+      eligible: Boolean(best && !this.siltGrip.heldId), unitId: best?.unit.id ?? null,
+      generation: best?.unit.generation ?? null,
+      reason: this.siltGrip.heldId ? 'already-held'
+        : !aiming ? this.materialAcquisition.reason : !best ? 'no-eligible-grain-in-aim-and-reach'
+          : acquisitionAttempted ? 'grip-rejected' : null };
     const held = units.find(unit => unit.id === this.siltGrip.heldId);
     if (held) {
       const launch = input.siltLaunchCharge?.commitPressed ? this.readMaterialLaunch(frameState, held) : null;
@@ -1522,6 +1537,8 @@ export class SiltPressureRouteSystem {
       const coreLocal = this.localPlayer.toArray();
       if (this.siltGrip.tryGrip({ unit: best.unit, unitPosition: best.position,
         corePosition: coreLocal, stabilizeHeld: true, aPressed: true })) {
+        this.materialAcquisition.outcome = 'accepted';
+        this.materialAcquisition.reason = null;
         const wasSeated = this.siltPlateSeat.isSeated(best.unit.id);
         if (wasSeated) {
           const receipt = this.siltPlateSeat.tryExtract({ unitId: best.unit.id, gripAccepted: true });
@@ -1969,12 +1986,17 @@ export class SiltPressureRouteSystem {
   advanceSiltTrajectories(dt, frameState) {
     const resolved = this.siltResolvedTrajectories;
     resolved.clear();
+    this.siltTrajectory.freeMotionWitnesses.clear();
     if (!this.livingCycle?.active) return;
     const resistance = this.selectSiltBudResistance(frameState);
     const step = this.freeMaterialSurface && (frameState.runtimeSimulationSubstepSeconds ?? dt) === dt
       ? this.readHeldMotionStep(frameState) : null;
+    if (step && this.siltTrajectory.pairFixture && !siltFlowUnavailableReason(frameState)) {
+      const paired = this.advanceSiltMaterialPair(dt, step, resistance);
+      if (paired) for (const [id, motion] of paired) resolved.set(id, motion);
+    }
     for (const [index, unit] of this.livingCycle.units.entries()) {
-      if (!this.siltTrajectory.has(unit.id) || (unit.id === this.siltGrip.heldId && this.siltGrip.position)
+      if (resolved.has(unit.id) || !this.siltTrajectory.has(unit.id) || (unit.id === this.siltGrip.heldId && this.siltGrip.position)
         || this.siltPlateSeat.isSeated(unit.id)) continue;
       const nativePoint = this.copyNativeGrainPosition(unit, index, this.livingMatterV).toArray();
       const contact = step?.hostId && this.materialIdentity.get(unit.id)?.owner === 'environment'
@@ -1982,6 +2004,25 @@ export class SiltPressureRouteSystem {
       resolved.set(unit.id, this.siltTrajectory.advance(unit.id, dt, nativePoint,
         resistance?.receiverId === unit.id ? resistance : null, contact));
     }
+  }
+
+  advanceSiltMaterialPair(dt, step, resistance) {
+    const entries = [];
+    for (const id of siltPairIds) {
+      const index = this.livingCycle.units.findIndex(unit => unit.id === id);
+      if (index < 0 || !this.siltTrajectory.has(id) || this.siltGrip.heldId === id) return null;
+      const unit = this.livingCycle.units[index];
+      entries.push({ id, phase: unit.phase, custody: this.materialIdentity.get(id)?.owner,
+        seated: this.siltPlateSeat.isSeated(id),
+        nativePoint: this.copyNativeGrainPosition(unit, index, this.livingMatterV).toArray(),
+        resistance: resistance?.receiverId === id ? resistance : null,
+        contact: { surface: this.freeMaterialSurface, step: { ...step, generation: unit.generation } } });
+    }
+    this.root.updateWorldMatrix(true, false);
+    const [x, y, z] = this.entryAnchor.toArray();
+    const expected = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x, y, z, 1];
+    const rigidFrame = this.root.matrixWorld.elements.every((value, i) => Math.abs(value - expected[i]) <= 1e-10);
+    return this.siltTrajectory.advancePair(dt, entries, rigidFrame);
   }
 
   animateLivingMatter() {
@@ -2385,6 +2426,7 @@ export class SiltPressureRouteSystem {
       kind,
       frame: frameState?.frame ?? null,
       siltElapsedSeconds: Number(this.elapsed.toFixed(3)),
+      step: frameState ? this.readHeldMotionStep(frameState) : null,
       heldGrainId: this.siltGrip.heldId,
       candidateAtFrameStart: frameState?.siltMaterialAim?.candidateId ?? null,
       ...details
@@ -2923,7 +2965,67 @@ export class SiltPressureRouteSystem {
       materialLaunch.ready = false;
       materialLaunch.rejectionReason = this.materialLaunchRejection;
     }
+    const siltTrajectory = this.siltTrajectory.snapshot();
+    const contact = this.siltContact?.snapshot() ?? null;
+    const placement = this.siltPlateSeat.snapshot();
+    const motion = this.readAcceptedHeldMotion(frameState, active);
+    const mountedStep = active ? this.readHeldMotionStep(frameState) : null;
+    const step = mountedStep?.hostId ? mountedStep : null;
+    const aim = frameState.siltMaterialAim;
+    const describe = id => {
+      const unit = id && this.livingCycle?.units.find(candidate => candidate.id === id);
+      if (!unit) return null;
+      const material = this.materialIdentity?.get(id);
+      return { unitId: id, generation: unit.generation, phase: unit.phase,
+        custody: material?.owner ?? null, quantity: material?.mass ?? null,
+        originRegion: material?.originRegion ?? null, composition: material?.composition ?? null };
+    };
+    const charge = frameState.input?.siltLaunchCharge;
+    const direction = frameState.targeting?.siltLaunchAim;
+    const fresh = value => step && value && ['hostId', 'cellId', 'mountSequence', 'frame', 'substep']
+      .every(key => value[key] === step[key]);
+    if (step) {
+      const acquisition = this.materialAcquisition;
+      const rejection = charge?.commitPressed && materialLaunch.rejectionReason;
+      if (acquisition?.attempted || rejection) {
+        const attempts = this.materialInteractionAttempts;
+        const last = attempts.at(-1);
+        if (!last || !fresh(last)) {
+          attempts.push({ sequence: (last?.sequence ?? 0) + 1, ...step,
+            ...(acquisition?.attempted ? { kind: 'acquisition', ...acquisition }
+              : { kind: 'launch-rejected', outcome: 'rejected', reason: rejection,
+                unit: describe(this.siltGrip.heldId) }) });
+          if (attempts.length > 32) attempts.shift();
+        }
+      }
+    }
+    const freshAim = materialLaunch.aimValid && fresh(direction);
+    const routeDirection = freshAim
+      ? new THREE.Vector3().fromArray(direction.direction).transformDirection(this.root.matrixWorld.clone().invert()).toArray()
+      : null;
     frameState.siltPressureRoute = {
+      materialInteraction: {
+        schema: 'blob.silt.material-interaction.v1', active: Boolean(step), step,
+        selection: step ? { aiming: Boolean(aim?.aiming), targeted: describe(aim?.candidateId),
+          held: describe(this.siltGrip.heldId), heldPosition: this.siltGrip.position?.slice() ?? null,
+          acquisition: this.materialAcquisition ?? null } : null,
+        intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
+          pulseHeld: Boolean(frameState.input?.pulseHeld), absorbHeld: Boolean(frameState.input?.absorbHeld),
+          charge01: materialLaunch.validCharge && fresh(charge) ? charge.charge01 : null,
+          intendedTargetId: freshAim ? direction.intendedTargetId : null, direction: routeDirection,
+          launchReady: materialLaunch.ready, launchAttempted: Boolean(charge?.commitPressed),
+          launchRejection: materialLaunch.rejectionReason } : null,
+        heldMotion: step ? motion.current : null,
+        freeMotion: step ? [...this.siltTrajectory.freeMotionWitnesses.values()].filter(fresh) : [],
+        contact: step ? contact : null, placement: step ? placement : null,
+        authority: { core: 'corePerformance', receiver: 'coreFlow', reserve: 'siltFlowReserveSettlement' },
+        receipts: { decisions: this.transactionTrace.slice(),
+          contacts: (siltTrajectory.freeMaterialContacts ?? []).map(receipt => ({
+            ...receipt, ...this.siltTrajectory.freeContactResponses.get(receipt.deduplicationId)
+          })),
+          pairs: siltTrajectory.materialPairExperiment?.contacts ?? [], held: motion.samples,
+          attempts: this.materialInteractionAttempts.slice(), free: this.siltTrajectory.freeMotionEvents.slice() }
+      },
       returnRoundTrip: this.returnRoundTrip.snapshot(),
       pass: "HC-031S",
       id: this.recipe?.id ?? RECIPE_ID,
@@ -3049,14 +3151,14 @@ export class SiltPressureRouteSystem {
         } : null,
         arrivalSecondsRemaining: active ? this.gardenSeepArrivalRemaining() : 0
       } : null,
-      siltContact: this.siltContact?.snapshot() ?? null,
-      siltPlateSeat: this.siltPlateSeat.snapshot(),
+      siltContact: contact,
+      siltPlateSeat: placement,
       materialLaunch: {
         ...materialLaunch,
         attempted: Boolean(active && frameState.input?.siltLaunchCharge?.commitPressed),
         lastCommitment: this.lastMaterialLaunch
       },
-      siltTrajectory: this.siltTrajectory.snapshot(),
+      siltTrajectory,
       siltTrajectoryField: this.siltTrajectoryField.snapshot(),
       interactionMatrix: {
         pass: 'LS1D1D2N1V', siteId: this.siltPlateSeat.siteId,
@@ -3078,7 +3180,7 @@ export class SiltPressureRouteSystem {
         pulseCount: this.heldMotionPulseCount,
         cumulativePullDistance: Number(this.heldMotionPullDistance.toFixed(4)),
         lastReceipt: this.heldMotionLast,
-        acceptedMotion: this.readAcceptedHeldMotion(frameState, active),
+        acceptedMotion: motion,
         transferPerformed: false,
         contract: "Pulse pushes, Absorb pulls, neither consumes the held grain"
       },

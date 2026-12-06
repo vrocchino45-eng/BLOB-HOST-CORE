@@ -122,6 +122,12 @@ export class SessionTelemetrySystem {
     this.lastSiltPressureReadSequence = frameState.siltPressureRoute?.pressureReadSequence ?? 0;
     this.lastSiltAppetiteDrawSequence = frameState.siltPressureRoute?.appetiteDrawSequence ?? 0;
     this.lastSiltCurrentizedComplete = Boolean(frameState.siltPressureRoute?.completed);
+    this.lastMaterialDecision = 0;
+    this.lastMaterialAttempt = 0;
+    this.lastMaterialMotion = 0;
+    this.lastFreeMaterialMotion = 0;
+    this.materialContactIds = new Set();
+    this.materialPairIds = new Set();
     this.lastMembraneRidgeReadSequence = frameState.membraneRidgeGameplay?.readSequence ?? 0;
     this.lastMembraneRidgeCompletionSequence = frameState.membraneRidgeGameplay?.completionSequence ?? 0;
     this.lastAdjacentTerritoryObservationSequence = frameState.adjacentHostTerritory?.observationSequence ?? 0;
@@ -213,6 +219,7 @@ export class SessionTelemetrySystem {
     this.observeRouteResolution(frameState);
     this.observeVascularCurrentization(frameState);
     this.observeSiltCurrentization(frameState);
+    this.observeSiltMaterialInteraction(frameState);
     this.observeSiltFlow(frameState);
     this.observeMembraneRidge(frameState);
     this.observeAdjacentTerritory(frameState);
@@ -3323,6 +3330,49 @@ export class SessionTelemetrySystem {
     this.lastCoreSnapshotAt = this.wallTime();
   }
 
+  observeSiltMaterialInteraction(frameState) {
+    const observation = frameState.siltPressureRoute?.materialInteraction;
+    if (!observation) return;
+    const record = (kind, data) => this.record('silt.material.interaction', 'internal', {
+      percept: { outcome: data.outcome ?? data.response ?? kind },
+      developer: { interaction: { ...data, kind } }
+    });
+    const { receipts } = observation;
+    for (const decision of receipts.decisions) {
+      if (decision.sequence <= this.lastMaterialDecision) continue;
+      this.lastMaterialDecision = decision.sequence;
+      if (['held-material-motion', 'silt-trajectory', 'silt-contact', 'silt-seat', 'absorb-route'].includes(decision.kind)) {
+        record(decision.kind, decision);
+      }
+    }
+    const observeContacts = (samples, seen, key, kind) => {
+      if (samples.length && seen.has(samples.at(-1)[key])) return seen;
+      for (const sample of samples) if (!seen.has(sample[key])) record(kind, sample);
+      return new Set(samples.map(sample => sample[key]));
+    };
+    this.materialContactIds = observeContacts(receipts.contacts, this.materialContactIds,
+      'deduplicationId', 'surface-contact');
+    this.materialPairIds = observeContacts(receipts.pairs, this.materialPairIds, 'id', 'pair-contact');
+    for (const attempt of receipts.attempts) {
+      if (attempt.sequence <= this.lastMaterialAttempt) continue;
+      this.lastMaterialAttempt = attempt.sequence;
+      record(attempt.kind, attempt);
+    }
+    for (const free of receipts.free) {
+      if (free.sequence <= this.lastFreeMaterialMotion) continue;
+      this.lastFreeMaterialMotion = free.sequence;
+      record('free-motion', free);
+    }
+    for (const motion of receipts.held) {
+      if (motion.sequence <= this.lastMaterialMotion) continue;
+      this.lastMaterialMotion = motion.sequence;
+      if (motion.pulse.requestedOutward > 0
+          || ['current-step', 'batched', 'prior-step-flush'].includes(motion.absorb.receiptMode)) {
+        record('held-motion', motion);
+      }
+    }
+  }
+
   observeSiltFlow(frameState) {
     const flow = frameState.coreFlow;
     const settlement = frameState.siltFlowReserveSettlement;
@@ -3432,6 +3482,7 @@ export class SessionTelemetrySystem {
       coreSnapshots: this.coreSnapshots,
       developerTruth: {
         localChemistryContext: inspectLocalChemistryContext(this.frameState),
+        siltMaterialInteraction: this.frameState.siltPressureRoute?.materialInteraction ?? null,
         ...(this.frameState.coreFlow ? { siltFlow: {
           ...this.frameState.coreFlow,
           reserveSettlement: {
