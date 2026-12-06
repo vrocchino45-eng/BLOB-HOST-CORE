@@ -57,12 +57,14 @@ Keyboard equivalents and the normal Surface-to-Silt route remain in
 
 FC03-P published contract `9666e7cf38cf4353921c9b6f6b8b46e48d95c566`
 describes `blob.silt.material-interaction.v1` and its own telemetry event
-schema, but that published commit contains only the contract, not the
-implementation. This candidate uses the FC02 route fields, not that unverified
-read model. Integration must reconcile the route changes and use **one**
-deduplicated observer, preferably consuming the qualified FC03-P read model;
+schema. Its subsequently published candidate
+`e39dd39e38656528c0f40d1ff16fa4e0db2080e8` implements that read model and
+observer. FC03-C remains based on FC02 and uses its route fields; these
+candidates have not been integrated or tested together. Both change the route
+and telemetry systems. Integration must reconcile those changes and use
+**one** deduplicated observer, preferably consuming the FC03-P read model;
 preserve source IDs, actual-contact attribution and gap/overflow disclosure.
-Do not count the two proposed event streams as independent physical outcomes.
+Do not count the two event streams as independent physical outcomes.
 
 ## Evidence and limits
 
