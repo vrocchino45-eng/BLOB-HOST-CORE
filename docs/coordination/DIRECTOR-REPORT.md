@@ -146,3 +146,20 @@ branches and the unknown former pointer values. No remote branch was deleted.
 
 - [Published FC03-C candidate](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/860a967996bd0c43ef45d37d0fc7bd70c4e89574)
 - [Comparison, sensory contract, changed files, limitations and incident](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/860a967996bd0c43ef45d37d0fc7bd70c4e89574/docs/planning/fc03-c/DIRECTOR-REPORT.md)
+
+## FC03-I1 — Director review only
+
+The isolated FC03-P-based candidate selectively integrates FC03-C's
+charge/readiness guidance and receipt-backed sensory cues while retaining one
+physical owner and one deduplicated telemetry observer. Combined regressions
+passed 219/219; the Hub static contract, production build and normal no-query
+Surface Wake smoke passed. Natural Surface-to-Silt access, physical controller
+experience, rendered Near/Far readability, listening level and human acceptance
+remain unqualified. The embedded browser recording comparison was inconclusive
+(unfocused throttling and zero encoded bytes), so no recording-overhead claim
+is made. No human test or production merge was started.
+
+- Isolated branch: [`candidate/fc03-i1`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/candidate/fc03-i1) at `7cfa2b7f9d92a148bf33719a2a6f30af28076d7c`.
+- [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/DIRECTOR-REPORT.md)
+- [Changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/CHANGED-FILES.md)
+- [Regression results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/TEST-RESULTS.md)

@@ -182,6 +182,8 @@
     "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
   ],
   "unfinishedWork": [
+    "Director review of isolated FC03-I1 candidate before any human testing or FC03-P2 integration",
+    "If approved, reconcile optional FC03-P2 inventory into the same route publication and single observer without promoting unsupported physical claims",
     "Director review of DEV-04A Functional Integration Recovery; no new gameplay implementation was justified because the current candidate already contains the cumulative PI02 source.",
     "Director review of the published DEV-04A Continuation 3B candidate and evidence",
     "Complete a bounded per-folder E: inventory without modifying historical snapshots, after resolving the stalled recursive scan approach",

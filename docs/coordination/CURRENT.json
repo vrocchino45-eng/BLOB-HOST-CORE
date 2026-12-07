@@ -315,5 +315,19 @@
     "reader": "frameState.siltPressureRoute.materialInteraction",
     "contract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/68aa71c11e0586b039e464b21803336df5f8bccf/docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
     "status": "Provisional additive inventory contract published for Copilot review. No runtime change in this checkpoint."
+  },
+  "functionalConvergence03I1": {
+    "id": "FC03-I1",
+    "foundation": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+    "sensoryReference": "860a967996bd0c43ef45d37d0fc7bd70c4e89574",
+    "candidateBranch": "candidate/fc03-i1",
+    "candidateCommit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+    "status": "Isolated candidate published; pending Director review",
+    "qualification": "219/219 combined regressions, static Hub contract 5/5, production build and normal no-query Surface Wake smoke passed. Natural Surface-to-Silt route, physical controller, human sensory acceptance and recording overhead remain unqualified.",
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
+    "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/CHANGED-FILES.md",
+    "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/TEST-RESULTS.md"
   }
 }

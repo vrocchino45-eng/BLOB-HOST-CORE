@@ -496,6 +496,29 @@
       "referenceIncident": "A local fetch with prune removed two stale remote-tracking pointers; historical local branches remain, but the prior tracking values were not verified. See report.",
       "humanTestingStarted": false,
       "productionMerged": false
+    },
+    {
+      "id": "FC03-I1",
+      "sourceBaseline": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+      "sensoryReference": "860a967996bd0c43ef45d37d0fc7bd70c4e89574",
+      "candidateBranch": "candidate/fc03-i1",
+      "candidateCommit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+      "status": "Isolated candidate published; pending Director review",
+      "qualification": {
+        "combinedRegression": "219 passed, 0 failed",
+        "staticHubContract": "5 assertions passed",
+        "productionBuild": "PASS",
+        "normalNoQuerySurfaceWake": "PASS",
+        "naturalSurfaceToSilt": "UNRESOLVED",
+        "physicalController": "NOT TESTED",
+        "humanPlaytest": "NOT STARTED",
+        "syntheticRecordingComparison": "INCONCLUSIVE: background browser throttled; canvas recorder emitted zero bytes"
+      },
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
+      "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/CHANGED-FILES.md",
+      "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/TEST-RESULTS.md",
+      "humanTestingStarted": false,
+      "productionMerged": false
     }
   ]
 }
