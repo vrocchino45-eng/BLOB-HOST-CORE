@@ -305,5 +305,15 @@
     "workOrderReconciliation": "https://github.com/vrocchino45-eng/BLOB-DESIGN-KNOWLEDGE/blob/28206dab4de4289edb71c614cabc958996ec417f/FC03-WORK-ORDER-RECONCILIATION.md",
     "access": "Authorized GitHub access to the private repository is required.",
     "status": "Text publication verified by fresh checkout. FC03 recommendations are pending Director review."
+  },
+  "functionalConvergence03Physical2": {
+    "id": "FC03-P2",
+    "base": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+    "candidateBranch": "candidate/fc03-p2",
+    "candidateCommit": "68aa71c11e0586b039e464b21803336df5f8bccf",
+    "schema": "blob.silt.material-interaction.v1",
+    "reader": "frameState.siltPressureRoute.materialInteraction",
+    "contract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/68aa71c11e0586b039e464b21803336df5f8bccf/docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
+    "status": "Provisional additive inventory contract published for Copilot review. No runtime change in this checkpoint."
   }
 }
