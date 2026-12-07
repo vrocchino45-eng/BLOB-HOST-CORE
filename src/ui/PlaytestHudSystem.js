@@ -1075,6 +1075,31 @@ export class PlaytestHudSystem {
     }
     if (cellId === "CELL_SILT_PRESSURE_ROUTE_001") {
       if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.heldId) {
+        const material = siltPressureRoute.materialInteraction;
+        const step = material?.step;
+        const intent = material?.active && step?.frame === frameState.frame
+          && step?.substep === (frameState.runtimeSimulationSubstepIndex ?? 0)
+          && step?.mountSequence === frameState.firstSliceRuntimeMount?.mountSequence
+          && step?.hostId === frameState.activeHostId
+          && step?.cellId === frameState.activeCellId
+          && material.selection?.held?.unitId === siltMaterialAim.heldId ? material.intent : null;
+        if (intent?.launchAttempted && intent.launchRejection && intent.chargeProgress01 === null) {
+          return `Held grain · launch unavailable (${intent.launchRejection}) · release Pulse and charge again.`;
+        }
+        if (intent?.pulseHeld && intent.chargeProgress01 !== null) {
+          const level = Math.round(intent.chargeProgress01 * 100);
+          if (intent.launchReady) {
+            return `Held grain · Pulse ${level}% ready · aim with camera; keep LT/Q and X/Space/left mouse held, press A/E to launch.`;
+          }
+          if (intent.charge01 === null && intent.launchRejection === "charge_unavailable") {
+            return `Held grain · charging Pulse ${level}% · keep LT/Q and X/Space/left mouse held; aim with camera.`;
+          }
+          const reason = intent.launchRejection ?? "not ready";
+          const recovery = reason === "stale_aim" || reason === "invalid_aim"
+            ? "adjust your aim"
+            : "release Pulse and charge again";
+          return `Held grain · launch unavailable (${reason}) · ${recovery}.`;
+        }
         return "Held grain · keep LT/Q held; X/Space/left mouse pushes, RT/right mouse pulls. Charge Pulse and press A/E for directed release.";
       }
       if (siltPressureRoute.safeMatterAbsorbed && siltMaterialAim.aiming) {

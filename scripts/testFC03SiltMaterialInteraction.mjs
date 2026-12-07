@@ -6,6 +6,7 @@ import { Vector3 } from 'three';
 import { SessionTelemetrySystem } from '../src/core/SessionTelemetrySystem.js';
 import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
 import { Act1RouteContractSystem } from '../src/routes/Act1RouteContractSystem.js';
+import { PlaytestHudSystem } from '../src/ui/PlaytestHudSystem.js';
 
 const fixture = new URL('./testPI02DirectedSiltLaunch.mjs', import.meta.url);
 const [definition] = readFileSync(fixture, 'utf8').split("\ntest('keyboard and standard gamepad launch and retrieve");
@@ -77,11 +78,15 @@ test('standard pad carries and launches the same grain against native environmen
   game.absorb(1);
   const originalRadius = frame.siltPressureRoute.heldMaterialMotion.radius;
   for (let i = 0; i < 12; i++) game.step();
+  assert.equal(route.siltAbsorbGlyph.visible, true);
+  assert.equal(route.siltPulseGlyph.visible, false);
   game.absorb(0);
   game.step();
   assert.ok(frame.siltPressureRoute.heldMaterialMotion.radius < originalRadius);
   rig.tap(game, 'pulse');
   measure();
+  assert.equal(route.siltPulseGlyph.visible, true);
+  assert.equal(route.siltAbsorbGlyph.visible, false);
 
   const index = route.livingCycle.units.indexOf(unit);
   const native = route.copyNativeGrainPosition(unit, index, new Vector3());
@@ -179,4 +184,63 @@ test('existing Garden pressure, seat and extraction publish the same persistent 
   assert.ok(events.some(e => e.kind === 'absorb-route'));
   assert.equal(route.materialIdentity.totalMass(), 8);
   assert.deepEqual(rig.receipts(game), before);
+});
+
+for (const padMode of [true, false]) {
+  test(`launch feedback follows the mounted ${padMode ? 'controller' : 'keyboard'} read model`, t => {
+    const { game, unit } = rig.prepare(t, { padMode });
+    const hud = new PlaytestHudSystem({ recipeDataSystem: { data: {} }, frameState: game.frame });
+    const marker = game.route.siltLaunchDirectionMarker;
+    game.aim(new Vector3(-0.61, 0.20, -0.77).normalize());
+    game.pulse(true);
+    game.steps(2);
+    assert.match(hud.actionFromState(game.frame), /charging Pulse/);
+    assert.equal(marker.visible, false);
+    game.steps(46);
+    assert.equal(observation(game).intent.launchReady, true);
+    assert.match(hud.actionFromState(game.frame), /ready.*press A\/E to launch/);
+    assert.equal(marker.visible, true);
+    const line = marker.geometry.getAttribute('position');
+    const direction = new Vector3(line.getX(1) - line.getX(0), line.getY(1) - line.getY(0),
+      line.getZ(1) - line.getZ(0)).normalize();
+    assert.ok(direction.dot(vector(observation(game).intent.direction)) > 0.99999);
+    const update = game.targeting.update;
+    game.targeting.update = function (dt, frame) {
+      update.call(this, dt, frame);
+      delete frame.targeting.siltLaunchAim;
+    };
+    game.step();
+    assert.equal(marker.visible, false);
+    assert.match(hud.actionFromState(game.frame), /stale_aim.*adjust your aim/);
+    game.interact(true);
+    game.step();
+    const telemetry = new SessionTelemetrySystem({ frameState: game.frame });
+    telemetry.observeSiltMaterialInteraction(game.frame);
+    telemetry.observeSiltMaterialInteraction(game.frame);
+    const events = userEvents(telemetry.exportSession());
+    assert.equal(events.filter(event => event.kind === 'launch-rejected' && event.reason === 'stale_aim').length, 1);
+    assert.equal(events.filter(event => event.launch).length, 0);
+    assert.equal(observation(game).selection.held.unitId, unit.id);
+    game.interact(false);
+    game.targeting.update = update;
+    game.pulse(false);
+    game.step();
+    assert.equal(marker.visible, false);
+  });
+}
+
+test('one material observer discloses a bounded decision gap without replaying it', () => {
+  const frame = { frame: 1, activeCellId: 'CELL_SILT_PRESSURE_ROUTE_001', siltPressureRoute: {
+    materialInteraction: { receipts: { decisions: [{ sequence: 7, kind: 'other' }],
+      contacts: [], pairs: [], attempts: [], held: [], free: [] } }
+  } };
+  const telemetry = new SessionTelemetrySystem({ frameState: frame });
+  telemetry.observeSiltMaterialInteraction(frame);
+  telemetry.observeSiltMaterialInteraction(frame);
+  const events = userEvents(telemetry.exportSession());
+  const gaps = events.filter(event => event.kind === 'trace-gap');
+  assert.equal(gaps.length, 1);
+  assert.equal(gaps[0].stream, 'decisions');
+  assert.equal(gaps[0].afterSequence, 0);
+  assert.equal(gaps[0].firstAvailableSequence, 7);
 });

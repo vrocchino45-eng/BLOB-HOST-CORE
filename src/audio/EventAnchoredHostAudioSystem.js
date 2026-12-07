@@ -68,6 +68,8 @@ export class EventAnchoredHostAudioSystem {
     this.graveMemorySignatureCount = 0;
     this.lastSiltGraveReliefSequence = 0;
     this.siltGraveReliefSignatureCount = 0;
+    this.siltMaterialImpactIds = new Set();
+    this.lastSiltMaterialImpactAudioAt = -Infinity;
     // HC027J: remember local-consequence event ids so a persistent Host state
     // gets one onset plus a restrained periodic signature, not a tone every frame.
     this.seenSignalPlainConsequenceEventIds = new Set();
@@ -105,6 +107,7 @@ export class EventAnchoredHostAudioSystem {
     this.handleVascularSiltArrival(frameState);
     this.handleGraveVascularMemory(frameState);
     this.handleSiltGravePressureRelief(frameState);
+    this.handleSiltMaterialImpact(frameState);
     this.handleSignalPlainLocalConsequence(frameState);
     this.handleSignalPlainConsequenceNextQuestion(frameState);
     this.handleContact(frameState);
@@ -465,6 +468,30 @@ export class EventAnchoredHostAudioSystem {
       this.playTone({ source, frequency: center, duration: duration * 1.25, gain: 0.036, type: "triangle", delay: 0.035, bus: "verbs" });
     }
     this.recordEvent(progress >= 0.82 ? "core_stabilize_locked" : "core_stabilize_converging");
+  }
+
+  handleSiltMaterialImpact(frameState) {
+    const material = frameState.siltPressureRoute?.materialInteraction;
+    if (!material?.active || !material.step) return;
+    const contacts = material.receipts.contacts;
+    if (!contacts.length || this.siltMaterialImpactIds.has(contacts.at(-1).deduplicationId)) return;
+    const currentIds = new Set(contacts.map(contact => contact.deduplicationId));
+    for (const contact of contacts) {
+      if (!contact.deduplicationId || this.siltMaterialImpactIds.has(contact.deduplicationId)
+        || !['hostId', 'cellId', 'mountSequence', 'mountCount', 'frame', 'substep']
+          .every(key => contact[key] === material.step[key])
+        || contact.response !== 'accepted-stop-inward' || !(contact.inwardSpeedRemoved > 0)) continue;
+      this.siltMaterialImpactIds.add(contact.deduplicationId);
+      const time = frameState.runtimeSeconds;
+      if (frameState.inspectionCamera?.coreWorkActive || frameState.tightInspectionCamera?.coreWorkActive
+        || !this.unlocked || this.context?.state !== "running" || !this.masterGain
+        || !Number.isFinite(time) || time - this.lastSiltMaterialImpactAudioAt < 0.16) continue;
+      this.playNoiseBurst({ source: this.playerPosition(), duration: 0.06, gain: 0.025,
+        centerFrequency: 240, type: "brush", bus: "world" });
+      this.lastSiltMaterialImpactAudioAt = time;
+      this.recordEvent(`silt_material_impact:${contact.deduplicationId}`);
+    }
+    this.siltMaterialImpactIds = currentIds;
   }
 
   handleVascularSiltArrival(frameState) {

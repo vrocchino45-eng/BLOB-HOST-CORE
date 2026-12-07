@@ -4,6 +4,8 @@ import { registerHooks } from 'node:module';
 import { test } from 'node:test';
 import { Vector3 } from 'three';
 import { SiltTrajectoryMemory } from '../src/contact/SiltTrajectoryMemory.js';
+import { EventAnchoredHostAudioSystem } from '../src/audio/EventAnchoredHostAudioSystem.js';
+import { SessionTelemetrySystem } from '../src/core/SessionTelemetrySystem.js';
 
 const recipe = JSON.parse(readFileSync(new URL('../public/data/routes/siltPressureRouteCircuit_HC012A.json', import.meta.url)));
 const candidates = recipe.hcCrawlableSurfaceProof.surfaces.filter(site => site.freeMaterialContact);
@@ -133,9 +135,33 @@ test('mounted gameplay launches, contacts and retrieves the same conserved grain
   const afterLaunch = rig.receipts(game);
   rig.releasePulse(game);
   game.stabilize(false);
-  game.steps(42);
+  const audio = new EventAnchoredHostAudioSystem({ frameState: game.frame, camera: game.camera, playerRoot: game.playerRoot });
+  audio.unlocked = true;
+  audio.context = { state: 'running' };
+  audio.masterGain = {};
+  const sounds = [];
+  audio.playNoiseBurst = sound => sounds.push(sound);
+  audio.recordEvent = () => {};
+  let visibleImpact = false;
+  for (let i = 0; i < 42; i++) {
+    game.step();
+    audio.handleSiltMaterialImpact(game.frame);
+    audio.handleSiltMaterialImpact(game.frame);
+    visibleImpact ||= route.siltImpactMarker.visible;
+  }
   const [impact] = impacts(route.siltTrajectory);
   assert.ok(impact, JSON.stringify({launch, pose: route.siltTrajectory.get(unit.id), start: start.toArray()}));
+  assert.equal(visibleImpact, true);
+  assert.ok(sounds.length >= 1 && sounds.length <= 5, `impact sounds: ${sounds.length}`);
+  assert.equal(sounds[0].bus, 'world');
+  const telemetry = new SessionTelemetrySystem({ frameState: game.frame });
+  telemetry.observeSiltMaterialInteraction(game.frame);
+  telemetry.observeSiltMaterialInteraction(game.frame);
+  const exported = JSON.parse(JSON.stringify(telemetry.exportSession()));
+  const contacts = exported.events.filter(event => event.type === 'silt.material.interaction'
+    && event.developer.interaction.kind === 'surface-contact');
+  assert.equal(contacts.length, impacts(route.siltTrajectory).length);
+  assert.equal(contacts[0].developer.interaction.deduplicationId, impact.deduplicationId);
   assert.equal(impact.unitId, unit.id);
   assert.equal(impact.generation, unit.generation);
   assert.equal(impact.receiverId, site.id);
@@ -150,8 +176,12 @@ test('mounted gameplay launches, contacts and retrieves the same conserved grain
   const outside = route.siltTrajectory.get(unit.id);
   game.steps(5);
   assert.deepEqual(route.siltTrajectory.get(unit.id), outside);
+  const soundCount = sounds.length;
   game.mount(context.cellId);
   game.step();
+  audio.handleSiltMaterialImpact(game.frame);
+  assert.equal(sounds.length, soundCount);
+  assert.equal(route.siltImpactMarker.visible, false);
   assert.equal(impacts(route.siltTrajectory)[0].deduplicationId, impact.deduplicationId);
   assert.equal(route.materialIdentity.totalMass(), 8);
   rig.acquire(game, unit);

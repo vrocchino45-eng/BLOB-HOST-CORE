@@ -3338,6 +3338,13 @@ export class SessionTelemetrySystem {
       developer: { interaction: { ...data, kind } }
     });
     const { receipts } = observation;
+    const reportGap = (stream, samples, lastSequence) => {
+      const firstSequence = samples[0]?.sequence;
+      if (Number.isSafeInteger(firstSequence) && firstSequence > lastSequence + 1) {
+        record('trace-gap', { stream, afterSequence: lastSequence, firstAvailableSequence: firstSequence });
+      }
+    };
+    reportGap('decisions', receipts.decisions, this.lastMaterialDecision);
     for (const decision of receipts.decisions) {
       if (decision.sequence <= this.lastMaterialDecision) continue;
       this.lastMaterialDecision = decision.sequence;
@@ -3346,6 +3353,7 @@ export class SessionTelemetrySystem {
       }
     }
     const observeContacts = (samples, seen, key, kind) => {
+      if (!samples.length) return seen.size ? new Set() : seen;
       if (samples.length && seen.has(samples.at(-1)[key])) return seen;
       for (const sample of samples) if (!seen.has(sample[key])) record(kind, sample);
       return new Set(samples.map(sample => sample[key]));
@@ -3353,16 +3361,19 @@ export class SessionTelemetrySystem {
     this.materialContactIds = observeContacts(receipts.contacts, this.materialContactIds,
       'deduplicationId', 'surface-contact');
     this.materialPairIds = observeContacts(receipts.pairs, this.materialPairIds, 'id', 'pair-contact');
+    reportGap('attempts', receipts.attempts, this.lastMaterialAttempt);
     for (const attempt of receipts.attempts) {
       if (attempt.sequence <= this.lastMaterialAttempt) continue;
       this.lastMaterialAttempt = attempt.sequence;
       record(attempt.kind, attempt);
     }
+    reportGap('free', receipts.free, this.lastFreeMaterialMotion);
     for (const free of receipts.free) {
       if (free.sequence <= this.lastFreeMaterialMotion) continue;
       this.lastFreeMaterialMotion = free.sequence;
       record('free-motion', free);
     }
+    reportGap('held', receipts.held, this.lastMaterialMotion);
     for (const motion of receipts.held) {
       if (motion.sequence <= this.lastMaterialMotion) continue;
       this.lastMaterialMotion = motion.sequence;

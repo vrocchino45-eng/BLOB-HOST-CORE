@@ -64,6 +64,13 @@ export class SiltPressureRouteSystem {
     this.siltAimDirection = new THREE.Vector3();
     this.siltAimMarker = null;
     this.siltGripTether = null;
+    this.siltLaunchDirectionMarker = null;
+    this.siltPulseGlyph = null;
+    this.siltAbsorbGlyph = null;
+    this.siltImpactMarker = null;
+    this.siltImpactReceiptId = null;
+    this.siltImpactAt = -Infinity;
+    this.siltImpactMountCount = null;
     this.siltContact = null;
     // The first specific instance of the reusable interaction matrix:
     // earned, deliberate surface seating after the pressure imprint.
@@ -365,7 +372,6 @@ export class SiltPressureRouteSystem {
       this.recipe?.habitatFoundation?.habitats ?? []);
     this.updateSiltContact(dt, frameState);
     this.updateSiltSeatVisuals();
-    this.updateSiltAimMarker();
     this.applyDynamicPressure(frameState, sample);
     this.animate(frameState, sample);
     this.animateHabitatFoundation(frameState);
@@ -376,6 +382,8 @@ export class SiltPressureRouteSystem {
       input: frameState.input, signal01: territorySignal("silt", {siltPressureEcho: this.graveIIPressureEcho}),
       circuitStatus: this.graveIIReceiptId ? "grave_ii_outcome_consumed" : "no_return_outcome_yet", frameState});
     this.publish(frameState, true);
+    this.updateSiltAimMarker(frameState);
+    this.updateSiltImpactMarker(frameState);
   }
 
 
@@ -1184,6 +1192,18 @@ export class SiltPressureRouteSystem {
     this.siltAimMarker.visible = false;
     this.siltAimMarker.renderOrder = 20;
     this.root.add(this.siltAimMarker);
+    const makeGlyph = points => {
+      const geometry = new THREE.BufferGeometry().setFromPoints(points.map(([x, y]) => new THREE.Vector3(x, y, 0)));
+      const glyph = new THREE.LineLoop(geometry, new THREE.LineBasicMaterial({
+        color: 0xffffff, transparent: true, opacity: 0.9, depthWrite: false
+      }));
+      glyph.visible = false;
+      glyph.userData.targetingSuppressed = true;
+      this.siltAimMarker.add(glyph);
+      return glyph;
+    };
+    this.siltPulseGlyph = makeGlyph([[-0.1, -0.37], [0.1, -0.37], [0, -0.53]]);
+    this.siltAbsorbGlyph = makeGlyph([[-0.1, -0.53], [0.1, -0.53], [0, -0.37]]);
     // A single low-opacity connection makes the held distance readable.
     // It is strictly visual: never used for targeting, collision, or movement.
     const tetherGeometry = new THREE.BufferGeometry();
@@ -1195,6 +1215,23 @@ export class SiltPressureRouteSystem {
     this.siltGripTether.visible = false;
     this.siltGripTether.renderOrder = 19;
     this.root.add(this.siltGripTether);
+    const launchGeometry = new THREE.BufferGeometry();
+    launchGeometry.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(6), 3));
+    this.siltLaunchDirectionMarker = new THREE.Line(launchGeometry,
+      new THREE.LineBasicMaterial({ color: 0x84cfff, transparent: true, opacity: 0.8, depthWrite: false }));
+    this.siltLaunchDirectionMarker.name = 'silt_material_launch_intention';
+    this.siltLaunchDirectionMarker.userData.targetingSuppressed = true;
+    this.siltLaunchDirectionMarker.visible = false;
+    this.siltLaunchDirectionMarker.renderOrder = 19;
+    this.root.add(this.siltLaunchDirectionMarker);
+    this.siltImpactMarker = new THREE.Mesh(new THREE.RingGeometry(0.13, 0.16, 24),
+      new THREE.MeshBasicMaterial({ color: 0xffd08b, transparent: true, opacity: 0.8,
+        side: THREE.DoubleSide, depthWrite: false }));
+    this.siltImpactMarker.name = 'silt_material_actual_impact';
+    this.siltImpactMarker.userData.targetingSuppressed = true;
+    this.siltImpactMarker.visible = false;
+    this.siltImpactMarker.renderOrder = 19;
+    this.root.add(this.siltImpactMarker);
   }
 
   // BOT1D11B: a single explicit HC-profile contact proof on a *new* Silt
@@ -1886,7 +1923,7 @@ export class SiltPressureRouteSystem {
     };
   }
 
-  updateSiltAimMarker() {
+  updateSiltAimMarker(frameState) {
     if (!this.siltAimMarker) return;
     const targetId = this.siltGrip.heldId ?? this.siltAimCandidateId;
     const index = this.livingCycle?.units.findIndex(unit => unit.id === targetId) ?? -1;
@@ -1895,6 +1932,14 @@ export class SiltPressureRouteSystem {
     this.siltAimMarker.visible = visible;
     const locked = Boolean(this.siltGrip.heldId);
     if (this.siltGripTether) this.siltGripTether.visible = visible && locked;
+    const interaction = frameState.siltPressureRoute?.materialInteraction;
+    const intent = interaction?.active && interaction.step?.frame === frameState.frame
+      && interaction.step?.substep === (frameState.runtimeSimulationSubstepIndex ?? 0)
+      && interaction.selection?.held?.unitId === targetId ? interaction.intent : null;
+    const launchReady = Boolean(visible && locked && intent?.launchReady && intent.direction);
+    if (this.siltLaunchDirectionMarker) this.siltLaunchDirectionMarker.visible = launchReady;
+    if (this.siltPulseGlyph) this.siltPulseGlyph.visible = false;
+    if (this.siltAbsorbGlyph) this.siltAbsorbGlyph.visible = false;
     if (!visible) return;
     this.siltAimMarker.position.copy(mesh.body.position);
     this.siltAimMarker.quaternion.copy(this.camera.quaternion);
@@ -1903,6 +1948,8 @@ export class SiltPressureRouteSystem {
     const feedbackAge = this.elapsed - this.heldMotionFeedbackAt;
     const showFeedback = locked && feedbackAge >= 0 && feedbackAge < 0.48;
     const kind = showFeedback ? this.heldMotionFeedbackKind : 'none';
+    if (this.siltPulseGlyph) this.siltPulseGlyph.visible = kind === 'pulse-outward' || kind === 'brace-pressure';
+    if (this.siltAbsorbGlyph) this.siltAbsorbGlyph.visible = kind === 'absorb-inward';
     const color = kind === 'brace-pressure' ? 0xffd684
       : this.siltContact?.braced && this.siltContact?.braceDriftWarning && locked ? 0xffad78
       : this.siltContact?.braced && locked ? 0x72ffce
@@ -1910,6 +1957,7 @@ export class SiltPressureRouteSystem {
       : kind === 'absorb-inward' ? 0x89edc1
       : kind === 'outer-bound' ? 0xff917b
       : kind === 'inner-bound' ? 0xbda1ff
+      : launchReady ? 0x84cfff
       : locked ? 0xffd08b : 0x9fffd8;
     const wave = showFeedback ? Math.max(0, 1 - feedbackAge / 0.48) : 0;
     const bracketScale = !locked ? 1
@@ -1928,6 +1976,39 @@ export class SiltPressureRouteSystem {
       line.needsUpdate = true;
       this.siltGripTether.material.color.setHex(color);
       this.siltGripTether.material.opacity = (this.siltContact?.braced ? 0.59 : 0.30) + 0.22 * wave;
+    }
+    if (launchReady && this.siltLaunchDirectionMarker) {
+      const line = this.siltLaunchDirectionMarker.geometry.getAttribute('position');
+      const start = mesh.body.position;
+      line.setXYZ(0, start.x, start.y, start.z);
+      line.setXYZ(1, start.x + intent.direction[0] * 0.8,
+        start.y + intent.direction[1] * 0.8, start.z + intent.direction[2] * 0.8);
+      line.needsUpdate = true;
+    }
+  }
+
+  updateSiltImpactMarker(frameState) {
+    if (!this.siltImpactMarker) return;
+    const material = frameState.siltPressureRoute?.materialInteraction;
+    const step = material?.active ? material.step : null;
+    const contact = step && material.receipts.contacts.findLast(receipt =>
+      receipt.response === 'accepted-stop-inward' && receipt.inwardSpeedRemoved > 0
+      && ['hostId', 'cellId', 'mountSequence', 'mountCount', 'frame', 'substep']
+        .every(key => receipt[key] === step[key]));
+    if (contact && contact.deduplicationId !== this.siltImpactReceiptId) {
+      this.siltImpactReceiptId = contact.deduplicationId;
+      this.siltImpactMountCount = step.mountCount;
+      this.siltImpactAt = this.elapsed;
+      this.siltImpactMarker.position.fromArray(contact.contactPosition);
+      this.siltImpactMarker.quaternion.setFromUnitVectors(
+        new THREE.Vector3(0, 0, 1), new THREE.Vector3().fromArray(contact.normal).normalize());
+    }
+    const age = this.elapsed - this.siltImpactAt;
+    this.siltImpactMarker.visible = Boolean(step && step.mountCount === this.siltImpactMountCount
+      && age >= 0 && age < 0.45);
+    if (this.siltImpactMarker.visible) {
+      this.siltImpactMarker.scale.setScalar(1 + age * 2);
+      this.siltImpactMarker.material.opacity = 0.8 * (1 - age / 0.45);
     }
   }
 
@@ -3011,6 +3092,9 @@ export class SiltPressureRouteSystem {
           acquisition: this.materialAcquisition ?? null } : null,
         intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
           pulseHeld: Boolean(frameState.input?.pulseHeld), absorbHeld: Boolean(frameState.input?.absorbHeld),
+          chargeProgress01: held && fresh(charge) && charge.unitId === held.id
+            && charge.generation === held.generation && !charge.rejectionReason
+            && Number.isFinite(charge.charge01) ? Math.max(0, Math.min(1, charge.charge01)) : null,
           charge01: materialLaunch.validCharge && fresh(charge) ? charge.charge01 : null,
           intendedTargetId: freshAim ? direction.intendedTargetId : null, direction: routeDirection,
           launchReady: materialLaunch.ready, launchAttempted: Boolean(charge?.commitPressed),

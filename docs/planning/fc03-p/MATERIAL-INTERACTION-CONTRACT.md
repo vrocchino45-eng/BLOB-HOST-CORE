@@ -10,7 +10,7 @@ Read **frameState.siltPressureRoute.materialInteraction**. This is a route-local
 | --- | --- |
 | active, step | Current Silt mount. Step holds hostId, cellId, mountSequence, mountCount, frame and substep. Null step is ineligible for live effects. |
 | selection | Material aiming, candidate identity and held identity. Material identity contains unitId, generation, phase, custody and quantity when the owner has them. Acquisition availability and rejection describe the grip decision, independently of canonical Flow targeting. |
-| intent | Normalized Stabilize, Pulse/Absorb held state, valid charge and current direction in route-local axes, as supplied by existing input and targeting owners. These are requests. |
+| intent | Normalized Stabilize, Pulse/Absorb held state, valid charge and current direction in route-local axes, as supplied by existing input and targeting owners. `chargeProgress01` exposes fresh matching held-grain charge before launch authorization; `charge01` remains valid charge. These are requests, not physical outcomes. |
 | heldMotion | Latest fresh accepted held-grain motion for the current step. Existing Pulse and Absorb component displacements stay separate from the observed net displacement. Motion uses route units and simulation seconds. No Newtonian force is implied by a kinematic tether. |
 | freeMotion | Last accepted free-motion witness by unit for this step. Starting and ending position, velocity, native environmental velocity change, and any actual rejected inward component are read from the trajectory owner. Native spring and drag are scripted regional mechanics in route units. |
 | contact, placement | Existing Silt held-contact and seating state. Prior contact decisions live in events. The grip/seat and material-identity owners retain their current authority and lifetimes. |
@@ -22,7 +22,7 @@ A known but rejected action can have identity with no accepted displacement or r
 
 The existing Silt route decision, trajectory and contact owners are authoritative. The read model exposes bounded receipt arrays in **receipts.decisions**, **receipts.contacts** and **receipts.pairs**. Consumers deduplicate decisions by sequence and contacts by the source receipt ID. A launch uses its intended target and direction; actual effect recipients come from verified impact receipts. Placement and retrieval come from the existing seat and grip owners.
 
-The normal Shift+T JSON export exposes these outcomes as **silt.material.interaction** events with the **developer.interaction** payload and a developerTruth.siltMaterialInteraction readout. Held, contact and pair observations must retain source identifiers. Telemetry has no gameplay authority. Continuous live state is separate from discrete observed events.
+The normal Shift+T JSON export exposes these outcomes as **silt.material.interaction** events with the **developer.interaction** payload and a developerTruth.siltMaterialInteraction readout. Held, contact and pair observations must retain source identifiers. A **trace-gap** event discloses missing sequence ranges in decisions, attempts, held or free histories; contacts and pairs have no global overflow counter, so unobserved gaps in those histories cannot be reconstructed. Telemetry has no gameplay authority. Continuous live state is separate from discrete observed events.
 
 ## Preserved boundaries
 
