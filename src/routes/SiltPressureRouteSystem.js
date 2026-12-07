@@ -2971,6 +2971,7 @@ export class SiltPressureRouteSystem {
     const motion = this.readAcceptedHeldMotion(frameState, active);
     const mountedStep = active ? this.readHeldMotionStep(frameState) : null;
     const step = mountedStep?.hostId ? mountedStep : null;
+    const materialIdentity = this.materialIdentity?.snapshot() ?? null;
     const aim = frameState.siltMaterialAim;
     const describe = id => {
       const unit = id && this.livingCycle?.units.find(candidate => candidate.id === id);
@@ -3018,6 +3019,26 @@ export class SiltPressureRouteSystem {
         heldMotion: step ? motion.current : null,
         freeMotion: step ? [...this.siltTrajectory.freeMotionWitnesses.values()].filter(fresh) : [],
         contact: step ? contact : null, placement: step ? placement : null,
+        inventory: step && materialIdentity ? {
+          active: Boolean(this.livingCycle?.active),
+          totalQuantity: materialIdentity.totalMass,
+          units: materialIdentity.records.map(record => {
+            const unit = this.livingCycle?.units.find(candidate => candidate.id === record.id);
+            const seated = placement.unitId === record.id;
+            return {
+              unitId: record.id,
+              generation: unit?.generation ?? null,
+              phase: unit?.phase ?? null,
+              custody: record.owner,
+              representation: record.representation,
+              historySequence: record.historySequence,
+              quantity: record.mass,
+              held: this.siltGrip.heldId === record.id,
+              seated,
+              seatId: seated ? placement.siteId : null
+            };
+          })
+        } : null,
         authority: { core: 'corePerformance', receiver: 'coreFlow', reserve: 'siltFlowReserveSettlement' },
         receipts: { decisions: this.transactionTrace.slice(),
           contacts: (siltTrajectory.freeMaterialContacts ?? []).map(receipt => ({
@@ -3191,7 +3212,7 @@ export class SiltPressureRouteSystem {
         scope: "SiltPressureRouteSystem decisions only; no global verb-route inference"
       },
       siltGrip: this.siltGrip.snapshot(),
-      materialIdentity: this.materialIdentity?.snapshot() ?? null,
+      materialIdentity,
       genericRingCount: 0,
       triggerMarkerCount: 0,
       lastInteraction: this.lastInteraction,
