@@ -1,0 +1,69 @@
+{
+  "schema": "blob.fc03-p2.source-manifest.v1",
+  "base": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+  "contractCommit": "68aa71c11e0586b039e464b21803336df5f8bccf",
+  "implementationCommit": "1c3bfaee3e75d7976455d0e684fcd1977560a2ad",
+  "lineEndingPreservationCommit": "0417f5610c1d38e25e208c407fab8fcf7666d060",
+  "changedFiles": [
+    "docs/planning/fc03-p2/DIRECTOR-REPORT.md",
+    "docs/planning/fc03-p2/HISTORICAL-RECOVERY-MAP.md",
+    "docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
+    "docs/planning/fc03-p2/SOURCE-MANIFEST.json",
+    "docs/planning/fc03-p2/TEST-RESULTS.json",
+    "docs/planning/fc03-p2/WAVE15-CLOSURE-MATRIX.md",
+    "scripts/testFC03P2MountedSiltEntry.mjs",
+    "scripts/testFC03SiltMaterialInteraction.mjs",
+    "src/routes/SiltPressureRouteSystem.js"
+  ],
+  "verification": "Exact staged Git blobs. This manifest deliberately omits its own digest.",
+  "files": [
+    {
+      "path": "docs/planning/fc03-p2/DIRECTOR-REPORT.md",
+      "bytes": 6023,
+      "sha256": "2d8110dae85f53558f4149db5b8173ba0efe469cd378d7c7922036e477799fe5",
+      "blob": "b0dad5565e43f349f4bfd6f4de5795a57f70e927"
+    },
+    {
+      "path": "docs/planning/fc03-p2/HISTORICAL-RECOVERY-MAP.md",
+      "bytes": 4845,
+      "sha256": "2a174869a1d6322623a482fbd1880189cdf4f5c36944a7c367d913082878082c",
+      "blob": "b334bb06cc64c0b3b062df122e8a42b86696266a"
+    },
+    {
+      "path": "docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
+      "bytes": 2590,
+      "sha256": "7bc51d55b38515fcafd3be1f33cac25b837df9073d1667cc1227e15bfedc00e5",
+      "blob": "d0a22626d2eb09ac704b8d82c49736c436d5f445"
+    },
+    {
+      "path": "docs/planning/fc03-p2/TEST-RESULTS.json",
+      "bytes": 16014,
+      "sha256": "7d9a0d35f5b9fb5381288ba233b6b37802e4dd5554c35db40e291d210d8e62cb",
+      "blob": "b86241df2e3c4041367149e2a5d08362055f15be"
+    },
+    {
+      "path": "docs/planning/fc03-p2/WAVE15-CLOSURE-MATRIX.md",
+      "bytes": 7228,
+      "sha256": "b2103e6030f9da475376af485401a51e9636ec783fd563542c4a127d7366c8e0",
+      "blob": "a3a3338e77fd5801ace8f7f0b92b74118372d3fb"
+    },
+    {
+      "path": "scripts/testFC03P2MountedSiltEntry.mjs",
+      "bytes": 15314,
+      "sha256": "c8b12632c8115e88340036e9cc81680a68bbbb2a3676b7c1819ee9933be79819",
+      "blob": "89590c1b76f6a697ced807ded1072c22efd6fe93"
+    },
+    {
+      "path": "scripts/testFC03SiltMaterialInteraction.mjs",
+      "bytes": 11284,
+      "sha256": "4140f89b7279338a0065632c094b648022decaea10b74a37e63ae6cb42d9c4af",
+      "blob": "cb851461dc9b07698650f1aac8987cef6d198f31"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "bytes": 161338,
+      "sha256": "2ad6446ab22bd975cb6dcaa7a85837f1bfda964f3bf0e6634f9c534c8fe4eba2",
+      "blob": "6e217b9f994f2369bf235ce3224c7cff08f666b2"
+    }
+  ]
+}

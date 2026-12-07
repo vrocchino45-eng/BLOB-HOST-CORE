@@ -6,7 +6,7 @@ This proposed additive change is for the isolated FC03-P2 candidate based on FC0
 
 - An optional inventory field reports a snapshot of the route's existing MaterialIdentityLedger while a valid Silt step is active. It is null off-mount. Older candidates omit it.
 - inventory.active distinguishes the woken living stock from registered dormant identities. inventory.totalQuantity and per-unit quantity are conserved Silt material units, with the existing eight-unit stock. The porous packet's separate chemistry reward stays outside this inventory.
-- inventory.units identifies unitId, generation, phase, custody, representation, historySequence and quantity. A seated unit remains in environment custody. The owner's seat state supplies seated and its authored seat ID. Grip gives held state, independent of cursor selection. These are observations, not requests, receipts or new material.
+- inventory.units enumerates only the identity ledger's records. Each row identifies unitId, generation, phase, custody, representation, historySequence and quantity. Generation and phase are null when a registered identity has no matching living-cycle entry. An unowned cycle entry does not add a row or quantity. A seated unit remains in environment custody. The owner's seat state supplies seated and its authored seat ID. Grip gives held state, independent of cursor selection. These are observations, not requests, receipts or new material.
 - Render only with the current host, cell, mount, frame and substep from the existing step witness. On interruption or remount a prior snapshot is history. A snapshot cannot authenticate an action, eligible contact or settlement.
 
 ## Delivery and scope

@@ -1,0 +1,529 @@
+{
+  "schema": "blob.fc03-p2.qualification.v1",
+  "baseCommit": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+  "implementationCommit": "1c3bfaee3e75d7976455d0e684fcd1977560a2ad",
+  "lineEndingPreservationCommit": "0417f5610c1d38e25e208c407fab8fcf7666d060",
+  "provisionalContractCommit": "68aa71c11e0586b039e464b21803336df5f8bccf",
+  "node": "v24.14.0",
+  "baselineEquivalent": {
+    "scope": "Exact FC03-P sources, candidate shallow object visibility, same Node and pinned package versions.",
+    "tests": 37,
+    "pass": 36,
+    "fail": 1,
+    "ecologyPass": 22,
+    "pin": "462f1278ea069b41b4c0216335f4bb9363ee38af",
+    "logSHA256": "02bf6a07ddc53815966497ccf4d4f8f9ad27f693f95ecdcb8748c60fff48e07d"
+  },
+  "maintained": [
+    {
+      "name": "reconnection",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testRuntimeFeatureOptions.mjs",
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testPI02DirectedSiltLaunch.mjs",
+        "scripts/testSiltHeldMotionReporting.mjs"
+      ],
+      "exit": 0,
+      "seconds": 477.33,
+      "logSHA256": "ad042d20a97796134e8c94308ee735f7de2b2b1fd98d10baee7ce78583e91634",
+      "totals": [
+        "# tests 61",
+        "# pass 61",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "pi03",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI03FreeMaterialContact.mjs"
+      ],
+      "exit": 0,
+      "seconds": 5.64,
+      "logSHA256": "f036a7804b7bf8db2dee473a72f756258b6a0d6df46d807e78e3aff984baeffa",
+      "totals": [
+        "# tests 9",
+        "# pass 9",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "regional",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testC63RouteReadiness.mjs",
+        "scripts/testT1ReturnReadout.mjs",
+        "scripts/testCH01VascularRecovery.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs",
+        "scripts/testCH03GraveRecoilSettling.mjs",
+        "scripts/testWave1TargetLifecycle.mjs",
+        "scripts/testC2ContextualLabels.mjs"
+      ],
+      "exit": 0,
+      "seconds": 9.69,
+      "logSHA256": "3bc24b2e8b61856bc461cfad45133737884623c1be44c961a3ba842942d50c2a",
+      "totals": [
+        "# tests 98",
+        "# pass 98",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "pair",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "exit": 0,
+      "seconds": 11.0,
+      "logSHA256": "ea8d8a7a494b2b64a3b85f9298e7c17846c6c705d1b22655157b3002ab5763f5",
+      "totals": [
+        "# tests 15",
+        "# pass 15",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "interaction",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testFC03SiltMaterialInteraction.mjs"
+      ],
+      "exit": 0,
+      "seconds": 4.86,
+      "logSHA256": "bac4cf29d7d2d9589ee813ce112adb54225e1aa27b6e65c7f877a3f48c8323ad",
+      "totals": [
+        "# tests 3",
+        "# pass 3",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "ecology",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testLocalSiltSeepExchange.mjs",
+        "scripts/testLocalSiltEcologicalResistance.mjs",
+        "scripts/testBOT1D11DAuthoredContactBootstrap.mjs"
+      ],
+      "exit": 0,
+      "seconds": 12.19,
+      "logSHA256": "667e1080520dba1e9aa9a5f1cd7412608f971d579ab933e3815db57fa5267e9c",
+      "totals": [
+        "# tests 22",
+        "# pass 22",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "hub-static",
+      "command": [
+        "node",
+        "scripts/checkC63HubRouteAccess.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.39,
+      "logSHA256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500",
+      "totals": [],
+      "failures": []
+    }
+  ],
+  "mountedEntry": {
+    "candidatePass": 2,
+    "baselinePass": 2,
+    "scope": "Silt mounted at the authored entry with unchanged native input",
+    "entireTraceAndHostReceiptsMatch": true,
+    "trace": {
+      "scope": "authored-entry native mount, without Surface traversal",
+      "stepSeconds": 0.0125,
+      "elapsedSteps": 2687,
+      "trace": [
+        {
+          "id": "first-rib",
+          "reached": true,
+          "steps": 200,
+          "distance": 0.3628172622734754,
+          "radius": 0.38
+        },
+        {
+          "id": "appetite-route-point",
+          "reached": true,
+          "steps": 144,
+          "distance": 0.37208157975685546,
+          "radius": 0.38
+        },
+        {
+          "id": "appetite-route-point",
+          "reached": true,
+          "steps": 189,
+          "distance": 0.37580455765841797,
+          "radius": 0.38
+        },
+        {
+          "id": "appetite-route-point",
+          "reached": true,
+          "steps": 121,
+          "distance": 0.3653258220432468,
+          "radius": 0.38
+        },
+        {
+          "id": "porous-packet",
+          "reached": true,
+          "steps": 81,
+          "distance": 0.3768672441344468,
+          "radius": 0.38
+        },
+        {
+          "id": "grip-approach",
+          "reached": true,
+          "steps": 493,
+          "distance": 1.1860363805705916,
+          "radius": 1.2
+        },
+        {
+          "id": "released-grain-retrieval",
+          "reached": true,
+          "steps": 65,
+          "distance": 1.1831129166403223,
+          "radius": 1.2
+        }
+      ],
+      "bounds": [
+        13.8,
+        6.25,
+        26.8
+      ],
+      "mount": {
+        "activeRuntimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "activeSystemIds": [
+          "act1RouteContractSystem",
+          "siltPressureRouteSystem",
+          "targetingSystem"
+        ]
+      },
+      "registeredOrder": [
+        "input",
+        "targetingSystem",
+        "verbCompositionSystem",
+        "act1RouteContractSystem",
+        "siltPressureRouteSystem",
+        "coreRadialPerformanceSystem",
+        "coreFlowSystem",
+        "coreFlowReserveSettlement",
+        "playerMovement",
+        "testNativeCamera"
+      ],
+      "pressureRead": true,
+      "ribsReleased": true,
+      "materialAvailable": true,
+      "acquired": {
+        "unitId": "silt-grain-01",
+        "generation": 0,
+        "phase": "settled",
+        "custody": "grip",
+        "quantity": 1,
+        "originRegion": "silt",
+        "composition": {
+          "silt": 1
+        }
+      },
+      "manipulation": {
+        "carryDistance": 0.21672647825472202,
+        "radiusBeforePull": 1.15,
+        "radiusAfterPull": 1.042,
+        "radiusAfterPulse": 1.322,
+        "launchReady": true,
+        "launchRejection": null,
+        "released": {
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "custody": "environment"
+        },
+        "freeSamples": 12,
+        "nativeOppositionDelta": [
+          0.009777644181709011,
+          0.004426508705498267,
+          -0.0006345927831792886
+        ],
+        "retrieved": {
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "phase": "settled",
+          "custody": "grip",
+          "quantity": 1,
+          "originRegion": "silt",
+          "composition": {
+            "silt": 1
+          }
+        }
+      },
+      "blocker": null,
+      "totalQuantity": 8,
+      "hostReceipts": {
+        "initial": {
+          "pass": "LS1E1",
+          "schemaVersion": 1,
+          "sequence": 0,
+          "lastSourceDecisionSequence": 0,
+          "acceptedTotal": 0,
+          "rejectedTotal": 0,
+          "duplicateTotal": 0,
+          "prunedTotal": 0,
+          "retainedCount": 0,
+          "lastReceiptId": null,
+          "lastSubjectId": null,
+          "records": [],
+          "materialTransfer": false,
+          "routeCredit": false,
+          "persistentAcrossCellsInRuntime": true,
+          "persistsAcrossReload": false
+        },
+        "final": {
+          "pass": "LS1E1",
+          "schemaVersion": 1,
+          "sequence": 1,
+          "lastSourceDecisionSequence": 15,
+          "acceptedTotal": 1,
+          "rejectedTotal": 0,
+          "duplicateTotal": 0,
+          "prunedTotal": 0,
+          "retainedCount": 1,
+          "lastReceiptId": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:15",
+          "lastSubjectId": "silt-grain-01",
+          "records": [
+            {
+              "schemaVersion": 1,
+              "id": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:15",
+              "sequence": 1,
+              "kind": "silt_material_disturbance_observed",
+              "sourceCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "sourceSystem": "SiltPressureRouteSystem",
+              "sourceReceiptSequence": 15,
+              "subjectId": "silt-grain-01",
+              "simulationSeconds": 32.504,
+              "origin": [
+                -4.9716,
+                -2.0808,
+                -10.3853
+              ],
+              "releaseVelocity": [
+                -0.7614,
+                -0.3628,
+                0.0603
+              ],
+              "effectType": "observed_only",
+              "targetCellId": null,
+              "materialTransfer": false,
+              "routeCredit": false,
+              "worldConsequence": false
+            }
+          ],
+          "materialTransfer": false,
+          "routeCredit": false,
+          "persistentAcrossCellsInRuntime": true,
+          "persistsAcrossReload": false
+        }
+      }
+    },
+    "candidateLogSHA256": "d5d236f999e3e0f4a47e53295fc7e226b2bc47ea5e743597e25191b4483d4798",
+    "baselineLogSHA256": "5fc8c1cb5461d7711fac7515049f78297a19155e8750b07f84ec5a1ead8af2b5",
+    "baselineComparatorNote": "The first comparator was rejected before execution because its import rewrite changed a source-match token. The corrected comparator changes static imports and the fixture/data URLs only."
+  },
+  "interruptedSignatures": {
+    "pi04": "PI04 14/15, exact IN01 Git source unavailable in the shallow candidate. Same failure in the exact comparison checkout with the same object set.",
+    "ecology": "21/22. The inventory reader dereferenced a cycle entry absent from the ledger. Exact baseline ecology passed. Projection now iterates registered records.",
+    "entryExtendedA1": "The zero-receipt acquisition assertion was incorrectly reused at the end of a real release and retrieval. The completed matched replay has one existing observation-only release receipt in both arms.",
+    "logSHA256": {
+      "entry-extended-a1.tap": "da549adb411894e7d5441cf3d10f3e6c29c1b2a35ff84bdc99c6a922cc70458d",
+      "entry-extended-baseline.tap": "84561252be7b69e569516cc33004bb55c7a874832e0c815c1145aafa5c974f6e",
+      "preserved/pair.log": "9980f2bd4612d27d4f19c56988748ada4124f3d112bd9b2c38283fb375b05498",
+      "preserved/ecology.log": "9cfd13b9b331089d2aa54a0866e00d35f367303a0399773c5c3e2de46ddcf43f"
+    }
+  },
+  "historical": [
+    {
+      "name": "v18-energy",
+      "scope": "pinned-fl-i02",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testW15NativeFunctionalReceiver.mjs"
+      ],
+      "exit": 0,
+      "seconds": 472.99,
+      "logSHA256": "8b0780dbef1b865f5b660b90616020b8713655cd6ea4cca771a507d818220c5b",
+      "totals": [
+        "# tests 4",
+        "# pass 4",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "v8-support",
+      "scope": "pinned-pi08",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "exit": 0,
+      "seconds": 23.32,
+      "logSHA256": "04be74023a4c7c381ebf0eb0054f77b45857b7d63e69ac6e5e21ba19532b1845",
+      "totals": [
+        "# tests 13",
+        "# pass 13",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "pi08-support",
+      "scope": "pinned-pi08",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "exit": 0,
+      "seconds": 19.23,
+      "logSHA256": "1b1997dd09948fab3975f0c481fe280569f17812de588e825202ea226e169b77",
+      "totals": [
+        "# tests 13",
+        "# pass 13",
+        "# fail 0",
+        "# skipped 0"
+      ],
+      "failures": []
+    },
+    {
+      "name": "HC031C1FragmentHarvestHandoff",
+      "scope": "repository",
+      "command": [
+        "node",
+        "scripts/validateHC031C1FragmentHarvestHandoff.mjs"
+      ],
+      "exit": 1,
+      "seconds": 0.53,
+      "logSHA256": "a65b1634fb730e7a827850f31636955aaeea4455a863860fcf2689c0f56a5f0e",
+      "totals": [],
+      "failures": []
+    },
+    {
+      "name": "HC031C2FragmentFieldCapture",
+      "scope": "repository",
+      "command": [
+        "node",
+        "scripts/validateHC031C2FragmentFieldCapture.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.52,
+      "logSHA256": "36b18524ea0339a73e3484a5e69fc2b3bc93afa9027ec87894a4153ca7dd7067",
+      "totals": [],
+      "failures": []
+    },
+    {
+      "name": "HC031DRuptureConsequence",
+      "scope": "repository",
+      "command": [
+        "node",
+        "scripts/validateHC031DRuptureConsequence.mjs"
+      ],
+      "exit": 0,
+      "seconds": 0.51,
+      "logSHA256": "e4c3dd6fc302013a0cc280644ec8e0b631336e140de427013b0c3de02f888b84",
+      "totals": [],
+      "failures": []
+    }
+  ],
+  "planar": {
+    "exit": 0,
+    "files": {
+      "planar-reference.test.mjs": "c7b7962e0ccaf1470952d9880454fc44275c4332a156313c7de925fa551b2a61",
+      "planar-reference.mjs": "3b65af1b2c535543c09c2be83a9fef86b9dc3761dc07b394a392ac3674a2d1be"
+    },
+    "scope": "published planar qualification fixture",
+    "totals": [
+      "1..5",
+      "# tests 5",
+      "# suites 0",
+      "# pass 5",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 580.387"
+    ],
+    "logSHA256": "6fca3b5a8141f847899d6fe6f4ced91470326b3f5b400babc66b0f0b2a29905f"
+  },
+  "supplementalKnownFailure": {
+    "check": "HC031C1 archived owner checksum",
+    "candidateExit": 1,
+    "exactFC03PExit": 1,
+    "owner": "src/audio/EventAnchoredHostAudioSystem.js",
+    "expectedSHA256": "1aca02b5326966750baf78739c16dfd8dce8cc54db78aa7852cb936a124f1972",
+    "sameAudioBlobSHA256": "422947c9573b4a64fd944c82b4e0ab73aa4245aec51a34873d5063c3aa0a7813",
+    "whyRawWorkingTreeDigestsDiffer": "The existing FC03-P checkout uses CRLF working bytes. Its committed audio blob matches the candidate exactly.",
+    "baselineLogSHA256": "f7a4df8bb77cf2f19f8b5b493e7e08c98cae808ae1cc60ffb875cea8c1f673b9"
+  },
+  "build": {
+    "command": [
+      "node",
+      "node_modules/vite/bin/vite.js",
+      "build",
+      "--outDir",
+      "<fresh-qualification-output>"
+    ],
+    "exit": 0,
+    "logSHA256": "9a3ef511e51183aabb720867681e47338e1ef652a3a6d8f99c8a89abebe296af",
+    "moduleCount": 184,
+    "reportedChunkSizeWarning": true
+  },
+  "unexecuted": [
+    "complete Surface-to-Silt traversal",
+    "physical-controller or human qualification",
+    "combined FC03-I1 runtime",
+    "native structural closure and production calibrated energy",
+    "general cross-region conserved fracture/absorption accounting"
+  ],
+  "sourcePins": {
+    "PI08V18": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "FLI02V18": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+    "wave15v2": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "wave15v18": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+    "wave15MF02": "a25efe0a28976b8d3709da36352349a00916f0a0",
+    "wave15MF03": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c"
+  }
+}
