@@ -311,11 +311,14 @@
     "id": "FC03-P2",
     "base": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
     "candidateBranch": "candidate/fc03-p2",
-    "candidateCommit": "68aa71c11e0586b039e464b21803336df5f8bccf",
+    "candidateCommit": "0daaa6ceb3538e26eb7179719c20907bf36e24b9",
     "schema": "blob.silt.material-interaction.v1",
     "reader": "frameState.siltPressureRoute.materialInteraction",
-    "contract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/68aa71c11e0586b039e464b21803336df5f8bccf/docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
-    "status": "Provisional additive inventory contract published for Copilot review. No runtime change in this checkpoint."
+    "contract": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/0daaa6ceb3538e26eb7179719c20907bf36e24b9/docs/planning/fc03-p2/MATERIAL-INTERACTION-COMPATIBILITY.md",
+    "status": "Isolated convergence candidate published for Director review. No production promotion.",
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/0daaa6ceb3538e26eb7179719c20907bf36e24b9/docs/planning/fc03-p2/DIRECTOR-REPORT.md",
+    "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/0daaa6ceb3538e26eb7179719c20907bf36e24b9/docs/planning/fc03-p2/TEST-RESULTS.json",
+    "closure": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/0daaa6ceb3538e26eb7179719c20907bf36e24b9/docs/planning/fc03-p2/WAVE15-CLOSURE-MATRIX.md"
   },
   "functionalConvergence03I1": {
     "id": "FC03-I1",
