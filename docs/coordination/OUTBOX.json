@@ -514,9 +514,14 @@
         "humanPlaytest": "NOT STARTED",
         "syntheticRecordingComparison": "INCONCLUSIVE: background browser throttled; canvas recorder emitted zero bytes"
       },
-      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
-      "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/CHANGED-FILES.md",
-      "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/TEST-RESULTS.md",
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
+      "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/CHANGED-FILES.md",
+      "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/TEST-RESULTS.md",
+      "remoteReadback": {
+        "candidateCommit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+        "candidateChangedPathsEnumerated": 10,
+        "candidateEvidenceFilesRetrieved": 3
+      },
       "humanTestingStarted": false,
       "productionMerged": false
     }

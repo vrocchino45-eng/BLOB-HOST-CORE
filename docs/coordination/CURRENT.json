@@ -2,12 +2,13 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "DEV-04A Functional Reconnection 01",
-    "branch": "recovery/dev04-functional",
-    "commit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
+    "kind": "FC03-I1 Physical, Controller and Sensory Convergence",
+    "branch": "candidate/fc03-i1",
+    "commit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
     "reportPaths": [
-      "docs/planning/dev-04a-functional-recovery/DIRECTOR-REPORT.md",
-      "docs/planning/dev-04a-functional-recovery/CHANGED-FILES.json"
+      "docs/planning/fc03-i1/DIRECTOR-REPORT.md",
+      "docs/planning/fc03-i1/CHANGED-FILES.md",
+      "docs/planning/fc03-i1/TEST-RESULTS.md"
     ]
   },
   "functionalRecovery": {
@@ -326,8 +327,8 @@
     "qualification": "219/219 combined regressions, static Hub contract 5/5, production build and normal no-query Surface Wake smoke passed. Natural Surface-to-Silt route, physical controller, human sensory acceptance and recording overhead remain unqualified.",
     "humanTestingStarted": false,
     "productionMerged": false,
-    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
-    "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/CHANGED-FILES.md",
-    "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7/docs/planning/fc03-i1/TEST-RESULTS.md"
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
+    "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/CHANGED-FILES.md",
+    "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/TEST-RESULTS.md"
   }
 }
