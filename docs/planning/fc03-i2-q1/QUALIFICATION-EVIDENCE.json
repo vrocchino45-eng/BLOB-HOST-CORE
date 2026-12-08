@@ -1,0 +1,992 @@
+{
+  "id": "FC03-I2-Q1",
+  "candidate": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "candidateBranch": "candidate/fc03-i2",
+  "sourceChanges": [],
+  "changedFiles": [
+    "docs/planning/fc03-i2-q1/DIRECTOR-REPORT.md",
+    "docs/planning/fc03-i2-q1/PLAYTEST-SHEET.md",
+    "docs/planning/fc03-i2-q1/QUALIFICATION-EVIDENCE.json"
+  ],
+  "ordinaryTraversal": {
+    "result": "not-completed",
+    "unverified": [
+      "Scar entry",
+      "Hub entry",
+      "Silt entry",
+      "ordinary Hub return"
+    ],
+    "inputOnlyReplay": {
+      "focus": true,
+      "playUrlQuery": false,
+      "lastSimulationSeconds": 20.992500000000163,
+      "lastCircuitStatus": "matter_traveling_unread",
+      "materialPassageOpen": false,
+      "watcherPulseWitness": [
+        {
+          "pulseEventId": 1,
+          "packetSequence": 1,
+          "packetActive": true,
+          "packetDistance": 6.508149468827699,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        },
+        {
+          "pulseEventId": 2,
+          "packetSequence": 1,
+          "packetActive": true,
+          "packetDistance": 6.781622079665501,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        },
+        {
+          "pulseEventId": 3,
+          "packetSequence": 1,
+          "packetActive": true,
+          "packetDistance": 4.963208861497113,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        },
+        {
+          "pulseEventId": 4,
+          "packetSequence": 1,
+          "packetActive": false,
+          "packetDistance": null,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "no_active_packet"
+        },
+        {
+          "pulseEventId": 5,
+          "packetSequence": 1,
+          "packetActive": false,
+          "packetDistance": null,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "no_active_packet"
+        },
+        {
+          "pulseEventId": 7,
+          "packetSequence": 2,
+          "packetActive": true,
+          "packetDistance": 5.377799560787349,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        },
+        {
+          "pulseEventId": 8,
+          "packetSequence": 2,
+          "packetActive": true,
+          "packetDistance": 4.581068641463578,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        },
+        {
+          "pulseEventId": 9,
+          "packetSequence": 2,
+          "packetActive": true,
+          "packetDistance": 4.184421500394575,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        }
+      ]
+    },
+    "guidedInputReplay": {
+      "focus": true,
+      "playUrlQuery": false,
+      "lastSimulationSeconds": 70.45580000006974,
+      "lastCircuitStatus": "matter_traveling_unread",
+      "materialPassageOpen": false,
+      "watcherPulseWitness": [
+        {
+          "pulseEventId": 1,
+          "packetSequence": 3,
+          "packetActive": true,
+          "packetDistance": 8.351568162777578,
+          "readRange": 3.4,
+          "packetPulseReadAccepted": false,
+          "reason": "packet_out_of_read_range"
+        }
+      ]
+    },
+    "guidedPacketDistanceBeforePulseCommand": [
+      2.3892467274325875
+    ],
+    "guidedReadOnlyWitness": "CDP debugger captured runtime reference at boot; movement, Pulse and export sent as browser input; no route or pose mutations"
+  },
+  "shiftT": {
+    "initialCanceledDownloads": 2,
+    "surface": {
+      "completed": true,
+      "bytes": 52753,
+      "sha256": "52697a873d5d34e1d50c25b74dce19b61661ae99e0e30a92582457b4770ce0d5",
+      "schema": "blob.session.telemetry.v1.52",
+      "exportRows": 1,
+      "siltRows": 0
+    },
+    "scope": "Both mounted cases reused the existing test action sequences with browser transport and the original single observer per case. They were not runs from Surface Wake.",
+    "mounted": [
+      {
+        "name": "mounted carry and directed release",
+        "bytes": 142894,
+        "sha256": "ab483a7c2721d96c47061b526945e593fd4af656583209bbc35a5598548d02f2",
+        "schema": "blob.session.telemetry.v1.52",
+        "exportRows": 1,
+        "materialSchema": "blob.silt.material-interaction.v1",
+        "quantity": 8,
+        "held": {
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "phase": "veins",
+          "custody": "grip",
+          "quantity": 1,
+          "originRegion": "silt",
+          "composition": {
+            "silt": 1
+          }
+        },
+        "inventory": [
+          {
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "custody": "grip",
+            "quantity": 1,
+            "held": true,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-03",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-04",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-05",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-06",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-07",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-08",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          }
+        ],
+        "acquisitions": [
+          {
+            "sequence": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 173,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "silt-grain-01",
+            "generation": 0
+          },
+          {
+            "sequence": 2,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 266,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "silt-grain-01",
+            "generation": 0
+          }
+        ],
+        "carryRows": [
+          {
+            "sequence": 5,
+            "kind": "held-material-motion",
+            "frame": 173,
+            "siltElapsedSeconds": 2.883,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 173,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "verb": "grip",
+            "outcome": "acquired-with-outward-headroom",
+            "originalRadius": 0.767,
+            "resultingRadius": 0.767,
+            "outwardHeadroom": 0.833,
+            "noMaterialTransfer": true
+          },
+          {
+            "sequence": 7,
+            "kind": "held-material-motion",
+            "frame": 188,
+            "siltElapsedSeconds": 3.133,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 188,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "verb": "absorb",
+            "outcome": "inward-displacement",
+            "resultingRadius": 0.755,
+            "appliedDisplacement": 0.012,
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          },
+          {
+            "sequence": 9,
+            "kind": "held-material-motion",
+            "frame": 200,
+            "siltElapsedSeconds": 3.333,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 200,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "verb": "absorb",
+            "outcome": "inward-displacement",
+            "resultingRadius": 0.623,
+            "appliedDisplacement": 0.132,
+            "receiptReason": "absorb-ended",
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          },
+          {
+            "sequence": 11,
+            "kind": "held-material-motion",
+            "frame": 202,
+            "siltElapsedSeconds": 3.367,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 202,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "verb": "pulse",
+            "pulseEventId": 2,
+            "outcome": "outward-displacement",
+            "previousRadius": 0.623,
+            "resultingRadius": 0.903,
+            "appliedDisplacement": 0.28,
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          },
+          {
+            "sequence": 13,
+            "kind": "held-material-motion",
+            "frame": 266,
+            "siltElapsedSeconds": 4.433,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 266,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "verb": "grip",
+            "outcome": "acquired-with-outward-headroom",
+            "originalRadius": 0.7586,
+            "resultingRadius": 0.7586,
+            "outwardHeadroom": 0.8414,
+            "noMaterialTransfer": true
+          }
+        ],
+        "push": {
+          "sequence": 29,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 202,
+          "substep": 0,
+          "kind": "held-motion",
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "corePosition": [
+            1.597220229826006,
+            -0.48132324113323477,
+            -11.538743741412464
+          ],
+          "startPosition": [
+            1.604067015095636,
+            -0.47605000675918674,
+            -12.157086395668454
+          ],
+          "pulse": {
+            "eventId": 2,
+            "requestedOutward": 0.28,
+            "appliedOutward": 0.28,
+            "braced": false
+          },
+          "absorb": {
+            "requestedInward": 0,
+            "appliedInward": 0,
+            "receiptMode": "none"
+          },
+          "endPosition": [
+            1.619885703104769,
+            -0.4784841675385876,
+            -12.441416162101632
+          ],
+          "radialDisplacement": 0.2845583532754511,
+          "netDisplacement": [
+            0.01581868800913311,
+            -0.00243416077940084,
+            -0.28432976643317787
+          ],
+          "netDistance": 0.28477986605266836
+        },
+        "pull": {
+          "sequence": 15,
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 188,
+          "substep": 0,
+          "kind": "held-motion",
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "corePosition": [
+            1.3885916962533482,
+            -0.44024852510618007,
+            -11.48397745337639
+          ],
+          "startPosition": [
+            1.3820244901552718,
+            -0.43558346182021673,
+            -12.24768860061911
+          ],
+          "pulse": {
+            "eventId": null,
+            "requestedOutward": 0,
+            "appliedOutward": 0,
+            "braced": false
+          },
+          "absorb": {
+            "requestedInward": 0.012,
+            "appliedInward": 0.01200000000000001,
+            "receiptMode": "current-step"
+          },
+          "endPosition": [
+            1.407542182314226,
+            -0.4378747902223125,
+            -12.238697238638354
+          ],
+          "radialDisplacement": -0.008792233827850882,
+          "netDisplacement": [
+            0.025517692158954164,
+            -0.0022913284020957825,
+            0.008991361980756452
+          ],
+          "netDistance": 0.027152299888488166
+        },
+        "release": {
+          "sequence": 12,
+          "kind": "silt-trajectory",
+          "frame": 251,
+          "siltElapsedSeconds": 4.183,
+          "step": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 251,
+            "substep": 0
+          },
+          "heldGrainId": "silt-grain-01",
+          "candidateAtFrameStart": null,
+          "outcome": "released-with-trajectory",
+          "unitId": "silt-grain-01",
+          "position": [
+            1.8023,
+            -0.6524,
+            -12.6733
+          ],
+          "velocity": [
+            0.913,
+            -0.3216,
+            -0.6626
+          ],
+          "reason": "deliberate-release",
+          "noMaterialTransfer": true,
+          "progressionCredit": false,
+          "launch": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "frame": 251,
+            "substep": 0,
+            "chargeSequence": 2,
+            "charge01": 0.5070921985815612,
+            "intendedTargetId": null,
+            "actualRecipientId": null,
+            "releaseDirection": [
+              0.894007883238736,
+              -0.11760554857493338,
+              -0.4323411149212897
+            ],
+            "releasePosition": [
+              1.8023,
+              -0.6524,
+              -12.6733
+            ],
+            "releaseVelocity": [
+              0.913,
+              -0.3216,
+              -0.6626
+            ]
+          }
+        },
+        "environmentalOpposition": {
+          "unitId": "silt-grain-01",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 251,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 1,
+          "startPosition": [
+            1.802330874795324,
+            -0.6524208744311056,
+            -12.67333177129166
+          ],
+          "startVelocity": [
+            0.9130459351205742,
+            -0.3216474122148457,
+            -0.6625635701201785
+          ],
+          "environmentalVelocityDelta": [
+            -0.01562831047792279,
+            0.005696843751021807,
+            0.011367729610240906
+          ],
+          "seconds": 0.016666666666666666,
+          "endPosition": [
+            1.8172878352060349,
+            -0.657686717238836,
+            -12.68418503530016
+          ],
+          "endVelocity": [
+            0.8974176246426514,
+            -0.3159505684638239,
+            -0.6511958405099376
+          ],
+          "netDisplacement": [
+            0.014956960410710929,
+            -0.005265842807730348,
+            -0.010853264008499508
+          ],
+          "sequence": 1,
+          "outcome": "native-opposition",
+          "kind": "free-motion"
+        }
+      },
+      {
+        "name": "authored Garden contact and retrieval",
+        "bytes": 73486,
+        "sha256": "1ef89161c7dfa8b663f3cc727112fbf9db15cc10c4271b1ccc6276582f10c820",
+        "schema": "blob.session.telemetry.v1.52",
+        "exportRows": 1,
+        "materialSchema": "blob.silt.material-interaction.v1",
+        "quantity": 8,
+        "held": {
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "phase": "veins",
+          "custody": "grip",
+          "quantity": 1,
+          "originRegion": "silt",
+          "composition": {
+            "silt": 1
+          }
+        },
+        "inventory": [
+          {
+            "unitId": "silt-grain-01",
+            "generation": 0,
+            "custody": "grip",
+            "quantity": 1,
+            "held": true,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-02",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-03",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-04",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-05",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-06",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-07",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          },
+          {
+            "unitId": "silt-grain-08",
+            "generation": 0,
+            "custody": "environment",
+            "quantity": 1,
+            "held": false,
+            "seated": false
+          }
+        ],
+        "contactRows": [
+          {
+            "sequence": 6,
+            "kind": "silt-contact",
+            "frame": 175,
+            "siltElapsedSeconds": 2.917,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 175,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-entered",
+            "unitId": "silt-grain-01",
+            "pressure": 0,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 7,
+            "kind": "silt-contact",
+            "frame": 175,
+            "siltElapsedSeconds": 2.917,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 175,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-brace-engaged",
+            "unitId": "silt-grain-01",
+            "pressure": 0,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 10,
+            "kind": "silt-contact",
+            "frame": 180,
+            "siltElapsedSeconds": 3,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 180,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-pressed",
+            "unitId": "silt-grain-01",
+            "pressure": 0.42,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "pressMode": "stabilized-brace",
+            "horizontalDistance": 0,
+            "heightOffset": 0,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 13,
+            "kind": "silt-contact",
+            "frame": 182,
+            "siltElapsedSeconds": 3.033,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 182,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-pressed",
+            "unitId": "silt-grain-01",
+            "pressure": 0.84,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "pressMode": "stabilized-brace",
+            "horizontalDistance": 0,
+            "heightOffset": 0,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 14,
+            "kind": "silt-contact",
+            "frame": 182,
+            "siltElapsedSeconds": 3.033,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 182,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "temporary-imprint-formed",
+            "unitId": "silt-grain-01",
+            "pressure": 0.84,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "pressMode": "stabilized-brace",
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 16,
+            "kind": "silt-contact",
+            "frame": 183,
+            "siltElapsedSeconds": 3.05,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 183,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-brace-released",
+            "unitId": "silt-grain-01",
+            "pressure": 0.84,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "reason": "grip-released",
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 17,
+            "kind": "silt-contact",
+            "frame": 183,
+            "siltElapsedSeconds": 3.05,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 183,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "contact-released",
+            "unitId": "silt-grain-01",
+            "pressure": 0.84,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 20,
+            "kind": "silt-contact",
+            "frame": 186,
+            "siltElapsedSeconds": 3.1,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 186,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "outcome": "contact-entered",
+            "unitId": "silt-grain-01",
+            "pressure": 0,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          },
+          {
+            "sequence": 21,
+            "kind": "silt-contact",
+            "frame": 186,
+            "siltElapsedSeconds": 3.1,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 186,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "outcome": "contact-brace-engaged",
+            "unitId": "silt-grain-01",
+            "pressure": 0,
+            "reversible": true,
+            "massTransfer": false,
+            "progressionCredit": false,
+            "contactPatchId": "silt-garden-catchment-contact",
+            "semantic": "held_silt_grain_against_garden_sediment"
+          }
+        ],
+        "seatAndExtract": [
+          {
+            "sequence": 15,
+            "kind": "silt-seat",
+            "frame": 183,
+            "siltElapsedSeconds": 3.05,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 183,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": null,
+            "outcome": "plate-seated",
+            "unitId": "silt-grain-01",
+            "siteId": "silt-garden-catchment-contact",
+            "seatPosition": [
+              -5.35,
+              -2.4705,
+              -10.4
+            ],
+            "contactPosition": [
+              -5.35,
+              -2.6905,
+              -10.4
+            ],
+            "ledgerOwner": "environment",
+            "conservedMass": true,
+            "progressionCredit": false
+          },
+          {
+            "sequence": 18,
+            "kind": "silt-seat",
+            "frame": 186,
+            "siltElapsedSeconds": 3.1,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 186,
+              "substep": 0
+            },
+            "heldGrainId": "silt-grain-01",
+            "candidateAtFrameStart": "silt-grain-01",
+            "outcome": "plate-extracted",
+            "unitId": "silt-grain-01",
+            "siteId": "silt-garden-catchment-contact",
+            "seatPosition": [
+              -5.35,
+              -2.4705,
+              -10.4
+            ],
+            "contactPosition": [
+              -5.35,
+              -2.6905,
+              -10.4
+            ],
+            "ledgerOwner": "environment",
+            "conservedMass": true,
+            "progressionCredit": false
+          }
+        ],
+        "acquisitions": [
+          {
+            "sequence": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 173,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "silt-grain-01",
+            "generation": 0
+          },
+          {
+            "sequence": 2,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 186,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "silt-grain-01",
+            "generation": 0
+          }
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "executed": {
+      "focused": 8,
+      "passed": 8,
+      "failed": 0,
+      "nodeTestLogSha256": "13ce5ee8b7727d02ee9d08e5d668df708d6c6bdd4fbc198641db5935fb459612"
+    },
+    "carriedForward": {
+      "maintainedPassed": 221,
+      "hubAssertionsPassed": 5,
+      "productionBuild": "passed"
+    },
+    "humanPlaytest": "not started"
+  }
+}
