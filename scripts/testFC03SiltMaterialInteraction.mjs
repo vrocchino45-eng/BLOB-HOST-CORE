@@ -28,6 +28,22 @@ const coreRecipe = readData('world/localCellRecipes.json').find(r => r.id === 'C
 const routeContract = readData('routes/act1RouteContracts_HC010G.json');
 const vector = values => new Vector3().fromArray(values);
 const observation = game => game.frame.siltPressureRoute.materialInteraction;
+function assertInventory(game) {
+  const { inventory } = observation(game);
+  const ledger = game.frame.siltPressureRoute.materialIdentity;
+  assert.equal(inventory.totalQuantity, ledger.totalMass);
+  assert.equal(inventory.totalQuantity, 8);
+  assert.equal(inventory.units.length, ledger.count);
+  assert.equal(new Set(inventory.units.map(row => row.unitId)).size, ledger.count);
+  for (const row of inventory.units) {
+    const owner = ledger.records.find(record => record.id === row.unitId);
+    assert.ok(owner);
+    assert.equal(row.custody, owner.owner);
+    assert.equal(row.quantity, owner.mass);
+    assert.equal(row.historySequence, owner.historySequence);
+  }
+  return inventory;
+}
 const userEvents = session => session.events.filter(e => e.type === 'silt.material.interaction')
   .map(e => e.developer.interaction);
 
@@ -60,6 +76,12 @@ test('standard pad carries and launches the same grain against native environmen
   assert.equal(stationary.schema, 'blob.silt.material-interaction.v1');
   assert.equal(stationary.selection.held.unitId, unit.id);
   assert.equal(stationary.selection.held.quantity, 1);
+  const heldInventory = assertInventory(game);
+  assert.equal(heldInventory.active, true);
+  const heldStock = heldInventory.units.find(row => row.unitId === unit.id);
+  assert.equal(heldStock.held, true);
+  assert.equal(heldStock.seated, false);
+  assert.equal(heldStock.generation, unit.generation);
   assert.ok(stationary.heldMotion.netDistance < 1e-8);
 
   mountMovement(game);
@@ -115,6 +137,11 @@ test('standard pad carries and launches the same grain against native environmen
     assert.equal(sample.generation, launch.generation);
   }
   assert.equal(route.materialIdentity.get(unit.id).owner, 'environment');
+  const freeStock = assertInventory(game).units.find(row => row.unitId === unit.id);
+  assert.equal(freeStock.held, false);
+  assert.equal(freeStock.generation, heldStock.generation);
+  assert.equal(heldStock.custody, 'grip');
+  assert.ok(freeStock.historySequence > heldStock.historySequence);
 
   const afterRelease = rig.receipts(game);
   rig.acquire(game, unit);
@@ -122,6 +149,7 @@ test('standard pad carries and launches the same grain against native environmen
   tracker.observeSiltMaterialInteraction(frame);
   const exported = tracker.exportSession();
   assert.equal(exported.developerTruth.siltMaterialInteraction.selection.held.unitId, unit.id);
+  assert.deepEqual(exported.developerTruth.siltMaterialInteraction.inventory, assertInventory(game));
   const events = userEvents(exported);
   assert.equal(events.filter(event => event.launch?.chargeSequence === launch.chargeSequence).length, 1);
   assert.ok(events.some(event => event.kind === 'acquisition' && event.outcome === 'accepted' && event.unitId === unit.id));
@@ -150,10 +178,12 @@ test('ordinary pad acquisition is rejected without live material and survives te
   assert.equal(rejected[0].reason, 'material-inactive');
   assert.equal(rejected[0].outcome, 'rejected');
   assert.equal(observation(game).selection.held, null);
+  assert.equal(assertInventory(game).active, false);
   game.mount('CELL_SIGNAL_CHORUS_NERVE_001');
   game.step();
   owner.observeSiltMaterialInteraction(game.frame);
   assert.equal(observation(game).step, null);
+  assert.equal(observation(game).inventory, null);
   game.mount('CELL_SILT_PRESSURE_ROUTE_001');
   game.step();
   owner.observeSiltMaterialInteraction(game.frame);
@@ -174,9 +204,19 @@ test('existing Garden pressure, seat and extraction publish the same persistent 
   rig.tap(game, 'interact');
   assert.equal(observation(game).placement.unitId, unit.id);
   assert.equal(observation(game).selection.held, null);
+  const seatedStock = assertInventory(game).units.find(row => row.unitId === unit.id);
+  assert.equal(seatedStock.custody, 'environment');
+  assert.equal(seatedStock.seated, true);
+  assert.equal(seatedStock.seatId, observation(game).placement.siteId);
+  assert.equal(seatedStock.held, false);
   rig.acquire(game, unit);
   assert.equal(observation(game).placement.unitId, null);
   assert.equal(observation(game).selection.held.unitId, unit.id);
+  const extractedStock = assertInventory(game).units.find(row => row.unitId === unit.id);
+  assert.equal(extractedStock.held, true);
+  assert.equal(extractedStock.seated, false);
+  assert.equal(extractedStock.seatId, null);
+  assert.equal(extractedStock.generation, seatedStock.generation);
   telemetry.observeSiltMaterialInteraction(frame);
   const events = userEvents(telemetry.exportSession());
   assert.equal(events.filter(e => e.kind === 'silt-seat' && e.unitId === unit.id).length, 2);

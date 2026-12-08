@@ -1,0 +1,92 @@
+{
+  "schema": "blob.fc03-i2.integration.v1",
+  "candidateBranch": "candidate/fc03-i2",
+  "baseCommit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+  "sourcePins": {
+    "fc03PCommon": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+    "fc03I1": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+    "fc03P2Contract": "68aa71c11e0586b039e464b21803336df5f8bccf",
+    "fc03P2Implementation": "1c3bfaee3e75d7976455d0e684fcd1977560a2ad",
+    "fc03P2LineEndingPreservation": "0417f5610c1d38e25e208c407fab8fcf7666d060",
+    "fc03P2PublishedCandidate": "0daaa6ceb3538e26eb7179719c20907bf36e24b9",
+    "fc02CommonAncestor": "83daf977d77f8496f9c6078eca5fb9941988d855"
+  },
+  "selectedIntegration": {
+    "physicalOwner": "SiltPressureRouteSystem",
+    "telemetryObserver": "SessionTelemetrySystem existing I1 material observer",
+    "publication": "frameState.siltPressureRoute.materialInteraction",
+    "schema": "blob.silt.material-interaction.v1",
+    "inventorySource": "existing material identity ledger snapshot",
+    "inventoryScope": "valid current Silt step only",
+    "identitySnapshot": "captured once and reused by interaction publication and route readout",
+    "orphanLivingCycleEntriesCreateInventory": false,
+    "receiptProvenanceChanged": false,
+    "traceGapDisclosureChanged": false,
+    "newPhysicsOrInventoryWriter": false,
+    "newTelemetryObserverOrStream": false
+  },
+  "qualification": {
+    "maintainedTests": { "passed": 221, "failed": 0, "skipped": 0 },
+    "hubStaticAssertions": { "passed": 5, "failed": 0 },
+    "productionBuild": "passed",
+    "normalNoQueryStartup": "Surface Wake loaded",
+    "ordinarySurfaceToSiltTraversal": "not completed",
+    "actualShiftTJsonDownload": "not verified",
+    "humanTest": "not started"
+  },
+  "changedFiles": [
+    "src/routes/SiltPressureRouteSystem.js",
+    "scripts/testFC03SiltMaterialInteraction.mjs",
+    "scripts/testFC03P2MountedSiltEntry.mjs",
+    "docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
+    "docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+    "docs/planning/fc03-i2/TEST-RESULTS.md",
+    "docs/planning/fc03-i2/PLAYTEST-SHEET.md",
+    "docs/planning/fc03-i2/CHANGED-FILES.md"
+  ],
+  "files": [
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "bytes": 166359,
+      "sha256": "daca88dba71008e4120d0b1be48881ba954aa0885f41e8325a76361e5e91cdc2",
+      "gitBlob": "81139b9c88ee8f2b312f3bc380bc2e5723b566df"
+    },
+    {
+      "path": "scripts/testFC03SiltMaterialInteraction.mjs",
+      "bytes": 14449,
+      "sha256": "d0b6addfb4e73fb89f63dad7d4d67ba8c71f2ccabcde176dc0c14c22381bd8a0",
+      "gitBlob": "174f416a629c9b1d8bf690414c4acce1d2253cbc"
+    },
+    {
+      "path": "scripts/testFC03P2MountedSiltEntry.mjs",
+      "bytes": 15314,
+      "sha256": "c8b12632c8115e88340036e9cc81680a68bbbb2a3676b7c1819ee9933be79819",
+      "gitBlob": "89590c1b76f6a697ced807ded1072c22efd6fe93"
+    },
+    {
+      "path": "docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+      "bytes": 6085,
+      "sha256": "c41e693277c836837c9ba0ccd595fa5025194662c759fc9a8337ea3b7e0ec8cc",
+      "gitBlob": "19f809ab64c9c4fbd4a3c5a3a188da9882a19318"
+    },
+    {
+      "path": "docs/planning/fc03-i2/TEST-RESULTS.md",
+      "bytes": 3259,
+      "sha256": "98c130cfedd6b93aaf939297eaac675acc9bb3182b5a70d7eb46ca8238ede876",
+      "gitBlob": "d10202913b486bfb1133faee62b4522599e4204f"
+    },
+    {
+      "path": "docs/planning/fc03-i2/PLAYTEST-SHEET.md",
+      "bytes": 2525,
+      "sha256": "da59d9cbcb29085d72319af7b87b33554510e74bd3526378b62a117c535beccb",
+      "gitBlob": "444ba72b89375becbbe261b73d07649e7efcb655"
+    },
+    {
+      "path": "docs/planning/fc03-i2/CHANGED-FILES.md",
+      "bytes": 1434,
+      "sha256": "5edcbbfcac639dbe85996515ddc5d7d0d35a0c3940346eb22f4c11dfb2281644",
+      "gitBlob": "8c915df299f3985a5c64a67618191f8909047da7"
+    }
+  ],
+  "fingerprintPolicy": "SHA-256, byte count and Git blob fingerprint the exact staged content; this manifest is excluded to avoid self-reference."
+}
