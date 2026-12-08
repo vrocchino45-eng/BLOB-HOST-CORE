@@ -179,11 +179,13 @@
     "Historical C62 InputSystem invariant remains failing; HC-031W1 validator remains raw-line-ending-sensitive and historical records remain unchanged",
     "Human rehearsal is not authorized before Director review",
     "The optional controller-pulse validator remains blocked by missing src/morph/SignalChorusArrivalSystem.js ownership",
-    "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured"
+    "Runtime CPU/memory and controlled frame-time/resource headroom remain unmeasured",
+    "FC03-I2 ordinary Surface Wake to Silt traversal did not complete; the unread packet/fold readiness gate remains.",
+    "FC03-I2 normal Shift+T saved JSON export was not observed in the browser harness."
   ],
   "unfinishedWork": [
-    "Director review of isolated FC03-I1 candidate before any human testing or FC03-P2 integration",
-    "If approved, reconcile optional FC03-P2 inventory into the same route publication and single observer without promoting unsupported physical claims",
+    "Director review of the published FC03-I2 candidate before any human testing or production promotion",
+    "Qualify ordinary Surface Wake to Silt traversal and a real Shift+T saved JSON export for FC03-I2.",
     "Director review of DEV-04A Functional Integration Recovery; no new gameplay implementation was justified because the current candidate already contains the cumulative PI02 source.",
     "Director review of the published DEV-04A Continuation 3B candidate and evidence",
     "Complete a bounded per-folder E: inventory without modifying historical snapshots, after resolving the stalled recursive scan approach",
@@ -193,6 +195,30 @@
     "Keep optional controller-pulse dependency blocked until ownership is resolved",
     "Do not initiate human testing, DEV-04B, gameplay remediation, or production integration"
   ],
+  "functionalConvergence03I2": {
+    "candidateBranch": "candidate/fc03-i2",
+    "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "sourceBaseline": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+    "status": "Combined isolated candidate published; pending Director review",
+    "results": {
+      "maintainedRegression": "221 passed, 0 failed, 0 skipped",
+      "hubStaticAssertions": "5 passed",
+      "productionBuild": "passed",
+      "normalNoQueryStartup": "Surface Wake loaded",
+      "ordinaryTraversal": "not completed",
+      "savedTelemetry": "not verified",
+      "humanTest": "not started"
+    },
+    "protected": {
+      "IN05": "protected",
+      "IN06": "isolated",
+      "M01": "unqualified",
+      "V19": "gated",
+      "Wave16": "unopened"
+    },
+    "productionMerged": false,
+    "humanTestingStarted": false
+  },
   "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",

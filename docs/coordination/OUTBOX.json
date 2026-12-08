@@ -524,6 +524,32 @@
       },
       "humanTestingStarted": false,
       "productionMerged": false
+    },
+    {
+      "id": "FC03-I2",
+      "sourceBaseline": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+      "physicalFoundation": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+      "inventoryCandidate": "0daaa6ceb3538e26eb7179719c20907bf36e24b9",
+      "candidateBranch": "candidate/fc03-i2",
+      "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+      "status": "Isolated combined candidate published; pending Director review",
+      "qualification": {
+        "maintainedRegression": "221 passed, 0 failed, 0 skipped",
+        "staticHubContract": "5 assertions passed",
+        "productionBuild": "passed",
+        "normalNoQueryStartup": "Surface Wake loaded",
+        "ordinarySurfaceToSilt": "Not completed; Surface Wake packet/fold gate remained",
+        "shiftTFileExport": "Not verified; no browser download event observed",
+        "humanTesting": "Not started"
+      },
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+      "integrationManifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
+      "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/CHANGED-FILES.md",
+      "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/TEST-RESULTS.md",
+      "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/PLAYTEST-SHEET.md",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "protectedGatesUnchanged": true
     }
   ]
 }

@@ -2,13 +2,15 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC03-I1 Physical, Controller and Sensory Convergence",
-    "branch": "candidate/fc03-i1",
-    "commit": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+    "kind": "FC03-I2 Combined Integration and Human-Playtest Preparation",
+    "branch": "candidate/fc03-i2",
+    "commit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
     "reportPaths": [
-      "docs/planning/fc03-i1/DIRECTOR-REPORT.md",
-      "docs/planning/fc03-i1/CHANGED-FILES.md",
-      "docs/planning/fc03-i1/TEST-RESULTS.md"
+      "docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+      "docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
+      "docs/planning/fc03-i2/CHANGED-FILES.md",
+      "docs/planning/fc03-i2/TEST-RESULTS.md",
+      "docs/planning/fc03-i2/PLAYTEST-SHEET.md"
     ]
   },
   "functionalRecovery": {
@@ -82,12 +84,11 @@
   },
   "communicationBranch": {
     "branch": "coordination/blob-current",
-    "status": "DEV-04A Functional Reconnection 01 candidate and five-record bridge published/read back; pending Director review",
-    "priorVerifiedCommit": "d27b1dc087930a5e19274f4bd7450f7fc3b62c13",
-    "verifiedCandidateCommit": "a629e15a22ca8899ca0f7bc4eb5f564e3e9b4c99",
-    "verifiedBridgeCommit": "d1f11bfb531eb7ee25a023d78d1781d6b8006523",
+    "status": "FC03-I2 candidate and five-record bridge published; pending Director review",
+    "priorVerifiedCommit": "39f2f23fa4c25368980ddd0e5078dadec417a8e5",
+    "verifiedCandidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
     "candidateChangedPathsVerified": 8,
-    "readbackStatus": "Candidate HEAD and all 8 changed-path blobs match GitHub; all five coordination record blobs also match at the recorded bridge commit.",
+    "readbackStatus": "Candidate HEAD and all 8 changed-path blobs match GitHub; the five coordination records were updated from the prior verified bridge tip.",
     "bridgeRecordsVerified": [
       "docs/coordination/CURRENT.json",
       "docs/coordination/INBOX.json",
@@ -333,5 +334,34 @@
     "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/DIRECTOR-REPORT.md",
     "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/CHANGED-FILES.md",
     "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/TEST-RESULTS.md"
+  },
+  "functionalConvergence03I2": {
+    "id": "FC03-I2",
+    "foundation": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+    "physicalFoundation": "e39dd39e38656528c0f40d1ff16fa4e0db2080e8",
+    "inventoryCandidate": "0daaa6ceb3538e26eb7179719c20907bf36e24b9",
+    "candidateBranch": "candidate/fc03-i2",
+    "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "status": "Isolated combined candidate published; pending Director review",
+    "qualification": {
+      "maintainedRegression": "221 passed, 0 failed, 0 skipped",
+      "hubStaticContract": "5 assertions passed",
+      "productionBuild": "PASS",
+      "normalNoQueryStartup": "PASS; Surface Wake loaded",
+      "surfaceToSiltTraversal": "NOT COMPLETED; unread Surface Wake packet/fold gate remained",
+      "shiftTFileExport": "UNVERIFIED; browser harness observed no download event",
+      "humanPlaytest": "NOT STARTED"
+    },
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+    "integrationManifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
+    "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/TEST-RESULTS.md",
+    "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/PLAYTEST-SHEET.md",
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "remoteReadback": {
+      "candidateStatus": "PASS",
+      "candidateChangedPathsVerified": 8,
+      "bridgeRecordsVerified": 5
+    }
   }
 }

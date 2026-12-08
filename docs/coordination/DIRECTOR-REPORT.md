@@ -163,3 +163,26 @@ is made. No human test or production merge was started.
 - [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/DIRECTOR-REPORT.md)
 - [Changed-files manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/CHANGED-FILES.md)
 - [Regression results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/7cfa2b7f9d92a148bf33719a2a6f30af28076d7c/docs/planning/fc03-i1/TEST-RESULTS.md)
+
+## FC03-I2 — Director review only
+
+The isolated I1-based candidate selectively integrates the published P2
+ledger-backed inventory projection into the existing Silt interaction
+publication. The current material identity snapshot is reused; no second
+physical owner, inventory writer, or telemetry observer was added. The
+maintained suite passed 221/221, the Hub static contract passed 5/5, and the
+production build passed.
+
+Normal no-query startup loaded Surface Wake. A bounded normal-input attempt
+did not reach Scar, Hub, or Silt; the unread packet/fold readiness gate remained.
+The pinned authored-Silt entry test passed as fixture evidence only and does
+not prove continuous traversal. The browser Shift+T attempt produced no
+observable download event, so an actual saved telemetry JSON remains
+unverified. Human testing was not started; production and protected gates were
+not changed.
+
+- Isolated branch: [`candidate/fc03-i2`](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/candidate/fc03-i2) at `a87895a60217bc83433b60f0d3cef5d567088fd3`.
+- [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/DIRECTOR-REPORT.md)
+- [Integration manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/INTEGRATION-MANIFEST.json)
+- [Qualification results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/TEST-RESULTS.md)
+- [Player test sheet](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/PLAYTEST-SHEET.md)

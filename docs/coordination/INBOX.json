@@ -397,6 +397,46 @@
         "bridgeCommit": "d1f11bfb531eb7ee25a023d78d1781d6b8006523",
         "bridgeRecordsVerified": 5
       }
+    },
+    {
+      "id": "FC03-I2",
+      "sourceBaseline": "7cfa2b7f9d92a148bf33719a2a6f30af28076d7c",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Use FC03-I1 as the isolated integration foundation and selectively integrate the exact published FC03-P2 inventory projection.",
+        "Preserve one Silt physical owner, one material telemetry observer, identity, custody, charge, receipt provenance, trace-gap disclosure and eight-unit conservation.",
+        "Run combined regressions, Hub static contract, production build, ordinary no-query startup and a bounded normal-input Surface-to-Silt traversal attempt.",
+        "Verify normal Shift+T saved telemetry, prepare a concise player test sheet, and publish results to the coordination bridge.",
+        "Preserve original candidates and Wave 15 gates; do not begin human testing or production promotion."
+      ],
+      "authorizationStatus": "approved by user direction",
+      "status": "completed; candidate published; pending Director review",
+      "candidateBranch": "candidate/fc03-i2",
+      "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+      "results": {
+        "maintainedRegression": "221 passed, 0 failed, 0 skipped",
+        "hubStaticContract": "5 assertions passed",
+        "productionBuild": "passed",
+        "normalNoQueryStartup": "Surface Wake loaded",
+        "normalTraversal": "did not reach Scar, Hub or Silt; unread packet/fold readiness remained",
+        "savedTelemetry": "not verified; no browser download event observed",
+        "humanTest": "not started"
+      },
+      "blockers": [
+        "Ordinary Surface Wake to Silt traversal remains incomplete.",
+        "Actual Shift+T JSON download and saved lifecycle evidence remain unverified.",
+        "Physical-controller, human sensory and recording acceptance remain untested."
+      ],
+      "resultReference": "docs/planning/fc03-i2/DIRECTOR-REPORT.md",
+      "evidenceReferences": [
+        "docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
+        "docs/planning/fc03-i2/CHANGED-FILES.md",
+        "docs/planning/fc03-i2/TEST-RESULTS.md",
+        "docs/planning/fc03-i2/PLAYTEST-SHEET.md"
+      ],
+      "reviewStatus": "pending Director review",
+      "humanTestingStarted": false,
+      "productionMerged": false
     }
   ]
 }
