@@ -363,5 +363,22 @@
       "candidateChangedPathsVerified": 8,
       "bridgeRecordsVerified": 5
     }
-  }
+  },
+    "functionalConvergence03I2Q1": {
+      "id": "FC03-I2-Q1",
+      "candidateBranch": "candidate/fc03-i2",
+      "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+      "qualificationBranch": "docs/fc03-i2-q1",
+      "qualificationCommit": "f533ba34fd626124a8f4215102631c7c57feb383",
+      "status": "Director review; ordinary Surface-to-Silt and Hub return unqualified; no human run",
+      "ordinaryBrowserStartup": "PASS",
+      "shiftTSavedFiles": "PASS: surface and two separate mounted Silt fixtures",
+      "focusedTests": "8/8",
+      "runtimeChanged": false,
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/DIRECTOR-REPORT.md",
+      "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/PLAYTEST-SHEET.md",
+      "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/QUALIFICATION-EVIDENCE.json"
+    }
 }
