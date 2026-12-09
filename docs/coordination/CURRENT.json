@@ -464,5 +464,27 @@
       "FIVE-ACT-VISUAL-MATRIX.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/FIVE-ACT-VISUAL-MATRIX.md",
       "ACT-I-ACT-V-COMPARISON.svg": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/ACT-I-ACT-V-COMPARISON.svg"
     }
+  },
+  "functionalConvergence04Engineering": {
+    "id": "FC04-B",
+    "foundation": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "branch": "candidate/fc04-b",
+    "commit": "40c6452f811dd8a2253eebdf8058e202b1e70978",
+    "interface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/40c6452f811dd8a2253eebdf8058e202b1e70978/docs/planning/fc04-b/INTERFACE.md",
+    "ownerBoundary": {
+      "codex": "Input, selection, aim, physical authority, shared contract and engineering qualification",
+      "copilot": "Menu/HUD/visuals, five-act presentation and Act V primitive expression"
+    },
+    "trialControls": {
+      "select": "LB",
+      "aim": "RB + right stick; release shoulder returns look while direction remains latched",
+      "launch": "aim-owned X release; ordinary X remains Pulse",
+      "menu": "D-pad Host/Core/View/Relationships requests"
+    },
+    "subjectToJointReview": true,
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false,
+    "status": "RC1 coordination contract; engineering implementation in progress"
   }
 }
