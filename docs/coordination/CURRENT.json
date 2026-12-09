@@ -500,5 +500,27 @@
     "status": "Isolated engineering candidate; consult report for connected-runtime gaps and FC04-I disposition",
     "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/25418de454bb6479da30b63d93a4ead37903d6d5/docs/planning/fc04-b/DIRECTOR-REPORT.md",
     "earlyInterface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/40c6452f811dd8a2253eebdf8058e202b1e70978/docs/planning/fc04-b/INTERFACE.md"
+  },
+  "functionalConvergence04Integration": {
+    "id": "FC04-I",
+    "branch": "candidate/fc04-i",
+    "commit": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+    "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+    "engineering": "25418de454bb6479da30b63d93a4ead37903d6d5",
+    "visual": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+    "foundation": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "status": "Published isolated integration for combined Director review. Connected route and authored Act V qualification remain open.",
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1f182149471efa93d1ef1ae4f27dae98eff3b2f3/docs/planning/fc04-i/DIRECTOR-REPORT.md",
+    "interface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1f182149471efa93d1ef1ae4f27dae98eff3b2f3/docs/planning/fc04-i/INTERFACE.md",
+    "manifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1f182149471efa93d1ef1ae4f27dae98eff3b2f3/docs/planning/fc04-i/INTEGRATION-MANIFEST.json",
+    "browserEvidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1f182149471efa93d1ef1ae4f27dae98eff3b2f3/docs/planning/fc04-i/BROWSER-QUALIFICATION.json",
+    "nextOwners": {
+      "copilot": "Visual and sensory work from this exact checkpoint and Act V authored presentation",
+      "engineering": "Shared runtime contract and connected journey qualification. Coordinate shared runtime files before edits."
+    },
+    "actVMounted": false,
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
   }
 }
