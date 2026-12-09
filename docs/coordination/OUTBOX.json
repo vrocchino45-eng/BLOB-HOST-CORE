@@ -550,6 +550,33 @@
       "humanTestingStarted": false,
       "productionMerged": false,
       "protectedGatesUnchanged": true
+    },
+    {
+      "id": "FC04-A",
+      "auditBranch": "docs/fc04-a",
+      "auditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+      "status": "Codex shared engineering and interface audit published; awaiting Director reconciliation",
+      "engineering": "27/27 focused pass",
+      "humanAcceptance": "FC03-I2 failed interaction acceptance",
+      "runtimeChanged": false,
+      "productionMerged": false,
+      "humanTestingStarted": false
+    },
+    {
+      "id": "FC04-V1",
+      "candidateBranch": "docs/fc04-v1-candidate",
+      "candidateCommit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
+      "codexAuditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+      "status": "Copilot five-act visual audit published; reconciled to Codex FC04-A; awaiting Director reconciliation",
+      "qualification": {
+        "scope": "Documentation, planning and reference composition only",
+        "runtimeChanged": false,
+        "gameplayModified": false,
+        "productionMerged": false,
+        "humanTestingStarted": false
+      },
+      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/DIRECTOR-REPORT.md",
+      "reconciliation": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FC04-A-RECONCILIATION.md"
     }
   ]
 }

@@ -186,3 +186,32 @@ not changed.
 - [Integration manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/INTEGRATION-MANIFEST.json)
 - [Qualification results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/TEST-RESULTS.md)
 - [Player test sheet](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/a87895a60217bc83433b60f0d3cef5d567088fd3/docs/planning/fc03-i2/PLAYTEST-SHEET.md)
+
+## FC04-A / FC04-V1 — Director reconciliation
+
+Codex FC04-A `e47a6fcdaff9c70da5b7a02e8df9af0429675c79` completed the shared
+engineering audit. It found that the current launch mechanics use indirect
+camera-derived aim, attention/lock/custody are separate, and presentation
+competes at the commitment moment. The audit preserved one owner per
+input/target/material/result and did not implement a remap.
+
+Copilot FC04-V1 `c0d76916c49281b8064f3ac76fe6ab18419b914a` now reconciles:
+
+- all five acts have proposed development spaces;
+- Act I and Act V are the organic/primitive conformance pair;
+- the universal controller proposal retains existing mappings while separating
+  movement, look, aim, selection, custody, force and commit;
+- the universal HUD proposal prioritizes target, custody, aim, charge,
+  release, contact and actual outcome;
+- no gameplay, input, targeting, physics, material or telemetry runtime changed;
+- no human test or production merge was initiated.
+
+- [FC04-A engineering audit](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/DIRECTOR-REPORT.md)
+- [FC04-V1 Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/DIRECTOR-REPORT.md)
+- [FC04-A / FC04-V1 reconciliation](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FC04-A-RECONCILIATION.md)
+- [Five-act matrix](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FIVE-ACT-MATRIX.md)
+- [Universal controller proposal](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/UNIVERSAL-CONTROLLER-SPEC.md)
+- [Universal HUD proposal](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/UNIVERSAL-HUD-SPEC.md)
+
+Director reconciliation is required before any implementation work order,
+controller remap, Act V runtime, Act I/Act V integration or human acceptance run.

@@ -219,6 +219,34 @@
     "productionMerged": false,
     "humanTestingStarted": false
   },
+  "functionalConvergence04": {
+    "codex": {
+      "branch": "docs/fc04-a",
+      "commit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+      "status": "Read-only shared engineering audit published",
+      "humanAcceptance": "FC03-I2 failed interaction acceptance",
+      "releaseStatus": "Director reconciliation required"
+    },
+    "copilot": {
+      "branch": "docs/fc04-v1-candidate",
+      "commit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
+      "status": "Read-only five-act visual audit and reconciliation published",
+      "releaseStatus": "Director reconciliation required"
+    },
+    "sharedDecisionsPending": [
+      "Explicit held-material aim context",
+      "Sequential charge/commit action",
+      "Canonical target versus custody presentation",
+      "Five-act development-space boundaries",
+      "Act V minimum connected entry/lifecycle",
+      "Universal controller and HUD approval",
+      "Wave 16 admission boundary"
+    ],
+    "productionMerged": false,
+    "humanTestingStarted": false,
+    "runtimeChanged": false,
+    "wave16Opened": false
+  },
   "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",

@@ -437,6 +437,47 @@
       "reviewStatus": "pending Director review",
       "humanTestingStarted": false,
       "productionMerged": false
+    },
+    {
+      "id": "FC04-A",
+      "sourceBaseline": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+      "assignedAgent": "Codex",
+      "scope": [
+        "Universal engineering, targeting, aiming and input arbitration",
+        "Five-act shared functional contracts",
+        "Read-only Act V and interface audit",
+        "Director reconciliation without implementation or remap"
+      ],
+      "authorizationStatus": "published by concurrent work",
+      "status": "Audit complete; awaiting Director reconciliation",
+      "auditBranch": "docs/fc04-a",
+      "auditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+      "reviewStatus": "pending Director review",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": false
+    },
+    {
+      "id": "FC04-V1",
+      "sourceBaseline": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Recover five-act implementation and design intentions",
+        "Define Act V primitive and Act I organic correspondence",
+        "Publish universal controller and HUD proposals",
+        "Produce engineering-to-visual, ownership and parallel roadmap contracts",
+        "Reconcile FC04-A findings through the coordination bridge"
+      ],
+      "authorizationStatus": "approved by user direction",
+      "status": "Audit complete; isolated documentation candidate published; pending Director reconciliation",
+      "candidateBranch": "docs/fc04-v1-candidate",
+      "candidateCommit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
+      "codexAuditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+      "resultReference": "docs/planning/fc04-v1/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending Director reconciliation",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": false
     }
   ]
 }

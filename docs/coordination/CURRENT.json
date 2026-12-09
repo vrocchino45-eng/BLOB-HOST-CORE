@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC03-I2 Combined Integration and Human-Playtest Preparation",
-    "branch": "candidate/fc03-i2",
-    "commit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "kind": "FC04-V1 Five-Act Visual and Shared Interface Audit",
+    "branch": "docs/fc04-v1-candidate",
+    "commit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
     "reportPaths": [
-      "docs/planning/fc03-i2/DIRECTOR-REPORT.md",
-      "docs/planning/fc03-i2/INTEGRATION-MANIFEST.json",
-      "docs/planning/fc03-i2/CHANGED-FILES.md",
-      "docs/planning/fc03-i2/TEST-RESULTS.md",
-      "docs/planning/fc03-i2/PLAYTEST-SHEET.md"
+      "docs/planning/fc04-v1/DIRECTOR-REPORT.md",
+      "docs/planning/fc04-v1/FC04-A-RECONCILIATION.md",
+      "docs/planning/fc04-v1/FIVE-ACT-MATRIX.md",
+      "docs/planning/fc04-v1/UNIVERSAL-CONTROLLER-SPEC.md",
+      "docs/planning/fc04-v1/UNIVERSAL-HUD-SPEC.md"
     ]
   },
   "functionalRecovery": {
@@ -417,6 +417,30 @@
       "FIVE-ACT-DEVELOPMENT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/FIVE-ACT-DEVELOPMENT.md",
       "UNIVERSAL-CONTROLLER.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/UNIVERSAL-CONTROLLER.md",
       "SHARED-HUD-INTERFACE.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/SHARED-HUD-INTERFACE.md"
+    }
+  },
+  "functionalConvergence04Visual": {
+    "id": "FC04-V1",
+    "foundationBranch": "candidate/fc03-i2",
+    "foundationCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "codexAuditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+    "visualBranch": "docs/fc04-v1-candidate",
+    "visualCommit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
+    "status": "Read-only five-act visual and shared-interface audit published; pending Director reconciliation",
+    "scope": "Five-act development matrix, universal controller proposal, universal HUD proposal, engineering-to-visual coverage, ownership contracts, Act V inventory, visual keep/disable register and parallel roadmap",
+    "codexReconciliation": "Agrees with FC04-A on indirect aim, conflicting lock/custody/attention, presentation overlap and the requirement to reconcile shared owners before implementation",
+    "runtimeChanged": false,
+    "gameplayModified": false,
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "wave16Opened": false,
+    "documents": {
+      "DIRECTOR-REPORT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/DIRECTOR-REPORT.md",
+      "FC04-A-RECONCILIATION.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FC04-A-RECONCILIATION.md",
+      "FIVE-ACT-MATRIX.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FIVE-ACT-MATRIX.md",
+      "UNIVERSAL-CONTROLLER-SPEC.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/UNIVERSAL-CONTROLLER-SPEC.md",
+      "UNIVERSAL-HUD-SPEC.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/UNIVERSAL-HUD-SPEC.md",
+      "FULL-SCREEN-COMPOSITIONS.svg": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/c0d76916c49281b8064f3ac76fe6ab18419b914a/docs/planning/fc04-v1/FULL-SCREEN-COMPOSITIONS.svg"
     }
   }
 }
