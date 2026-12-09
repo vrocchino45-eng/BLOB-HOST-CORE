@@ -1,0 +1,208 @@
+{
+  "scope": "authored-entry native mount, without Surface traversal",
+  "stepSeconds": 0.0125,
+  "elapsedSteps": 2272,
+  "trace": [
+    {
+      "id": "first-rib",
+      "reached": true,
+      "steps": 108,
+      "distance": 0.5843127702354228,
+      "radius": 0.6
+    },
+    {
+      "id": "appetite-route-point",
+      "reached": true,
+      "steps": 74,
+      "distance": 0.5969742089897899,
+      "radius": 0.6
+    },
+    {
+      "id": "appetite-route-point",
+      "reached": true,
+      "steps": 103,
+      "distance": 0.5890996608922416,
+      "radius": 0.6
+    },
+    {
+      "id": "appetite-route-point",
+      "reached": true,
+      "steps": 102,
+      "distance": 0.5789582312710138,
+      "radius": 0.6
+    },
+    {
+      "id": "porous-packet",
+      "reached": true,
+      "steps": 90,
+      "distance": 0.59971284049837,
+      "radius": 0.6
+    },
+    {
+      "id": "grip-approach",
+      "reached": true,
+      "steps": 219,
+      "distance": 1.169935570720321,
+      "radius": 1.2
+    },
+    {
+      "id": "released-grain-retrieval",
+      "reached": true,
+      "steps": 25,
+      "distance": 1.1960370665325588,
+      "radius": 1.2
+    }
+  ],
+  "bounds": [
+    13.8,
+    6.25,
+    26.8
+  ],
+  "mount": {
+    "activeRuntimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "activeSystemIds": [
+      "act1RouteContractSystem",
+      "siltPressureRouteSystem",
+      "targetingSystem"
+    ]
+  },
+  "registeredOrder": [
+    "input",
+    "targetingSystem",
+    "verbCompositionSystem",
+    "act1RouteContractSystem",
+    "siltPressureRouteSystem",
+    "coreRadialPerformanceSystem",
+    "coreFlowSystem",
+    "coreFlowReserveSettlement",
+    "playerMovement",
+    "testNativeCamera"
+  ],
+  "pressureRead": true,
+  "ribsReleased": true,
+  "materialAvailable": true,
+  "acquired": {
+    "unitId": "silt-grain-01",
+    "generation": 0,
+    "phase": "settled",
+    "custody": "grip",
+    "quantity": 1,
+    "originRegion": "silt",
+    "composition": {
+      "silt": 1
+    }
+  },
+  "manipulation": {
+    "carryDistance": 0.29670078084567875,
+    "radiusBeforePull": 1.0733,
+    "radiusAfterPull": 0.9653,
+    "radiusAfterPulse": 1.2453,
+    "launchReady": true,
+    "launchRejection": null,
+    "released": {
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "custody": "environment"
+    },
+    "freeSamples": 12,
+    "nativeOppositionDelta": [
+      0.010383900025771498,
+      -0.0008031247221992333,
+      0.0034871650515020114
+    ],
+    "retrieved": {
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "phase": "settled",
+      "custody": "grip",
+      "quantity": 1,
+      "originRegion": "silt",
+      "composition": {
+        "silt": 1
+      }
+    },
+    "rejectedWhileAiming": [
+      "undercharge",
+      "cancel_with_shoulder_and_x_held"
+    ],
+    "acceptedReleaseDirection": [
+      -0.9932377467013607,
+      0.10145400470609983,
+      -0.05644345362128869
+    ],
+    "acceptedReleaseVelocity": [
+      -0.6935,
+      0.088,
+      -0.1866
+    ],
+    "advertisedImpactRecipient": null
+  },
+  "blocker": null,
+  "totalQuantity": 8,
+  "hostReceipts": {
+    "initial": {
+      "pass": "LS1E1",
+      "schemaVersion": 1,
+      "sequence": 0,
+      "lastSourceDecisionSequence": 0,
+      "acceptedTotal": 0,
+      "rejectedTotal": 0,
+      "duplicateTotal": 0,
+      "prunedTotal": 0,
+      "retainedCount": 0,
+      "lastReceiptId": null,
+      "lastSubjectId": null,
+      "records": [],
+      "materialTransfer": false,
+      "routeCredit": false,
+      "persistentAcrossCellsInRuntime": true,
+      "persistsAcrossReload": false
+    },
+    "final": {
+      "pass": "LS1E1",
+      "schemaVersion": 1,
+      "sequence": 1,
+      "lastSourceDecisionSequence": 13,
+      "acceptedTotal": 1,
+      "rejectedTotal": 0,
+      "duplicateTotal": 0,
+      "prunedTotal": 0,
+      "retainedCount": 1,
+      "lastReceiptId": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:13",
+      "lastSubjectId": "silt-grain-01",
+      "records": [
+        {
+          "schemaVersion": 1,
+          "id": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:13",
+          "sequence": 1,
+          "kind": "silt_material_disturbance_observed",
+          "sourceCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "sourceSystem": "SiltPressureRouteSystem",
+          "sourceReceiptSequence": 13,
+          "subjectId": "silt-grain-01",
+          "simulationSeconds": 27.042,
+          "origin": [
+            -5.1817,
+            -1.8819,
+            -10.7202
+          ],
+          "releaseVelocity": [
+            -0.6935,
+            0.088,
+            -0.1866
+          ],
+          "effectType": "observed_only",
+          "targetCellId": null,
+          "materialTransfer": false,
+          "routeCredit": false,
+          "worldConsequence": false
+        }
+      ],
+      "materialTransfer": false,
+      "routeCredit": false,
+      "persistentAcrossCellsInRuntime": true,
+      "persistsAcrossReload": false
+    }
+  }
+}

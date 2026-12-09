@@ -1,0 +1,79 @@
+{
+  "foundation": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "earlyInterfaceCommit": "40c6452f811dd8a2253eebdf8058e202b1e70978",
+  "engineeringCommit": "ceabc5eccf49955a49577c2f6ca5cbd69587459a",
+  "branch": "candidate/fc04-b",
+  "files": [
+    {
+      "path": "docs/planning/fc04-b/INTERFACE.md",
+      "sha256": "818cbbc62628b2b2fe150cd3e8efa103929a766c7e1e17e1a9e2ebfb32458c4c",
+      "initialGitBlob": "4bedbae99867d11770ec61333f98dc79d2bc00ce"
+    },
+    {
+      "path": "scripts/testFC03P2MountedSiltEntry.mjs",
+      "sha256": "dba99dff9c6ee7ea821b22bb2ddff80cf74c6aec7a5cc774291a9f3f74eaf663",
+      "gitBlob": "2e303cb0762f567b32e9fc45205e7cc5665770fd"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "sha256": "ff7dbff5de9f050d2bf168445328877ced7ed6b94815ea3afeb4d70b2cd327b1",
+      "gitBlob": "08a0741be494c23852bce39d50088b4033f23d71"
+    },
+    {
+      "path": "src/core/SessionTelemetrySystem.js",
+      "sha256": "b257a709641e74832114121d404e23b03ade696a312d5930f5935302957c8aa4",
+      "gitBlob": "5cb8146eba53777267d2abc307eda9da18a51f50"
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "sha256": "0559ee1ccf993f67ace75c1f4ea85485ca7260c1c021e9687a95ae6b0449a26f",
+      "gitBlob": "a58257672d1e6c701b5a2f0dfb4eb9dea1ab0ac7"
+    },
+    {
+      "path": "src/input/InputSystem.js",
+      "sha256": "05ad14d05a9628b245e8cac8beff76c213ce8fdeb7d5c8150ef6b408d65974b2",
+      "gitBlob": "195b719875a34b510c51716060e7bd848fd7287c"
+    },
+    {
+      "path": "src/interaction/InteractionControl.js",
+      "sha256": "2e55d198a8d4c349a51fbbc574467110c734f3a23f47641565c78e162637514e",
+      "gitBlob": "9c0c938514e80b1e193308e510d0cce595c58af4"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "sha256": "4595395236c73c923c24f18d0c847a3f9043f6f60d12df5f6ab0b8977e3e6ee3",
+      "gitBlob": "1299814a8564aa35f5a2597ab85bb85fceca1f3a"
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "sha256": "2e5cce7ad8043f7f3121057fd3452b821adac61e3225837e22f80dcc959f3e67",
+      "gitBlob": "920f75ab538978814aa12758456d6b7f3b3b1556"
+    },
+    {
+      "path": "docs/planning/fc04-b/CONTROLLER-AND-OWNERSHIP.md",
+      "sha256": "e32c9ba4f34ae0682b84e769e9109c1d1bb869a416274abfb3ec203d0aa837d1"
+    },
+    {
+      "path": "docs/planning/fc04-b/DIRECTOR-REPORT.md",
+      "sha256": "027491d0da85ba3fe7663b6cfbf36a8d0fa3aa9df48a6e50824dad9d442b5fbd"
+    },
+    {
+      "path": "docs/planning/fc04-b/FIVE-ACT-RUNTIME.md",
+      "sha256": "14ff9598c3f850124cdda7ba997925dd0eed88e62d3eba75ddf1c92ab6c019d6"
+    },
+    {
+      "path": "docs/planning/fc04-b/MOUNTED-SILT-WITNESS.json",
+      "sha256": "20778ca8f0c3ca974361c1bfadbf7b674531d5b472a732f39e189f437f844e86"
+    }
+  ],
+  "manifestPath": "docs/planning/fc04-b/CHANGED-FILES.json",
+  "manifestDigest": "See verified Git blob at the published candidate commit.",
+  "rawEvidenceSha256": {
+    "maintained-final.tap": "0bdd29671e52dfed5d7cf0802023743399ec597aead481ff9a7ae640e168b111",
+    "build-qualified.log": "7864cfa394e8b15346e1efcbafa0d88aaee8f1c2ca318ffcfbb6b9e0d456eecb",
+    "hub-final.log": "d4d0db677877102a84a343bdf78e598556fe100c1d6deaff8d39cfc1efa12125",
+    "focused-final.tap": "a1a3d2750879e4fe63889c1786f9a18b7ff9d5c165f7116e73ef5e304ca6ece9",
+    "browser-retry.json": "2f234bef41492f34f8057f60099cc0cd372b503154fcc7b26555527db5b7404f"
+  },
+  "authoritativeOwnersChanged": false
+}
