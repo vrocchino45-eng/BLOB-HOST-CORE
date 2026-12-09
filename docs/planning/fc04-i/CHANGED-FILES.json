@@ -1,0 +1,123 @@
+{
+  "base": "25418de454bb6479da30b63d93a4ead37903d6d5",
+  "runtimeCommit": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+  "runtimeAndTestFiles": [
+    {
+      "path": "package.json",
+      "status": "M",
+      "sha256": "c180cf4ed53652588cae4b1098c6a92cfe7b08de8a69cace07f099abab0f5900",
+      "gitBlob": "19efc3e7d8043e9f9f8b4918bc95e9d2a474bce1"
+    },
+    {
+      "path": "scripts/testFC03P2MountedSiltEntry.mjs",
+      "status": "M",
+      "sha256": "0d3a44521bf850f4b930d4f57f8a7f05d825538e8c2673e1534c58ebac258e54",
+      "gitBlob": "b931b60da22fc061252f2ab61642046ea7e3f1ce"
+    },
+    {
+      "path": "scripts/testFc04PresentationConvergence.mjs",
+      "status": "A",
+      "sha256": "440cc4e061eda6d10faa3a3d17553256a88c85336093c90f1c57f9643a1f51c5",
+      "gitBlob": "a0ba46439954eeb63564b5c6169f82ffd0b7c5e4"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "status": "M",
+      "sha256": "caf58534b7202d7c43fb00ba2507ea0ab63900656eb4e32b652ad9fddd8895c2",
+      "gitBlob": "def25807cd2d990193e75aa00af1f7f99dff3823"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "status": "M",
+      "sha256": "f9b3cb0e1e4ffee8efa22b8da698726bee2b6897c4084b44667355218ac1e51b",
+      "gitBlob": "981e18e4c244c5c77384820c78a03a2988959567"
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "status": "M",
+      "sha256": "6e98a30d81832ce91e548a37c9adf922083ebb40d213aeb340e7db6a1736c238",
+      "gitBlob": "8bd05d82373801159bed0931b270302728080297"
+    },
+    {
+      "path": "src/input/InputSystem.js",
+      "status": "M",
+      "sha256": "c57a9310c59d88be6868229d8eb7a0dfee87da060cbc4e0e8dea195ec0445818",
+      "gitBlob": "56a2ca3169d8f214df037d5b11677ee21bdd7121"
+    },
+    {
+      "path": "src/presentation/Fc04InteractionReadout.js",
+      "status": "A",
+      "sha256": "753228492306796f56bdd7e6a85d494a7cb80db13376180b9721019181f06ff7",
+      "gitBlob": "100c155b74e335619975c2156bdb5e0e29bf4646"
+    },
+    {
+      "path": "src/presentation/Fc04VisualDevelopmentSystem.js",
+      "status": "A",
+      "sha256": "17920ad5db8cdec8cb43b94648302c49d5a56be8873bfe47cf01880ed438f8b1",
+      "gitBlob": "d2900be356a011365c194ebdea8e9b2eff5c94c5"
+    },
+    {
+      "path": "src/presentation/VisualHierarchyCompressionSystem.js",
+      "status": "M",
+      "sha256": "e3225ce7ddda47215f6515cb48bccf7bef75d328a5298ee17a1dd963a24e9437",
+      "gitBlob": "b929e80e6da29871b404c9278aad9e38e2a4ddf8"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "status": "M",
+      "sha256": "085f3c6d216895acfae7b1a8904e8e5da48bb5b0261f31c28c24613d2b74108e",
+      "gitBlob": "fb55039c4c3e03a2bd689112807fb85cd8ad8167"
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "status": "M",
+      "sha256": "c79e4244c8259a1b93e96b2a843502e7510612f8059f7055090a76fe575c815e",
+      "gitBlob": "a4853ba5a64d58e4f9c5d60b759c8ca1ef217e1c"
+    },
+    {
+      "path": "src/ui/ContextualWorldLabels.js",
+      "status": "M",
+      "sha256": "c7da6ba1aa6237a3c2d8dcc72b13be9f342d9acbd3776bb8e33b48b7c7a680fc",
+      "gitBlob": "607d4997a2dc558033be813fa657d0f66ec647e6"
+    },
+    {
+      "path": "src/ui/PlaytestHudSystem.js",
+      "status": "M",
+      "sha256": "4ad911b01776a041e2bce3c7c6fe3e21400566c46a735fa531aff3882882e964",
+      "gitBlob": "c383d7d6c0d3d4137ade45ddf3390ad134497777"
+    },
+    {
+      "path": "src/ui/StatusPageSystem.js",
+      "status": "M",
+      "sha256": "9b818320222154cb06808fbc85655094365e75aacfa9b7fc857f98821fc1880a",
+      "gitBlob": "5a93a924c1eec2d03bbb5db0d51b742320effc16"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "path": "docs/planning/fc04-i/BROWSER-QUALIFICATION.json",
+      "sha256": "0485e5609ed5ffd7d6a22c1a110960c528e8f9024e8e3129c15bc55c2372b7d2"
+    },
+    {
+      "path": "docs/planning/fc04-i/DIRECTOR-REPORT.md",
+      "sha256": "f57bb3e10eacaaf52f4e993fa46728f7ecd33d2abf3d6a8dfe38f1cb2a331812"
+    },
+    {
+      "path": "docs/planning/fc04-i/FIVE-ACT-STATUS.md",
+      "sha256": "6498e4446e92a9060533d66f537e404de61cc4f51c8a53b7deb9cacbb5f507d7"
+    },
+    {
+      "path": "docs/planning/fc04-i/INTEGRATION-MANIFEST.json",
+      "sha256": "ea48bf55d72462284db57a5cdc0c3732d27dc1176ac1ca985d2de2fc40980ab5"
+    },
+    {
+      "path": "docs/planning/fc04-i/INTERFACE.md",
+      "sha256": "2dfd2b2ddb54f30dd9888e58bd4eeff574a9515aa2f4750bc55fe6a860aa0cc1"
+    },
+    {
+      "path": "docs/planning/fc04-i/MOUNTED-SILT-WITNESS.json",
+      "sha256": "481c65b2faed8000db5b18199f9baa814b417829f159693afe97ccced78cb994"
+    }
+  ],
+  "self": "docs/planning/fc04-i/CHANGED-FILES.json"
+}

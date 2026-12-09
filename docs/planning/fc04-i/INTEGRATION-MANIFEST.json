@@ -1,0 +1,34 @@
+{
+  "branch": "candidate/fc04-i",
+  "commonFoundation": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "engineering": "25418de454bb6479da30b63d93a4ead37903d6d5",
+  "visual": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+  "runtimeCommit": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+  "strategy": "FC04-B ancestry with a selective transfer of the FC04-C runtime and test paths",
+  "singleOverlap": "src/core/GameRuntime.js",
+  "visualInputs": [
+    "package.json",
+    "scripts/testFc04PresentationConvergence.mjs",
+    "src/core/GameRuntime.js",
+    "src/presentation/Fc04InteractionReadout.js",
+    "src/presentation/Fc04VisualDevelopmentSystem.js",
+    "src/presentation/VisualHierarchyCompressionSystem.js",
+    "src/ui/PlaytestHudSystem.js",
+    "src/ui/StatusPageSystem.js"
+  ],
+  "changedRuntimeTestAndScriptPaths": 15,
+  "rawEvidenceSha256": {
+    "maintained-promoted-source.tap": "014ac10bdf71afc60aa1575e9b95e54fbf29d6932d2d558bd92f86d513f6c308",
+    "build-committed.log": "7d59a801d848a75594bb6347b67ac6783e9b46524f616a01ce97189e62f53da7",
+    "hub.log": "d4d0db677877102a84a343bdf78e598556fe100c1d6deaff8d39cfc1efa12125",
+    "audio.log": "1602c8e8e0d98ec56772d932b3bd835555862bfc10932c164ec43842a233ca52",
+    "native-readout.tap": "28126fc7b464e1196c287ef2f8532f8c1c255ee6719d7600559717bf636281f6",
+    "contact-presentation.tap": "c0d2a173da675d1a32b7b761b3a7ff41eaf9cc6b52929ff1a2d174b1ba622373",
+    "browser-exact.json": "814895c01c2103e4e8595d9d850f1631e7d8a728bfab23cea04c7587f24b5175",
+    "browser-frame.json": "cd8e7a46aaa8eaf41190993cd05fdafe339eca27cbb72b09f97a25def805b8b7"
+  },
+  "productionMerged": false,
+  "humanAccepted": false,
+  "actVAuthorizedMountPresent": false,
+  "wave16Opened": false
+}

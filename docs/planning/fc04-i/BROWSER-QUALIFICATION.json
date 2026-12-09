@@ -1,0 +1,90 @@
+{
+  "startup": "Surface Wake on normal production URL",
+  "profile": "fc04",
+  "framePacedObservation": true,
+  "acknowledgedMenuTabs": [
+    "Host"
+  ],
+  "menuExitConfirmed": false,
+  "nearWorldSelected": false,
+  "inspectionObserved": false,
+  "coreWorkObserved": false,
+  "runtimeCells": [
+    "CELL_MEMBRANE_NURSERY_001"
+  ],
+  "observations": [
+    {
+      "name": "Surface no-query production startup",
+      "frame": 1,
+      "time": 0,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "profile": "fc04",
+      "context": "world",
+      "modal": false,
+      "tab": "Host",
+      "near": false,
+      "inspection": false,
+      "coreWork": false,
+      "move": [
+        0,
+        0,
+        0
+      ],
+      "look": [
+        0,
+        0
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "read": false,
+      "passage": false
+    },
+    {
+      "name": "D-pad Up Host",
+      "frame": 11,
+      "time": 1.5000000000000007,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "profile": "fc04",
+      "context": "menu",
+      "modal": true,
+      "tab": "Host",
+      "near": false,
+      "inspection": false,
+      "coreWork": false,
+      "move": [
+        0,
+        0,
+        0
+      ],
+      "look": [
+        0,
+        0
+      ],
+      "position": [
+        0.9000035198328497,
+        0.06634732663342172,
+        -0.8666753330514856
+      ],
+      "read": false,
+      "passage": false
+    }
+  ],
+  "savedShiftT": [
+    {
+      "file": "BLOB_HC-031W1_3195edb7-423e-4d6f-9b4f-b9d76eb78c10.json",
+      "bytes": 238741,
+      "sha256": "4e0d21deb2ed31487532ae5bae5e7506398c343b6a58ccba549ad6ebe5ab6eed",
+      "schemaVersion": "blob.session.telemetry.v1.52",
+      "profile": "fc04",
+      "materialAtExport": false,
+      "exportEvents": 1
+    }
+  ],
+  "uncaughtErrors": 1,
+  "diagnosticFollowUpErrors": [
+    "Error: Runtime did not advance 2 frames from 13"
+  ]
+}
