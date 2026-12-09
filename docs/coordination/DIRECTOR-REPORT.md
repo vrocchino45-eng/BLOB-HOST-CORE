@@ -234,3 +234,20 @@ No runtime source, controller map, physics, targeting, material, energy,
 telemetry, human test or production merge changed. Joint FC04-B/FC04-C
 integration requires Codex's accepted controller/interface contract and a
 Director work order.
+
+## FC04-C implementation continuation
+
+The independent implementation candidate
+`1af6502f5b77084b5d3663f7f7811a6c21aaea67` adds runtime presentation:
+
+- read-only interaction readout and large contextual outcome state;
+- one D-pad Host/Core/View/Relationships menu framework;
+- existing-status-page integration;
+- presentation-only Act I–V state and five-act spatial profiles;
+- Act V primitive geometry gated by an authorized mount;
+- 640×360, 960×540 and 1280×720 rendered captures.
+
+Verification: 21/21 focused presentation/Silt tests passed and production build
+passed 186 modules. No gameplay physics, controller remap or human playtest was
+added. FC04-B ownership remains unresolved for explicit aim, shoulder/RS
+arbitration, aim-owned launch and any D-pad/control reconciliation.

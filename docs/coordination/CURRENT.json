@@ -2,15 +2,14 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC04-C Five-Act Visual Lock and Menu Convergence",
-    "branch": "docs/fc04-c-candidate",
-    "commit": "18d83d889f603cb720c3e81558acd461c14db240",
+    "kind": "FC04-C Independent Visual Implementation",
+    "branch": "candidate/fc04-c-implementation",
+    "commit": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
     "reportPaths": [
-      "docs/planning/fc04-c/DIRECTOR-REPORT.md",
-      "docs/planning/fc04-c/UNIVERSAL-HUD.md",
-      "docs/planning/fc04-c/DPAD-MENU.md",
-      "docs/planning/fc04-c/FIVE-ACT-VISUAL-MATRIX.md",
-      "docs/planning/fc04-c/ACT-I-ACT-V-COMPARISON.svg"
+      "docs/planning/fc04-c/IMPLEMENTATION-REPORT.md",
+      "docs/planning/fc04-c/IMPLEMENTATION-MANIFEST.json",
+      "docs/planning/fc04-c/TEST-RESULTS.json",
+      "docs/planning/fc04-c/CAPTURE-MANIFEST.json"
     ]
   },
   "functionalRecovery": {
@@ -450,15 +449,28 @@
     "visualAuditCommit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
     "candidateBranch": "docs/fc04-c-candidate",
     "candidateCommit": "18d83d889f603cb720c3e81558acd461c14db240",
-    "status": "Five-act visual lock and shared interface specification published; joint integration review required",
+    "implementationBranch": "candidate/fc04-c-implementation",
+    "implementationCommit": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+    "implementationStatus": "Independent runtime presentation implementation complete",
+    "implementationEvidence": {
+      "focusedTests": "21/21",
+      "productionBuild": "PASS",
+      "captures": "640x360, 960x540 and 1280x720",
+      "humanPlaytest": "NOT STARTED"
+    },
+    "status": "Independent runtime presentation implementation complete; FC04-B interface integration remains open",
     "scope": "Universal HUD, D-pad menu, controller/HUD correspondence, five-act visual development, interaction grammar and keep/replace register",
-    "runtimeChanged": false,
+    "runtimeChanged": true,
     "gameplayModified": false,
     "humanTestingStarted": false,
     "productionMerged": false,
     "wave16Opened": false,
     "documents": {
       "DIRECTOR-REPORT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DIRECTOR-REPORT.md",
+      "IMPLEMENTATION-REPORT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/IMPLEMENTATION-REPORT.md",
+      "IMPLEMENTATION-MANIFEST.json": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/IMPLEMENTATION-MANIFEST.json",
+      "TEST-RESULTS.json": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/TEST-RESULTS.json",
+      "CAPTURE-MANIFEST.json": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/CAPTURE-MANIFEST.json",
       "UNIVERSAL-HUD.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/UNIVERSAL-HUD.md",
       "DPAD-MENU.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DPAD-MENU.md",
       "FIVE-ACT-VISUAL-MATRIX.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/FIVE-ACT-VISUAL-MATRIX.md",

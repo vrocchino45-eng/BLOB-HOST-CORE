@@ -582,15 +582,22 @@
       "id": "FC04-C",
       "candidateBranch": "docs/fc04-c-candidate",
       "candidateCommit": "18d83d889f603cb720c3e81558acd461c14db240",
-      "status": "Five-act visual lock and menu/HUD specification published; awaiting joint integration review",
+      "implementationBranch": "candidate/fc04-c-implementation",
+      "implementationCommit": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+      "status": "Independent FC04-C runtime implementation published; FC04-B integration remains open",
       "qualification": {
-        "scope": "Documentation and reference composition only",
-        "runtimeChanged": false,
+        "scope": "Presentation runtime, HUD, D-pad menu and visual development state",
+        "focusedTests": "21/21",
+        "productionBuild": "PASS",
+        "runtimeChanged": true,
         "gameplayModified": false,
         "productionMerged": false,
         "humanTestingStarted": false
       },
       "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DIRECTOR-REPORT.md",
+      "implementationReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/IMPLEMENTATION-REPORT.md",
+      "implementationManifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/IMPLEMENTATION-MANIFEST.json",
+      "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/TEST-RESULTS.json",
       "hud": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/UNIVERSAL-HUD.md",
       "menu": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DPAD-MENU.md"
     }

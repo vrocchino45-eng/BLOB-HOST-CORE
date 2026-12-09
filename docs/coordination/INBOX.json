@@ -492,9 +492,18 @@
         "Independent visual audit work without runtime modification"
       ],
       "authorizationStatus": "approved by user direction",
-      "status": "Specification candidate published; awaiting joint integration review",
+      "status": "Specification and independent runtime implementation published; FC04-B integration remains open",
       "candidateBranch": "docs/fc04-c-candidate",
       "candidateCommit": "18d83d889f603cb720c3e81558acd461c14db240",
+      "implementationBranch": "candidate/fc04-c-implementation",
+      "implementationCommit": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+      "implementationResults": {
+        "presentationTests": "4/4",
+        "focusedSuites": "21/21",
+        "productionBuild": "PASS",
+        "captures": "640x360, 960x540 and 1280x720",
+        "humanPlaytest": "NOT STARTED"
+      },
       "fc04ACommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
       "fc04V1Commit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
       "resultReference": "docs/planning/fc04-c/DIRECTOR-REPORT.md",
