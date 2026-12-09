@@ -215,3 +215,22 @@ Copilot FC04-V1 `c0d76916c49281b8064f3ac76fe6ab18419b914a` now reconciles:
 
 Director reconciliation is required before any implementation work order,
 controller remap, Act V runtime, Act I/Act V integration or human acceptance run.
+
+## FC04-C — Visual lock and convergence
+
+The independent Copilot FC04-C candidate `18d83d889f603cb720c3e81558acd461c14db240`
+publishes a Universal HUD, D-pad menu architecture, controller/HUD mapping,
+five-act visual development matrix, interaction sensory grammar and
+keep/replace/disable register. It adds only documentation and a matched Act I/
+Act V SVG reference.
+
+- [FC04-C Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DIRECTOR-REPORT.md)
+- [Universal HUD](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/UNIVERSAL-HUD.md)
+- [D-pad menu](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DPAD-MENU.md)
+- [Five-act visual matrix](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/FIVE-ACT-VISUAL-MATRIX.md)
+- [Act I / Act V reference](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/ACT-I-ACT-V-COMPARISON.svg)
+
+No runtime source, controller map, physics, targeting, material, energy,
+telemetry, human test or production merge changed. Joint FC04-B/FC04-C
+integration requires Codex's accepted controller/interface contract and a
+Director work order.

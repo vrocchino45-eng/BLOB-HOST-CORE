@@ -247,6 +247,19 @@
     "runtimeChanged": false,
     "wave16Opened": false
   },
+  "functionalConvergence04C": {
+    "candidateBranch": "docs/fc04-c-candidate",
+    "candidateCommit": "18d83d889f603cb720c3e81558acd461c14db240",
+    "status": "Visual lock and shared interface specification published",
+    "codexDependency": "Accepted controller contract, target/aim/custody/receipt interface",
+    "scope": "Universal HUD, D-pad menu, visual grammar and five-act development matrix",
+    "runtimeChanged": false,
+    "gameplayModified": false,
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "humanPlaytestStarted": false,
+    "wave16Opened": false
+  },
   "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",
