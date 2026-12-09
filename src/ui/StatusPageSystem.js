@@ -438,7 +438,8 @@ export class StatusPageSystem {
         ["Release authorized", readout.launchReady ? "yes" : "no"],
         ["Intended direction", readout.aim ? "available" : "none"],
         ["Actual motion", readout.actualMotion],
-        ["Contact", readout.contact?.braced ? "braced" : readout.contact?.imprinted ? "imprinted" : "none"],
+        ["Contact", readout.contact?.braced ? "braced" : readout.contact ? "observed" : "none"],
+        ["Local sediment imprint", readout.imprintVisible ? "visible" : "none"],
         ["Inventory quantity", inventory?.totalQuantity == null ? "n/a" : String(inventory.totalQuantity)]
       ], "This panel reports authoritative state. It does not select, hold, charge or release anything.")}
     `;

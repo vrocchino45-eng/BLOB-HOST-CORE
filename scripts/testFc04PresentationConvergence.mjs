@@ -25,7 +25,7 @@ function mounted() {
       selection: { held, aimOrigin: { space: "world", position: [12, 3, 4] } },
       intent: { chargeProgress01: 0.625, launchReady: true, launchAttempted: true },
       heldMotion: { netDistance: 0.35 }, freeMotion: [],
-      contact: { braced: true, imprinted: true }, inventory: { totalQuantity: 8 },
+      contact: { heldId: held.unitId, inContact: true, braced: true, imprinted: true }, inventory: { totalQuantity: 8 },
       receipts: { decisions: [], contacts: [], attempts: [] }
     }
   };
@@ -105,6 +105,11 @@ test("FC04 release, contact, resistance, denial and recovery require the corresp
   assert.equal(deriveFc04InteractionReadout(frame).outcome, "recovered");
   material.siltElapsedSeconds = 3.4;
   assert.equal(deriveFc04InteractionReadout(frame).outcome, "braced");
+  material.contact.inContact = false;
+  const separated = deriveFc04InteractionReadout(frame);
+  assert.equal(separated.imprintVisible, true);
+  assert.equal(separated.contact, null);
+  assert.equal(separated.outcome, "held");
 });
 
 test("FC04 D-pad distinguishes normalized opening edges from navigation", () => {

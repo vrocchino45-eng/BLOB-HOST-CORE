@@ -27,7 +27,8 @@ export function deriveFc04InteractionReadout(frame = {}) {
   const intent = held ? material?.intent : null;
   const charge = intent?.chargeProgress01;
   const placement = material?.placement;
-  const contact = held ? material?.contact : null;
+  const localContact = held && material?.contact?.heldId === held.unitId ? material.contact : null;
+  const contact = localContact?.inContact === true ? localContact : null;
   const decisions = material?.receipts?.decisions ?? [];
   const recent = decision => sameInteractionMount(decision.step, step)
     && decision.step.frame <= step.frame && (decision.step.frame < step.frame || decision.step.substep <= step.substep)
@@ -51,7 +52,7 @@ export function deriveFc04InteractionReadout(frame = {}) {
   if (rejection?.outcome === "rejected") outcome = "rejected";
   else if (recovery) outcome = "recovered";
   else if (contact?.braced) outcome = "braced";
-  else if (contact?.imprinted || surfaceContact) outcome = "contact";
+  else if (contact || surfaceContact) outcome = "contact";
   else if (opposition(moving)) outcome = "resisted";
   else if (moving) outcome = "released-no-contact-yet";
   else if (launched) outcome = "released";
@@ -65,7 +66,7 @@ export function deriveFc04InteractionReadout(frame = {}) {
     chargeProgress01: Number.isFinite(charge) ? Math.min(1, Math.max(0, charge)) : 0,
     launchReady: Boolean(liveAim && intent?.launchReady),
     launchedUnitId: launched?.unitId ?? null,
-    actualMotion, contact: contact ?? surfaceContact ?? null,
+    actualMotion, contact: contact ?? surfaceContact ?? null, imprintVisible: localContact?.imprinted === true,
     placement: placement?.unitId ? placement : null,
     rejectionReason: rejection?.outcome === "rejected" ? rejection.reason : null,
     outcome, authority: "read-only", owner: "Fc04InteractionReadout"
