@@ -1,6 +1,6 @@
 # FC04-V1 — Reconciliation with Codex FC04-A
 
-**Codex audit:** `e47a6fcdaff9c70da5b7a02e8df9af0429675c79`  
+**Codex audit:** `e47a6fcdaff9c70da5b7a02e8df9af0429675c79`
 **Copilot baseline:** `a87895a60217bc83433b60f0d3cef5d567088fd3`
 
 ## Agreements
