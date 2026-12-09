@@ -364,23 +364,23 @@
       "bridgeRecordsVerified": 5
     }
   },
-    "functionalConvergence03I2Q1": {
-      "id": "FC03-I2-Q1",
-      "candidateBranch": "candidate/fc03-i2",
-      "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
-      "qualificationBranch": "docs/fc03-i2-q1",
-      "qualificationCommit": "f533ba34fd626124a8f4215102631c7c57feb383",
-      "status": "Director review; ordinary Surface-to-Silt and Hub return unqualified; no human run",
-      "ordinaryBrowserStartup": "PASS",
-      "shiftTSavedFiles": "PASS: surface and two separate mounted Silt fixtures",
-      "focusedTests": "8/8",
-      "runtimeChanged": false,
-      "humanTestingStarted": false,
-      "productionMerged": false,
-      "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/DIRECTOR-REPORT.md",
-      "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/PLAYTEST-SHEET.md",
-      "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/QUALIFICATION-EVIDENCE.json"
-    },
+  "functionalConvergence03I2Q1": {
+    "id": "FC03-I2-Q1",
+    "candidateBranch": "candidate/fc03-i2",
+    "candidateCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "qualificationBranch": "docs/fc03-i2-q1",
+    "qualificationCommit": "f533ba34fd626124a8f4215102631c7c57feb383",
+    "status": "Director review; ordinary Surface-to-Silt and Hub return unqualified; no human run",
+    "ordinaryBrowserStartup": "PASS",
+    "shiftTSavedFiles": "PASS: surface and two separate mounted Silt fixtures",
+    "focusedTests": "8/8",
+    "runtimeChanged": false,
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/DIRECTOR-REPORT.md",
+    "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/PLAYTEST-SHEET.md",
+    "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/QUALIFICATION-EVIDENCE.json"
+  },
   "functionalConvergence04Audit": {
     "id": "FC04-A",
     "foundationBranch": "candidate/fc03-i2",
@@ -469,8 +469,8 @@
     "id": "FC04-B",
     "foundation": "a87895a60217bc83433b60f0d3cef5d567088fd3",
     "branch": "candidate/fc04-b",
-    "commit": "40c6452f811dd8a2253eebdf8058e202b1e70978",
-    "interface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/40c6452f811dd8a2253eebdf8058e202b1e70978/docs/planning/fc04-b/INTERFACE.md",
+    "commit": "25418de454bb6479da30b63d93a4ead37903d6d5",
+    "interface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/25418de454bb6479da30b63d93a4ead37903d6d5/docs/planning/fc04-b/INTERFACE.md",
     "ownerBoundary": {
       "codex": "Input, selection, aim, physical authority, shared contract and engineering qualification",
       "copilot": "Menu/HUD/visuals, five-act presentation and Act V primitive expression"
@@ -485,6 +485,8 @@
     "humanAccepted": false,
     "productionMerged": false,
     "wave16Opened": false,
-    "status": "RC1 coordination contract; engineering implementation in progress"
+    "status": "Isolated engineering candidate; consult report for connected-runtime gaps and FC04-I disposition",
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/25418de454bb6479da30b63d93a4ead37903d6d5/docs/planning/fc04-b/DIRECTOR-REPORT.md",
+    "earlyInterface": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/40c6452f811dd8a2253eebdf8058e202b1e70978/docs/planning/fc04-b/INTERFACE.md"
   }
 }
