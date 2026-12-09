@@ -2,6 +2,7 @@
   "schema": "blob.fc04-v1.source-index.v1",
   "status": "read_only_audit",
   "baseline": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "codexAuditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
   "actV": {
     "ar05Branch": "docs/ar05-act-v-amendments-v0.1",
     "ar05Commit": "5d570f57d679790fd245ebfec5d351f7b372f724",

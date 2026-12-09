@@ -48,6 +48,25 @@ Preserve IN05, IN06, M01 and the V19 gate. Keep native persistent attachment,
 generalized fracture, production calibrated energy and native closure outside
 the planning proposal unless separately authorized. Wave 16 remains unopened.
 
+## Reconciliation with Codex FC04-A
+
+Codex audit `e47a6fcdaff9c70da5b7a02e8df9af0429675c79` confirms:
+
+- directed launch mechanics exist, but held-material aim is indirect because it
+  follows base camera forward state rather than a separate aim context;
+- canonical attention, explicit lock, grain candidate and custody are separate;
+- Stabilize+A and related handoffs can make lock/custody meaning ambiguous;
+- presentation overlaps lock, grip, gyro, Pulse, Flow, pressure, impact and
+  labels at the moment of commitment;
+- FC03-I2 failed human interaction acceptance;
+- no Act V executable runtime was found;
+- each agent's ownership and interface boundary must be reconciled before
+  implementation.
+
+This Copilot report agrees with those constraints. It proposes no new remap,
+schema, runtime owner or gameplay tolerance change. The proposed explicit aim
+phase and sequential charge/commit are Director decisions, not existing facts.
+
 ## Five-act interpretation
 
 The registered crosswalk defines the five acts, but only some are implemented
