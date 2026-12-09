@@ -1,0 +1,22 @@
+{
+  "schema": "blob.fc04-c.changed-files.v1",
+  "candidateBranch": "docs/fc04-c-candidate",
+  "foundationCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "scope": "documentation_visual_lock_references_only",
+  "runtimeModified": false,
+  "gameplayModified": false,
+  "humanTestStarted": false,
+  "paths": [
+    "docs/planning/fc04-c/DIRECTOR-REPORT.md",
+    "docs/planning/fc04-c/UNIVERSAL-HUD.md",
+    "docs/planning/fc04-c/DPAD-MENU.md",
+    "docs/planning/fc04-c/CONTROLLER-HUD-CORRESPONDENCE.md",
+    "docs/planning/fc04-c/FIVE-ACT-VISUAL-MATRIX.md",
+    "docs/planning/fc04-c/INTERACTION-VISUAL-GRAMMAR.md",
+    "docs/planning/fc04-c/VISUAL-KEEP-REPLACE-REGISTER.md",
+    "docs/planning/fc04-c/FC04-C-TEST-PLAN.md",
+    "docs/planning/fc04-c/SOURCE-INDEX.json",
+    "docs/planning/fc04-c/CHANGED-FILES.json",
+    "docs/planning/fc04-c/ACT-I-ACT-V-COMPARISON.svg"
+  ]
+}

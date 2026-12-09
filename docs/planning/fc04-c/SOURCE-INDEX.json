@@ -1,0 +1,29 @@
+{
+  "schema": "blob.fc04-c.source-index.v1",
+  "foundationCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "fc04ACommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+  "fc04V1Commit": "c0d76916c49281b8064f3ac76fe6ab18419b914a",
+  "source": {
+    "act5Amendment": "docs/ar05-act-v-amendments-v0.1",
+    "controllerMap": "src/input/ControlMap.js",
+    "inputSystem": "src/input/InputSystem.js",
+    "targeting": "src/targeting/TargetingSystem.js",
+    "hud": "src/ui/PlaytestHudSystem.js",
+    "status": "src/ui/StatusPageSystem.js",
+    "quickLook": "src/ui/QuickLookInspectorSystem.js",
+    "contextLabels": "src/ui/ContextualWorldLabels.js",
+    "hierarchyCompression": "src/presentation/VisualHierarchyCompressionSystem.js",
+    "verbPresentation": "src/player/CoreVerbPhysicalizationSystem.js",
+    "silt": "src/routes/SiltPressureRouteSystem.js",
+    "vascular": "src/routes/VascularRhythmRouteSystem.js",
+    "grave": "src/routes/GraveMemoryRouteSystem.js"
+  },
+  "protected": {
+    "IN05": "protected",
+    "IN06": "isolated",
+    "M01": "unqualified",
+    "V19": "gated",
+    "Wave16": "unopened"
+  },
+  "scope": "documentation_and_reference_compositions_only"
+}
