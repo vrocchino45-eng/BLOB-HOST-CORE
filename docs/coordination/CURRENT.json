@@ -380,5 +380,43 @@
       "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/DIRECTOR-REPORT.md",
       "playtestSheet": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/PLAYTEST-SHEET.md",
       "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/f533ba34fd626124a8f4215102631c7c57feb383/docs/planning/fc03-i2-q1/QUALIFICATION-EVIDENCE.json"
+    },
+  "functionalConvergence04Audit": {
+    "id": "FC04-A",
+    "foundationBranch": "candidate/fc03-i2",
+    "foundationCommit": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+    "auditBranch": "docs/fc04-a",
+    "auditCommit": "e47a6fcdaff9c70da5b7a02e8df9af0429675c79",
+    "humanAcceptance": "FC03-I2 failed interaction acceptance per Director",
+    "engineering": "27/27 focused pass; production full suite carried from FC03-I2",
+    "scope": "Read-only shared audit, five-act development spaces, controller proposal, HUD contract and visual references",
+    "sharedInterfaceCoordination": {
+      "codex": "Universal engineering, input arbitration, targeting and aiming, functional contracts",
+      "copilot": "Five-act visual spaces, HUD and sensory correspondence, Act V primitive expression",
+      "decision": "Director reconciliation required; no accepted remap, schema or runtime scope",
+      "controllerProposal": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/UNIVERSAL-CONTROLLER.md",
+      "hudInterfaceProposal": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/SHARED-HUD-INTERFACE.md",
+      "fiveActRoadmap": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/FIVE-ACT-DEVELOPMENT.md"
+    },
+    "releaseStatus": "Awaiting Director review; no implementation work order issued",
+    "parallelPackages": [
+      "Universal functional convergence",
+      "Act V primitive playable expression",
+      "Act I organic sensory convergence"
+    ],
+    "wave16Opened": false,
+    "runtimeChanged": false,
+    "documents": {
+      "DIRECTOR-REPORT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/DIRECTOR-REPORT.md",
+      "INTERACTION-OWNERSHIP.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/INTERACTION-OWNERSHIP.md",
+      "VISUAL-CONFLICT-REGISTER.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/VISUAL-CONFLICT-REGISTER.md",
+      "SCREEN-COMPOSITIONS.svg": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/SCREEN-COMPOSITIONS.svg",
+      "ACT-I-ACT-V-ARCHITECTURE.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/ACT-I-ACT-V-ARCHITECTURE.md",
+      "ACT-V-COMPOSITION.svg": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/ACT-V-COMPOSITION.svg",
+      "FC04-B-PROPOSAL.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/FC04-B-PROPOSAL.md",
+      "FIVE-ACT-DEVELOPMENT.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/FIVE-ACT-DEVELOPMENT.md",
+      "UNIVERSAL-CONTROLLER.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/UNIVERSAL-CONTROLLER.md",
+      "SHARED-HUD-INTERFACE.md": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e47a6fcdaff9c70da5b7a02e8df9af0429675c79/docs/planning/fc04-a/SHARED-HUD-INTERFACE.md"
     }
+  }
 }
