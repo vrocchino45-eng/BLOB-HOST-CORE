@@ -1,0 +1,25 @@
+{
+  "schema": "blob.fc04-v1.changed-files.v1",
+  "candidateBranch": "docs/fc04-v1-candidate",
+  "sourceBaseline": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "scope": "documentation_and_planning_only",
+  "gameplayModified": false,
+  "productionMerge": false,
+  "historicalDelete": false,
+  "paths": [
+    "docs/planning/fc04-v1/DIRECTOR-REPORT.md",
+    "docs/planning/fc04-v1/ACT-V-INVENTORY.md",
+    "docs/planning/fc04-v1/FIVE-ACT-MATRIX.md",
+    "docs/planning/fc04-v1/UNIVERSAL-CONTROLLER-SPEC.md",
+    "docs/planning/fc04-v1/UNIVERSAL-HUD-SPEC.md",
+    "docs/planning/fc04-v1/ENGINEERING-VISUAL-MATRIX.md",
+    "docs/planning/fc04-v1/OWNERSHIP-CONTRACTS.md",
+    "docs/planning/fc04-v1/PARALLEL-ROADMAP.md",
+    "docs/planning/fc04-v1/VISUAL-KEEP-DELETE-REGISTER.md",
+    "docs/planning/fc04-v1/FULL-SCREEN-COMPOSITIONS.svg",
+    "docs/planning/fc04-v1/SHARED-INTERFACE-CONTRACT.json",
+    "docs/planning/fc04-v1/SOURCE-INDEX.json",
+    "docs/planning/fc04-v1/CODEX-COPILOT-COORDINATION.md",
+    "docs/planning/fc04-v1/CHANGED-FILES.json"
+  ]
+}

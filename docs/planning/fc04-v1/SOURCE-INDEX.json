@@ -1,0 +1,57 @@
+{
+  "schema": "blob.fc04-v1.source-index.v1",
+  "status": "read_only_audit",
+  "baseline": "a87895a60217bc83433b60f0d3cef5d567088fd3",
+  "actV": {
+    "ar05Branch": "docs/ar05-act-v-amendments-v0.1",
+    "ar05Commit": "5d570f57d679790fd245ebfec5d351f7b372f724",
+    "designKnowledgeWitnesses": [
+      "V04-W08",
+      "V04-W09",
+      "V04-W04",
+      "V04-W10"
+    ],
+    "confirmedRuntimeImplementation": false
+  },
+  "source": {
+    "fiveActCrosswalk": "E:/BLOB-DESIGN-KNOWLEDGE/09-Regions-and-Acts/INDEX.md",
+    "visualGrammar": "E:/BLOB-DESIGN-KNOWLEDGE/07-Visual-Audio-Grammar/INDEX.md",
+    "actVWitness": "E:/BLOB-DESIGN-KNOWLEDGE/01-Original-Transcripts/V04-VERIFIED-WITNESSES.md",
+    "controllerBindings": "src/input/ControlMap.js",
+    "inputArbitration": "src/input/InputSystem.js",
+    "targeting": "src/targeting/TargetingSystem.js",
+    "verbPresentation": "src/player/CoreVerbPhysicalizationSystem.js",
+    "hierarchyCompression": "src/presentation/VisualHierarchyCompressionSystem.js",
+    "hierarchyContract": "public/data/build/hc030b1VisualHierarchyCompressionContract.json",
+    "surfaceWake": "src/opening/SurfaceWakeGameplaySystem.js",
+    "silt": "src/routes/SiltPressureRouteSystem.js",
+    "vascular": "src/routes/VascularRhythmRouteSystem.js",
+    "graveMemory": "src/routes/GraveMemoryRouteSystem.js",
+    "graveResonance": "src/routes/GraveResonanceGameplaySystem.js",
+    "coreEmbodiment": "src/player/CoreEmbodimentSystem.js",
+    "coreGrowth": "src/player/CoreGrowthSystem.js",
+    "act1RouteContract": "public/data/routes/act1RouteContracts_HC010G.json",
+    "act1RuntimeProfile": "public/data/runtime/act1RuntimeProfile_HC016M.json",
+    "visualLanguages": "public/data/visual/firstSliceVisualLanguages_HC006I.json",
+    "debugHiddenHud": "public/data/ui/debugHiddenPlaytestMode_HC003L.json",
+    "openingPromptLock": "public/data/ui/openingObjectivePromptLock_HC003K.json"
+  },
+  "unresolved": [
+    "Exact Act V mechanics",
+    "Original Act V Hub topology",
+    "Exact Act II/III/IV boundaries",
+    "Generational signature and lineage",
+    "Companion continuity across Act V doors",
+    "Native persistent Act V attachment",
+    "Calibrated Act V energy",
+    "Ordinary Act V death recovery",
+    "No-infinite-simulation disposition"
+  ],
+  "protectedGates": {
+    "IN05": "protected",
+    "IN06": "isolated",
+    "M01": "unqualified",
+    "V19": "gated",
+    "Wave16": "unopened"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "blob.fc04-v1.shared-interface.v1",
+  "status": "proposal_only",
+  "gameplayModified": false,
+  "sharedReadOnlyFields": [
+    "movement",
+    "camera",
+    "targetCandidate",
+    "targetLock",
+    "custody",
+    "seat",
+    "inventory",
+    "verb",
+    "chargeProgress",
+    "chargeValid",
+    "launchAuthorized",
+    "intendedDirection",
+    "actualMotion",
+    "contact",
+    "resistance",
+    "impactReceipt",
+    "stability",
+    "coreCondition",
+    "operationalReserve",
+    "hostCondition",
+    "regionalCondition",
+    "contextAction",
+    "traceGap"
+  ],
+  "presentationRules": [
+    "No visual or HUD owner invents success.",
+    "No Act V owner invents custody or conservation.",
+    "Intended direction is never exposed as actual trajectory.",
+    "Charge progress is distinct from launch authorization.",
+    "One primary target response and one deduplicated event observer.",
+    "Diagnostics are optional and hidden by default."
+  ],
+  "ownership": {
+    "codex": [
+      "controller architecture",
+      "targeting",
+      "aim",
+      "input arbitration",
+      "universal engineering contracts",
+      "authority and receipt rules"
+    ],
+    "copilot": [
+      "five-act visual architecture",
+      "Act V primitive expression",
+      "world-space presentation",
+      "HUD hierarchy",
+      "sensory presentation",
+      "engineering-to-visual correspondence"
+    ]
+  },
+  "protectedGates": {
+    "IN05": "protected",
+    "IN06": "isolated",
+    "M01": "unqualified",
+    "V19": "gated",
+    "Wave16": "unopened"
+  }
+}
