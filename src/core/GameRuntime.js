@@ -2022,6 +2022,7 @@ export class GameRuntime {
 
   createGameplaySystems() {
     this.inputSystem = new InputSystem({
+      universalInteraction: true,
       flowExperiment: this.flowExperiment,
       nearWorldExperiment: Boolean(this.nearWorldFraming)
     });
@@ -2311,6 +2312,7 @@ export class GameRuntime {
       playerRoot: this.playerCore,
       chemObjectSystem: this.chemObjectSystem,
       frameState: this.frameState,
+      readMaterialCandidates: frameState => this.siltPressureRouteSystem?.readInteractionCandidates(frameState) ?? [],
       readSiltFlowCandidate: this.flowExperiment ? frameState => this.siltPressureRouteSystem?.territoryExpansion
         ?.readFlowCandidate(frameState, this.playerCore.position) : null
     });

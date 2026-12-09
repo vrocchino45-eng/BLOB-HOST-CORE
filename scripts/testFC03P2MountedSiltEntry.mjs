@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import { Vector3 } from 'three';
 import { GameRuntime } from '../src/core/GameRuntime.js';
 import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
+import { StatusPageSystem } from '../src/ui/StatusPageSystem.js';
 
 // This is an authored Silt-entry rig. A Surface-to-Silt browser replay is a separate gate.
 const SILT = 'CELL_SILT_PRESSURE_ROUTE_001';
@@ -34,7 +35,11 @@ let definitions = replaceOnce(parts[0],
   "import { GameRuntime } from '../src/core/GameRuntime.js';\n"
   + "import { Act1RouteContractSystem } from '../src/routes/Act1RouteContractSystem.js';");
 definitions = replaceOnce(definitions, 'padMode = false, flowExperiment = false',
-  'padMode = false, flowExperiment = false, routeMount');
+   'padMode = false, flowExperiment = false, routeMount, universalInteraction = false');
+definitions = replaceOnce(definitions, 'new InputSystem({ flowExperiment })',
+  'new InputSystem({ flowExperiment, nearWorldExperiment: universalInteraction, universalInteraction })');
+definitions = replaceOnce(definitions, 'readSiltFlowCandidate: flowExperiment',
+  'readMaterialCandidates: state => route.readInteractionCandidates(state), readSiltFlowCandidate: flowExperiment');
 definitions = replaceOnce(definitions, "['siltPressureRouteSystem', 'targetingSystem']",
   "[...routeMount.membership, 'targetingSystem']");
 definitions = replaceOnce(definitions, 'siltPressureRouteSystem: route,',
@@ -43,6 +48,9 @@ definitions = replaceOnce(definitions, 'siltPressureRouteSystem: route,',
 definitions = replaceOnce(definitions, 'return { frame, route, targeting, radial, ledger, playerRoot, camera, step,',
   'return { frame, route, targeting, radial, ledger, playerRoot, camera, step, registry,\n'
   + '    nativeAxes(x, y, rx, ry) { pad.axes = [x, y, rx, ry]; },\n'
+  + '    button(index, down) { setButton(index, "", down); },\n'
+  + '    select(down) { setButton(4, "KeyU", down); },\n'
+  + '    aimMode(down) { setButton(5, "KeyH", down); },\n'
   + '    vertical(d) { setButton(12, "ArrowUp", d > 0); setButton(13, "ArrowDown", d < 0); },');
 const hook = registerHooks({ load(url, ctx, next) {
   return url === source.href ? { format: 'module', shortCircuit: true,
@@ -70,7 +78,7 @@ test('from-entry replay rejects missing registration, mount membership and wrong
   assert.throws(() => requireMounted(schedule, membership, 'CELL_SIGNAL_CHORUS_NERVE_001'), /not the authored Silt cell/);
 });
 
-function driver(game) {
+function driver(game, universalInteraction = false) {
   const { playerRoot, camera } = game;
   const advance = () => game.step(dt);
   function steer(target, travel) {
@@ -87,7 +95,7 @@ function driver(game) {
       clamp(yaw * 1.9, 0.72), clamp(pitch * 1.7, 0.72));
     const vertical = travel && Math.abs(delta.y) > travelReach / 2
       ? Math.sign(delta.y - direction.dot(heading) * heading.y * delta.length()) : 0;
-    game.vertical(vertical);
+    if (!universalInteraction) game.vertical(vertical);
   }
   function neutral() {
     game.nativeAxes(0, 0, 0, 0);
@@ -117,8 +125,15 @@ function driver(game) {
   return { advance, steer, approach, neutral };
 }
 
-test('authored Silt entry consumes route bounds and replays native acquisition, manipulation and retrieval without pose writes', t => {
-  const game = rig.makeGame(t, { padMode: true, flowExperiment: true, routeMount: { membership, contract } });
+test('authored Silt entry consumes route bounds and replays native acquisition, manipulation and retrieval without pose writes',
+  t => runEntryReplay(t, false));
+
+test('FC04 standard pad reaches and retrieves native Silt material with independent aim and X release',
+  t => runEntryReplay(t, true));
+
+function runEntryReplay(t, universalInteraction) {
+  const game = rig.makeGame(t, { padMode: true, flowExperiment: true,
+    routeMount: { membership, contract }, universalInteraction });
   const { playerRoot, camera, route, frame, registry } = game;
   const runtime = new GameRuntime({ appRoot: null, buildId: 'fc03-p2-entry-fixture' });
   runtime.frameState = frame;
@@ -131,7 +146,7 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
   registry.register('testNativeCamera', { update(seconds) { runtime.updateCamera(seconds); } });
   requireMounted(registry.updateOrder, frame.firstSliceRuntimeMount.activeSystemIds, frame.activeCellId);
 
-  const tracking = driver(game);
+  const tracking = driver(game, universalInteraction);
   const { advance, steer, approach, neutral } = tracking;
   advance();
   const bounds = frame.playerKinematics.movementBoundary;
@@ -143,7 +158,8 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
   const initialReceipts = rig.receipts(game);
   const trace = [];
   const ribWorld = () => route.ribGroups[0].getWorldPosition(new Vector3());
-  assert.equal(approach('first-rib', ribWorld, travelReach, trace), true, JSON.stringify(trace));
+  const approachReach = universalInteraction ? 0.60 : travelReach;
+  assert.equal(approach('first-rib', ribWorld, approachReach, trace), true, JSON.stringify(trace));
 
   const tap = button => {
     game[button](true); advance(); game[button](false); advance();
@@ -157,10 +173,10 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
   const toWorld = point => () => route.root.localToWorld(new Vector3(...point));
   for (const point of [[0.95, -0.68, -5.15], [-1.35, -1.02, -7.95], [1.55, -0.62, -10.85]]) {
     if (blocker) break;
-    if (!approach('appetite-route-point', toWorld(point), travelReach, trace)) blocker = 'authored-appetite-approach';
+    if (!approach('appetite-route-point', toWorld(point), approachReach, trace)) blocker = 'authored-appetite-approach';
   }
   const packetWorld = () => route.safePacket.getWorldPosition(new Vector3());
-  if (!blocker && !approach('porous-packet', packetWorld, travelReach, trace)) blocker = 'porous-packet-range';
+  if (!blocker && !approach('porous-packet', packetWorld, approachReach, trace)) blocker = 'porous-packet-range';
   if (!blocker) {
     game.absorb(1);
     for (let i = 0; i < 120 && !route.safeMatterAbsorbed; i++) {
@@ -186,7 +202,10 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
       for (let i = 0; i < 64 && !route.siltGrip.heldId; i++) {
         steer(grainWorld(), false);
         advance();
-        if (frame.siltMaterialAim.candidateId === unit.id) tap('interact');
+        if (universalInteraction) {
+          if (frame.targeting.interactionSelection?.candidateId === unit.id) tap('select');
+          if (frame.targeting.interactionSelection?.selectedId === unit.id) tap('interact');
+        } else if (frame.siltMaterialAim.candidateId === unit.id) tap('interact');
       }
       neutral();
       return interaction().selection.held;
@@ -218,13 +237,39 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
       const held = new Vector3().fromArray(route.siltGrip.position);
       const native = route.copyNativeGrainPosition(unit, grainIndex, new Vector3());
       const away = route.root.localToWorld(held).sub(route.root.localToWorld(native)).normalize();
-      game.pulse(true);
       for (let i = 0; i < 64; i++) {
         steer(playerRoot.position.clone().add(away), false);
+        if (!universalInteraction) game.pulse(true);
         advance();
       }
+      if (universalInteraction) {
+        neutral();
+        for (let i = 0; i < 16; i++) advance();
+        const cameraBeforeAim = camera.getWorldDirection(new Vector3());
+        game.aimMode(true);
+        game.nativeAxes(0, 0, 0.55, -0.25);
+        for (let i = 0; i < 9; i++) advance();
+        neutral();
+        advance();
+        const latched = frame.targeting.interactionAim.direction;
+        assert.ok(camera.getWorldDirection(new Vector3()).distanceTo(cameraBeforeAim) < 0.008);
+        assert.ok(new Vector3().fromArray(latched).distanceTo(cameraBeforeAim) > 0.07);
+        game.aimMode(false);
+        advance();
+        assert.deepEqual(frame.targeting.interactionAim.direction, latched);
+        assert.deepEqual(interaction().selection.held, acquired);
+        const pulseSequence = frame.input.pulseSequence;
+        tap('pulse');
+        assert.equal(frame.input.pulseSequence, pulseSequence, 'short aimed X did not fall through to Pulse');
+        assert.equal(interaction().selection.held.unitId, unit.id);
+        assert.equal(route.siltGrip.heldId, unit.id, 'undercharge did not drop or launch');
+        game.pulse(true);
+        for (let i = 0; i < 64; i++) advance();
+        assert.equal(frame.input.pulseHeld, false, 'aim charge has no ordinary Pulse hold');
+        assert.equal(frame.input.pulseSequence, pulseSequence);
+      }
       const intent = interaction().intent;
-      if (intent.launchReady) tap('interact');
+      if (!universalInteraction && intent.launchReady) tap('interact');
       game.pulse(false);
       neutral();
       const samples = [];
@@ -248,6 +293,32 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
           && approach('released-grain-retrieval', grainWorld, gripSetupReach, trace)) {
         manipulation.retrieved = acquire();
       } else blocker = 'native-directed-release';
+      if (universalInteraction && manipulation.retrieved) {
+        const commitment = frame.siltPressureRoute.materialLaunch.lastCommitment;
+        assert.equal(commitment.unitId, acquired.unitId);
+        assert.equal(commitment.actualRecipientId, null, 'free-space launch makes no impact assertion');
+        assert.equal(frame.siltPressureRoute.materialInteraction.receipts.decisions.filter(decision =>
+          decision.launch?.chargeSequence === commitment.chargeSequence).length, 1);
+        game.aimMode(true);
+        advance();
+        game.pulse(true);
+        for (let i = 0; i < 64; i++) advance();
+        game.button(1, true);
+        advance();
+        game.button(1, false);
+        game.pulse(false);
+        advance();
+        assert.equal(frame.input.pulsePressed, false);
+        assert.equal(frame.targeting.interactionAim, undefined, 'held shoulder cannot undo B cancellation');
+        assert.equal(frame.siltPressureRoute.materialLaunch.lastCommitment.chargeSequence, commitment.chargeSequence);
+        assert.equal(route.siltGrip.heldId, acquired.unitId);
+        manipulation.rejectedWhileAiming = ['undercharge', 'cancel_with_shoulder_and_x_held'];
+        manipulation.acceptedReleaseDirection = commitment.releaseDirection;
+        manipulation.acceptedReleaseVelocity = commitment.releaseVelocity;
+        manipulation.advertisedImpactRecipient = commitment.actualRecipientId;
+        game.aimMode(false);
+        advance();
+      }
       if (!blocker && !manipulation.retrieved) blocker = 'native-retrieval';
     }
   }
@@ -290,4 +361,81 @@ test('authored Silt entry consumes route bounds and replays native acquisition, 
     ['silt_material_disturbance_observed', acquired.unitId, 'observed_only', 'SiltPressureRouteSystem', null,
       false, false, false]
   );
+}
+
+test('FC04 standard pad uses camera pitch for flight and reserves D-pad without sending world verbs', t => {
+  const game = rig.makeGame(t, { padMode: true, routeMount: { membership, contract }, universalInteraction: true });
+  const { frame, playerRoot, camera, registry } = game;
+  const surface = 'CELL_MEMBRANE_NURSERY_001';
+  frame.activeCellId = surface;
+  frame.firstSliceRuntimeMount = { activeRuntimeCellId: surface, mountSequence: 2, activeSystemIds: [] };
+  const status = new StatusPageSystem({ appRoot: {}, frameState: frame });
+  status.init = () => status.publish(frame);
+  registry.register('statusPage', status);
+  const movement = new PlayerMovementController({ playerRoot, camera, frameState: frame, localCellRecipe: cellRecipe });
+  camera.position.set(0, 0, 0);
+  camera.lookAt(0, 2, -2);
+  camera.updateMatrixWorld(true);
+  game.nativeAxes(0, -0.8, 0, 0);
+  game.step();
+  movement.buildCameraRelativeIntent(frame.input, 1);
+  const forward = movement.intent.clone();
+  assert.ok(forward.y > 0 && forward.z < 0);
+  game.nativeAxes(0, 0.8, 0, 0);
+  game.step();
+  movement.buildCameraRelativeIntent(frame.input, 1);
+  assert.ok(movement.intent.clone().add(forward).length() < 1e-9);
+  game.nativeAxes(0, 0, 0.8, -0.6);
+  game.step();
+  movement.buildCameraRelativeIntent(frame.input, 1);
+  assert.equal(movement.intent.lengthSq(), 0);
+  assert.ok(frame.input.cameraLookX > 0);
+  game.nativeAxes(0, 0, 0, 0);
+  game.button(4, true);
+  game.step();
+  assert.equal(frame.input.moveY, 0);
+  game.button(4, false);
+  game.button(5, true);
+  game.step();
+  assert.equal(frame.input.moveY, 0);
+  game.button(5, false);
+  game.button(12, true);
+  game.pulse(true);
+  game.interact(true);
+  game.step();
+  assert.equal(frame.input.interactionControl.menuEntry, 'host');
+  assert.equal(frame.input.statusPageTogglePressed, true);
+  assert.equal(frame.input.moveY, 0);
+  assert.equal(frame.input.pulseHeld, false);
+  assert.equal(frame.input.interactPressed, false);
+  assert.equal(frame.statusPage.open, true);
+  const initialTab = frame.statusPage.activeTabIndex;
+  game.button(12, false);
+  game.button(15, true);
+  game.step();
+  assert.equal(frame.statusPage.activeTabIndex, initialTab + 1);
+  game.button(15, false);
+  game.button(1, true);
+  game.step();
+  assert.equal(frame.input.statusPageTogglePressed, true);
+  assert.equal(frame.input.cancelPressed, false);
+  assert.equal(frame.statusPage.open, false);
+  game.button(1, false);
+  game.interact(false);
+  game.pulse(false);
+  game.step();
+  assert.equal(frame.input.pulsePressed, false, 'menu-held X release was discarded');
+  assert.equal(frame.input.interactPressed, false);
+  game.step();
+  game.button(14, true);
+  game.step();
+  assert.equal(frame.input.interactionControl.menuEntry, 'view');
+  assert.equal(frame.statusPage.open, true);
+  game.button(14, false);
+  const oldSequence = frame.input.nearWorldToggleSequence;
+  game.interact(true);
+  game.step();
+  assert.equal(frame.input.nearWorldToggleSequence, oldSequence + 1);
+  assert.equal(frame.statusPage.open, false);
+  assert.equal(frame.input.interactPressed, false);
 });

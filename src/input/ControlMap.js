@@ -143,6 +143,8 @@ export class ControlMap {
           : "none",
       statusTabPrevPressed: pressedEdge(4, statusTabPrev.down),
       statusTabNextPressed: pressedEdge(5, statusTabNext.down),
+      selectInteractionPressed: pressedEdge(4, statusTabPrev.down),
+      aimInteractionHeld: statusTabNext.down,
       menuUpPressed: pressedEdge(12, dpadUp.down),
       menuDownPressed: pressedEdge(13, dpadDown.down),
       menuLeftPressed: pressedEdge(14, dpadLeft.down),
@@ -168,12 +170,33 @@ export class ControlMap {
     };
   }
 
-  describe() {
+  describe(universalInteraction = false) {
+    const controller = { ...HOST_CORE_CONTROL_BINDINGS.controller };
+    const keyboard = { ...HOST_CORE_CONTROL_BINDINGS.keyboard };
+    if (universalInteraction) {
+      Object.assign(controller, {
+        move: "LS follows camera pitch in free flight",
+        verticalMove: "Camera pitch + LS",
+        selectInteraction: "LB",
+        aimInteraction: "RB + RS while holding material",
+        materialLaunch: "Hold and release X with latched aim and Stabilize",
+        menus: "D-pad",
+        statusTabs: "D-pad Left / Right, or LB / RB while open",
+        nearFar: "D-pad Left, then A"
+      });
+      Object.assign(keyboard, {
+        move: "WASD follows camera pitch in free flight",
+        verticalMove: "Camera pitch + WASD",
+        selectInteraction: "U",
+        aimInteraction: "H + I/J/K/L while holding material",
+        materialLaunch: "Hold and release X with latched aim and Stabilize"
+      });
+    }
     return {
       id: this.id,
       version: this.version,
-      controller: { ...HOST_CORE_CONTROL_BINDINGS.controller },
-      keyboard: { ...HOST_CORE_CONTROL_BINDINGS.keyboard },
+      controller,
+      keyboard,
       ownershipRule: "ControlMap maps physical input; region systems consume actions without remapping buttons."
     };
   }

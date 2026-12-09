@@ -3494,6 +3494,12 @@ export class SessionTelemetrySystem {
       developerTruth: {
         localChemistryContext: inspectLocalChemistryContext(this.frameState),
         siltMaterialInteraction: this.frameState.siltPressureRoute?.materialInteraction ?? null,
+        interactionControl: this.frameState.input?.interactionControl ? {
+          profile: this.frameState.input.interactionControl.profile,
+          context: this.frameState.input.interactionControl.context,
+          selection: this.frameState.targeting?.interactionSelection ?? null,
+          aim: this.frameState.targeting?.interactionAim ?? null
+        } : null,
         ...(this.frameState.coreFlow ? { siltFlow: {
           ...this.frameState.coreFlow,
           reserveSettlement: {

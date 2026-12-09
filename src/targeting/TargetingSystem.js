@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { sameInteractionGrip } from "../interaction/InteractionControl.js";
 import { inSiltFlowWorld, readFlowStep } from "../interaction/SiltFlowContract.js";
 
 const HUB_CELL_ID = "CELL_SIGNAL_CHORUS_NERVE_001";
@@ -13,7 +14,7 @@ const W2B3_STAGE_STRESS = Object.freeze({ coherent: 0.08, strained: 0.36, unstab
 const clamp01 = (value) => Math.max(0, Math.min(1, value));
 
 export class TargetingSystem {
-  constructor({ scene, camera, playerRoot, chemObjectSystem, frameState, readSiltFlowCandidate = null }) {
+  constructor({ scene, camera, playerRoot, chemObjectSystem, frameState, readSiltFlowCandidate = null, readMaterialCandidates = null }) {
     if (!scene) throw new Error("[TargetingSystem] scene is required.");
     if (!camera) throw new Error("[TargetingSystem] camera is required.");
     if (!playerRoot) throw new Error("[TargetingSystem] playerRoot is required.");
@@ -25,6 +26,15 @@ export class TargetingSystem {
     this.chemObjectSystem = chemObjectSystem;
     this.frameState = frameState;
     this.readSiltFlowCandidate = readSiltFlowCandidate;
+    this.readMaterialCandidates = readMaterialCandidates;
+    this.materialCandidate = null;
+    this.interactionSelectedId = null;
+    this.interactionSelectionSequence = 0;
+    this.interactionAimGrip = null;
+    this.interactionAimSequence = 0;
+    this.interactionAimDirection = new THREE.Vector3();
+    this.interactionAimTilt = new THREE.Vector3();
+    this.interactionWorldUp = new THREE.Vector3(0, 1, 0);
 
     // HC031M: attention owns the noun; verbs only modify the held relationship.
     // AVAILABLE -> CANDIDATE -> ENGAGED -> HELD -> RELEASED is aim-driven.
@@ -139,15 +149,24 @@ export class TargetingSystem {
 
     const intent = this.resolveRelationshipIntent(frameState.input);
     const safeDt = Math.max(0, dt ?? 0);
+    const control = frameState.input?.interactionControl;
     this.candidate = this.pickTarget(this.candidate);
-    this.updateExplicitAimLock(frameState);
-    this.updateAttention(safeDt, frameState, intent);
+    if (control) {
+      this.explicitLockId = "none";
+      this.publishAimLock(frameState, false);
+      if (!this.updateInteractionSelection(control, frameState)) this.updateAttention(safeDt, frameState, intent);
+    } else {
+      this.updateExplicitAimLock(frameState);
+      this.updateAttention(safeDt, frameState, intent);
+    }
     this.updateRelationship(safeDt, frameState, intent);
     this.target = this.relationshipTarget ?? this.attentionTarget ?? this.candidate;
 
     this.publishSelectedObject(frameState, this.relationshipTarget ?? this.attentionTarget);
     this.updateFrameState(frameState, intent);
-    if (frameState.input?.siltLaunchCharge && inSiltFlowWorld(frameState)) {
+    if (control) {
+      this.publishInteractionAim(frameState, control, safeDt);
+    } else if (frameState.input?.siltLaunchCharge && inSiltFlowWorld(frameState)) {
       const step = readFlowStep(frameState);
       if (step && this.camera) {
         this.camera.getWorldDirection(this.tmpCameraDirection);
@@ -188,6 +207,9 @@ export class TargetingSystem {
     this.target = null;
     this.availableBest = null;
     this.availableTargetCount = 0;
+    this.materialCandidate = null;
+    this.interactionSelectedId = null;
+    this.interactionAimGrip = null;
     this.attentionTarget = null;
     this.attentionTargetId = "none";
     this.attentionAge = 0;
@@ -214,6 +236,80 @@ export class TargetingSystem {
       frameState, this.resolveRelationshipIntent(frameState.input),
       { candidate: null, attentionTarget: null, relationshipTarget: null }
     );
+  }
+
+  updateInteractionSelection(control, frameState) {
+    if (control.selectPressed) {
+      const candidate = this.interactionCandidate();
+      if (candidate) {
+        this.interactionSelectedId = candidate.recipe.id;
+        this.interactionSelectionSequence += 1;
+      }
+    } else if (control.clearSelection) {
+      this.interactionSelectedId = null;
+      this.interactionSelectionSequence += 1;
+      this.releaseAttention("interaction_selection_canceled");
+      this.releaseRelationship("interaction_selection_canceled", frameState);
+      return true;
+    }
+
+    if (this.interactionSelectedId === null) return Boolean(control.held || control.suspended);
+    const selected = this.candidateSnapshotsById.get(this.interactionSelectedId);
+    if (!selected) {
+      if (this.attentionTarget) this.releaseAttention("interaction_selection_unavailable");
+    } else if (this.attentionTargetId !== this.interactionSelectedId) {
+      this.setAttentionTarget(selected, "interaction_selected");
+    } else {
+      this.attentionTarget = selected;
+      this.attentionAge += Math.max(0, frameState.runtimeSimulationSubstepSeconds ?? 0);
+    }
+    return true;
+  }
+
+  interactionCandidate() {
+    if (this.materialCandidate && (!this.candidate
+      || this.materialCandidate.aimOwnershipScore >= this.candidate.aimOwnershipScore)) return this.materialCandidate;
+    return this.candidate;
+  }
+
+  publishInteractionAim(frameState, control, dt) {
+    const selected = this.candidateSnapshotsById.get(this.interactionSelectedId);
+    const candidate = this.interactionCandidate();
+    frameState.targeting.interactionSelection = {
+      candidateId: candidate?.recipe.id ?? null, selectedId: this.interactionSelectedId,
+      available: Boolean(selected), material: selected?.material ?? null,
+      sequence: this.interactionSelectionSequence
+    };
+    if (!control.world || control.cancelAim || control.inputInterrupted || !control.held
+      || (this.interactionAimGrip && !sameInteractionGrip(this.interactionAimGrip, control.held))) {
+      this.interactionAimGrip = null;
+      return;
+    }
+    if (control.aimSteering) {
+      if (!this.interactionAimGrip) {
+        this.interactionAimGrip = control.held;
+        this.camera.getWorldDirection(this.interactionAimDirection).normalize();
+        this.interactionAimSequence += 1;
+      }
+      const direction = this.interactionAimDirection;
+      direction.applyAxisAngle(this.interactionWorldUp, -control.aimX * dt * 2.4);
+      this.interactionAimTilt.crossVectors(direction, this.interactionWorldUp);
+      if (this.interactionAimTilt.lengthSq() > 1e-8 && control.aimY !== 0) {
+        this.interactionAimTilt.normalize();
+        const elevation = Math.asin(THREE.MathUtils.clamp(direction.y, -1, 1));
+        const pitch = THREE.MathUtils.clamp(elevation - control.aimY * dt * 1.8, -1.48, 1.48) - elevation;
+        direction.applyAxisAngle(this.interactionAimTilt, pitch);
+      }
+      direction.normalize();
+    }
+    if (!this.interactionAimGrip) return;
+    const aim = {
+      ...control.held, sequence: this.interactionAimSequence, steering: control.aimSteering,
+      direction: this.interactionAimDirection.toArray(), space: 'world',
+      intendedTargetId: selected && !selected.material ? selected.recipe.id : null
+    };
+    frameState.targeting.interactionAim = aim;
+    if (frameState.input?.siltLaunchCharge) frameState.targeting.siltLaunchAim = aim;
   }
 
   publishSelectedObject(frameState, target) {
@@ -361,7 +457,7 @@ export class TargetingSystem {
     // relationship toward a clearly centered LOCAL noun. Macro Host bodies stay
     // observable but no longer steal working intent once the territory is local.
     if (intent.active) {
-      if (this.handleStabilizeSteeringRedirect(dt, frameState, intent)) {
+      if (!frameState.input?.interactionControl && this.handleStabilizeSteeringRedirect(dt, frameState, intent)) {
         this.attentionLossGraceRemaining = this.attentionReleaseGraceSeconds;
         return;
       }
@@ -594,6 +690,7 @@ export class TargetingSystem {
     this.candidateSnapshotsById.clear();
     this.availableBest = null;
     this.availableTargetCount = 0;
+    this.materialCandidate = null;
     if (this.frameState.activeCellId === HUB_CELL_ID) return null;
     if (focus.suppressTargeting) return null;
     const allowedCells = new Set(focus.allowedCells ?? []);
@@ -635,6 +732,11 @@ export class TargetingSystem {
       if (!candidate) continue;
       const snapshot = this.scoreCandidate(candidate, focus);
       this.candidateSnapshotsById.set(externalId, snapshot);
+      if (snapshot.material) {
+        if (snapshot.aimDot >= 0.90 && (!this.materialCandidate
+          || snapshot.aimOwnershipScore > this.materialCandidate.aimOwnershipScore)) this.materialCandidate = snapshot;
+        continue;
+      }
       this.availableTargetCount += 1;
       if (!this.availableBest || snapshot.score > this.availableBest.score) {
         this.availableBest = snapshot;
@@ -665,6 +767,9 @@ export class TargetingSystem {
     const candidates = [...world, ...entities];
     const flow = this.readSiltFlowCandidate?.(this.frameState);
     if (flow) candidates.push(flow);
+    if (this.frameState.input?.interactionControl) {
+      candidates.push(...(this.readMaterialCandidates?.(this.frameState) ?? []));
+    }
     return candidates;
   }
 
@@ -700,6 +805,7 @@ export class TargetingSystem {
     return {
       root: bestRoot,
       cellId: external.cellId ?? "none",
+      material: external.material ?? null,
       externalAttention: true,
       localEntityAttention: external.attentionScope === "local_entity",
       attentionScope: external.attentionScope ?? "macro_world",

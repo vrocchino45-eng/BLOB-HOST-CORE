@@ -1,3 +1,5 @@
+import { inSiltFlowWorld } from '../interaction/SiltFlowContract.js';
+import { sameInteractionGrip } from '../interaction/InteractionControl.js';
 import { siltPairIds } from '../contact/SiltPairMomentum.js';
 import * as THREE from "three";
 import { SiltReturnRoundTrip } from "./SiltReturnRoundTrip.js";
@@ -1451,6 +1453,34 @@ export class SiltPressureRouteSystem {
   // LS1D1D1: Silt candidates are chosen by camera direction, never nearest-first.
   // The world/region targeting authority remains unchanged; Silt publishes its own
   // explicit material target ID until shared Host target registration is ready.
+  eligibleGripCandidates() {
+    if (!this.livingCycle?.active) return [];
+
+    const eligible = new Set(["veins", "garden_transit", "settled"]);
+    const entries = [];
+    for (const [index, unit] of this.livingCycle.units.entries()) {
+      const body = this.livingMatterMeshes[index]?.body;
+      if (!eligible.has(unit.phase) || !body?.visible) continue;
+      const reach = body.position.distanceTo(this.localPlayer);
+      if (reach > this.siltGrip.range) continue;
+      // A fixed seat can only be extracted from inside the existing leash.
+      if (this.siltPlateSeat.isSeated(unit.id) && reach > this.siltGrip.maxOffset - 0.01) continue;
+      entries.push({ unit, body });
+    }
+    return entries;
+  }
+
+  readInteractionCandidates(frameState) {
+    if (!this.active || !inSiltFlowWorld(frameState)) return [];
+    this.localPlayer.copy(this.playerRoot.position).sub(this.entryAnchor);
+    return this.eligibleGripCandidates().map(({ unit, body }) => ({
+      id: unit.id, root: body, cellId: ROUTE_CELL_ID, label: "Silt grain",
+      material: { unitId: unit.id, generation: unit.generation },
+      attentionScope: "local_entity", targetKind: "material", source: "SiltPressureRouteSystem",
+      relationshipRange: this.siltGrip.range
+    }));
+  }
+
   updateSiltGrip(frameState, dt = 0) {
     const input = frameState.input ?? {};
     const inspection = frameState.inspectionCamera ?? frameState.tightInspectionCamera ?? {};
@@ -1462,14 +1492,15 @@ export class SiltPressureRouteSystem {
     this.heldContactPulseResistedFrame = 0;
     this.heldContactPulseAttemptedFrame = false;
     this.heldContactBracedPulseFrame = false;
-    const aiming = Boolean(input.stabilizeHeld && !coreWorkSuspended);
-    const acquisitionAttempted = aiming && Boolean(input.interactPressed)
+    const control = input.interactionControl;
+    const localInteract = control ? control.materialCommitPressed : input.interactPressed;
+    const aiming = Boolean(input.stabilizeHeld && !coreWorkSuspended && (!control || control.world));
+    const acquisitionAttempted = Boolean(localInteract && (!control ? aiming : control.world))
       && !input.siltLaunchCharge?.commitPressed && !this.siltGrip.heldId;
     this.materialAcquisition = { eligible: false, attempted: acquisitionAttempted,
       outcome: acquisitionAttempted ? 'rejected' : null,
       reason: coreWorkSuspended ? 'core-work' : !aiming ? 'stabilize-required' : 'material-inactive' };
     const units = this.livingCycle?.units ?? [];
-    const eligible = new Set(["veins", "garden_transit", "settled"]);
     if (!this.livingCycle?.active) {
       if (this.siltGrip.heldId) this.siltTrajectory.cancelHold(this.siltGrip.heldId);
       this.siltGrip.release();
@@ -1484,21 +1515,21 @@ export class SiltPressureRouteSystem {
     }
 
     let best = null;
-    if (aiming && this.camera) {
+    if (control) {
+      const selection = frameState.targeting?.interactionSelection;
+      const selected = control.world && selection?.available ? selection.material : null;
+      if (selected) {
+        const candidate = this.eligibleGripCandidates().find(({ unit }) =>
+          unit.id === selected.unitId && unit.generation === selected.generation);
+        if (candidate) best = { unit: candidate.unit, position: candidate.body.position.toArray(), dot: null };
+      }
+    } else if (aiming && this.camera) {
       this.camera.updateMatrixWorld();
       this.root.updateMatrixWorld();
       this.camera.getWorldPosition(this.siltAimCameraPosition);
       this.camera.getWorldDirection(this.siltAimCameraDirection);
-      for (let i = 0; i < units.length; i++) {
-        const unit = units[i];
-        const mesh = this.livingMatterMeshes[i];
-        if (!eligible.has(unit.phase) || !mesh?.body?.visible) continue;
-        const localPosition = mesh.body.position;
-        if (localPosition.distanceTo(this.localPlayer) > this.siltGrip.range) continue;
-        // Seated material must be physically within the original 1.6-unit
-        // leash before extraction. Don't acquire a remote fixed-site anchor.
-        if (this.siltPlateSeat.isSeated(unit.id) &&
-            localPosition.distanceTo(this.localPlayer) > this.siltGrip.maxOffset - 0.01) continue;
+      for (const { unit, body } of this.eligibleGripCandidates()) {
+        const localPosition = body.position;
         this.siltAimWorldPosition.copy(localPosition);
         this.root.localToWorld(this.siltAimWorldPosition);
         this.siltAimDirection.copy(this.siltAimWorldPosition).sub(this.siltAimCameraPosition);
@@ -1511,7 +1542,7 @@ export class SiltPressureRouteSystem {
     }
     this.siltAimCandidateId = best?.unit.id ?? null;
     this.materialAcquisition = { ...this.materialAcquisition,
-      eligible: Boolean(best && !this.siltGrip.heldId), unitId: best?.unit.id ?? null,
+      eligible: Boolean(best && aiming && !this.siltGrip.heldId), unitId: best?.unit.id ?? null,
       generation: best?.unit.generation ?? null,
       reason: this.siltGrip.heldId ? 'already-held'
         : !aiming ? this.materialAcquisition.reason : !best ? 'no-eligible-grain-in-aim-and-reach'
@@ -1522,7 +1553,7 @@ export class SiltPressureRouteSystem {
       const launched = launch?.ready && this.launchHeldGrain(frameState, held, launch);
       if (launched) {
         this.finishGripRelease(frameState);
-      } else if ((!launch && input.interactPressed) || !aiming) {
+      } else if ((!launch && localInteract && (!control || control.world)) || (!control && !aiming)) {
         // Intentional release of a proven imprint hands this specific grain
         // to the receiving site. RT withdrawal or an unpressed contact never seats.
         let seatingReceipt = null;
@@ -1570,7 +1601,7 @@ export class SiltPressureRouteSystem {
       this.heldMotionFeedbackKind = 'none';
       this.heldGripInitialRadius = null;
       this.siltAimLockedId = null;
-    } else if (aiming && input.interactPressed && !input.siltLaunchCharge?.commitPressed && best) {
+    } else if (aiming && localInteract && !input.siltLaunchCharge?.commitPressed && best) {
       const coreLocal = this.localPlayer.toArray();
       if (this.siltGrip.tryGrip({ unit: best.unit, unitPosition: best.position,
         corePosition: coreLocal, stabilizeHeld: true, aPressed: true })) {
@@ -1626,7 +1657,7 @@ export class SiltPressureRouteSystem {
       candidateId: this.siltAimCandidateId,
       lockedId: this.siltAimLockedId,
       heldId: this.siltGrip.heldId,
-      candidateAimDot: best ? Number(best.dot.toFixed(3)) : null,
+      candidateAimDot: Number.isFinite(best?.dot) ? Number(best.dot.toFixed(3)) : null,
       state: this.siltGrip.heldId ? "locked" : best ? "candidate" : aiming ? "open" : "hidden"
     };
   }
@@ -1637,14 +1668,14 @@ export class SiltPressureRouteSystem {
     const charge = input.siltLaunchCharge;
     const aim = frameState.targeting?.siltLaunchAim;
     const fresh = sample => step && sample && Object.keys(step).every(key => sample[key] === step[key]);
-    const aimFresh = Boolean(fresh(aim));
+    const aimFresh = Boolean(fresh(aim) && (!charge?.sequential || sameInteractionGrip(aim, charge)));
     const direction = aimFresh ? aim.direction : null;
     const aimValid = Array.isArray(direction) && direction.length === 3 && direction.every(Number.isFinite)
       && Math.abs(Math.hypot(...direction) - 1) <= 1e-6;
     const validCharge = Boolean(fresh(charge) && charge.unitId === held.id && charge.generation === held.generation
       && charge.sequence > (this.lastMaterialLaunch?.chargeSequence ?? 0) && Number.isSafeInteger(charge.sequence)
       && charge.validCharge === true && Number.isFinite(charge.charge01) && charge.charge01 >= 0 && charge.charge01 <= 1
-      && input.pulseHeld && !input.pulsePressed && !charge.rejectionReason);
+      && (input.pulseHeld || charge.sequential) && !input.pulsePressed && !charge.rejectionReason);
     const rejectionReason = siltFlowUnavailableReason(frameState)
       ?? (!input.stabilizeHeld ? 'stabilize_released' : null)
       ?? (input.guideFocusPressed || input.statusPageTogglePressed || input.cancelPressed ? 'context_interrupted' : null)
@@ -3090,9 +3121,10 @@ export class SiltPressureRouteSystem {
         schema: 'blob.silt.material-interaction.v1', active: Boolean(step), step,
         selection: step ? { aiming: Boolean(aim?.aiming), targeted: describe(aim?.candidateId),
           held: describe(this.siltGrip.heldId), heldPosition: this.siltGrip.position?.slice() ?? null,
+          positionSpace: 'route-local',
           acquisition: this.materialAcquisition ?? null } : null,
         intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
-          pulseHeld: Boolean(frameState.input?.pulseHeld), absorbHeld: Boolean(frameState.input?.absorbHeld),
+          pulseHeld: Boolean(frameState.input?.pulseHeld || (charge?.sequential && !charge.commitPressed && !charge.rejectionReason)), absorbHeld: Boolean(frameState.input?.absorbHeld),
           chargeProgress01: held && fresh(charge) && charge.unitId === held.id
             && charge.generation === held.generation && !charge.rejectionReason
             && Number.isFinite(charge.charge01) ? Math.max(0, Math.min(1, charge.charge01)) : null,
@@ -3341,6 +3373,11 @@ export class SiltPressureRouteSystem {
       archivedCompatibilitySystemsActivated: 0,
       mountCount: this.mountCount
     };
+    if (frameState.siltPressureRoute.materialInteraction.active) {
+      frameState.interactionMaterial = frameState.siltPressureRoute.materialInteraction;
+    } else if (frameState.interactionMaterial?.schema === 'blob.silt.material-interaction.v1') {
+      frameState.interactionMaterial = null;
+    }
   }
 
   setVisible(visible) {

@@ -1,11 +1,20 @@
+import { localChemistryTransitionReason } from '../chemistry/LocalChemistryContextSystem.js';
 import { ControlMap, HOST_CORE_CONTROL_MAP_ID } from "./ControlMap.js";
+import { readInteractionGrip, sameInteractionGrip } from "../interaction/InteractionControl.js";
 import { hasSiltFlowTarget, inSiltFlowWorld, readFlowStep, siltFlowUnavailableReason, SiltFlowTrigger } from "../interaction/SiltFlowContract.js";
-
 export class InputSystem {
-  constructor({ controlMap = new ControlMap(), flowExperiment = false, nearWorldExperiment = false } = {}) {
+  constructor({ controlMap = new ControlMap(), flowExperiment = false, nearWorldExperiment = false, universalInteraction = false } = {}) {
     this.controlMap = controlMap;
     this.siltFlowTrigger = flowExperiment ? new SiltFlowTrigger() : null;
     this.nearWorldExperiment = nearWorldExperiment;
+    this.universalInteraction = universalInteraction;
+    this.worldRearmPending = false;
+    this.menuFamily = null;
+    this.interactionCharge = null;
+    this.blockOrdinaryPulse = false;
+    this.previousControllerId = null;
+    this.aimRearmPending = false;
+    this.aimHadGrip = false;
     this.nearWorldToggleSequence = 0;
     this.keys = new Set();
     this.mouseButtons = new Set();
@@ -159,6 +168,12 @@ export class InputSystem {
       event.preventDefault();
     }
 
+    if (this.universalInteraction && event.code === "KeyU" && !event.repeat
+      && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      this.queued.selectInteraction = true;
+      event.preventDefault();
+    }
+
     if (event.code === "KeyE" && !event.repeat) {
       this.queued.interact = true;
       event.preventDefault();
@@ -291,13 +306,13 @@ export class InputSystem {
 
     const rawMoveX = this.clamp(keyboard.moveX + gamepad.moveX, -1, 1);
     const statusOpen = Boolean(frameState.statusPage?.open);
-    const gameplayBumperLift = statusOpen ? 0 : (gamepad.gameplayVerticalY ?? 0);
-    const rawMoveY = this.clamp(keyboard.moveY + gamepad.moveY + gameplayBumperLift, -1, 1);
+    const gameplayBumperLift = statusOpen || this.universalInteraction ? 0 : (gamepad.gameplayVerticalY ?? 0);
+    const rawMoveY = this.universalInteraction ? 0 : this.clamp(keyboard.moveY + gamepad.moveY + gameplayBumperLift, -1, 1);
     const rawMoveZ = this.clamp(keyboard.moveZ + gamepad.moveZ, -1, 1);
     const rawMoveLength = Math.hypot(rawMoveX, rawMoveY, rawMoveZ) || 1;
 
-    const cameraLookX = this.clamp(keyboard.cameraLookX + gamepad.cameraLookX, -1, 1);
-    const cameraLookY = this.clamp(keyboard.cameraLookY + gamepad.cameraLookY, -1, 1);
+    const lookX = this.clamp(keyboard.cameraLookX + gamepad.cameraLookX, -1, 1);
+    const lookY = this.clamp(keyboard.cameraLookY + gamepad.cameraLookY, -1, 1);
 
     // HC027J1: physical Pulse down-state is continuous; the gameplay Pulse event
     // is emitted on release so hold duration can become meaningful without remapping X.
@@ -340,12 +355,30 @@ export class InputSystem {
     // The route confirms consumption in its existing snapshot before the next input step.
     const consumedLaunch = !pulseStarted && this.siltLaunchHold !== null
       && frameState.siltPressureRoute?.materialLaunch?.lastCommitment?.chargeSequence === this.siltLaunchHold.sequence;
-    const rawPulsePressed = pulseReleased && !consumedLaunch;
+    const charged = this.pulseHoldSeconds >= effectivePulseChargeThresholdSeconds;
+    const controllerId = gamepad.connected ? `${this.activeGamepadIndex}:${gamepad.name}` : null;
     const rawInteractPressed = gamepad.interactPressed || keyboard.interactPressed;
     const priorInspection = frameState.inspectionCamera ?? frameState.tightInspectionCamera ?? {};
     const inspectionContext = Boolean(priorInspection.active);
     const coreWorkContext = Boolean(inspectionContext && priorInspection.coreWorkActive);
     const coreInspectionContext = Boolean(inspectionContext && !priorInspection.coreWorkActive);
+    const control = this.universalInteraction ? this.readInteractionControl(frameState, keyboard, gamepad, {
+      statusOpen, inspectionContext, rawInteractPressed, physicalPulseDown, lookX, lookY, controllerId
+    }) : null;
+    const suspended = Boolean(control?.suspended);
+    if (control) {
+      const selected = frameState.targeting?.interactionSelection;
+      control.materialCommitPressed = Boolean(control.world && !control.selectPressed && rawInteractPressed
+        && (control.held || (selected?.available && selected.material)));
+    }
+    if (control?.inputInterrupted || (suspended && physicalPulseDown)) this.blockOrdinaryPulse = true;
+    const cameraLookX = suspended || control?.aimSteering ? 0 : lookX;
+    const cameraLookY = suspended || control?.aimSteering ? 0 : lookY;
+    const interactionCharge = control ? this.readInteractionCharge(frameState, control, {
+      pulseStarted, physicalPulseDown, pulseReleased, pulseSource, charged, releasedCharge01,
+      stabilizeHeld: keyboard.stabilizeHeld || gamepad.stabilizeHeld
+    }) : null;
+    const rawPulsePressed = pulseReleased && !consumedLaunch && !this.blockOrdinaryPulse && !interactionCharge;
 
     // HC028D2: A/E is no longer a generic world-interact button. In World and
     // external Core Inspection it is reserved for deliberate commitment only.
@@ -354,7 +387,7 @@ export class InputSystem {
     // because placing internal anatomy is itself an intentional arrangement action.
     const guideFocus = frameState.guideFocus ?? {};
     const guideHoned = Boolean(coreInspectionContext && guideFocus.honed);
-    const primaryActionContext = statusOpen
+    const primaryActionContext = statusOpen || suspended
       ? "status_ui"
       : coreWorkContext
         ? "core_work"
@@ -366,51 +399,53 @@ export class InputSystem {
       : primaryActionContext === "status_ui"
         ? "status_ui_reserved"
         : "commit_reserved";
-    const primaryActionSuppressed = Boolean(statusOpen && rawInteractPressed);
-    const coreWorkPressed = Boolean(rawInteractPressed && !statusOpen && coreWorkContext);
-    let interactPressed = Boolean(rawInteractPressed && !statusOpen && !coreWorkContext);
-    const pulsePressed = Boolean(rawPulsePressed && !coreWorkContext);
-    const pulseHeld = Boolean(physicalPulseDown && !coreWorkContext && !consumedLaunch);
+    const primaryActionSuppressed = Boolean((statusOpen || suspended || interactionCharge) && rawInteractPressed);
+    const coreWorkPressed = Boolean(rawInteractPressed && !statusOpen && !suspended && coreWorkContext);
+    let interactPressed = Boolean(rawInteractPressed && !statusOpen && !suspended && !coreWorkContext && !interactionCharge && !control?.materialCommitPressed && !control?.selectPressed);
+    const pulsePressed = Boolean(rawPulsePressed && !coreWorkContext && !suspended);
+    const pulseHeld = Boolean(physicalPulseDown && !coreWorkContext && !suspended && !consumedLaunch
+      && !this.blockOrdinaryPulse && !interactionCharge);
     const pulseReleaseCharge01 = pulsePressed ? releasedCharge01 : 0;
     const pulseCommitment = pulseHeld
       ? (this.pulseHoldSeconds < effectivePulseChargeThresholdSeconds ? "priming" : this.pulseCharge01 >= 0.98 ? "full_charge" : "charging")
       : pulsePressed
         ? pulseReleaseKind
         : "idle";
-    const coreWorkManipX = coreWorkContext ? rawMoveX : 0;
-    const coreWorkManipY = coreWorkContext ? -rawMoveZ : 0;
-    const guideFocusPressed = gamepad.guideFocusPressed || keyboard.guideFocusPressed;
-    const recenterCameraPressed = gamepad.recenterCameraPressed || keyboard.recenterCameraPressed;
-    const cancelPressed = gamepad.cancelPressed || keyboard.cancelPressed;
-    const statusPageTogglePressed = gamepad.statusPageTogglePressed || keyboard.statusPageTogglePressed;
-    const statusPageSource = gamepad.statusPageTogglePressed
-      ? gamepad.statusPageSource
-      : keyboard.statusPageSource;
-    const statusTabPrevPressed = gamepad.statusTabPrevPressed || keyboard.statusTabPrevPressed;
-    const statusTabNextPressed = gamepad.statusTabNextPressed || keyboard.statusTabNextPressed;
-    const menuUpPressed = gamepad.menuUpPressed || keyboard.menuUpPressed;
-    const menuDownPressed = gamepad.menuDownPressed || keyboard.menuDownPressed;
-    const menuLeftPressed = gamepad.menuLeftPressed || keyboard.menuLeftPressed;
-    const menuRightPressed = gamepad.menuRightPressed || keyboard.menuRightPressed;
-    if (this.nearWorldExperiment && !statusOpen && !inspectionContext && !priorInspection.coreWorkActive
-      && !guideFocusPressed && !statusPageTogglePressed
-      && (gamepad.menuLeftPressed || this.queued.nearWorld)) {
+    const coreWorkManipX = coreWorkContext && !suspended ? rawMoveX : 0;
+    const coreWorkManipY = coreWorkContext && !suspended ? -rawMoveZ : 0;
+    const guideFocusPressed = control?.menuAction === 'inspect'
+      || (!suspended && (gamepad.guideFocusPressed || keyboard.guideFocusPressed));
+    const recenterCameraPressed = !suspended && !control?.aimSteering && (gamepad.recenterCameraPressed || keyboard.recenterCameraPressed);
+    const cancelPressed = control ? control.worldCancelPressed : gamepad.cancelPressed || keyboard.cancelPressed;
+    const statusPageTogglePressed = control ? control.menuToggle : gamepad.statusPageTogglePressed || keyboard.statusPageTogglePressed;
+    const statusPageSource = control ? control.menuSource
+      : gamepad.statusPageTogglePressed ? gamepad.statusPageSource : keyboard.statusPageSource;
+    const statusTabPrevPressed = ((!control || statusOpen) && gamepad.statusTabPrevPressed) || keyboard.statusTabPrevPressed;
+    const statusTabNextPressed = ((!control || statusOpen) && gamepad.statusTabNextPressed) || keyboard.statusTabNextPressed;
+    const menuUpPressed = !control?.menuEntry && (gamepad.menuUpPressed || keyboard.menuUpPressed);
+    const menuDownPressed = !control?.menuEntry && (gamepad.menuDownPressed || keyboard.menuDownPressed);
+    const menuLeftPressed = !control?.menuEntry && (gamepad.menuLeftPressed || keyboard.menuLeftPressed);
+    const menuRightPressed = !control?.menuEntry && (gamepad.menuRightPressed || keyboard.menuRightPressed);
+    if (this.nearWorldExperiment && !inspectionContext && !priorInspection.coreWorkActive
+      && (control?.menuAction === 'near_far' || (!statusOpen && !suspended && !guideFocusPressed
+        && !statusPageTogglePressed && ((!control && gamepad.menuLeftPressed) || this.queued.nearWorld)))) {
       this.nearWorldToggleSequence += 1;
     }
     const coreWorkViewPressed = Boolean(
       coreInspectionContext
-      && !statusOpen
+      && !statusOpen && !suspended
       && (gamepad.coreWorkViewPressed || keyboard.coreWorkViewPressed)
     );
     const coreWorkViewSource = coreWorkViewPressed
       ? (gamepad.coreWorkViewPressed ? "gamepad_dpad_down" : "keyboard_g")
       : "none";
     const flow = this.siltFlowTrigger?.update(gamepad.absorbTriggerValue,
-      gamepad.connected ? `${this.activeGamepadIndex}:${gamepad.name}` : null,
-      inSiltFlowWorld(frameState) && hasSiltFlowTarget(frameState) && !guideFocusPressed && !statusPageTogglePressed);
+      controllerId,
+      inSiltFlowWorld(frameState) && hasSiltFlowTarget(frameState) && !suspended
+      && !control?.held && !control?.selectPressed && !control?.clearSelection && !guideFocusPressed && !statusPageTogglePressed);
     const rawAbsorbHeld = keyboard.absorbHeld || (gamepad.absorbHeld && !flow?.flowOwnsTrigger);
     const rawStabilizeHeld = keyboard.stabilizeHeld || gamepad.stabilizeHeld;
-    const coreWorkManipDepth = coreWorkContext
+    const coreWorkManipDepth = coreWorkContext && !suspended
       ? this.clamp(
           Math.max(gamepad.absorbTriggerValue ?? 0, keyboard.absorbHeld ? 1 : 0)
           - Math.max(gamepad.stabilizeTriggerValue ?? 0, keyboard.stabilizeHeld ? 1 : 0),
@@ -418,15 +453,16 @@ export class InputSystem {
           1
         )
       : 0;
-    const absorbHeld = Boolean(rawAbsorbHeld && !coreWorkContext);
-    const stabilizeHeld = Boolean(rawStabilizeHeld && !coreWorkContext);
-    const siltLaunchCharge = this.readSiltLaunchCharge(frameState, {
+    const absorbHeld = Boolean(rawAbsorbHeld && !coreWorkContext && !suspended);
+    const stabilizeHeld = Boolean(rawStabilizeHeld && !coreWorkContext && !suspended);
+    const siltLaunchCharge = control ? interactionCharge : this.readSiltLaunchCharge(frameState, {
       pulseStarted, physicalPulseDown, pulseReleased, pulseSource, consumedLaunch,
-      charged: this.pulseHoldSeconds >= effectivePulseChargeThresholdSeconds,
+      charged,
       stabilizeHeld, interactPressed,
       contextAction: guideFocusPressed || statusPageTogglePressed || cancelPressed
     });
     if (siltLaunchCharge?.commitPressed) interactPressed = false;
+    if (control && interactionCharge) control.materialCommitPressed = false;
     const coreWorkSelectPrevPressed = Boolean(coreWorkContext && menuLeftPressed);
     const coreWorkSelectNextPressed = Boolean(coreWorkContext && menuRightPressed);
 
@@ -437,6 +473,10 @@ export class InputSystem {
       this.pulseLastReleaseCharge01 = pulseReleaseCharge01;
     }
     this.pulsePhysicalWasDown = physicalPulseDown;
+    if (!physicalPulseDown) {
+      this.blockOrdinaryPulse = false;
+      this.interactionCharge = null;
+    }
     if (pulseReleased) {
       this.pulseHoldSeconds = 0;
       this.pulseHoldSource = "none";
@@ -455,10 +495,11 @@ export class InputSystem {
     }
 
     this.frameInput = {
-      moveX: coreWorkContext ? 0 : rawMoveX / rawMoveLength,
-      moveY: (coreWorkContext || coreWorkViewPressed) ? 0 : rawMoveY / rawMoveLength,
-      moveZ: coreWorkContext ? 0 : rawMoveZ / rawMoveLength,
-      boostHeld: coreWorkContext ? false : (keyboard.boostHeld || gamepad.boostHeld),
+      moveX: coreWorkContext || suspended ? 0 : rawMoveX / rawMoveLength,
+      moveY: coreWorkContext || coreWorkViewPressed || suspended ? 0 : rawMoveY / rawMoveLength,
+      moveZ: coreWorkContext || suspended ? 0 : rawMoveZ / rawMoveLength,
+      boostHeld: !coreWorkContext && !suspended && (keyboard.boostHeld || gamepad.boostHeld),
+      ...(control ? { interactionControl: control } : {}),
       interactPressed,
       interactEventId: this.interactSequence,
       primaryActionContext,
@@ -523,7 +564,8 @@ export class InputSystem {
 
     frameState.input = { ...this.frameInput };
     frameState.controlMap = {
-      ...this.controlMap.describe(),
+      ...this.controlMap.describe(this.universalInteraction),
+      ...(control ? { interactionProfile: control.profile } : {}),
       active: true,
       sourceAuthority: "HOST_CORE_Blueprint_v1_reference_docs.zip",
       expectedAction,
@@ -735,6 +777,7 @@ export class InputSystem {
     this.queued.pulseReleased = false;
     this.queued.pulseReleaseSource = "none";
     this.queued.interact = false;
+    this.queued.selectInteraction = false;
     this.queued.coreWorkView = false;
     this.queued.guideFocus = false;
     this.queued.recenter = false;
@@ -759,6 +802,87 @@ export class InputSystem {
     return frameState.controllerOnboarding?.tuning ?? {
       deadZones: { leftStick: 0.13, rightStick: 0.11, trigger: 0.08 },
       responseCurves: { leftStick: 1.18, rightStick: 1.32, trigger: 1.05 }
+    };
+  }
+
+  readInteractionControl(frameState, keyboard, gamepad, state) {
+    const held = readInteractionGrip(frameState);
+    const cancel = Boolean(gamepad.cancelPressed || keyboard.cancelPressed);
+    const inspectionEdge = Boolean(gamepad.guideFocusPressed || keyboard.guideFocusPressed);
+    const toggle = Boolean(gamepad.statusPageTogglePressed || keyboard.statusPageTogglePressed);
+    const menuEntry = !state.statusOpen && !state.inspectionContext
+      ? gamepad.menuUpPressed ? 'host' : gamepad.menuRightPressed ? 'relationships'
+        : gamepad.menuLeftPressed ? 'view' : gamepad.menuDownPressed ? 'core' : null
+      : null;
+    if (!state.statusOpen && (menuEntry || toggle)) this.menuFamily = menuEntry;
+    const navigate = gamepad.menuLeftPressed || gamepad.menuRightPressed || keyboard.menuLeftPressed
+      || keyboard.menuRightPressed || gamepad.statusTabPrevPressed || gamepad.statusTabNextPressed
+      || keyboard.statusTabPrevPressed || keyboard.statusTabNextPressed;
+    const menuAction = state.statusOpen && state.rawInteractPressed && !navigate && !cancel && !toggle
+      ? this.menuFamily === 'view' ? 'near_far' : this.menuFamily === 'core' ? 'inspect' : null
+      : null;
+    if (state.statusOpen && navigate) this.menuFamily = null;
+    const menuToggle = Boolean(toggle || menuEntry || (state.statusOpen && (cancel || menuAction)));
+    const modal = state.statusOpen || menuToggle;
+    if (modal) this.worldRearmPending = true;
+    const neutral = !(gamepad.moveX || gamepad.moveZ || keyboard.moveX || keyboard.moveZ || state.lookX || state.lookY
+      || state.physicalPulseDown || state.rawInteractPressed || gamepad.interactButtonDown || this.keys.has('KeyE')
+      || gamepad.absorbHeld || keyboard.absorbHeld || gamepad.aimInteractionHeld || this.keys.has('KeyH')
+      || gamepad.boostHeld || keyboard.boostHeld);
+    const suspended = Boolean(modal || this.worldRearmPending);
+    if (!modal && neutral) this.worldRearmPending = false;
+
+    const controllerChanged = this.previousControllerId !== null && this.previousControllerId !== state.controllerId;
+    this.previousControllerId = state.controllerId;
+    const aim = frameState.targeting?.interactionAim;
+    const selection = frameState.targeting?.interactionSelection;
+    const cancelInteraction = !suspended && !state.inspectionContext && cancel
+      && Boolean(aim || selection?.selectedId || held);
+    const transition = localChemistryTransitionReason(frameState);
+    const world = !suspended && !state.inspectionContext && !inspectionEdge && !controllerChanged && !transition;
+    const aimButton = gamepad.aimInteractionHeld || this.keys.has('KeyH');
+    if (!aimButton) this.aimRearmPending = false;
+    else if (!world || cancelInteraction || (this.aimHadGrip && !held)) this.aimRearmPending = true;
+    this.aimHadGrip = Boolean(held);
+    const aimSteering = Boolean(world && held && !cancel && aimButton && !this.aimRearmPending);
+    return {
+      profile: 'fc04', context: suspended ? 'menu' : state.inspectionContext ? 'inspection'
+        : aimSteering || sameInteractionGrip(aim, held) ? 'material_aim' : held ? 'material' : 'world',
+      suspended, world, held, aimSteering,
+      aimX: aimSteering ? state.lookX : 0, aimY: aimSteering ? state.lookY : 0,
+      selectPressed: Boolean(world && !held && !cancel && (gamepad.selectInteractionPressed || this.queued.selectInteraction)),
+      clearSelection: Boolean(cancelInteraction && !aim && !held),
+      cancelAim: Boolean(cancelInteraction && (aim || held)),
+      inputInterrupted: Boolean(controllerChanged || inspectionEdge || cancelInteraction || transition),
+      worldCancelPressed: Boolean(cancel && !suspended && !cancelInteraction),
+      menuEntry, menuFamily: this.menuFamily, menuToggle, menuAction,
+      menuSource: menuEntry ? `fc04_dpad_${menuEntry}` : menuAction ? `fc04_menu_${menuAction}`
+        : state.statusOpen && cancel ? 'fc04_menu_cancel'
+          : toggle ? (gamepad.statusPageTogglePressed ? gamepad.statusPageSource : keyboard.statusPageSource) : 'none'
+    };
+  }
+
+  readInteractionCharge(frameState, control, input) {
+    const held = control.held;
+    const aim = frameState.targeting?.interactionAim;
+    if (input.pulseStarted) {
+      this.interactionCharge = control.world && held && (control.aimSteering || sameInteractionGrip(aim, held))
+        ? { held, sequence: ++this.siltLaunchSequence, source: input.pulseSource, rejectionReason: null }
+        : null;
+    }
+
+    const charge = this.interactionCharge;
+    if (!charge) return null;
+    this.blockOrdinaryPulse = true;
+    charge.rejectionReason ??= !control.world || control.inputInterrupted ? 'context_interrupted'
+      : !sameInteractionGrip(charge.held, held) ? 'grip_changed'
+        : !input.stabilizeHeld ? 'stabilize_released' : charge.source !== input.pulseSource ? 'pulse_input_changed' : null;
+    return {
+      ...(held ?? charge.held), sequence: charge.sequence, validCharge: input.charged,
+      charge01: input.pulseReleased ? input.releasedCharge01 : this.pulseCharge01,
+      commitPressed: input.pulseReleased,
+      rejectionReason: charge.rejectionReason ?? (input.pulseReleased && !input.charged ? 'charge_unavailable' : null),
+      sequential: true
     };
   }
 
