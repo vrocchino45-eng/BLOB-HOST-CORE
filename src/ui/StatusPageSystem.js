@@ -1,4 +1,6 @@
-const TABS = ["Core", "Chemistry", "Region", "Controls", "Telemetry"];
+import { deriveFc04InteractionReadout, FC04TabFromDpad } from "../presentation/Fc04InteractionReadout.js";
+
+export const TABS = ["Host", "Core", "View", "Relationships"];
 
 /**
  * HOST CORE V001 Status Page.
@@ -105,13 +107,22 @@ export class StatusPageSystem {
     }
 
     if (this.open) {
-      if (input.statusTabPrevPressed || input.menuLeftPressed) {
-        this.activeTabIndex = (this.activeTabIndex - 1 + TABS.length) % TABS.length;
-        this.lastEvent = "status_tab_previous";
+      const requestedTab = FC04TabFromDpad(input);
+      if (requestedTab) {
+        this.activeTabIndex = TABS.indexOf(requestedTab);
+        this.lastEvent = `status_tab_${requestedTab.toLowerCase()}_dpad`;
       }
-      if (input.statusTabNextPressed || input.menuRightPressed) {
-        this.activeTabIndex = (this.activeTabIndex + 1) % TABS.length;
-        this.lastEvent = "status_tab_next";
+      if (input.statusTabPrevPressed) {
+        if (!requestedTab) {
+          this.activeTabIndex = (this.activeTabIndex - 1 + TABS.length) % TABS.length;
+          this.lastEvent = "status_tab_previous";
+        }
+      }
+      if (input.statusTabNextPressed) {
+        if (!requestedTab) {
+          this.activeTabIndex = (this.activeTabIndex + 1) % TABS.length;
+          this.lastEvent = "status_tab_next";
+        }
       }
       if (input.menuUpPressed && this.content) {
         this.content.scrollTop = Math.max(0, this.content.scrollTop - 96);
@@ -229,7 +240,7 @@ export class StatusPageSystem {
       objectiveAuthority: false,
       gateAuthority: false,
       availableInput: "Tab / View-Select / Menu-Start",
-      tabInput: "LB/RB or D-Pad Left/Right",
+      tabInput: "D-Pad or arrow keys choose a family. LB/RB cycle.",
       navigationInput: "D-Pad / Arrow Keys",
       closeInput: "B/Escape or Tab/View-Select",
       owner: "StatusPageSystem",
@@ -351,7 +362,7 @@ export class StatusPageSystem {
     this.renderTabs();
     const tab = TABS[this.activeTabIndex];
     this.content.innerHTML = this.renderTab(tab, frameState);
-    this.footer.textContent = "View/Select, Menu/Start, or Tab: close  •  LB/RB or ←/→: tabs  •  D-Pad or ↑/↓: navigate  •  B/Escape: back";
+    this.footer.textContent = "View/Select, Menu/Start, or Tab: close  •  D-Pad or arrows: Host/Core/View/Relationships  •  LB/RB: cycle  •  B/Escape: back";
   }
 
   renderTabs() {
@@ -375,11 +386,62 @@ export class StatusPageSystem {
   }
 
   renderTab(tab, frameState) {
-    if (tab === "Chemistry") return this.renderChemistry(frameState);
-    if (tab === "Region") return this.renderRegion(frameState);
-    if (tab === "Controls") return this.renderControls(frameState);
-    if (tab === "Telemetry") return this.renderTelemetry(frameState);
-    return this.renderCore(frameState);
+    if (tab === "Host") return this.renderHost(frameState);
+    if (tab === "View") return this.renderView(frameState);
+    if (tab === "Relationships") return this.renderRelationships(frameState) + this.renderTelemetry(frameState);
+    if (tab === "Core") return this.renderCore(frameState) + this.renderChemistry(frameState);
+    return this.renderHost(frameState);
+  }
+
+  renderHost(frameState) {
+    const host = frameState.hostCondition ?? {};
+    const region = this.renderRegion(frameState);
+    return `
+      ${region}
+      ${this.panelMarkup("HOST", "Territory and retained consequence", [
+        ["Host condition", host.conditionLabel ?? "live"],
+        ["Regional condition", host.regionCondition ?? frameState.currentMode?.regionDisplayName ?? "unmapped"],
+        ["Progression", host.progressionLabel ?? "no synthetic scope"],
+        ["Retained consequence", host.retainedConsequenceLabel ?? "none"],
+        ["Memory", frameState.graveResonanceGameplay?.active ? "active local memory" : "none"],
+        ["Current", frameState.vascularRhythmRoute?.active ? "mounted vascular rhythm" : "not mounted"]
+      ], "Host and regional state are information, not additional gameplay authority.")}
+    `;
+  }
+
+  renderView(frameState) {
+    const camera = frameState.cameraControl ?? frameState.tightInspectionCamera ?? {};
+    const nearWorld = camera.nearWorld;
+    const controls = this.renderControls(frameState);
+    return `
+      ${this.panelMarkup("VIEW", "Frame and presentation", [
+        ["Near/Far", nearWorld?.active ? "Near World" : "Far World"],
+        ["HUD", frameState.debugDisplay?.mode === "hidden" ? "hidden debug / ordinary HUD" : "debug trace visible"],
+        ["Context labels", frameState.quickLookInspector?.coreLabelsEnabled ? "enabled" : "disabled"],
+        ["Inspection", (frameState.inspectionCamera ?? frameState.tightInspectionCamera)?.active ? "active" : "inactive"],
+        ["Recenter", "R3 / R"],
+        ["Camera look", "Right Stick / IJKL or mouse"]
+      ], "A changes World framing. N is the keyboard shortcut.") }
+      ${controls}
+    `;
+  }
+
+  renderRelationships(frameState) {
+    const readout = deriveFc04InteractionReadout(frameState);
+    const inventory = frameState.interactionMaterial?.inventory;
+    return `
+      ${this.panelMarkup("RELATIONSHIPS", "Selected, held and actual response", [
+        ["Selected", readout.selection ?? "none"],
+        ["Held", readout.heldUnitId ?? "none"],
+        ["Seat", readout.placement?.siteId ?? "none"],
+        ["Charge", readout.chargeProgress01 > 0 ? Math.round(readout.chargeProgress01 * 100) + "%" : "none"],
+        ["Release authorized", readout.launchReady ? "yes" : "no"],
+        ["Intended direction", readout.aim ? "available" : "none"],
+        ["Actual motion", readout.actualMotion],
+        ["Contact", readout.contact?.braced ? "braced" : readout.contact?.imprinted ? "imprinted" : "none"],
+        ["Inventory quantity", inventory?.totalQuantity == null ? "n/a" : String(inventory.totalQuantity)]
+      ], "This panel reports authoritative state. It does not select, hold, charge or release anything.")}
+    `;
   }
 
   renderCore(frameState) {
@@ -502,9 +564,14 @@ export class StatusPageSystem {
         ["Core / authored focus", controller.guideFocus ?? "Y"],
         ["Boost", controller.boost ?? "L3"],
         ["Recenter", controller.recenter ?? "R3"],
-        ...(frameState.cameraControl?.nearWorld ? [["Far / Near World", "D-Pad Left in world"]] : []),
+        ...(frameState.cameraControl?.nearWorld ? [["Far / Near World", controller.nearFar ?? "D-Pad Left in world"]] : []),
         ["Status Page", controller.statusPage ?? "View / Select"],
         ["Tabs", controller.statusTabs ?? "LB / RB"],
+        ...(controller.selectInteraction ? [
+          ["Select", controller.selectInteraction],
+          ["Aim while holding", controller.aimInteraction],
+          ["Directed release", controller.materialLaunch]
+        ] : []),
         ["Menu navigation", controller.menuNavigation ?? "D-Pad"]
       ], "Physical controls stay stable. Regions interpret actions; they do not remap the buttons.")}
       ${this.panelMarkup("KEYBOARD", "Keyboard / mouse", [

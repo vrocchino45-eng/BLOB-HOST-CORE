@@ -183,8 +183,15 @@ export function readContextualWorldLabel(frame, { action, targetLabel, cascade, 
     tier: 'primary', text: flow.reason === 'ready' ? 'Porosity Shelf · release, then hold RT' : 'Porosity Shelf · hold RT',
     history: cascade?.history
   };
-  if (silt && frame.siltMaterialAim?.candidateId) {
-    return { tier: 'primary', text: 'Silt grain · LT + A to grip', history: cascade?.history };
+  if (silt) {
+    const selection = frame.targeting?.interactionSelection;
+    const explicit = frame.input?.interactionControl;
+    if (explicit && selection?.candidateMaterial && !selection.material) {
+      return { tier: 'primary', text: 'Silt grain · LB to select', history: cascade?.history };
+    }
+    if ((!explicit && frame.siltMaterialAim?.candidateId) || (selection?.available && selection.material)) {
+      return { tier: 'primary', text: 'Silt grain · LT + A to grip', history: cascade?.history };
+    }
   }
   const history = cascade?.history ?? readSiltEnvironmentLabel(silt, frame.firstSliceRuntimeMount?.mountSequence);
   if (target?.active && (target.attentionActive || target.relationshipActive) && targetLabel) {

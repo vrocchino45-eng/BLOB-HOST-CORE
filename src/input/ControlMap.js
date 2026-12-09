@@ -181,7 +181,7 @@ export class ControlMap {
         aimInteraction: "RB + RS while holding material",
         materialLaunch: "Hold and release X with latched aim and Stabilize",
         menus: "D-pad",
-        statusTabs: "D-pad Left / Right, or LB / RB while open",
+        statusTabs: "D-pad chooses a family. LB / RB cycles while open.",
         nearFar: "D-pad Left, then A"
       });
       Object.assign(keyboard, {

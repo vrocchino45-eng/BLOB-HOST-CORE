@@ -1707,7 +1707,7 @@ export class SiltPressureRouteSystem {
 
     const launch = {
       ...status.held, frame: charge.frame, substep: charge.substep,
-      chargeSequence: charge.sequence, charge01: charge.charge01,
+      chargeSequence: charge.sequence, charge01: charge.charge01, releaseSequence: released.releaseSequence,
       intendedTargetId: aim.intendedTargetId, actualRecipientId: null, releaseDirection: direction,
       releasePosition: released.position, releaseVelocity: released.velocity
     };
@@ -3118,10 +3118,14 @@ export class SiltPressureRouteSystem {
       : null;
     frameState.siltPressureRoute = {
       materialInteraction: {
-        schema: 'blob.silt.material-interaction.v1', active: Boolean(step), step,
+        schema: 'blob.silt.material-interaction.v1', active: Boolean(step), step, siltElapsedSeconds: Number(this.elapsed.toFixed(3)),
         selection: step ? { aiming: Boolean(aim?.aiming), targeted: describe(aim?.candidateId),
           held: describe(this.siltGrip.heldId), heldPosition: this.siltGrip.position?.slice() ?? null,
           positionSpace: 'route-local',
+          aimOrigin: held && this.siltGrip.position ? {
+            space: 'world',
+            position: this.root.localToWorld(this.siltAimWorldPosition.fromArray(this.siltGrip.position)).toArray()
+          } : null,
           acquisition: this.materialAcquisition ?? null } : null,
         intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
           pulseHeld: Boolean(frameState.input?.pulseHeld || (charge?.sequential && !charge.commitPressed && !charge.rejectionReason)), absorbHeld: Boolean(frameState.input?.absorbHeld),

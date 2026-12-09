@@ -1,6 +1,7 @@
 import { readHostLanguage } from '../language/HostLanguageGrammar.js';
 import { inSiltFlowWorld, SILT_FLOW_CELL } from '../interaction/SiltFlowContract.js';
 import { HUB_RETURN_BOUNDARY_BY_CELL, readCascadeLabel, readContextualWorldLabel } from './ContextualWorldLabels.js';
+import { deriveFc04InteractionReadout } from '../presentation/Fc04InteractionReadout.js';
 
 const SILT_FLOW_GUIDANCE = {
   aim_at_shelf: 'No receiver selected · aim at the round shelf patch',
@@ -63,6 +64,7 @@ export class PlaytestHudSystem {
     this.auditEl = null;
     this.controlsEl = null;
     this.audioGateEl = null;
+    this.interactionEl = null;
     this.cascadeCues = new Map();
   }
 
@@ -156,6 +158,37 @@ export class PlaytestHudSystem {
 
     this.el.append(this.titleEl, this.objectiveEl, this.statusEl, this.flowEl, this.auditEl, this.controlsEl);
     document.body.appendChild(this.el);
+
+    this.interactionEl = document.createElement("div");
+    this.interactionEl.id = "fc04-interaction-readout";
+    Object.assign(this.interactionEl.style, {
+      position: "fixed",
+      left: "50%",
+      bottom: "24px",
+      transform: "translateX(-50%)",
+      width: "min(760px, calc(100vw - 28px))",
+      minHeight: "48px",
+      boxSizing: "border-box",
+      display: "none",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: "10px",
+      padding: "9px 14px",
+      textAlign: "center",
+      fontFamily: "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+      fontSize: "12px",
+      fontWeight: "700",
+      letterSpacing: "0.04em",
+      color: "#f4ffff",
+      background: "rgba(3, 10, 14, 0.82)",
+      border: "2px solid rgba(160, 232, 255, 0.72)",
+      borderRadius: "12px",
+      pointerEvents: "none",
+      zIndex: "18",
+      boxShadow: "0 0 26px rgba(90, 210, 255, 0.14)",
+      backdropFilter: "blur(6px)"
+    });
+    document.body.appendChild(this.interactionEl);
 
     this.audioGateEl = document.createElement("div");
     this.audioGateEl.id = "playtest-audio-unlock-gate";
@@ -684,7 +717,8 @@ export class PlaytestHudSystem {
       hostAudioEventCount: hostAudio.eventCount ?? 0,
       hostAudioLastEvent: hostAudio.lastEvent ?? "none",
       hostAudioUnlockConfirmationPlayed: Boolean(hostAudio.unlockConfirmationPlayed),
-      hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio."
+      hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio.",
+      fc04InteractionReadout: deriveFc04InteractionReadout(frameState)
     };
   }
 
@@ -694,7 +728,10 @@ export class PlaytestHudSystem {
     this.el.toggleAttribute('data-silt-flow-labels', visible && state.siltFlowLabelsOpen);
     const context = visible ? state.contextualLabel : null;
     this.el.toggleAttribute('data-contextual-labels', Boolean(context));
-    if (!visible) return;
+    if (!visible) {
+      if (this.interactionEl) this.interactionEl.style.display = "none";
+      return;
+    }
 
     this.titleEl.textContent = state.title;
     this.objectiveEl.textContent = state.primaryInstruction ?? state.actionHint ?? state.objective;
@@ -712,6 +749,34 @@ export class PlaytestHudSystem {
     this.controlsEl.style.display = context ? "none" : "";
     this.statusEl.style.opacity = state.worldLedBeat ? "0.68" : "1";
     this.controlsEl.style.opacity = state.worldLedBeat ? "0.42" : "0.78";
+    const interaction = state.fc04InteractionReadout;
+    const interactionActive = interaction.outcome !== "none" || interaction.aim;
+    if (this.interactionEl) {
+      this.interactionEl.style.display = visible && interactionActive && !this.frameState.statusPage?.open ? "flex" : "none";
+      const charge = interaction.chargeProgress01 > 0
+        ? `  CHARGE ${Math.round(interaction.chargeProgress01 * 100)}%${interaction.launchReady ? "  READY" : ""}`
+        : "";
+      const custody = interaction.custody === "held"
+        ? "  CUSTODY HELD"
+        : interaction.custody === "seated"
+          ? "  SEATED"
+          : "";
+      const labels = {
+        selected: "TARGET SELECTED", recovered: "MATERIAL RECOVERED", rejected: "ACTION REJECTED",
+        braced: "CONTACT BRACED", contact: "CONTACT", resisted: "CURRENT RESISTING",
+        released: "MATERIAL RELEASED", "released-no-contact-yet": "IN FLIGHT · NO CONTACT YET"
+      };
+      const action = interaction.aim ? "AIM LATCHED" : interaction.selection ? "TARGET SELECTED" : "";
+      this.interactionEl.textContent = [action, charge.trim(), custody.trim(), labels[interaction.outcome]]
+        .filter((value, index, all) => value && all.indexOf(value) === index).join(" · ");
+      this.interactionEl.style.borderColor = interaction.launchReady
+        ? "rgba(255, 226, 162, 0.96)"
+        : interaction.custody === "held"
+          ? "rgba(172, 246, 255, 0.96)"
+          : interaction.outcome === "resisted" || interaction.outcome === "rejected"
+            ? "rgba(255, 150, 118, 0.96)"
+            : "rgba(160, 232, 255, 0.72)";
+    }
     this.el.style.maxHeight = "calc(100vh - 156px)";
     this.el.style.overflow = "hidden";
 
@@ -1159,18 +1224,18 @@ export class PlaytestHudSystem {
     }
     if (inspection.coreWorkActive) return inspectionText;
     if (isGamepad && frameState.inputSource?.pulseContext === "resonance_hold") {
-      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "Hold LT stabilize", "X pulse", inspectionText, "R3 reframe", "View Status"].filter(Boolean).join(" · ");
+      return ["Left Stick move", "Right Stick camera", "View → A changes Near/Far", "Hold LT stabilize", "X pulse", inspectionText, "R3 reframe", "View Status"].filter(Boolean).join(" · ");
     }
     if (isGamepad && frameState.inputSource?.pulseContext === "pulse_listen") {
-      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "X pulse-listen", inspectionText, "R3 reframe", "Back debug"].filter(Boolean).join(" · ");
+      return ["Left Stick move", "Right Stick camera", "View → A changes Near/Far", "X pulse-listen", inspectionText, "R3 reframe", "Back debug"].filter(Boolean).join(" · ");
     }
     if (!isGamepad && inspectionText) {
       return `WASD move · Mouse/IJKL camera · N Near/Far in World · ${inspectionText} · E interact · Left Mouse/X/Space pulse · Right Mouse absorb · Q stabilize · R reframe`;
     }
     if (isGamepad && inspectionText) {
-      return ["Left Stick move", "Right Stick camera", "D-Pad Left Near/Far in World", "RT absorb", "X pulse", "LT stabilize", inspectionText, "R3 reframe", "View Status"].join(" · ");
+      return ["Left Stick move", "Right Stick camera", "View → A changes Near/Far", "RT absorb", "X pulse", "LT stabilize", inspectionText, "R3 reframe", "View Status"].join(" · ");
     }
-    return match?.line ?? "Left Stick/WASD move · Near/Far: D-Pad Left/N · A/E interact · X pulse · RT absorb · LT stabilize · Y/F Core inspect · View/Tab Status";
+    return match?.line ?? "Left Stick/WASD move · Near/Far: View → A / N · A/E interact · X pulse · RT absorb · LT stabilize · Y/F Core inspect · View/Tab Status";
   }
 
   isFirstMinuteComplete(frameState) {

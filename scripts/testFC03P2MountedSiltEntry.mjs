@@ -6,6 +6,7 @@ import { Vector3 } from 'three';
 import { GameRuntime } from '../src/core/GameRuntime.js';
 import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
 import { StatusPageSystem } from '../src/ui/StatusPageSystem.js';
+import { deriveFc04InteractionReadout } from '../src/presentation/Fc04InteractionReadout.js';
 
 // This is an authored Silt-entry rig. A Surface-to-Silt browser replay is a separate gate.
 const SILT = 'CELL_SILT_PRESSURE_ROUTE_001';
@@ -257,6 +258,10 @@ function runEntryReplay(t, universalInteraction) {
         game.aimMode(false);
         advance();
         assert.deepEqual(frame.targeting.interactionAim.direction, latched);
+        const display = deriveFc04InteractionReadout(frame);
+        assert.deepEqual(display.aim.direction, latched);
+        const heldPose = route.root.localToWorld(new Vector3().fromArray(route.siltGrip.position));
+        assert.ok(new Vector3().fromArray(display.aim.origin).distanceTo(heldPose) < 1e-9);
         assert.deepEqual(interaction().selection.held, acquired);
         const pulseSequence = frame.input.pulseSequence;
         tap('pulse');
@@ -276,7 +281,18 @@ function runEntryReplay(t, universalInteraction) {
       for (let i = 0; i < 12; i++) {
         advance();
         const sample = interaction().freeMotion.find(motion => motion.unitId === unit.id);
-        if (sample) samples.push(sample);
+        if (sample) {
+          samples.push(sample);
+          if (universalInteraction) {
+            const readout = deriveFc04InteractionReadout(frame);
+            assert.equal(readout.actualMotion, 'free', JSON.stringify({
+              readout, sample, step: interaction().step, elapsed: interaction().siltElapsedSeconds,
+              launch: interaction().receipts.decisions.findLast(decision => decision.launch)
+            }));
+            assert.equal(readout.launchedUnitId, unit.id);
+            assert.ok(['resisted', 'released-no-contact-yet', 'contact'].includes(readout.outcome));
+          }
+        }
       }
       const releaseRecord = frame.siltPressureRoute.materialIdentity.records.find(record => record.id === unit.id);
       const released = { unitId: releaseRecord.id, generation: unit.generation, custody: releaseRecord.owner };
@@ -296,6 +312,8 @@ function runEntryReplay(t, universalInteraction) {
       if (universalInteraction && manipulation.retrieved) {
         const commitment = frame.siltPressureRoute.materialLaunch.lastCommitment;
         assert.equal(commitment.unitId, acquired.unitId);
+        assert.ok(samples.every(sample => sample.releaseSequence === commitment.releaseSequence));
+        manipulation.releaseSequence = commitment.releaseSequence;
         assert.equal(commitment.actualRecipientId, null, 'free-space launch makes no impact assertion');
         assert.equal(frame.siltPressureRoute.materialInteraction.receipts.decisions.filter(decision =>
           decision.launch?.chargeSequence === commitment.chargeSequence).length, 1);
@@ -409,11 +427,11 @@ test('FC04 standard pad uses camera pitch for flight and reserves D-pad without 
   assert.equal(frame.input.pulseHeld, false);
   assert.equal(frame.input.interactPressed, false);
   assert.equal(frame.statusPage.open, true);
-  const initialTab = frame.statusPage.activeTabIndex;
+  assert.equal(frame.statusPage.activeTab, 'Host');
   game.button(12, false);
   game.button(15, true);
   game.step();
-  assert.equal(frame.statusPage.activeTabIndex, initialTab + 1);
+  assert.equal(frame.statusPage.activeTab, 'Relationships');
   game.button(15, false);
   game.button(1, true);
   game.step();
@@ -431,6 +449,7 @@ test('FC04 standard pad uses camera pitch for flight and reserves D-pad without 
   game.step();
   assert.equal(frame.input.interactionControl.menuEntry, 'view');
   assert.equal(frame.statusPage.open, true);
+  assert.equal(frame.statusPage.activeTab, 'View');
   game.button(14, false);
   const oldSequence = frame.input.nearWorldToggleSequence;
   game.interact(true);

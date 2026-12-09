@@ -818,8 +818,9 @@ export class InputSystem {
     const navigate = gamepad.menuLeftPressed || gamepad.menuRightPressed || keyboard.menuLeftPressed
       || keyboard.menuRightPressed || gamepad.statusTabPrevPressed || gamepad.statusTabNextPressed
       || keyboard.statusTabPrevPressed || keyboard.statusTabNextPressed;
+    const activeFamily = frameState.statusPage?.activeTab?.toLowerCase() ?? this.menuFamily;
     const menuAction = state.statusOpen && state.rawInteractPressed && !navigate && !cancel && !toggle
-      ? this.menuFamily === 'view' ? 'near_far' : this.menuFamily === 'core' ? 'inspect' : null
+      ? activeFamily === 'view' ? 'near_far' : activeFamily === 'core' ? 'inspect' : null
       : null;
     if (state.statusOpen && navigate) this.menuFamily = null;
     const menuToggle = Boolean(toggle || menuEntry || (state.statusOpen && (cancel || menuAction)));

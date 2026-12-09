@@ -116,6 +116,7 @@ export class SiltTrajectoryMemory {
     this.releases++;this.sequence++;this.lastEvent='released';
     return {outcome:'released-with-trajectory',unitId:id,
       position:roundVec(position),velocity:roundVec(velocity),reason,
+      ...(directedPulse ? { releaseSequence: record.releaseSequence } : {}),
       noMaterialTransfer:true,progressionCredit:false};
   }
   readCurrentReleasePosition(id, generation, mountCount) {

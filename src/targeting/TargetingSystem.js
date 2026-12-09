@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { sameInteractionGrip } from "../interaction/InteractionControl.js";
+import { readInteractionStep, sameInteractionGrip } from "../interaction/InteractionControl.js";
 import { inSiltFlowWorld, readFlowStep } from "../interaction/SiltFlowContract.js";
 
 const HUB_CELL_ID = "CELL_SIGNAL_CHORUS_NERVE_001";
@@ -276,8 +276,10 @@ export class TargetingSystem {
     const selected = this.candidateSnapshotsById.get(this.interactionSelectedId);
     const candidate = this.interactionCandidate();
     frameState.targeting.interactionSelection = {
+      step: readInteractionStep(frameState),
       candidateId: candidate?.recipe.id ?? null, selectedId: this.interactionSelectedId,
       available: Boolean(selected), material: selected?.material ?? null,
+      candidateMaterial: candidate?.material ?? null,
       sequence: this.interactionSelectionSequence
     };
     if (!control.world || control.cancelAim || control.inputInterrupted || !control.held

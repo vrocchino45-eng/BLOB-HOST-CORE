@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { CoreSightlinePresentation } from "./CoreSightlinePresentation.js";
+import { resolveFc04Act } from "./Fc04InteractionReadout.js";
 
 const clamp01 = (value) => Math.max(0, Math.min(1, Number.isFinite(value) ? value : 0));
 
@@ -82,6 +83,14 @@ export class VisualHierarchyCompressionSystem {
       pass: "HC-030B1",
       spatialRevealPass: "HC-031W2B2",
       relationshipGrammarPass: "HC-031W2B3.1",
+      fc04Act: resolveFc04Act(frameState),
+      fc04VisualDevelopment: {
+        actI: "organic",
+        actII: "field_ecology",
+        actIII: "tonal_material_memory",
+        actIV: "host_scale",
+        actV: resolveFc04Act(frameState) === "V" ? "primitive_active" : "primitive_gated"
+      },
       owner: "VisualHierarchyCompressionSystem",
       pulsePresentationPass: "CONNECTION59",
       legacyBodyPulseWaveRetired,
