@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1968 672" width="1968" height="672" role="img" aria-labelledby="title desc">
+  <title id="title">Act V primitive expression of shared material intent and outcomes</title>
+  <desc id="desc">Two monochrome full-screen design references in the same hall. A dashed arrow and charge meter identify the aimed held object. A solid accepted-motion trace, local impact strokes and a material silhouette mark release and recovery.</desc>
+  <defs>
+    <radialGradient id="scene" cx=".55" cy=".45" r=".8"><stop stop-color="#262a30"/><stop offset="1" stop-color="#080a0d"/></radialGradient>
+    <clipPath id="frame"><rect width="960" height="540" rx="11"/></clipPath>
+    <marker id="direction" viewBox="0 0 30 30" refX="25" refY="15" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto"><path d="M4 3 25 15 4 27" fill="none" stroke="#fafafa" stroke-width="5"/></marker>
+    <g id="hall">
+      <rect width="960" height="540" fill="url(#scene)"/>
+      <path d="M21 163 203 69H769L939 163M0 448 266 367H695L960 448M264 370 204 70M695 370 769 70M116 403 116 156M847 405 847 156" fill="none" stroke="#59626d" stroke-width="2"/>
+      <path d="M11 521 285 412H675L949 521M96 540 335 431M258 540 406 445M425 540 460 459M599 540 556 459M768 540 625 445M933 540 701 422" fill="none" stroke="#363b43" stroke-width="2"/>
+      <path d="M0 97H89L141 166H0ZM960 540H805L845 458H960Z" fill="#131518" stroke="#464c53" stroke-width="2"/>
+      <path d="M764 144V348H799V144Z" fill="#626974" stroke="#d1d4d8" stroke-width="2"/>
+      <text x="29" y="42" class="context">THE MIRROR · STUDY</text>
+      <circle cx="341" cy="283" r="44" fill="#22272d" stroke="#ececec" stroke-width="4"/>
+      <path d="M341 260 361 293H321Z" fill="none" stroke="#e7e7e7" stroke-width="2.5"/>
+      <circle cx="341" cy="280" r="4" fill="#f4f4f4"/>
+      <path d="M133 327H204M155 344H185M156 361H215" stroke="#818995" stroke-width="2" stroke-dasharray="14 7"/>
+    </g>
+    <g id="body"><rect x="-21" y="-21" width="42" height="42" rx="3" fill="#bbbfc6" stroke="#f6f6f6" stroke-width="3"/><circle r="4" fill="#27292a"/></g>
+    <style>
+      text {font-family:"Segoe UI", Arial, sans-serif;fill:#f4f4f4}
+      .title {font-size:30px;font-weight:700}
+      .caption {font-size:19px;font-weight:600}
+      .context {font-size:16px;letter-spacing:2px;fill:#bfc3c9}
+      .status {font-size:22px;font-weight:720;letter-spacing:1px}
+      .small {font-size:17px;fill:#d4d5d8}
+      .statusBack {fill:#101215;stroke:#737880;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1968" height="672" fill="#0a0b0e"/>
+  <text x="24" y="39" class="title">Act V primitive comparison · shared intent and consequence</text>
+  <text x="24" y="68" class="small">Proposed whole-screen environment · same custody, aim and impact semantics as Act I</text>
+  <g transform="translate(16 112)">
+    <text y="-13" class="caption">Aim · choose a direction while the same material is held</text>
+    <g clip-path="url(#frame)">
+      <use href="#hall"/>
+      <path d="M387 282 486 267" stroke="#bbbfc6" stroke-width="4"/>
+      <use href="#body" x="511" y="263"/>
+      <path d="M466 234V293L488 314M556 234V293L534 314" stroke="#f5f5f5" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M542 251 728 184" stroke="#f8f8f8" stroke-width="6" fill="none" stroke-dasharray="17 12" marker-end="url(#direction)"/>
+      <rect x="324" y="415" width="312" height="78" rx="8" class="statusBack"/>
+      <text x="347" y="445" class="status">CHARGING</text>
+      <text x="613" y="444" class="small" text-anchor="end">67%</text>
+      <rect x="347" y="462" width="266" height="14" rx="2" fill="#45484e"/><rect x="347" y="462" width="178" height="14" rx="2" fill="#f4f4f4"/>
+    </g>
+  </g>
+  <g transform="translate(992 112)">
+    <text y="-13" class="caption">Release · read the actual consequence and recover the material</text>
+    <g clip-path="url(#frame)">
+      <use href="#hall"/>
+      <path d="M511 265C612 234 695 198 742 173" stroke="#f4f4f4" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <use href="#body" x="742" y="173"/>
+      <path d="M756 140 749 121M776 142 787 121M780 198 791 216M760 206 752 226" stroke="#fcfcfc" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <rect x="594" y="267" width="292" height="44" rx="7" class="statusBack"/>
+      <text x="740" y="296" class="status" text-anchor="middle">CONTACT CONFIRMED</text>
+      <rect x="324" y="415" width="312" height="78" rx="8" class="statusBack"/>
+      <text x="480" y="445" class="status" text-anchor="middle">RELEASED</text>
+      <text x="480" y="473" class="small" text-anchor="middle">Follow the material to recover</text>
+    </g>
+  </g>
+</svg>
