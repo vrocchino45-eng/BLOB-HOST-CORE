@@ -1,0 +1,33 @@
+{
+  "schema": "blob.fc04-c.implementation-results.v1",
+  "foundation": "18d83d889f603cb720c3e81558acd461c14db240",
+  "implementationBranch": "candidate/fc04-c-implementation",
+  "node": "v24.14.0",
+  "presentationTests": {
+    "command": "npm run test:fc04-c-presentation",
+    "passed": 4,
+    "failed": 0
+  },
+  "focusedTAP": {
+    "command": "node --test scripts/testFc04PresentationConvergence.mjs scripts/testPI02DirectedSiltLaunch.mjs scripts/testFC03SiltMaterialInteraction.mjs",
+    "passed": 21,
+    "failed": 0,
+    "durationMs": 57431.0627,
+    "sha256": "C5B6A7CB12498DBD9AA5D4622548AFDFC971FA7B65405CE048FA3414441F0EBE"
+  },
+  "build": {
+    "command": "node node_modules/vite/bin/vite.js build",
+    "passed": true,
+    "modules": 186,
+    "durationText": "1m 42s",
+    "sha256": "5A277240E72A74B422C79A9C69D6994BB25181FC68B8454BFD14FF76168B962C",
+    "largeChunkWarning": true
+  },
+  "knownBaselineFailures": {
+    "validate:playtest-hud": "script constructs E:\\E:\\... path in this worktree context",
+    "validate:hc030b1": "asserts HC-030B1 build ID while runtime source remains HC-031W1; preserved historical baseline"
+  },
+  "humanPlaytest": "not started",
+  "productionMerged": false,
+  "wave16Opened": false
+}

@@ -48,6 +48,7 @@ import { CoreWorldResonanceSystem } from "../world/CoreWorldResonanceSystem.js";
 import { EventAnchoredHostAudioSystem } from "../audio/EventAnchoredHostAudioSystem.js";
 import { InteractionCompositionSystem } from "../presentation/InteractionCompositionSystem.js";
 import { VisualHierarchyCompressionSystem } from "../presentation/VisualHierarchyCompressionSystem.js";
+import { Fc04VisualDevelopmentSystem } from "../presentation/Fc04VisualDevelopmentSystem.js";
 import { RenderBudgetSystem } from "../presentation/RenderBudgetSystem.js";
 import { CoreGrowthSystem } from "../player/CoreGrowthSystem.js";
 import { PlaceholderValidator } from "../visual/PlaceholderValidator.js";
@@ -158,6 +159,7 @@ export class GameRuntime {
     this.coreSensoryResponseSystem = null;
     this.coreVerbPhysicalizationSystem = null;
     this.visualHierarchyCompressionSystem = null;
+    this.fc04VisualDevelopmentSystem = null;
     this.coreVerbEngineCouplingSystem = null;
     this.hostRhythmSystem = null;
     this.regionalPhysicalEmbodimentSystem = null;
@@ -2321,6 +2323,10 @@ export class GameRuntime {
       coreVerbPhysicalizationSystem: this.coreVerbPhysicalizationSystem,
       frameState: this.frameState
     });
+    this.fc04VisualDevelopmentSystem = new Fc04VisualDevelopmentSystem({
+      scene: this.scene,
+      frameState: this.frameState
+    });
   }
 
   createFirstSliceArchitecture() {
@@ -2768,6 +2774,7 @@ export class GameRuntime {
     this.registry.register("eventAnchoredHostAudioSystem", this.eventAnchoredHostAudioSystem, { allowUpdateError: true });
     this.registry.register("visualComposer", this.visualComposer);
     this.registry.register("motionSignatureSystem", this.motionSignatureSystem);
+    this.registry.register("fc04VisualDevelopmentSystem", this.fc04VisualDevelopmentSystem, { allowUpdateError: true });
     this.registry.register("playtestHudSystem", this.playtestHudSystem, { allowUpdateError: true });
     // LS1C0: optional read-only late-frame inspector of actual canonical state.
     this.registry.register("quickLookInspectorSystem", this.quickLookInspectorSystem, { allowUpdateError: true });

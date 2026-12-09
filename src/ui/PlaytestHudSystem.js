@@ -1,6 +1,7 @@
 import { readHostLanguage } from '../language/HostLanguageGrammar.js';
 import { inSiltFlowWorld, SILT_FLOW_CELL } from '../interaction/SiltFlowContract.js';
 import { HUB_RETURN_BOUNDARY_BY_CELL, readCascadeLabel, readContextualWorldLabel } from './ContextualWorldLabels.js';
+import { deriveFc04InteractionReadout } from '../presentation/Fc04InteractionReadout.js';
 
 const SILT_FLOW_GUIDANCE = {
   aim_at_shelf: 'No receiver selected · aim at the round shelf patch',
@@ -63,6 +64,7 @@ export class PlaytestHudSystem {
     this.auditEl = null;
     this.controlsEl = null;
     this.audioGateEl = null;
+    this.interactionEl = null;
     this.cascadeCues = new Map();
   }
 
@@ -156,6 +158,37 @@ export class PlaytestHudSystem {
 
     this.el.append(this.titleEl, this.objectiveEl, this.statusEl, this.flowEl, this.auditEl, this.controlsEl);
     document.body.appendChild(this.el);
+
+    this.interactionEl = document.createElement("div");
+    this.interactionEl.id = "fc04-interaction-readout";
+    Object.assign(this.interactionEl.style, {
+      position: "fixed",
+      left: "50%",
+      bottom: "24px",
+      transform: "translateX(-50%)",
+      width: "min(760px, calc(100vw - 28px))",
+      minHeight: "48px",
+      boxSizing: "border-box",
+      display: "none",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: "10px",
+      padding: "9px 14px",
+      textAlign: "center",
+      fontFamily: "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+      fontSize: "12px",
+      fontWeight: "700",
+      letterSpacing: "0.04em",
+      color: "#f4ffff",
+      background: "rgba(3, 10, 14, 0.82)",
+      border: "2px solid rgba(160, 232, 255, 0.72)",
+      borderRadius: "12px",
+      pointerEvents: "none",
+      zIndex: "18",
+      boxShadow: "0 0 26px rgba(90, 210, 255, 0.14)",
+      backdropFilter: "blur(6px)"
+    });
+    document.body.appendChild(this.interactionEl);
 
     this.audioGateEl = document.createElement("div");
     this.audioGateEl.id = "playtest-audio-unlock-gate";
@@ -684,7 +717,9 @@ export class PlaytestHudSystem {
       hostAudioEventCount: hostAudio.eventCount ?? 0,
       hostAudioLastEvent: hostAudio.lastEvent ?? "none",
       hostAudioUnlockConfirmationPlayed: Boolean(hostAudio.unlockConfirmationPlayed),
-      hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio."
+      hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio.",
+      fc04InteractionReadout: deriveFc04InteractionReadout(frameState),
+      fc04Act: deriveFc04InteractionReadout(frameState).act
     };
   }
 
@@ -694,7 +729,10 @@ export class PlaytestHudSystem {
     this.el.toggleAttribute('data-silt-flow-labels', visible && state.siltFlowLabelsOpen);
     const context = visible ? state.contextualLabel : null;
     this.el.toggleAttribute('data-contextual-labels', Boolean(context));
-    if (!visible) return;
+    if (!visible) {
+      if (this.interactionEl) this.interactionEl.style.display = "none";
+      return;
+    }
 
     this.titleEl.textContent = state.title;
     this.objectiveEl.textContent = state.primaryInstruction ?? state.actionHint ?? state.objective;
@@ -712,6 +750,30 @@ export class PlaytestHudSystem {
     this.controlsEl.style.display = context ? "none" : "";
     this.statusEl.style.opacity = state.worldLedBeat ? "0.68" : "1";
     this.controlsEl.style.opacity = state.worldLedBeat ? "0.42" : "0.78";
+    const interaction = deriveFc04InteractionReadout(this.frameState);
+    const interactionActive = interaction.selection || interaction.heldUnitId || interaction.launchReady
+      || interaction.chargeProgress01 > 0 || interaction.contact || interaction.placement;
+    if (this.interactionEl) {
+      this.interactionEl.style.display = visible && interactionActive ? "flex" : "none";
+      const charge = interaction.chargeProgress01 > 0
+        ? `  CHARGE ${Math.round(interaction.chargeProgress01 * 100)}%${interaction.launchReady ? "  READY" : ""}`
+        : "";
+      const custody = interaction.custody === "held"
+        ? "  CUSTODY HELD"
+        : interaction.custody === "seated"
+          ? "  SEATED"
+          : "";
+      const outcome = interaction.outcome !== "none" ? `  ${interaction.outcome.toUpperCase()}` : "";
+      this.interactionEl.textContent =
+        `ACT ${interaction.act}  ${interaction.targetLabel}${charge}${custody}  MOTION ${interaction.actualMotion.toUpperCase()}${outcome}`;
+      this.interactionEl.style.borderColor = interaction.launchReady
+        ? "rgba(255, 226, 162, 0.96)"
+        : interaction.custody === "held"
+          ? "rgba(172, 246, 255, 0.96)"
+          : interaction.outcome === "opposed" || interaction.outcome === "release-rejected"
+            ? "rgba(255, 150, 118, 0.96)"
+            : "rgba(160, 232, 255, 0.72)";
+    }
     this.el.style.maxHeight = "calc(100vh - 156px)";
     this.el.style.overflow = "hidden";
 

@@ -1,0 +1,35 @@
+{
+  "schema": "blob.fc04-c.implementation-manifest.v1",
+  "foundationCommit": "18d83d889f603cb720c3e81558acd461c14db240",
+  "branch": "candidate/fc04-c-implementation",
+  "runtimeModified": true,
+  "physicsModified": false,
+  "inputModified": false,
+  "controllerRemapped": false,
+  "paths": [
+    "package.json",
+    "src/core/GameRuntime.js",
+    "src/presentation/VisualHierarchyCompressionSystem.js",
+    "src/presentation/Fc04InteractionReadout.js",
+    "src/presentation/Fc04VisualDevelopmentSystem.js",
+    "src/ui/PlaytestHudSystem.js",
+    "src/ui/StatusPageSystem.js",
+    "scripts/testFc04PresentationConvergence.mjs",
+    "docs/planning/fc04-c/IMPLEMENTATION-REPORT.md",
+    "docs/planning/fc04-c/IMPLEMENTATION-MANIFEST.json",
+    "docs/planning/fc04-c/TEST-RESULTS.json",
+    "docs/planning/fc04-c/CAPTURE-MANIFEST.json",
+    "docs/planning/fc04-c/captures/fc04-c-640x360-status-host.png",
+    "docs/planning/fc04-c/captures/fc04-c-960x540-act-i-normal.png",
+    "docs/planning/fc04-c/captures/fc04-c-960x540-status-view.png",
+    "docs/planning/fc04-c/captures/fc04-c-960x540-status-relationships.png",
+    "docs/planning/fc04-c/captures/fc04-c-1280x720-act-i-normal.png"
+  ],
+  "pending": [
+    "Codex explicit aim contract",
+    "Codex shoulder/RS arbitration",
+    "Codex D-pad/menu ownership reconciliation",
+    "Authorized Act V mount and lifecycle",
+    "Human visual and controller acceptance"
+  ]
+}
