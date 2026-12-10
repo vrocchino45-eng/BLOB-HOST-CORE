@@ -535,6 +535,28 @@
       "productionMerged": false,
       "runtimeChanged": true,
       "gameplayModified": false
+    },
+    {
+      "id": "FC04-I2-V",
+      "sourceBaseline": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Preserve Act I through Aperture as active production geography",
+        "Publish named Act II connected-sandbox geography",
+        "Keep Acts III-IV gated development spaces",
+        "Keep Act V primitive and mount-gated",
+        "Use the Host family for later-Act development status"
+      ],
+      "authorizationStatus": "approved by user direction",
+      "status": "Candidate published; runtime presentation implementation complete",
+      "candidateBranch": "candidate/fc04-i2-v",
+      "candidateCommit": "d7e815da05d373f7f37670c5464fba858312ecd2",
+      "tests": "12/12 mounted/presentation",
+      "productionBuild": "PASS",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }

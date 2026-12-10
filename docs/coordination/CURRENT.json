@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC04-I-V Act I Classification Correction",
-    "branch": "candidate/fc04-i-v-copilot",
-    "commit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+    "kind": "FC04-I2-V Parallel Five-Act Visual Development",
+    "branch": "candidate/fc04-i2-v",
+    "commit": "d7e815da05d373f7f37670c5464fba858312ecd2",
     "reportPaths": [
-      "docs/planning/fc04-i-v-correction/DIRECTOR-REPORT.md",
-      "docs/planning/fc04-i-v-correction/TEST-RESULTS.json",
-      "docs/planning/fc04-i-v-correction/CAPTURE-MANIFEST.json",
-      "docs/planning/fc04-i-v-correction/CHANGED-FILES.json"
+      "docs/planning/fc04-i2-v/DIRECTOR-REPORT.md",
+      "docs/planning/fc04-i2-v/TEST-RESULTS.json",
+      "docs/planning/fc04-i2-v/CAPTURE-MANIFEST.json",
+      "docs/planning/fc04-i2-v/CHANGED-FILES.json"
     ]
   },
   "functionalRecovery": {
@@ -547,6 +547,35 @@
     "status": "Act I runtime classification correction implemented and verified",
     "tests": "7/7 Act/presentation; 11/11 integrated FC04/mounted-Silt",
     "build": "PASS; 187 modules",
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
+  },
+  "functionalConvergence04I2V": {
+    "id": "FC04-I2-V",
+    "foundation": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+    "branch": "candidate/fc04-i2-v",
+    "commit": "d7e815da05d373f7f37670c5464fba858312ecd2",
+    "status": "Parallel five-act visual development candidate published",
+    "actPriority": "Act I from Surface through Aperture remains primary",
+    "actI": "active",
+    "actII": "gated sandbox",
+    "actIII": "gated development space",
+    "actIV": "gated development space",
+    "actV": "gated primitive mount",
+    "actIIRegions": [
+      "Arrival Shelf Fields",
+      "Signal Plains",
+      "Membrane Ridges",
+      "Gathering Grounds",
+      "Bloom Storm Basin",
+      "Charge Span",
+      "Grave Expanse",
+      "Host Route Overlook",
+      "Helix Vista"
+    ],
+    "tests": "12/12 mounted/presentation",
+    "build": "PASS",
     "humanAccepted": false,
     "productionMerged": false,
     "wave16Opened": false

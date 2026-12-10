@@ -267,3 +267,23 @@ Verification: 21/21 focused presentation/Silt tests passed and production build
 passed 186 modules. No gameplay physics, controller remap or human playtest was
 added. FC04-B ownership remains unresolved for explicit aim, shoulder/RS
 arbitration, aim-owned launch and any D-pad/control reconciliation.
+
+## FC04-I2-V — Parallel Five-Act Visual Development
+
+Candidate `d7e815da05d373f7f37670c5464fba858312ecd2` keeps Act I as the active
+production geography and publishes named Act II–IV development status in the
+Host menu. Act II is the expanded sandbox geography: Arrival Shelf Fields,
+Signal Plains, Membrane Ridges, Gathering Grounds, Bloom Storm Basin, Charge
+Span, Grave Expanse, Host Route Overlook and Helix Vista.
+
+Act III and IV remain gated source plans. Act V remains primitive and requires
+an authorized mount and paired return. Existing input, physics, targeting,
+material and telemetry owners were not changed.
+
+- [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/d7e815da05d373f7f37670c5464fba858312ecd2/docs/planning/fc04-i2-v/DIRECTOR-REPORT.md)
+- [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/d7e815da05d373f7f37670c5464fba858312ecd2/docs/planning/fc04-i2-v/TEST-RESULTS.json)
+- [Capture manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/d7e815da05d373f7f37670c5464fba858312ecd2/docs/planning/fc04-i2-v/CAPTURE-MANIFEST.json)
+
+Verification: 12/12 mounted/presentation tests passed, 187-module build passed,
+and runtime captures show Act I, the five-act Host readout and mounted Silt.
+No human playtest or production merge.

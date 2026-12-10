@@ -620,6 +620,23 @@
       "productionMerged": false,
       "runtimeChanged": true,
       "gameplayModified": false
+    },
+    {
+      "id": "FC04-I2-V",
+      "candidateBranch": "candidate/fc04-i2-v",
+      "candidateCommit": "d7e815da05d373f7f37670c5464fba858312ecd2",
+      "status": "Parallel five-act visual development candidate published",
+      "actI": "active from Surface through Aperture",
+      "actII": "named gated sandbox",
+      "actIII": "gated",
+      "actIV": "gated",
+      "actV": "gated primitive mount",
+      "tests": "12/12",
+      "productionBuild": "PASS",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }
