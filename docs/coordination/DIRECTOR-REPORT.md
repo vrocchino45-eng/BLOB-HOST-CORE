@@ -287,3 +287,20 @@ material and telemetry owners were not changed.
 Verification: 12/12 mounted/presentation tests passed, 187-module build passed,
 and runtime captures show Act I, the five-act Host readout and mounted Silt.
 No human playtest or production merge.
+
+## FC04-I3-V — Geographic and Sensory Convergence
+
+Candidate `e30a9dfd538055e35678ad6dff6ca56edb339b86` extends the shared
+geography presentation against the FC04-I2 runtime. It preserves Act I as
+the active production path and publishes the named Act II–IV development
+regions as gated, source-linked work.
+
+- [Director report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e30a9dfd538055e35678ad6dff6ca56edb339b86/docs/planning/fc04-i3-v/DIRECTOR-REPORT.md)
+- [Geographic source register](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e30a9dfd538055e35678ad6dff6ca56edb339b86/docs/planning/fc04-i3-v/GEOGRAPHIC-SOURCE-REGISTER.json)
+- [Test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e30a9dfd538055e35678ad6dff6ca56edb339b86/docs/planning/fc04-i3-v/TEST-RESULTS.json)
+- [Capture manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/e30a9dfd538055e35678ad6dff6ca56edb339b86/docs/planning/fc04-i3-v/CAPTURE-MANIFEST.json)
+
+Verification: 8/8 focused tests, 12/12 mounted/presentation suites, 190-module
+build and runtime captures showing Act I, Host geography and Silt mount.
+Mirror entry was attempted but not reached because the menu remained open;
+it is not claimed as a human or runtime acceptance. Act V remains gated.

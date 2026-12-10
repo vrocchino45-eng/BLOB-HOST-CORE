@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC04-I2-V Parallel Five-Act Visual Development",
-    "branch": "candidate/fc04-i2-v",
-    "commit": "d7e815da05d373f7f37670c5464fba858312ecd2",
+    "kind": "FC04-I3-V Geographic and Sensory Convergence",
+    "branch": "candidate/fc04-i3-v",
+    "commit": "e30a9dfd538055e35678ad6dff6ca56edb339b86",
     "reportPaths": [
-      "docs/planning/fc04-i2-v/DIRECTOR-REPORT.md",
-      "docs/planning/fc04-i2-v/TEST-RESULTS.json",
-      "docs/planning/fc04-i2-v/CAPTURE-MANIFEST.json",
-      "docs/planning/fc04-i2-v/CHANGED-FILES.json"
+      "docs/planning/fc04-i3-v/DIRECTOR-REPORT.md",
+      "docs/planning/fc04-i3-v/TEST-RESULTS.json",
+      "docs/planning/fc04-i3-v/CAPTURE-MANIFEST.json",
+      "docs/planning/fc04-i3-v/CHANGED-FILES.json"
     ]
   },
   "functionalRecovery": {
@@ -621,5 +621,23 @@
     "earlyCheckpoint": "30910a81313f47f40a4796dbfd037d473761bdf7",
     "directorReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/DIRECTOR-REPORT.md",
     "blockers": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/BLOCKERS.md"
+  },
+  "functionalConvergence04I3V": {
+    "id": "FC04-I3-V",
+    "branch": "candidate/fc04-i3-v",
+    "commit": "e30a9dfd538055e35678ad6dff6ca56edb339b86",
+    "foundation": "fb4f725141967b8cb88e141a6476305e66990936",
+    "previousVisualCheckpoint": "d7e815da05d373f7f37670c5464fba858312ecd2",
+    "classification": "Surface through Aperture is Act I",
+    "actIIStatus": "gated connected-sandbox geography",
+    "actIIIStatus": "gated development space",
+    "actIVStatus": "gated development space",
+    "actVStatus": "gated primitive mount",
+    "status": "Geographic and sensory convergence candidate published; combined review required",
+    "runtimeChanged": true,
+    "gameplayModified": false,
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
   }
 }

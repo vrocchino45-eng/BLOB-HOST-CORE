@@ -637,6 +637,23 @@
       "productionMerged": false,
       "runtimeChanged": true,
       "gameplayModified": false
+    },
+    {
+      "id": "FC04-I3-V",
+      "candidateBranch": "candidate/fc04-i3-v",
+      "candidateCommit": "e30a9dfd538055e35678ad6dff6ca56edb339b86",
+      "foundation": "fb4f725141967b8cb88e141a6476305e66990936",
+      "previousVisualCheckpoint": "d7e815da05d373f7f37670c5464fba858312ecd2",
+      "status": "Geographic and sensory convergence candidate published",
+      "classification": "Surface through Aperture is Act I",
+      "actII": "named gated connected sandbox",
+      "actIII": "gated source-linked development",
+      "actIV": "gated Host-scale development",
+      "actV": "gated primitive comparison",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }

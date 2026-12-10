@@ -557,6 +557,30 @@
       "productionMerged": false,
       "runtimeChanged": true,
       "gameplayModified": false
+    },
+    {
+      "id": "FC04-I3-V",
+      "sourceBaseline": "fb4f725141967b8cb88e141a6476305e66990936",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Act I regional geography and sensory convergence",
+        "Act II connected-sandbox geography",
+        "Gated Act III-IV source and visual studies",
+        "Act V primitive comparison against shared mount",
+        "Universal HUD and five-act visual registry",
+        "Runtime captures and implementation evidence"
+      ],
+      "authorizationStatus": "approved by user direction",
+      "status": "Candidate published; combined review required",
+      "candidateBranch": "candidate/fc04-i3-v",
+      "candidateCommit": "e30a9dfd538055e35678ad6dff6ca56edb339b86",
+      "previousVisualCheckpoint": "d7e815da05d373f7f37670c5464fba858312ecd2",
+      "classification": "Surface through Aperture is Act I",
+      "reviewStatus": "pending Director review",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }

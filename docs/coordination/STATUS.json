@@ -301,6 +301,22 @@
     "gameplayModified": false,
     "wave16Opened": false
   },
+  "functionalConvergence04I3V": {
+    "candidateBranch": "candidate/fc04-i3-v",
+    "candidateCommit": "e30a9dfd538055e35678ad6dff6ca56edb339b86",
+    "foundation": "fb4f725141967b8cb88e141a6476305e66990936",
+    "previousVisualCheckpoint": "d7e815da05d373f7f37670c5464fba858312ecd2",
+    "classification": "Surface through Aperture is Act I",
+    "actII": "named gated connected sandbox",
+    "actIII": "gated source-linked development",
+    "actIV": "gated Host-scale development",
+    "actV": "gated primitive comparison",
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "runtimeChanged": true,
+    "gameplayModified": false,
+    "wave16Opened": false
+  },
   "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",
