@@ -1,0 +1,123 @@
+{
+  "base": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+  "runtimeCommit": "055ab17a821d84038919250758562e602bbcb92c",
+  "runtimeAndTestFiles": [
+    {
+      "path": "scripts/testFc04PresentationConvergence.mjs",
+      "status": "M",
+      "sha256": "8efcab153095d09992aac9fca8ca8d45e8f87f35040573b846b77bd7baa0ac00",
+      "gitBlob": "7e9f27c7954de803fae180d2e21df054f1432fd0"
+    },
+    {
+      "path": "scripts/testFc04SharedActs.mjs",
+      "status": "A",
+      "sha256": "896c34cf09c1a3a2a12229723a9ab3e65fbc6fb4f234756fbdb854c7090944bc",
+      "gitBlob": "f1e36a5ffad8d874096de0bf7a3e3857816c3001"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "status": "M",
+      "sha256": "91dc3e54b6cef226462885892f67d70db1c343d014dbe7595fb62609a1c9b8a5",
+      "gitBlob": "674ac660e7f651ca28d3590474a90da943e51135"
+    },
+    {
+      "path": "src/core/SessionTelemetrySystem.js",
+      "status": "M",
+      "sha256": "05946d19772c5009a9bc7003f546fc8970e894c00c14f75832c97e007f58b2d7",
+      "gitBlob": "2d5b21a53ae7836b41e039d4400c90882069cb06"
+    },
+    {
+      "path": "src/input/InputSystem.js",
+      "status": "M",
+      "sha256": "36c104f61c538464c557787965a4fa72305f54fb3a93ece0cba1395d11ddb258",
+      "gitBlob": "9a0b1eae27c37f10321f93283d048dd2bdb19961"
+    },
+    {
+      "path": "src/modes/ActDevelopment.js",
+      "status": "A",
+      "sha256": "df24f8f657aa84297f2704c2303c825ce42f5989301d204bff2f812dcc29975e",
+      "gitBlob": "f5d9e8afba95bf60d654f3a7de4a49f74d9db26a"
+    },
+    {
+      "path": "src/modes/ActDevelopmentNavigation.js",
+      "status": "A",
+      "sha256": "cd998aed55bd630aec160d5f4c6d29fb94d282de867c47c6c3e91c17a8b83921",
+      "gitBlob": "acbe6e9ee4d05f4a2345600d511f5acfd768a57c"
+    },
+    {
+      "path": "src/modes/ModeController.js",
+      "status": "M",
+      "sha256": "3be5c95e29e07641657db2132b221eb5f6df780475952fafc23cd7868bae8bc0",
+      "gitBlob": "61a04d618b908bf816ca72904f836f66b1f22747"
+    },
+    {
+      "path": "src/player/CoreRadialPerformanceSystem.js",
+      "status": "M",
+      "sha256": "f64d62f346e350182b7b63d384c3e8cca9fdb05bac8ef28411ac8abf32956b78",
+      "gitBlob": "b953e5940dab975eaf8af56e0f0feac1dead8cd3"
+    },
+    {
+      "path": "src/presentation/Fc04InteractionReadout.js",
+      "status": "M",
+      "sha256": "049758b5c3ca48704c5f024f3dd45b2389986c56c9af680b8c37ae875db11928",
+      "gitBlob": "14b68ae0d751639bfccffa8a42503f34584d4795"
+    },
+    {
+      "path": "src/presentation/Fc04VisualDevelopmentSystem.js",
+      "status": "M",
+      "sha256": "dcfbcbe19fc5ae5e5910178c841738f7d93cfc1585ead67b7d5cdd3135ea2c9f",
+      "gitBlob": "86bdbd2f32a06412fca6428dc36ad7f7021be2b6"
+    },
+    {
+      "path": "src/routes/MirrorMaterialSystem.js",
+      "status": "A",
+      "sha256": "f85c9ebb4cc5b48f8301524abcf038004e380d1cfd22f97df3e5b2994b4337ec",
+      "gitBlob": "f3cab65f71f733641321e60506a9f0e135d56039"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "status": "M",
+      "sha256": "5f17c8dc4b9c636e3fc46a5c5bdd3a06687e2a6a066c7c5db3345315930c17b7",
+      "gitBlob": "cdce1cb80438f6ed480df59b3903b0d63e97d9b1"
+    },
+    {
+      "path": "src/ui/PlaytestHudSystem.js",
+      "status": "M",
+      "sha256": "01bc07e156c25a7e05f7e53f8f54da46378d27937651165f456424af7f5a9c4c",
+      "gitBlob": "5a8d93c377f657e94a51a44e134621154c3cf9e7"
+    },
+    {
+      "path": "src/ui/StatusPageSystem.js",
+      "status": "M",
+      "sha256": "e362facf41b81fb2435d75c722c24cd99c4e27e75f0d30eb116e8863b1a8a622",
+      "gitBlob": "4857954c530eb6f9ff16cc4bb84e47cd122bf30c"
+    }
+  ],
+  "evidenceFiles": [
+    {
+      "path": "docs/planning/fc04-i2/ACT-LIFECYCLE.md",
+      "sha256": "002302f90a0a3f4dad211240620bdafa7d1a00ee1720f6938734810a489aa532"
+    },
+    {
+      "path": "docs/planning/fc04-i2/DIRECTOR-REPORT.md",
+      "sha256": "d6edeb6940fa38fadebaf089db76b6a68d0b61559af7abc4bbd1586b1421edd6"
+    },
+    {
+      "path": "docs/planning/fc04-i2/FIVE-ACT-GEOGRAPHY.md",
+      "sha256": "e57379bbe293df03682220634766ca5c9bfa4eed6634600f47a4b384138f1d8a"
+    },
+    {
+      "path": "docs/planning/fc04-i2/MIRROR-CAPTURE.png",
+      "sha256": "edced365ec7086407c64cd877cd0b7e032b9e0fc56e5af98f7e9fb281f3bfca2"
+    },
+    {
+      "path": "docs/planning/fc04-i2/OWNERSHIP.md",
+      "sha256": "19bf92099db5a1bca898152ba16d4c799b8ff55c49a54b2f41becca69b53a8cb"
+    },
+    {
+      "path": "docs/planning/fc04-i2/QUALIFICATION.json",
+      "sha256": "62a2024dabce071e639ee245796a905044b3083bb8c10d1f55aa86a1f5930ed8"
+    }
+  ],
+  "self": "docs/planning/fc04-i2/CHANGED-FILES.json"
+}

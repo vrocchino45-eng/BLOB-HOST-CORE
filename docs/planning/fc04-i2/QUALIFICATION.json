@@ -1,0 +1,1184 @@
+{
+  "foundation": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+  "runtimeCommit": "055ab17a821d84038919250758562e602bbcb92c",
+  "checks": {
+    "maintainedPassed": 235,
+    "maintainedFailed": 0,
+    "focusedMirrorPassed": 5,
+    "hubAssertionsPassed": 5,
+    "productionBuildPassed": true,
+    "normalBrowserStartup": true,
+    "browserMenuFamilies": [
+      "Host",
+      "Core",
+      "View",
+      "Relationships"
+    ],
+    "browserNearFarToggle": true,
+    "mirrorBrowserEntry": true,
+    "mirrorBrowserContact": true,
+    "sameMaterialBrowserRecovery": true,
+    "mirrorBrowserReturn": true,
+    "browserInspection": true,
+    "browserCoreWork": true,
+    "savedMirrorInteractionJson": true,
+    "continuousActIRouteQualified": false
+  },
+  "mountReplay": {
+    "release": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "unitId": "mirror-specimen-01",
+      "generation": 0,
+      "frame": 107,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.6356382978723389,
+      "releaseSequence": 1,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        0,
+        0,
+        -1
+      ],
+      "releasePosition": [
+        0,
+        0,
+        -1.01
+      ],
+      "releaseVelocity": [
+        0,
+        0,
+        -0.9238
+      ],
+      "releaseDecisionSequence": 5
+    },
+    "contact": {
+      "unitId": "mirror-specimen-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "mountCount": 1,
+      "frame": 126,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 1,
+      "receiverId": "mirror-receiving-surface",
+      "microstep": 0,
+      "contactPosition": [
+        0,
+        0,
+        -1.2100000000000002
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "incomingVelocity": [
+        0,
+        0,
+        -0.7373230551198315
+      ],
+      "inwardSpeedRemoved": 0.7373230551198315,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:126:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+      "outgoingVelocity": [
+        0,
+        0,
+        0
+      ],
+      "specificKineticLossLw2PerSecond2": 0.27182264380562104
+    },
+    "quantity": 2
+  },
+  "boundedActIRoute": {
+    "terminal": {
+      "frame": 1371,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "clock": 17.262499999999555,
+      "pos": [
+        -3.899178183396954,
+        0.7710675979565843,
+        -3.410940352833235
+      ],
+      "forward": [
+        -0.07873668261534887,
+        0.038160860948438326,
+        0.9961647873230632
+      ],
+      "packet": null,
+      "progress": 1,
+      "read": false,
+      "purity": 0.14,
+      "authored": 1,
+      "passage": true,
+      "fold": [
+        -3.85,
+        1.18,
+        -3.05
+      ],
+      "foldDone": false
+    },
+    "pulseAttempts": 1,
+    "observedReadSamples": 8,
+    "absorbOffers": 1,
+    "minimumPacketDistance": 0.9644971707526564,
+    "foldPulses": 1,
+    "trace": [
+      {
+        "frame": 17,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 0.33750000000000013,
+        "pos": [
+          0.08823341511556439,
+          0.007564675713922167,
+          -0.09109162705731637
+        ],
+        "forward": [
+          -0.026400704287850615,
+          -0.49781914438733776,
+          -0.8668789432755675
+        ],
+        "packet": null,
+        "progress": 0,
+        "read": false,
+        "purity": 0,
+        "authored": 0,
+        "passage": false,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 197,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 2.587500000000003,
+        "pos": [
+          1.733413162399089,
+          0.1256860289364414,
+          -1.6570930136619142
+        ],
+        "forward": [
+          -0.062083802816883894,
+          -0.5137442269686584,
+          -0.855694145524071
+        ],
+        "packet": [
+          -4.124368601787301,
+          -0.6804497366109202,
+          1.5934296501070977
+        ],
+        "progress": 0.020348837209302327,
+        "read": false,
+        "purity": 0.94,
+        "authored": 0,
+        "passage": false,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 281,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 3.637500000000018,
+        "pos": [
+          -0.008367590197270389,
+          0.19129783533019623,
+          -1.0771034571148268
+        ],
+        "forward": [
+          -0.8868289929903604,
+          -0.23977949469243293,
+          -0.3950191528479916
+        ],
+        "packet": [
+          -3.366894965893025,
+          -0.448640458208938,
+          1.2585729305845632
+        ],
+        "progress": 0.14244186046511645,
+        "read": false,
+        "purity": 0.94,
+        "authored": 0,
+        "passage": false,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 361,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 4.637500000000032,
+        "pos": [
+          -2.0095663509757697,
+          -0.19296382119311117,
+          0.21248101210828718
+        ],
+        "forward": [
+          -0.8057682166822442,
+          -0.21620048515023382,
+          0.5513573534519326
+        ],
+        "packet": [
+          -2.6533688051771893,
+          -0.21651980518316005,
+          0.9302681030846911
+        ],
+        "progress": 0.2587209302325585,
+        "read": true,
+        "purity": 0.94,
+        "authored": 0,
+        "passage": false,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 467,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 5.962500000000051,
+        "pos": [
+          -3.315270118554143,
+          -0.24330959145959474,
+          -2.922434577422765
+        ],
+        "forward": [
+          -0.8501876246556781,
+          0.05657373355952336,
+          -0.5234313857168599
+        ],
+        "packet": null,
+        "progress": 0.2601744186046515,
+        "read": true,
+        "purity": 0.94,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 575,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 7.31250000000007,
+        "pos": [
+          -3.6955446325679926,
+          -0.13209733924733713,
+          -3.2683011351700233
+        ],
+        "forward": [
+          -0.7599745315288942,
+          0.05291531642913846,
+          0.6477952459802727
+        ],
+        "packet": [
+          -3.9263082162548595,
+          -0.6192553914967215,
+          1.5053283957173316
+        ],
+        "progress": 0.05232558139534887,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 683,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 8.662500000000042,
+        "pos": [
+          -3.5777310252096077,
+          0.04533723757213328,
+          -3.1969516595335477
+        ],
+        "forward": [
+          -0.34407251399993577,
+          0.04458381188751514,
+          0.9378839953999336
+        ],
+        "packet": [
+          -2.9545278988368686,
+          -0.3181337228070749,
+          1.0722444705883614
+        ],
+        "progress": 0.20930232558139564,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 791,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 10.012499999999966,
+        "pos": [
+          -3.707026878430897,
+          0.1614759240967813,
+          -3.223940500695815
+        ],
+        "forward": [
+          -0.9978458877200795,
+          0.036699837738129806,
+          0.0543756036299521
+        ],
+        "packet": [
+          -2.0117504259154084,
+          0.025285343337322998,
+          0.6081555593067558
+        ],
+        "progress": 0.3662790697674424,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 899,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 11.362499999999889,
+        "pos": [
+          -3.8409745986340154,
+          0.2584345781405993,
+          -3.158879881331808
+        ],
+        "forward": [
+          -0.10563033746511705,
+          0.04457260269288917,
+          0.9934060171431354
+        ],
+        "packet": [
+          -1.0941716620039152,
+          0.4023708707165339,
+          0.11968481297162717
+        ],
+        "progress": 0.5232558139534892,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 1007,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 12.712499999999812,
+        "pos": [
+          -3.8420675239844364,
+          0.36284025986519625,
+          -2.986457845016498
+        ],
+        "forward": [
+          -0.7901221407105339,
+          0.04585177264744287,
+          0.6112320489831099
+        ],
+        "packet": [
+          -0.1844134688339064,
+          0.7720610961418402,
+          -0.3883682325224899
+        ],
+        "progress": 0.680232558139536,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 1115,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 14.062499999999735,
+        "pos": [
+          -3.6516320427669062,
+          0.49378391071733574,
+          -3.154995087319564
+        ],
+        "forward": [
+          -0.6319048636540764,
+          0.04761150025655538,
+          0.7735821794312763
+        ],
+        "packet": [
+          0.7278781798441033,
+          1.0808790032357314,
+          -0.9244975780391681
+        ],
+        "progress": 0.8372093023255828,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 1223,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 15.412499999999659,
+        "pos": [
+          -3.8240218983161296,
+          0.6495227330245337,
+          -3.369316460915125
+        ],
+        "forward": [
+          -0.6322283257578285,
+          0.04670057620588511,
+          0.7733733899556483
+        ],
+        "packet": [
+          1.6844825293897565,
+          0.964561947310823,
+          -1.4601243178693062
+        ],
+        "progress": 0.9941860465116296,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      },
+      {
+        "frame": 1360,
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "clock": 17.124999999999563,
+        "pos": [
+          -3.9212169313213163,
+          0.7649080378108114,
+          -3.362003430900635
+        ],
+        "forward": [
+          -0.07932471469500142,
+          0.03820980378853794,
+          0.9961162585426453
+        ],
+        "packet": null,
+        "progress": 1,
+        "read": false,
+        "purity": 0.14,
+        "authored": 1,
+        "passage": true,
+        "fold": [
+          -3.85,
+          1.18,
+          -3.05
+        ],
+        "foldDone": false
+      }
+    ]
+  },
+  "browserCadence": "Normal rendered startup. Deterministic browser replay then advances the existing production registry and camera at 12.5 ms; no player pose, route state or material writes.",
+  "browserObservations": [
+    {
+      "name": "Normal Surface Wake startup",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 2,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 1,
+      "time": 0.15,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": false,
+      "tab": "Host",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.025471050018871098,
+        0.0022448143452538155,
+        -0.026648935671600968
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "D-pad Host",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 5,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 1,
+      "time": 0.18750000000000003,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": true,
+      "tab": "Host",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.03546642481196914,
+        0.0031108860224790843,
+        -0.037020791825195916
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "D-pad Core",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 11,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 1,
+      "time": 0.26250000000000007,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": true,
+      "tab": "Core",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.0594893335467122,
+        0.005161896352563975,
+        -0.06177226546027063
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "D-pad View",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 17,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 1,
+      "time": 0.33750000000000013,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": true,
+      "tab": "View",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.08823341511556439,
+        0.007564675713922167,
+        -0.09109162705731637
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "D-pad Relationships",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 23,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 1,
+      "time": 0.4125000000000002,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": true,
+      "tab": "Relationships",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.12110876609774578,
+        0.010254030582012769,
+        -0.12428540293375209
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Ordinary Relationships entry to Mirror",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 32,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 0.5250000000000001,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "Relationships",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": null,
+      "held": null,
+      "launch": null,
+      "contacts": [],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Near World inside Mirror",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 38,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 0.5999999999999999,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "View",
+      "near": true,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": null,
+      "held": null,
+      "launch": null,
+      "contacts": [],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Far World inside Mirror",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 44,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 0.6749999999999996,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "View",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": null,
+      "held": null,
+      "launch": null,
+      "contacts": [],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Mirror specimen acquired",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 50,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 0.7499999999999993,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "View",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": "mirror-specimen-01",
+      "held": {
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "phase": "settled",
+        "custody": "grip",
+        "quantity": 1,
+        "originRegion": "mirror_development",
+        "composition": {
+          "mineral": 1
+        }
+      },
+      "launch": null,
+      "contacts": [],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Native directed release and physical receiver response",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 203,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 2.662500000000004,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "View",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": "mirror-specimen-01",
+      "held": null,
+      "launch": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_ACT_V_MIRROR_001",
+        "mountSequence": 2,
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "frame": 148,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.7021276595744664,
+        "releaseSequence": 1,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          0,
+          -0.3194707063887678,
+          -0.947596152250241
+        ],
+        "releasePosition": [
+          0,
+          0,
+          -1.01
+        ],
+        "releaseVelocity": [
+          0,
+          -0.3076,
+          -0.9124
+        ],
+        "releaseDecisionSequence": 5
+      },
+      "contacts": [
+        {
+          "unitId": "mirror-specimen-01",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_ACT_V_MIRROR_001",
+          "mountSequence": 2,
+          "mountCount": 1,
+          "frame": 167,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 1,
+          "receiverId": "mirror-receiving-surface",
+          "microstep": 0,
+          "contactPosition": [
+            0,
+            -0.06937384434434027,
+            -1.213201984704531
+          ],
+          "normal": [
+            0,
+            -0.092092512388576,
+            0.9957504552657559
+          ],
+          "incomingVelocity": [
+            0,
+            -0.25187369335443927,
+            -0.7280200593008347
+          ],
+          "inwardSpeedRemoved": 0.7017306242658087,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+          "outgoingVelocity": [
+            0,
+            -0.3164978295630814,
+            -0.02927147071423264
+          ],
+          "specificKineticLossLw2PerSecond2": 0.24621293451624077
+        }
+      ],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Same specimen recovered",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 329,
+      "cell": "CELL_ACT_V_MIRROR_001",
+      "act": "V",
+      "mount": 2,
+      "time": 4.2375000000000265,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // THE MIRROR",
+      "status": false,
+      "tab": "View",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        128,
+        0,
+        0
+      ],
+      "selection": "mirror-specimen-01",
+      "held": {
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "phase": "settled",
+        "custody": "grip",
+        "quantity": 1,
+        "originRegion": "mirror_development",
+        "composition": {
+          "mineral": 1
+        }
+      },
+      "launch": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_ACT_V_MIRROR_001",
+        "mountSequence": 2,
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "frame": 148,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.7021276595744664,
+        "releaseSequence": 1,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          0,
+          -0.3194707063887678,
+          -0.947596152250241
+        ],
+        "releasePosition": [
+          0,
+          0,
+          -1.01
+        ],
+        "releaseVelocity": [
+          0,
+          -0.3076,
+          -0.9124
+        ],
+        "releaseDecisionSequence": 5
+      },
+      "contacts": [
+        {
+          "unitId": "mirror-specimen-01",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_ACT_V_MIRROR_001",
+          "mountSequence": 2,
+          "mountCount": 1,
+          "frame": 167,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 1,
+          "receiverId": "mirror-receiving-surface",
+          "microstep": 0,
+          "contactPosition": [
+            0,
+            -0.06937384434434027,
+            -1.213201984704531
+          ],
+          "normal": [
+            0,
+            -0.092092512388576,
+            0.9957504552657559
+          ],
+          "incomingVelocity": [
+            0,
+            -0.25187369335443927,
+            -0.7280200593008347
+          ],
+          "inwardSpeedRemoved": 0.7017306242658087,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+          "outgoingVelocity": [
+            0,
+            -0.3164978295630814,
+            -0.02927147071423264
+          ],
+          "specificKineticLossLw2PerSecond2": 0.24621293451624077
+        }
+      ],
+      "quantity": 2,
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Ordinary return to Surface Wake",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 337,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 3,
+      "time": 4.337500000000028,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // SURFACE WAKE",
+      "status": false,
+      "tab": "Relationships",
+      "near": false,
+      "inspection": false,
+      "work": false,
+      "position": [
+        0.176064621382665,
+        0.01466788691918366,
+        -0.17930101368301088
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Existing quick inspection request in Surface",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 340,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 3,
+      "time": 4.375000000000028,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // CORE INSPECTION",
+      "status": false,
+      "tab": "Relationships",
+      "near": false,
+      "inspection": true,
+      "work": false,
+      "position": [
+        0.19361657740642244,
+        0.016118591931579503,
+        -0.1971089153229455
+      ],
+      "selection": null,
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    },
+    {
+      "name": "Existing Core Work request in Surface",
+      "ready": true,
+      "canvas": true,
+      "path": "/",
+      "frame": 343,
+      "cell": "CELL_MEMBRANE_NURSERY_001",
+      "act": "I",
+      "mount": 3,
+      "time": 4.412500000000029,
+      "profile": "fc04",
+      "hudTitle": "BLOB // HOST CORE // CORE WORK",
+      "status": false,
+      "tab": "Relationships",
+      "near": false,
+      "inspection": true,
+      "work": true,
+      "position": [
+        0.210460021667004,
+        0.01754031106833953,
+        -0.2143688459567602
+      ],
+      "contacts": [],
+      "progress": false,
+      "errorCounts": 0
+    }
+  ],
+  "verifiedSavedSessions": [
+    {
+      "file": "BLOB_HC-031W1_606d8089-dc06-4e1e-a9e1-67101f03d39a.json",
+      "bytes": 581638,
+      "sha256": "3a4c44b11eea87b04ee4b965556eb278c5340c0bbe5c1d86ce04a90ce16b0ec1",
+      "schemaVersion": "blob.session.telemetry.v1.52",
+      "act": "V",
+      "exportEvents": 1,
+      "eventKinds": [
+        "held-material-motion",
+        "acquisition",
+        "held-motion",
+        "silt-trajectory",
+        "free-motion",
+        "surface-contact"
+      ],
+      "held": {
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "phase": "settled",
+        "custody": "grip",
+        "quantity": 1,
+        "originRegion": "mirror_development",
+        "composition": {
+          "mineral": 1
+        }
+      },
+      "release": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_ACT_V_MIRROR_001",
+        "mountSequence": 2,
+        "unitId": "mirror-specimen-01",
+        "generation": 0,
+        "frame": 148,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.7021276595744664,
+        "releaseSequence": 1,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          0,
+          -0.3194707063887678,
+          -0.947596152250241
+        ],
+        "releasePosition": [
+          0,
+          0,
+          -1.01
+        ],
+        "releaseVelocity": [
+          0,
+          -0.3076,
+          -0.9124
+        ],
+        "releaseDecisionSequence": 5
+      },
+      "contacts": [
+        {
+          "unitId": "mirror-specimen-01",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_ACT_V_MIRROR_001",
+          "mountSequence": 2,
+          "mountCount": 1,
+          "frame": 167,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 1,
+          "receiverId": "mirror-receiving-surface",
+          "microstep": 0,
+          "contactPosition": [
+            0,
+            -0.06937384434434027,
+            -1.213201984704531
+          ],
+          "normal": [
+            0,
+            -0.092092512388576,
+            0.9957504552657559
+          ],
+          "incomingVelocity": [
+            0,
+            -0.25187369335443927,
+            -0.7280200593008347
+          ],
+          "inwardSpeedRemoved": 0.7017306242658087,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+          "outgoingVelocity": [
+            0,
+            -0.3164978295630814,
+            -0.02927147071423264
+          ],
+          "specificKineticLossLw2PerSecond2": 0.24621293451624077
+        }
+      ],
+      "quantity": 2
+    }
+  ],
+  "browserHarnessErrors": [],
+  "rawEvidenceSha256": {
+    "maintained-final.tap": "c139b6ad11d82f41f2471438bf7ce69d1c62408ee684f66dcea43847e28b78bb",
+    "build-final.log": "0a594111d6880df7bf99515cd8bef165df6feaf251b8273c45fa859b661c9471",
+    "hub.log": "d4d0db677877102a84a343bdf78e598556fe100c1d6deaff8d39cfc1efa12125",
+    "mirror-qualified.tap": "1863b96b4fb1fc2d2977d85b2ad879f642d95eeaaf391b4e1ff3f4d609797012",
+    "browser-final.json": "6516a635a197ddfe3800b515a492abd71d1835f7bf33c2397cb877a31c5c0a35",
+    "act-i-route.json": "1bbb44c5a07fb545b1365195eb2bc434aeff1afa65cb628a14a288b1bbfaef3a"
+  }
+}
