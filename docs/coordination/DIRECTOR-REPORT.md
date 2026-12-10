@@ -235,6 +235,22 @@ telemetry, human test or production merge changed. Joint FC04-B/FC04-C
 integration requires Codex's accepted controller/interface contract and a
 Director work order.
 
+## FC04-I-V — Act I classification correction
+
+The integrated Copilot candidate `2536c846ece360372557ab2b2e5c9ef86f5080c2`
+corrects the runtime Act label and visual-profile selection. Surface, Scar,
+Hub, Grave, Vascular, Silt, Comb and Aperture are Act I. Act II, III and IV
+remain gated development spaces. Act V remains gated until a source-authored
+mount, real material/contact and return exist.
+
+- [Correction report](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/2536c846ece360372557ab2b2e5c9ef86f5080c2/docs/planning/fc04-i-v-correction/DIRECTOR-REPORT.md)
+- [Correction test results](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/2536c846ece360372557ab2b2e5c9ef86f5080c2/docs/planning/fc04-i-v-correction/TEST-RESULTS.json)
+- [Capture manifest](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/2536c846ece360372557ab2b2e5c9ef86f5080c2/docs/planning/fc04-i-v-correction/CAPTURE-MANIFEST.json)
+
+Evidence: 7/7 direct tests, 11/11 integrated/mounted-Silt tests, production build
+PASS, and live captures showing Act I normal, four menu families and mounted
+Silt/charge. No human playtest or production merge.
+
 ## FC04-C implementation continuation
 
 The independent implementation candidate

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "coordination/blob-current",
   "latestPublishedCheckpoint": {
-    "kind": "FC04-C Independent Visual Implementation",
-    "branch": "candidate/fc04-c-implementation",
-    "commit": "1af6502f5b77084b5d3663f7f7811a6c21aaea67",
+    "kind": "FC04-I-V Act I Classification Correction",
+    "branch": "candidate/fc04-i-v-copilot",
+    "commit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
     "reportPaths": [
-      "docs/planning/fc04-c/IMPLEMENTATION-REPORT.md",
-      "docs/planning/fc04-c/IMPLEMENTATION-MANIFEST.json",
-      "docs/planning/fc04-c/TEST-RESULTS.json",
-      "docs/planning/fc04-c/CAPTURE-MANIFEST.json"
+      "docs/planning/fc04-i-v-correction/DIRECTOR-REPORT.md",
+      "docs/planning/fc04-i-v-correction/TEST-RESULTS.json",
+      "docs/planning/fc04-i-v-correction/CAPTURE-MANIFEST.json",
+      "docs/planning/fc04-i-v-correction/CHANGED-FILES.json"
     ]
   },
   "functionalRecovery": {
@@ -519,6 +519,34 @@
       "engineering": "Shared runtime contract and connected journey qualification. Coordinate shared runtime files before edits."
     },
     "actVMounted": false,
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
+  },
+  "functionalConvergence04IVCorrection": {
+    "id": "FC04-I-V-Act-I-Correction",
+    "foundation": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+    "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+    "branch": "candidate/fc04-i-v-copilot",
+    "commit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+    "classification": "Surface through Aperture is Act I",
+    "regions": [
+      "Surface Wake",
+      "Scar / Guide Threshold",
+      "Hub",
+      "Grave",
+      "Vascular",
+      "Silt",
+      "Comb",
+      "Aperture Fields"
+    ],
+    "actIIStatus": "gated development space",
+    "actIIIStatus": "gated development space",
+    "actIVStatus": "gated development space",
+    "actVStatus": "gated until an authorized mount and return",
+    "status": "Act I runtime classification correction implemented and verified",
+    "tests": "7/7 Act/presentation; 11/11 integrated FC04/mounted-Silt",
+    "build": "PASS; 187 modules",
     "humanAccepted": false,
     "productionMerged": false,
     "wave16Opened": false

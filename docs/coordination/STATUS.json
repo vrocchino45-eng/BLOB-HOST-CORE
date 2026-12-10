@@ -262,6 +262,27 @@
     "humanPlaytestStarted": false,
     "wave16Opened": false
   },
+  "functionalConvergence04IVCorrection": {
+    "candidateBranch": "candidate/fc04-i-v-copilot",
+    "candidateCommit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+    "base": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+    "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+    "classification": "Surface through Aperture is Act I",
+    "laterActs": {
+      "II": "gated development space",
+      "III": "gated development space",
+      "IV": "gated development space",
+      "V": "gated until authorized mount and return"
+    },
+    "tests": "7/7 direct; 11/11 integrated/mounted-Silt",
+    "build": "PASS; 187 modules",
+    "captures": "Act I normal, four menu families, Silt mount and charge",
+    "humanTestingStarted": false,
+    "productionMerged": false,
+    "runtimeChanged": true,
+    "gameplayModified": false,
+    "wave16Opened": false
+  },
   "executionNote": "DEV-04A ran in isolated worktrees based at 47a9500 and continued from candidate eb65d4d. Original checkout remains clean at d7517ee78361bed2c50dc726472b9a2aa099331a; both prior stashes remain present. No gameplay, historical contract, lockfile, CI, protected ref, production merge, or human test was changed or initiated.",
   "protectedStatus": {
     "IN05": "protected",

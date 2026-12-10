@@ -600,6 +600,26 @@
       "testResults": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/1af6502f5b77084b5d3663f7f7811a6c21aaea67/docs/planning/fc04-c/TEST-RESULTS.json",
       "hud": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/UNIVERSAL-HUD.md",
       "menu": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/18d83d889f603cb720c3e81558acd461c14db240/docs/planning/fc04-c/DPAD-MENU.md"
+    },
+    {
+      "id": "FC04-I-V-ACT-I-CORRECTION",
+      "candidateBranch": "candidate/fc04-i-v-copilot",
+      "candidateCommit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+      "foundation": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+      "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+      "status": "Act I classification correction implemented and tested",
+      "classification": "Surface through Aperture is Act I",
+      "actII": "gated",
+      "actIII": "gated",
+      "actIV": "gated",
+      "actV": "gated until mounted lifecycle",
+      "focusedTests": "7/7",
+      "integratedTests": "11/11",
+      "productionBuild": "PASS",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }

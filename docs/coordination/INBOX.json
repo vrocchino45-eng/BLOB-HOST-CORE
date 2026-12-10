@@ -511,6 +511,30 @@
       "humanTestingStarted": false,
       "productionMerged": false,
       "runtimeChanged": false
+    },
+    {
+      "id": "FC04-I-V-ACT-I-CORRECTION",
+      "sourceBaseline": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+      "assignedAgent": "Alternate engineering agent using Copilot SDK in VS Code",
+      "scope": [
+        "Correct all Act I through Aperture classification",
+        "Remove incorrect Act III/II/IV runtime activation",
+        "Preserve each existing region as its Act I engineering identity",
+        "Keep later-Act profiles gated",
+        "Update HUD and visual readout labels",
+        "Retain mounted-Silt and FC04-I evidence"
+      ],
+      "authorizationStatus": "approved by direct user clarification",
+      "status": "Candidate published; Act I classification correction verified",
+      "candidateBranch": "candidate/fc04-i-v-copilot",
+      "candidateCommit": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+      "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+      "resultReference": "docs/planning/fc04-i-v-correction/DIRECTOR-REPORT.md",
+      "reviewStatus": "pending combined Director review",
+      "humanTestingStarted": false,
+      "productionMerged": false,
+      "runtimeChanged": true,
+      "gameplayModified": false
     }
   ]
 }
