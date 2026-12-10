@@ -606,17 +606,20 @@
   "functionalConvergence04WorldEngineering": {
     "id": "FC04-I3-E",
     "branch": "candidate/fc04-i3-e",
-    "checkpoint": "30910a81313f47f40a4796dbfd037d473761bdf7",
+    "checkpoint": "6eda2a5d895226b6f73b22e81a75a10133fba632",
     "engineeringFoundation": "fb4f725141967b8cb88e141a6476305e66990936",
     "visualReference": "d7e815da05d373f7f37670c5464fba858312ecd2",
-    "sharedFileOwnership": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/30910a81313f47f40a4796dbfd037d473761bdf7/docs/planning/fc04-i3-e/COORDINATION.md",
-    "status": "Early pinned coordination checkpoint. Gameplay is FC04-I2.",
+    "sharedFileOwnership": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/COORDINATION.md",
+    "status": "Integrated candidate published for Director review with ordinary-route and telemetry evidence.",
     "owners": {
       "engineering": "Codex: authoritative mount, route and shared gameplay integration",
       "visual": "Copilot: independent presentation and visual work. Coordinate shared changes through this checkpoint."
     },
     "productionMerged": false,
     "humanAccepted": false,
-    "wave16Opened": false
+    "wave16Opened": false,
+    "earlyCheckpoint": "30910a81313f47f40a4796dbfd037d473761bdf7",
+    "directorReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/DIRECTOR-REPORT.md",
+    "blockers": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/BLOCKERS.md"
   }
 }
