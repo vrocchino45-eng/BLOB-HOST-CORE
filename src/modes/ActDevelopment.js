@@ -1,3 +1,4 @@
+import authoredGeography from "./fiveActDevelopment.json" with { type: "json" };
 import { localChemistryTransitionReason } from "../chemistry/LocalChemistryContextSystem.js";
 
 export const SURFACE_CELL = "CELL_MEMBRANE_NURSERY_001";
@@ -7,14 +8,11 @@ export const MIRROR_MATERIAL_SCHEMA = "blob.mirror.material-interaction.v1";
 export const MIRROR_ORIGIN = Object.freeze([128, 0, 0]);
 
 export const ACT_DEVELOPMENT_SPACES = Object.freeze([
-  { actId: "I", id: "interior_awakening", status: "campaign", displayName: "Interior Awakening" },
-  { actId: "II", id: "host_ecology", status: "registered_geography_pending", displayName: "Host Ecology",
-    regions: Object.freeze(["Arrival Shelf Fields", "Signal Plains", "Membrane Ridges", "Gathering Grounds",
-      "Bloom Storm Basin", "Charge Span", "Grave Expanse", "Host Route Overlook", "Helix Vista"]) },
-  { actId: "III", id: "tonal_inversion", status: "registered_geography_pending", displayName: "Tonal Inversion / Strand B" },
-  { actId: "IV", id: "host_scale", status: "registered_geography_pending", displayName: "Host-Scale Integration" },
-  { actId: "V", id: "mirror_development", status: "authored_development_mount", displayName: "The Mirror" }
-].map(Object.freeze));
+  authoredGeography.actI, authoredGeography.actII, authoredGeography.actIII,
+  authoredGeography.actIV, authoredGeography.actV
+].map(space => Object.freeze(Object.fromEntries(
+  Object.entries(space).map(([key, value]) => [key, Array.isArray(value) ? Object.freeze(value) : value])
+))));
 
 export const MIRROR_REGION = Object.freeze({
   actId: "V", id: "mirror_development", displayName: "The Mirror · Development",

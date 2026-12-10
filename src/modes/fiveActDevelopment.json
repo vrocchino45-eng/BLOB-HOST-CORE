@@ -1,0 +1,89 @@
+{
+  "schema": "blob.fc04.five-act-development.v1",
+  "actI": {
+    "status": "campaign",
+    "regions": [
+      "Surface Wake",
+      "Scar / Guide Threshold",
+      "Hub Chamber",
+      "Grave",
+      "Vascular",
+      "Silt",
+      "Comb Threshold",
+      "Aperture Fields"
+    ],
+    "actId": "I",
+    "id": "interior_awakening",
+    "displayName": "Interior Awakening / Host Nursery Band"
+  },
+  "actII": {
+    "status": "registered_geography_pending",
+    "geography": "sandbox",
+    "regions": [
+      "Arrival Shelf Fields",
+      "Signal Plains",
+      "Membrane Ridges",
+      "Gathering Grounds",
+      "Bloom Storm Basin",
+      "Charge Span",
+      "Grave Expanse",
+      "Host Route Overlook",
+      "Helix Vista"
+    ],
+    "actId": "II",
+    "id": "host_ecology",
+    "displayName": "Host Ecology / Field Band",
+    "chapterBeats": "embedded",
+    "progressionLeadIn": [
+      "Grave Expanse",
+      "Host Route Overlook",
+      "Helix Vista"
+    ]
+  },
+  "actIII": {
+    "status": "registered_geography_pending",
+    "geography": "anatomical_expansion_plus_inversion",
+    "regions": [
+      "Inverted Shelf",
+      "B-Strand Threshold",
+      "Inorganic Ocean Strings",
+      "Worker Tendril Route",
+      "Shadow Host Basin",
+      "Seed Exchange Chamber",
+      "Reverse Threshold Organ",
+      "Mirrored Aperture",
+      "Octave Spine"
+    ],
+    "actId": "III",
+    "id": "tonal_inversion",
+    "displayName": "Tonal Inversion / Strand B"
+  },
+  "actIV": {
+    "status": "registered_geography_pending",
+    "geography": "expansive_anatomical_integration",
+    "regions": [
+      "Twin Strand Confluence",
+      "Octave Lattice",
+      "Core Choir Fields",
+      "Beyond Shell",
+      "Great Host Interior",
+      "Final Integration Route"
+    ],
+    "actId": "IV",
+    "id": "host_scale",
+    "displayName": "Host-Scale / Beyond Ecology / Integration"
+  },
+  "actV": {
+    "status": "authored_development_mount",
+    "geometry": [
+      "point",
+      "line",
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "actId": "V",
+    "id": "mirror_development",
+    "displayName": "The Mirror"
+  }
+}

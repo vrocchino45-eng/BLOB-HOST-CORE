@@ -1,4 +1,4 @@
-import { actDevelopmentAccess } from "../modes/ActDevelopment.js";
+import { ACT_DEVELOPMENT_SPACES, actDevelopmentAccess, readActMount } from "../modes/ActDevelopment.js";
 import { deriveFc04InteractionReadout, FC04TabFromDpad } from "../presentation/Fc04InteractionReadout.js";
 
 export const TABS = ["Host", "Core", "View", "Relationships"];
@@ -397,8 +397,22 @@ export class StatusPageSystem {
   renderHost(frameState) {
     const host = frameState.hostCondition ?? {};
     const region = this.renderRegion(frameState);
+    const activeAct = readActMount(frameState);
+    const spaces = activeAct?.developmentSpaces ?? ACT_DEVELOPMENT_SPACES;
+    const access = actDevelopmentAccess(frameState);
+    const geography = spaces.map(space => {
+      if (space.status === "campaign") return ["Act I", "Surface Wake through Aperture Fields"];
+      if (space.status === "authored_development_mount") {
+        const location = activeAct?.actId === space.actId ? "active development mount"
+          : access === "enter_mirror" ? "available in Relationships" : "entry from Surface Wake";
+        return ["Act V", space.displayName + " - " + location];
+      }
+      return ["Act " + space.actId + " (planned)", space.regions.join(" / ")];
+    });
     return `
       ${region}
+      ${this.panelMarkup("ACTS", "Campaign and development spaces", geography,
+        activeAct ? "Current Act " + activeAct.actId : "Act lifecycle inactive")}
       ${this.panelMarkup("HOST", "Territory and retained consequence", [
         ["Host condition", host.conditionLabel ?? "live"],
         ["Regional condition", host.regionCondition ?? frameState.currentMode?.regionDisplayName ?? "unmapped"],
