@@ -579,5 +579,28 @@
     "humanAccepted": false,
     "productionMerged": false,
     "wave16Opened": false
+  },
+  "functionalConvergence04SharedActs": {
+    "id": "FC04-I2",
+    "branch": "candidate/fc04-i2",
+    "commit": "fb4f725141967b8cb88e141a6476305e66990936",
+    "runtime": "055ab17a821d84038919250758562e602bbcb92c",
+    "foundation": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+    "status": "Playable Mirror development mount published for combined review. Act I is primary and all existing regions through Aperture remain Act I.",
+    "report": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/fb4f725141967b8cb88e141a6476305e66990936/docs/planning/fc04-i2/DIRECTOR-REPORT.md",
+    "lifecycle": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/fb4f725141967b8cb88e141a6476305e66990936/docs/planning/fc04-i2/ACT-LIFECYCLE.md",
+    "ownership": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/fb4f725141967b8cb88e141a6476305e66990936/docs/planning/fc04-i2/OWNERSHIP.md",
+    "manifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/fb4f725141967b8cb88e141a6476305e66990936/docs/planning/fc04-i2/CHANGED-FILES.json",
+    "evidence": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/fb4f725141967b8cb88e141a6476305e66990936/docs/planning/fc04-i2/QUALIFICATION.json",
+    "nextOwners": {
+      "copilot": "Independent visual and sensory work from this exact checkpoint",
+      "engineering": "Act I continuous-route qualification and shared lifecycle. Coordinate shared files before writes."
+    },
+    "separateVisualCheckpoint": "d7e815da05d373f7f37670c5464fba858312ecd2",
+    "actVDevelopmentMount": true,
+    "actsIIIV": "registered_geography_pending",
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
   }
 }
