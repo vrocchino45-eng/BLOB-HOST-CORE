@@ -353,7 +353,8 @@ export class PlaytestHudSystem {
     const performanceRead = corePerformance.active
       ? ` / drive ${corePerformance.personality ?? "triadic balance"} · reserve ${corePerformance.endurance?.reservePercent ?? 100}% · boost x${corePerformance.movementModifiers?.boostSpeedMultiplier ?? 1}${activeVerbPhysiology ? ` · ${activeVerbPhysiology}` : ""}${pairedDemandRead ? ` · ${pairedDemandRead}` : ""}`
       : "";
-    const stateLabel = inspectionCamera.coreWorkActive
+    const currentAct = resolveFc04Act(frameState);
+    const stateLabel = currentAct === "V" ? "Mirror development" : inspectionCamera.coreWorkActive
       ? `Core Work: ${coreWorkManipulation.candidateCount ?? 0} pieces${topology ? ` / ${topology.label} ${topology.distribution}` : ""}${cloudRead}${engineRead}${performanceRead} / ${coreWorkManipulation.held ? "Guide holding" : "selected"} ${coreWorkManipulation.selectedPieceLabel ?? "none"}${selectedChemistry ? ` / ${selectedChemistry.zoneLabel} · ${selectedChemistry.interactionLabel}` : ((coreWorkManipulation.candidateCount ?? 0) > 0 ? ` / depth ${coreWorkManipulation.selectedDepthPercent ?? 0}%` : "")}`
       : inspectionCamera.active
         ? `Core inspection: ${inspectionCamera.focusMode === "authored_interaction" ? `focused / ${inspectionCamera.focusLabel ?? "readable interaction"}` : "self / orbitable"}${engineRead}${performanceRead}`
@@ -497,7 +498,7 @@ export class PlaytestHudSystem {
       targetLabel: target.targetLabel && target.targetLabel !== target.targetId ? target.targetLabel : targetLabel,
       cascade, freshConsequence
     }) : null;
-    const mirrorInstruction = resolveFc04Act(frameState) === "V"
+    const mirrorInstruction = currentAct === "V"
       ? frameState.interactionMaterial?.selection?.held
         ? "Push with X or pull with RT. Aim with RB + RS, then hold and release X with LT."
         : "Select a specimen with LB, then hold LT and press A. Relationships → A returns to Surface Wake."
@@ -531,6 +532,8 @@ export class PlaytestHudSystem {
         ? "BLOB // HOST CORE // CORE WORK"
         : inspectionCamera.active
           ? "BLOB // HOST CORE // CORE INSPECTION"
+        : currentAct === "V"
+        ? "BLOB // HOST CORE // THE MIRROR"
         : inSurfaceWake && surfaceWakeInteraction.active
         ? "BLOB // HOST CORE // SURFACE WAKE"
         : inGuideThreshold && guideThresholdGameplay.active && !guideThresholdGameplay.triggerReady
@@ -724,7 +727,7 @@ export class PlaytestHudSystem {
       hostAudioUnlockConfirmationPlayed: Boolean(hostAudio.unlockConfirmationPlayed),
       hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio.",
       fc04InteractionReadout: deriveFc04InteractionReadout(frameState),
-      fc04Act: resolveFc04Act(frameState)
+      fc04Act: currentAct
     };
   }
 
