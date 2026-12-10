@@ -1,0 +1,67 @@
+{
+  "schema": "blob.fc04.five-act-development.v1",
+  "actI": {
+    "status": "active",
+    "label": "Interior Awakening / Host Nursery Band",
+    "regions": [
+      "Surface Wake",
+      "Scar / Guide Threshold",
+      "Hub Chamber",
+      "Grave",
+      "Vascular",
+      "Silt",
+      "Comb Threshold",
+      "Aperture Fields"
+    ]
+  },
+  "actII": {
+    "status": "gated_development_space",
+    "label": "Host Ecology / Field Band",
+    "geography": "sandbox",
+    "regions": [
+      "Arrival Shelf Fields",
+      "Signal Plains",
+      "Membrane Ridges",
+      "Gathering Grounds",
+      "Bloom Storm Basin",
+      "Charge Span",
+      "Grave Expanse",
+      "Host Route Overlook",
+      "Helix Vista"
+    ]
+  },
+  "actIII": {
+    "status": "gated_development_space",
+    "label": "Tonal Inversion / Strand B",
+    "geography": "anatomical_expansion_plus_inversion",
+    "regions": [
+      "Inverted Shelf",
+      "B-Strand Threshold",
+      "Inorganic Ocean Strings",
+      "Worker Tendril Route",
+      "Shadow Host Basin",
+      "Seed Exchange Chamber",
+      "Reverse Threshold Organ",
+      "Mirrored Aperture",
+      "Octave Spine"
+    ]
+  },
+  "actIV": {
+    "status": "gated_development_space",
+    "label": "Host-Scale / Beyond Ecology / Integration",
+    "geography": "expansive_anatomical_integration",
+    "regions": [
+      "Twin Strand Confluence",
+      "Octave Lattice",
+      "Core Choir Fields",
+      "Beyond Shell",
+      "Great Host Interior",
+      "Final Integration Route"
+    ]
+  },
+  "actV": {
+    "status": "gated_until_authorized_mount",
+    "label": "The Mirror",
+    "geometry": ["point", "line", "circle", "triangle", "square"]
+  }
+}

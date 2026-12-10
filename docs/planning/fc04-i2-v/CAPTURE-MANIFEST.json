@@ -1,0 +1,11 @@
+{
+  "schema": "blob.fc04-i2-v.capture-manifest.v1",
+  "captures": [
+    {"name":"act-i-normal.png","viewport":"960x540","bytes":138562,"sha256":"65c19c456e78fab0e07a7059ef1bdd3eba56f6949542905a7b2210a3c8667706"},
+    {"name":"host-five-act-geography.png","viewport":"960x540","bytes":173460,"sha256":"e64aceacacfcbd578ab11f4251b2ecb4a0cb76c9aecba2d2ef0c1198afe2be35"},
+    {"name":"act-i-small.png","viewport":"640x360","bytes":88789,"sha256":"5db622ecf434018d6f7a92bda2c6b1c56f566e863f3580f32f446255d3e5fd04"},
+    {"name":"act-i-silt-mount.png","viewport":"960x540","bytes":150496,"sha256":"0e4558fe979d36a369e0f6db9a2ca258c4be21d8a82e00347b0f233cfda90504"},
+    {"name":"act-i-silt-charge.png","viewport":"960x540","bytes":152392,"sha256":"1a9bfec37a017c39bb81f12b9793ea269683b1f7e5d92137c5d21dc52d744a62"},
+    {"name":"act-i-silt-host-menu.png","viewport":"960x540","bytes":172339,"sha256":"6206d5d199671b154268d1428217d7e3b828bd3824976cc590cde5114a417e25"}
+  ]
+}

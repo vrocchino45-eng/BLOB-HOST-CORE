@@ -396,6 +396,12 @@ export class StatusPageSystem {
   renderHost(frameState) {
     const host = frameState.hostCondition ?? {};
     const region = this.renderRegion(frameState);
+    const geography = frameState.fc04FiveActDevelopment?.geography
+      ?? frameState.fc04VisualDevelopment?.geography
+      ?? null;
+    const actIIRegions = geography?.actII?.regions?.join(" · ") ?? "gated";
+    const actIIIRegions = geography?.actIII?.regions?.join(" · ") ?? "gated";
+    const actIVRegions = geography?.actIV?.regions?.join(" · ") ?? "gated";
     return `
       ${region}
       ${this.panelMarkup("HOST", "Territory and retained consequence", [
@@ -406,6 +412,13 @@ export class StatusPageSystem {
         ["Memory", frameState.graveResonanceGameplay?.active ? "active local memory" : "none"],
         ["Current", frameState.vascularRhythmRoute?.active ? "mounted vascular rhythm" : "not mounted"]
       ], "Host and regional state are information, not additional gameplay authority.")}
+      ${this.panelMarkup("FIVE-ACT GEOGRAPHY", "Act I production focus / later-act gated spaces", [
+        ["Act I", "Active — Surface through Aperture"],
+        ["Act II", `gated sandbox — ${actIIRegions}`],
+        ["Act III", `gated anatomy/inversion — ${actIIIRegions}`],
+        ["Act IV", `gated Host-scale — ${actIVRegions}`],
+        ["Act V", "gated primitive mount — point / line / circle / triangle / square"]
+      ], "Later-Act names are development geography, not substitutes for Act I regions or active gameplay.")}
     `;
   }
 

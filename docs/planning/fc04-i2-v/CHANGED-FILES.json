@@ -1,0 +1,24 @@
+{
+  "schema": "blob.fc04-i2-v.changed-files.v1",
+  "foundation": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+  "branch": "candidate/fc04-i2-v",
+  "runtimeChanged": true,
+  "gameplayModified": false,
+  "paths": [
+    "package.json",
+    "scripts/testFc04PresentationConvergence.mjs",
+    "src/presentation/Fc04VisualDevelopmentSystem.js",
+    "src/ui/StatusPageSystem.js",
+    "public/data/fc04/fiveActDevelopment.json",
+    "docs/planning/fc04-i2-v/DIRECTOR-REPORT.md",
+    "docs/planning/fc04-i2-v/TEST-RESULTS.json",
+    "docs/planning/fc04-i2-v/CAPTURE-MANIFEST.json",
+    "docs/planning/fc04-i2-v/CHANGED-FILES.json",
+    "docs/planning/fc04-i2-v/captures/act-i-normal.png",
+    "docs/planning/fc04-i2-v/captures/host-five-act-geography.png",
+    "docs/planning/fc04-i2-v/captures/act-i-small.png",
+    "docs/planning/fc04-i2-v/captures/act-i-silt-mount.png",
+    "docs/planning/fc04-i2-v/captures/act-i-silt-charge.png",
+    "docs/planning/fc04-i2-v/captures/act-i-silt-host-menu.png"
+  ]
+}

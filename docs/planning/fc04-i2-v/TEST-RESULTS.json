@@ -1,0 +1,14 @@
+{
+  "schema": "blob.fc04-i2-v.results.v1",
+  "foundation": "2536c846ece360372557ab2b2e5c9ef86f5080c2",
+  "status": "implementation-in-progress",
+  "classification": "Surface through Aperture is Act I",
+  "presentationTests": {"passed": 9, "failed": 0, "command": "npm run test:fc04-i2-v"},
+  "mountedSuites": {"passed": 12, "failed": 0, "command": "node --test scripts/testFC03P2MountedSiltEntry.mjs scripts/testFc04PresentationConvergence.mjs"},
+  "tapEvidence": {"tests": 12, "passed": 12, "failed": 0, "durationMs": 66867.2288, "sha256": "8203D87CEB56020945273146B2C32DA3383F78EC215DA538CB8F1EDEF19DBE71"},
+  "build": {"passed": true, "modules": 187, "largeChunkWarning": true, "durationSeconds": 119, "sha256": "272B1278334EC6275FE8AC9E40631235B078CFA39F5E86D4DB2AD818BE557788"},
+  "captures": ["act-i-normal.png", "host-five-act-geography.png", "act-i-small.png", "act-i-silt-mount.png", "act-i-silt-charge.png", "act-i-silt-host-menu.png"],
+  "humanPlaytest": "not started",
+  "productionMerged": false,
+  "wave16Opened": false
+}

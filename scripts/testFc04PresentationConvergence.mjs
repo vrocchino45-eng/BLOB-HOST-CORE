@@ -1,11 +1,13 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import * as THREE from "three";
 import {
   deriveFc04InteractionReadout, resolveFc04Act, FC04TabFromDpad
 } from "../src/presentation/Fc04InteractionReadout.js";
 import { Fc04VisualDevelopmentSystem } from "../src/presentation/Fc04VisualDevelopmentSystem.js";
 import { TABS } from "../src/ui/StatusPageSystem.js";
+import { FIVE_ACT_GEOGRAPHY } from "../src/presentation/Fc04VisualDevelopmentSystem.js";
 
 const cellId = "CELL_SILT_PRESSURE_ROUTE_001";
 const step = { hostId: "test-host", cellId, mountSequence: 4, frame: 105, substep: 0 };
@@ -155,4 +157,22 @@ test("FC04 visual profile keeps later acts gated and does not reclassify Act I r
   assert.equal(frame.fc04VisualDevelopment.actIV.authority, "gated_development_space");
   assert.equal(frame.fc04VisualDevelopment.actV.authority, "gated");
   assert.equal(scene.getObjectByName("fc04_act_iii_tonal_memory_development"), undefined);
+});
+
+test("FC04-I2-V publishes the named five-act geography without activating later Acts", () => {
+  const published = JSON.parse(readFileSync(new URL("../public/data/fc04/fiveActDevelopment.json", import.meta.url), "utf8"));
+  assert.equal(published.actI.status, "active");
+  assert.equal(published.actI.regions.at(-1), "Aperture Fields");
+  assert.deepEqual(published.actII.regions, FIVE_ACT_GEOGRAPHY.actII.regions);
+  assert.equal(FIVE_ACT_GEOGRAPHY.actI.status, "active");
+  assert.equal(FIVE_ACT_GEOGRAPHY.actI.regions.at(-1), "Aperture Fields");
+  assert.deepEqual(FIVE_ACT_GEOGRAPHY.actII.regions, [
+    "Arrival Shelf Fields", "Signal Plains", "Membrane Ridges", "Gathering Grounds",
+    "Bloom Storm Basin", "Charge Span", "Grave Expanse", "Host Route Overlook", "Helix Vista"
+  ]);
+  assert.equal(FIVE_ACT_GEOGRAPHY.actII.status, "gated_development_space");
+  assert.equal(FIVE_ACT_GEOGRAPHY.actIII.status, "gated_development_space");
+  assert.equal(FIVE_ACT_GEOGRAPHY.actIV.status, "gated_development_space");
+  assert.equal(FIVE_ACT_GEOGRAPHY.actV.status, "gated_until_authorized_mount");
+  assert.equal(new Set(FIVE_ACT_GEOGRAPHY.actI.regions).has("Silt"), true);
 });

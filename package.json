@@ -9,6 +9,7 @@
     "build": "node node_modules/vite/bin/vite.js build",
     "preview": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1",
     "test:fc04-c-presentation": "node --test scripts/testFc04PresentationConvergence.mjs",
+    "test:fc04-i2-v": "node --test scripts/testFc04PresentationConvergence.mjs",
     "test:fc04-i-v": "node --test scripts/testFc04PresentationConvergence.mjs",
     "audit:undefined-methods": "node scripts/auditUndefinedThisMethods.mjs",
     "validate:comb-threshold-foundation": "node scripts/validateCombThresholdFoundationHC013A.mjs",

@@ -1,6 +1,37 @@
 import * as THREE from "three";
 import { deriveFc04InteractionReadout, resolveFc04Act } from "./Fc04InteractionReadout.js";
 
+export const FIVE_ACT_GEOGRAPHY = Object.freeze({
+  actI: Object.freeze({
+    status: "active",
+    label: "Interior Awakening / Host Nursery Band",
+    regions: Object.freeze(["Surface Wake", "Scar / Guide Threshold", "Hub Chamber", "Grave", "Vascular", "Silt", "Comb Threshold", "Aperture Fields"])
+  }),
+  actII: Object.freeze({
+    status: "gated_development_space",
+    label: "Host Ecology / Field Band",
+    geography: "sandbox",
+    regions: Object.freeze(["Arrival Shelf Fields", "Signal Plains", "Membrane Ridges", "Gathering Grounds", "Bloom Storm Basin", "Charge Span", "Grave Expanse", "Host Route Overlook", "Helix Vista"])
+  }),
+  actIII: Object.freeze({
+    status: "gated_development_space",
+    label: "Tonal Inversion / Strand B",
+    geography: "anatomical_expansion_plus_inversion",
+    regions: Object.freeze(["Inverted Shelf", "B-Strand Threshold", "Inorganic Ocean Strings", "Worker Tendril Route", "Shadow Host Basin", "Seed Exchange Chamber", "Reverse Threshold Organ", "Mirrored Aperture", "Octave Spine"])
+  }),
+  actIV: Object.freeze({
+    status: "gated_development_space",
+    label: "Host-Scale / Beyond Ecology / Integration",
+    geography: "expansive_anatomical_integration",
+    regions: Object.freeze(["Twin Strand Confluence", "Octave Lattice", "Core Choir Fields", "Beyond Shell", "Great Host Interior", "Final Integration Route"])
+  }),
+  actV: Object.freeze({
+    status: "gated_until_authorized_mount",
+    label: "The Mirror",
+    geometry: Object.freeze(["point", "line", "circle", "triangle", "square"])
+  })
+});
+
 export class Fc04VisualDevelopmentSystem {
   constructor({ scene, frameState }) {
     this.scene = scene;
@@ -32,8 +63,18 @@ export class Fc04VisualDevelopmentSystem {
         style: "monochrome_primitive",
         authority: actVAuthorized ? "authorized_mount_presentation" : "gated"
       },
+      geography: FIVE_ACT_GEOGRAPHY,
       presentationOnly: true,
       changesGameplay: false
+    };
+    frameState.fc04FiveActDevelopment = {
+      schema: "blob.fc04.five-act-development.v1",
+      owner: "Fc04VisualDevelopmentSystem",
+      activeAct: act,
+      geography: FIVE_ACT_GEOGRAPHY,
+      actIActive: true,
+      laterActsGated: true,
+      presentationOnly: true
     };
   }
 
