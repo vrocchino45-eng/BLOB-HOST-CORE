@@ -119,7 +119,7 @@ try {
   if(!current?.ready||current.act!=='I'||current.cell!=='CELL_MEMBRANE_NURSERY_001') throw Error('No normal startup witness');
   // Keep native input handlers, ownership, and registration order. The clock here
   // supplies a fixed test cadence after a real rendered startup on software GPU.
-  output.pacing='Rendered production startup; ordinary standard Gamepad inputs and production registry at 12.5 ms.';
+  output.pacing='Rendered production startup; ordinary standard Gamepad inputs and production registry at 12.5 ms with the native asynchronous transition-preparation coordinator.';
   const startPilot = () => {
     const r=window.__FC04I, f=r.frameState, pad=window.fcPad, dt=0.0125;
     r.renderer.setAnimationLoop(null);
@@ -134,6 +134,7 @@ try {
         f.runtimeSimulationSubstepSeconds=dt;
         r.registry.update(dt,f);
         r.updateCamera(dt);
+        r.firstSliceTransitionCoordinator.update(dt,f,dt);
       }
     };
     const tap=i=>{button(i,true);ticks(1);button(i,false);ticks(2);};
@@ -171,12 +172,13 @@ try {
         fold: {stage:fold?.stageIndex,available:fold?.foldAvailable,done:fold?.completed,distance:fold?.focusDistance,
           state:fold?.lastInteraction},morph:{phase:f.localCellMorph?.phase,done:f.localCellMorph?.completed,progress:f.localCellMorph?.progress},
         secondMorph:{phase:f.secondLocalCellMorph?.phase,done:f.secondLocalCellMorph?.completed,progress:f.secondLocalCellMorph?.progress},
-        hub:{active:f.hubChamberFoundation?.active,offer:commit?.available?commit.routeId:null,bestSiltApproach},
+        hub:{active:f.hubChamberFoundation?.active,offer:commit?.available?commit.routeId:null,bestSiltApproach,prepared:f.transitionContinuity?.hubToSiltPlayableReady, jobsRemaining:f.transitionContinuity?.remainingJobCount},
         routeHistory:{siltEntered:f.act1RouteHistory?.siltEntered,siltReturned:f.act1RouteHistory?.siltReturned,
           vascularReturned:f.act1RouteHistory?.vascularReturned,graveReturned:f.act1RouteHistory?.graveReturned},
         silt:silt?.active?{pressureRead:silt.pressureRead,ribsReleased:silt.ribsReleased,absorbed:silt.safeMatterAbsorbed,
           ready:silt.returnFoldReady,armed:returnState?.proximityReturnGuard?.armed,range:silt.returnFoldDistance,
-          livingQuantity:silt.materialInteraction?.inventory?.totalQuantity,waypoint:siltWaypoint}:null,
+          livingQuantity:silt.materialInteraction?.inventory?.totalQuantity,waypoint:siltWaypoint,
+          pathProgress:silt.pathProgress,pathDistance:silt.pathDistance,pressureState:r.siltPressureRouteSystem.lastInteraction}:null,
         current:{path:current?.pathProgress,maxPath:current?.maxPathProgress,pulseReads:current?.pulseReads,
           distance:current?.corridorDistance,familiarity:current?.familiarity,state:current?.lastAction},
         guide: guide ? {active:guide.active,
@@ -245,7 +247,7 @@ try {
     const hub=()=>{
       const entry=f.hubChamberFoundation?.routes?.find(route=>route.gateId==='hub_to_silt_burrow_route');
       const offer=f.hubRouteCommit;
-      if(entry && !f.localCellBoundaryMorph?.activeRecipeId) {
+      if(entry && f.hubChamberFoundation.active && !f.localCellBoundaryMorph?.activeRecipeId) {
         const reading={frame:f.frame,distance:entry.distanceToPlayer,position:entry.position,
           reason:r.hubInvestigationGameplaySystem.routeEntryBlocker(entry,f),selectionRadius:offer?.selectionRadius};
         if(!bestSiltApproach || reading.distance<bestSiltApproach.distance) bestSiltApproach=reading;
@@ -260,9 +262,14 @@ try {
       button(6,false);
       button(7,false);
       if (!route.ribsReleased) {
-        const rib=world(route.ribGroups[0]);
-        steer(rib,0.48);
-        button(6,distance(rib)<0.66);
+        const pressure=route.recipe.pressure;
+        const readProgress=(pressure.readProgressMin+pressure.readProgressMax)/2;
+        const band=point(route.root.localToWorld(route.pathCurve.getPointAt(readProgress)));
+        const inBand=route.pathProgress>=pressure.readProgressMin && route.pathProgress<=pressure.readProgressMax
+          && route.pathDistance<pressure.pulseReadRangeFromPassage*0.85;
+        if(inBand)neutral();
+        else steer(band,0.07,0.62);
+        button(6,inBand);
         if(route.pressureRelationshipReady && !route.pressureRead){
           tap(2);stats.siltPulseOffers++;
         }
@@ -297,6 +304,7 @@ try {
   save();
   for(let i=0;i<39;i++){
     const witness=await evaluate('window.journeyPilot.advance(20)');
+    await sleep(40);
     output.observations.push(witness);
     save();
     if(!await evaluate('window.journeyPilot.canAdvance()'))break;

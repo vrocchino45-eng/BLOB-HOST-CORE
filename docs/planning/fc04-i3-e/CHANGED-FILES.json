@@ -1,0 +1,43 @@
+{
+  "base": "fb4f725141967b8cb88e141a6476305e66990936",
+  "branch": "candidate/fc04-i3-e",
+  "manifestSelf": "docs/planning/fc04-i3-e/CHANGED-FILES.json",
+  "files": [
+    {
+      "path": "docs/planning/fc04-i3-e/BLOCKERS.md",
+      "sha256": "b68be39692981e8a73797c6b4bf9e9e48f6ac67b97a11fcb3d3506e68c88dbce"
+    },
+    {
+      "path": "docs/planning/fc04-i3-e/COORDINATION.md",
+      "sha256": "5ff451077474c7e39f7ae79d3813dbd3620310439a8778156f9d95666603d843"
+    },
+    {
+      "path": "docs/planning/fc04-i3-e/DIRECTOR-REPORT.md",
+      "sha256": "384474231314c0ea549ebfa6df35e920b8afbe569f025375caf651dd201f540a"
+    },
+    {
+      "path": "docs/planning/fc04-i3-e/JOURNEY.json",
+      "sha256": "bc3be0684cbd9857d929e4b278ec8b89709b592589d313800e85f1980ac93660"
+    },
+    {
+      "path": "scripts/runFc04Act1Journey.mjs",
+      "sha256": "dfb5bcc9c1a437b7a1d588bde298f9458dff635f813c7dbdd59ff826ac8a87cf"
+    },
+    {
+      "path": "scripts/testFc04SharedActs.mjs",
+      "sha256": "1c74cfe469c4b2c4cd57d9cb41a5af3c2a947eea102d152f0843ce0dfe5c48d3"
+    },
+    {
+      "path": "src/modes/ActDevelopment.js",
+      "sha256": "3dacef4a21618aae337e9d3f071098d249b6286b25182bc57af07942ea0cbde6"
+    },
+    {
+      "path": "src/modes/fiveActDevelopment.json",
+      "sha256": "5b1243688123bba76e19da24e5cc598a7921d5d3e37d9897433b922c02238fe8"
+    },
+    {
+      "path": "src/ui/StatusPageSystem.js",
+      "sha256": "4ecac52b40fda9b87941152c95578e31053c2fd150f1aedf11bddf359188ab48"
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+{
+  "foundation": "fb4f725141967b8cb88e141a6476305e66990936",
+  "geographySource": "d7e815da05d373f7f37670c5464fba858312ecd2",
+  "cadenceSeconds": 0.0125,
+  "ordinaryStartup": true,
+  "routeOwnerOverrides": false,
+  "replayedActIJourneys": [
+    {
+      "attempt": 3,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SCAR_FLOW_FOLD_001",
+        "frame": 8739,
+        "time": 109.3625000000163,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "stabilize_scar_flow_loop",
+          "done": false,
+          "progress": 0
+        },
+        "guide": {
+          "active": true,
+          "stage": 3,
+          "done": false,
+          "state": "hold_A_or_F_while_moving",
+          "path": 1,
+          "hold": 0
+        }
+      },
+      "offers": {
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "71f27ce447dbbb96ca953e2d129c4c8111c2075a02b4d8775a7ea0901f1e59d3",
+        "bytes": 2499601,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 441,
+        "movementSampleCount": 241,
+        "eventKinds": {
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 1
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "Guide reached. Corridor alignment was lost before a sustained Stabilize hold."
+    },
+    {
+      "attempt": 4,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2158,
+          "time": 27.099999999998996,
+          "mount": 2,
+          "act": "I",
+          "name": "Hub"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "frame": 2161,
+        "time": 27.137499999998994,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        }
+      },
+      "offers": {
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "e8c2418334339e36ed4355e5d1db986407a53635d0e9e2508fa6b0c71162af53",
+        "bytes": 1594825,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 942,
+        "movementSampleCount": 64,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 2,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 2
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 929,
+            "simT": 27.1,
+            "frame": 2158,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "Ordinary Guide completion and Hub reached."
+    },
+    {
+      "attempt": 5,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2356,
+          "time": 29.574999999998855,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "frame": 8519,
+        "time": 106.61250000001567,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": true,
+          "offer": null
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "routeHistory": {},
+        "silt": null
+      },
+      "offers": {
+        "hubCommits": 0,
+        "siltPulseOffers": 0,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "2e543061ec911f092c253aed922351800f8597a173e9bba0dbba0477fc9b9749",
+        "bytes": 3024810,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 950,
+        "movementSampleCount": 235,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 4,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 2
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 929,
+            "simT": 27.1,
+            "frame": 2158,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "Ordinary Hub mount confirmed. Silt offer approach was inconclusive."
+    },
+    {
+      "attempt": 6,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 1,
+          "time": 0,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1029,
+          "time": 12.849999999999804,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2135,
+          "time": 26.67499999999902,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "frame": 8518,
+        "time": 106.46250000001564,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9040882583216656,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": true,
+          "offer": null,
+          "bestSiltApproach": {
+            "frame": 6469,
+            "distance": 0.25714042617470145,
+            "position": [
+              4.6,
+              -2.35,
+              -2.7
+            ],
+            "reason": "dormant",
+            "selectionRadius": 2.1
+          }
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "routeHistory": {},
+        "silt": null
+      },
+      "offers": {
+        "hubCommits": 0,
+        "siltPulseOffers": 0,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "a3e5d431a83080925758de1057dce318f09ed076bccbd5483f828b4082e80156",
+        "bytes": 3708727,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 1068,
+        "movementSampleCount": 303,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 3,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 2
+        },
+        "transitionRecords": [
+          {
+            "seq": 108,
+            "simT": 12.287,
+            "frame": 984,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 109,
+            "simT": 12.287,
+            "frame": 984,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 935,
+            "simT": 26.537,
+            "frame": 2124,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "The fixed-step driver omitted the per-callback preparation coordinator. The live offer stayed dormant despite approaching within range."
+    },
+    {
+      "attempt": "FC04-I2",
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2356,
+          "time": 29.574999999998855,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "frame": 3873,
+          "time": 48.537500000002474,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+        "frame": 7656,
+        "time": 95.82500000001322,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "bestSiltApproach": {
+            "frame": 2158,
+            "distance": 0,
+            "position": [
+              4.6,
+              -2.35,
+              -2.7
+            ],
+            "reason": "dormant"
+          }
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "routeHistory": {},
+        "silt": {
+          "pressureRead": false,
+          "ribsReleased": false,
+          "absorbed": false,
+          "ready": false,
+          "armed": true,
+          "range": 5.1714455112870334,
+          "livingQuantity": 8,
+          "waypoint": 0
+        }
+      },
+      "offers": {
+        "hubCommits": 1,
+        "siltPulseOffers": 0,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "0c8e4b582004072abf1de32b52167f718cdbf28f36dacc7009f08032001a1e35",
+        "bytes": 3397634,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 1004,
+        "movementSampleCount": 274,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 5,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 3
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 929,
+            "simT": 27.1,
+            "frame": 2158,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 956,
+            "simT": 46.975,
+            "frame": 3748,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "Used the preserved production build for comparison. Ordinary Silt entry was observed. The pressure-read approach remained open."
+    },
+    {
+      "attempt": 7,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2356,
+          "time": 29.574999999998855,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "frame": 3873,
+          "time": 48.537500000002474,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+        "frame": 7656,
+        "time": 95.82500000001322,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "bestSiltApproach": {
+            "frame": 3236,
+            "distance": 0.4169461172163691,
+            "position": [
+              4.6,
+              -2.35,
+              -2.7
+            ],
+            "reason": "dormant",
+            "selectionRadius": 2.1
+          },
+          "prepared": true
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "routeHistory": {},
+        "silt": {
+          "pressureRead": false,
+          "ribsReleased": false,
+          "absorbed": false,
+          "ready": false,
+          "armed": true,
+          "range": 5.3036341574398165,
+          "livingQuantity": 8,
+          "waypoint": 0
+        }
+      },
+      "offers": {
+        "hubCommits": 1,
+        "siltPulseOffers": 0,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "515726b08222354296ae5ab797826369c353ed8dc5864a0f9aed1441339db3f6",
+        "bytes": 2960161,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 1009,
+        "movementSampleCount": 221,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 6,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 4,
+          "world.cell.changed": 3
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 929,
+            "simT": 27.1,
+            "frame": 2158,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 961,
+            "simT": 46.975,
+            "frame": 3748,
+            "type": "world.cell.changed"
+          }
+        ]
+      },
+      "qualification": "The driver serviced transition preparation and obtained ordinary Silt entry."
+    },
+    {
+      "attempt": 8,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "frame": 2,
+          "time": 0.15,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "frame": 1030,
+          "time": 12.999999999999796,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "frame": 2356,
+          "time": 29.574999999998855,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "frame": 6516,
+          "time": 81.57500000000998,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        }
+      ],
+      "terminal": {
+        "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+        "frame": 8139,
+        "time": 101.86250000001459,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "bestSiltApproach": {
+            "frame": 4182,
+            "distance": 0.29026920830816605,
+            "position": [
+              4.6,
+              -2.35,
+              -2.7
+            ],
+            "reason": "dormant",
+            "selectionRadius": 2.1
+          },
+          "prepared": true
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "routeHistory": {},
+        "silt": {
+          "pressureRead": true,
+          "ribsReleased": true,
+          "absorbed": false,
+          "ready": false,
+          "armed": true,
+          "range": 12.619519896824558,
+          "livingQuantity": 8,
+          "waypoint": 3,
+          "pathProgress": 0.6158939108680759,
+          "pathDistance": 2.042715745654154,
+          "pressureState": "living_ribs_held_open_by_stabilized_pressure"
+        }
+      },
+      "offers": {
+        "hubCommits": 1,
+        "siltPulseOffers": 1,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "download": {
+        "savedBy": "Shift+T via browser download",
+        "sha256": "8f0c9feaaf64e63eb65eb695fc7aae6ecae4e6581bc0cc27481c8c7c18dc35f1",
+        "bytes": 3237619,
+        "schemaVersion": "blob.session.telemetry.v1.52",
+        "eventCount": 1061,
+        "movementSampleCount": 246,
+        "eventKinds": {
+          "hub.destination.readiness_changed": 5,
+          "opening.host_continuation.revealed": 1,
+          "route.resolved": 1,
+          "telemetry.exported": 1,
+          "transition.entered": 1,
+          "verb.absorb.ended": 1,
+          "verb.pulse.released": 5,
+          "world.cell.changed": 3
+        },
+        "transitionRecords": [
+          {
+            "seq": 113,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "transition.entered"
+          },
+          {
+            "seq": 114,
+            "simT": 12.437,
+            "frame": 985,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 929,
+            "simT": 27.1,
+            "frame": 2158,
+            "type": "world.cell.changed"
+          },
+          {
+            "seq": 1007,
+            "simT": 79.975,
+            "frame": 6388,
+            "type": "world.cell.changed"
+          }
+        ]
+      }
+    }
+  ],
+  "mirrorBrowser": {
+    "savedBy": "Shift+T via browser download",
+    "sha256": "9bb7ffc52da48fd2110b11959032a22c29285720b29937b989de0c749cec7a15",
+    "bytes": 321675,
+    "schemaVersion": "blob.session.telemetry.v1.52",
+    "eventCount": 52,
+    "movementSampleCount": 18,
+    "eventKinds": {
+      "act.development.travel": 1,
+      "mirror.material.interaction": 13,
+      "telemetry.exported": 1,
+      "verb.absorb.ended": 1,
+      "verb.pulse.released": 1,
+      "world.cell.changed": 1
+    },
+    "transitionRecords": [
+      {
+        "seq": 10,
+        "simT": 0.5,
+        "frame": 30,
+        "type": "world.cell.changed"
+      },
+      {
+        "seq": 12,
+        "simT": 0.5,
+        "frame": 30,
+        "type": "act.development.travel"
+      }
+    ],
+    "input": [
+      "Normal Surface Wake startup",
+      "D-pad Host",
+      "D-pad Core",
+      "D-pad View",
+      "D-pad Relationships",
+      "Ordinary Relationships entry to Mirror",
+      "Near World inside Mirror",
+      "Far World inside Mirror",
+      "Mirror specimen acquired",
+      "Native directed release and physical receiver response",
+      "Same specimen recovered",
+      "Ordinary return to Surface Wake",
+      "Existing quick inspection request in Surface",
+      "Existing Core Work request in Surface"
+    ],
+    "unitId": "mirror-specimen-01",
+    "generation": 0,
+    "quantity": 2,
+    "release": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "unitId": "mirror-specimen-01",
+      "generation": 0,
+      "frame": 148,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.7021276595744664,
+      "releaseSequence": 1,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        0,
+        -0.3194707063887678,
+        -0.947596152250241
+      ],
+      "releasePosition": [
+        0,
+        0,
+        -1.01
+      ],
+      "releaseVelocity": [
+        0,
+        -0.3076,
+        -0.9124
+      ],
+      "releaseDecisionSequence": 5
+    },
+    "contact": {
+      "unitId": "mirror-specimen-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "mountCount": 1,
+      "frame": 167,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 1,
+      "receiverId": "mirror-receiving-surface",
+      "microstep": 0,
+      "contactPosition": [
+        0,
+        -0.06937384434434027,
+        -1.213201984704531
+      ],
+      "normal": [
+        0,
+        -0.092092512388576,
+        0.9957504552657559
+      ],
+      "incomingVelocity": [
+        0,
+        -0.25187369335443927,
+        -0.7280200593008347
+      ],
+      "inwardSpeedRemoved": 0.7017306242658087,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+      "outgoingVelocity": [
+        0,
+        -0.3164978295630814,
+        -0.02927147071423264
+      ],
+      "specificKineticLossLw2PerSecond2": 0.24621293451624077
+    }
+  }
+}
