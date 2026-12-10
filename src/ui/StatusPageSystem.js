@@ -397,6 +397,17 @@ export class StatusPageSystem {
   renderHost(frameState) {
     const host = frameState.hostCondition ?? {};
     const region = this.renderRegion(frameState);
+    const fiveAct = frameState.fc04FiveActDevelopment?.geography ?? frameState.fc04VisualDevelopment?.geography ?? null;
+    const actII = fiveAct?.actII?.regions ?? [];
+    const actIII = fiveAct?.actIII?.regions ?? [];
+    const actIV = fiveAct?.actIV?.regions ?? [];
+    const actIIGrid = actII.map((name, index) => `
+      <div style="padding:8px;border:1px solid rgba(146,215,255,.14);border-radius:8px;min-height:46px">
+        <div style="color:#bfe9dc;font-size:9px">${String(index + 1).padStart(2, "0")}</div>
+        <div style="color:#dcefff;font-size:10px;margin-top:4px">${this.escape(name)}</div>
+      </div>`).join("");
+    const actIIIList = actIII.map(name => this.escape(name)).join(" · ");
+    const actIVList = actIV.map(name => this.escape(name)).join(" · ");
     return `
       ${region}
       ${this.panelMarkup("HOST", "Territory and retained consequence", [
@@ -407,6 +418,42 @@ export class StatusPageSystem {
         ["Memory", frameState.graveResonanceGameplay?.active ? "active local memory" : "none"],
         ["Current", frameState.vascularRhythmRoute?.active ? "mounted vascular rhythm" : "not mounted"]
       ], "Host and regional state are information, not additional gameplay authority.")}
+      ${this.panelMarkup("ACT I", "Surface through Aperture · active production geography", [
+        ["Current region", frameState.currentMode?.regionDisplayName ?? frameState.activeCellId ?? "unmapped"],
+        ["Act status", "active"],
+        ["Geography", "anatomical band — nursery, threshold, junction, residue, current, pressure, filter and field"],
+        ["Priority", "Act I completion remains primary"]
+      ], "Later-Act geography names do not replace these regions or their engineering.")}
+      ${this.panelMarkup("ACT II", "Host Ecology · connected sandbox development", [
+        ["Status", "gated development space"],
+        ["Geography", "fields, plains, ridges, grounds, basin, span, expanse and overlook"],
+        ["Progression lead", "Grave Expanse through Helix Vista"],
+        ["Entry", "requires an authored paired boundary and geography lifecycle"]
+      ], "The nine named regions are visual development geography; they are not active levels.")}
+      <div style="margin:10px 0 18px">
+        <div style="font-size:9px;letter-spacing:.12em;color:#96cfd2;margin-bottom:8px">ACT II / NAMED REGION STUDIES</div>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px">
+          ${actIIGrid}
+        </div>
+      </div>
+      ${this.panelMarkup("ACT III", "Tonal Inversion / Strand B", [
+        ["Status", "gated development space"],
+        ["Identity", "counterpart, inversion and inherited/transformed function"],
+        ["Registered regions", actIIIList || "gated"],
+        ["Requirement", "original region and chapter evidence plus ordinary paired mount"]
+      ], "Existing Act I regions do not become Act III.")}
+      ${this.panelMarkup("ACT IV", "Host-Scale / Beyond Ecology / Integration", [
+        ["Status", "gated development space"],
+        ["Identity", "anatomical and expansive integration"],
+        ["Registered regions", actIVList || "gated"],
+        ["Requirement", "authenticated Host-scale identity, consequence and paired return"]
+      ], "No new native network or Host architecture is inferred.")}
+      ${this.panelMarkup("ACT V", "The Mirror · primitive shared engineering", [
+        ["Status", "gated until authorized mount and return"],
+        ["Geometry", "point / line / circle / triangle / square"],
+        ["Requirement", "real material, intended aim, contact, resistance, recovery and return"],
+        ["Final continuity", "doors and inheritance remain gated"]
+      ], "Primitive presentation must consume real outcomes; it cannot replace a physical lifecycle.")}
     `;
   }
 

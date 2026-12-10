@@ -1,0 +1,10 @@
+{
+  "schema": "blob.fc04-i3-v.capture-manifest.v1",
+  "captures": [
+    {"name":"act-i-normal.png","viewport":"960x540","bytes":137944,"sha256":"bd9798772c3e08604de144de67a0252be98c1d1803ff16c3a53710ae624ae981"},
+    {"name":"host-five-act-geography.png","viewport":"960x540","bytes":175431,"sha256":"128053607ceff58d1d8c7cb79af95076cb1700928addcc467d9de82817f55532"},
+    {"name":"act-i-small.png","viewport":"640x360","bytes":88131,"sha256":"70485f865fc9b8c0e5bf2901b4c2063f179fb0e67968c55ea4f88c9666e867be"},
+    {"name":"act-i-silt-mount.png","viewport":"960x540","bytes":115771,"sha256":"da147a9e509d7d9c1006fbd0ba90a333c840c8e8380bc34fe7200e6dbde8c3c2"},
+    {"name":"mirror-entry-attempt.png","viewport":"960x540","bytes":111789,"sha256":"651b9d998467d74d8057ac37804ac1270c953e6bb9581143a840ab5e58603758","boundary":"menu remained open; Mirror not reached"}
+  ]
+}

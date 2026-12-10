@@ -1,0 +1,20 @@
+{
+  "schema": "blob.fc04-i3-v.changed-files.v1",
+  "paths": [
+    "package.json",
+    "scripts/testFc04PresentationConvergence.mjs",
+    "src/presentation/Fc04VisualDevelopmentSystem.js",
+    "src/ui/StatusPageSystem.js",
+    "public/data/fc04/fiveActGeography.json",
+    "docs/planning/fc04-i3-v/DIRECTOR-REPORT.md",
+    "docs/planning/fc04-i3-v/GEOGRAPHIC-SOURCE-REGISTER.json",
+    "docs/planning/fc04-i3-v/TEST-RESULTS.json",
+    "docs/planning/fc04-i3-v/CAPTURE-MANIFEST.json",
+    "docs/planning/fc04-i3-v/CHANGED-FILES.json",
+    "docs/planning/fc04-i3-v/captures/act-i-normal.png",
+    "docs/planning/fc04-i3-v/captures/host-five-act-geography.png",
+    "docs/planning/fc04-i3-v/captures/act-i-small.png",
+    "docs/planning/fc04-i3-v/captures/act-i-silt-mount.png",
+    "docs/planning/fc04-i3-v/captures/mirror-entry-attempt.png"
+  ]
+}

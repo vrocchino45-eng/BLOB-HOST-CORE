@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
 import * as THREE from "three";
 import {
   deriveFc04InteractionReadout, resolveFc04Act, FC04TabFromDpad
@@ -163,4 +164,21 @@ test("FC04 visual profile keeps later acts gated and does not reclassify Act I r
   assert.equal(frame.fc04VisualDevelopment.actIV.authority, "gated_development_space");
   assert.equal(frame.fc04VisualDevelopment.actV.authority, "gated");
   assert.equal(scene.getObjectByName("fc04_act_iii_tonal_memory_development"), undefined);
+});
+
+test("FC04-I3-V exposes named geography while preserving Act I priority", () => {
+  const registry = JSON.parse(readFileSync(
+    new URL("../public/data/fc04/fiveActGeography.json", import.meta.url),
+    "utf8"
+  ));
+  assert.equal(registry.actI.status, "active");
+  assert.equal(registry.actI.regions.at(-1), "Aperture Fields");
+  assert.equal(registry.actII.status, "gated_development_space");
+  assert.deepEqual(registry.actII.regions, [
+    "Arrival Shelf Fields", "Signal Plains", "Membrane Ridges", "Gathering Grounds",
+    "Bloom Storm Basin", "Charge Span", "Grave Expanse", "Host Route Overlook", "Helix Vista"
+  ]);
+  assert.equal(registry.actIII.status, "gated_development_space");
+  assert.equal(registry.actIV.status, "gated_development_space");
+  assert.equal(registry.actV.status, "gated_until_authorized_mount");
 });
