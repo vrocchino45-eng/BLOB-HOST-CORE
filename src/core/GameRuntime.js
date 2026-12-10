@@ -94,6 +94,8 @@ import { GateRegistry } from "../world/GateRegistry.js";
 import { ObjectiveRegistry } from "../world/ObjectiveRegistry.js";
 import { CameraProfileRegistry } from "../world/CameraProfileRegistry.js";
 import { VisualLanguageRegistry } from "../world/VisualLanguageRegistry.js";
+import { ActDevelopmentNavigation } from "../modes/ActDevelopmentNavigation.js";
+import { MirrorMaterialSystem } from "../routes/MirrorMaterialSystem.js";
 import { ModeController } from "../modes/ModeController.js";
 import { ObjectiveSystem } from "../systems/ObjectiveSystem.js";
 import { HubChamberFoundationSystem } from "../hub/HubChamberFoundationSystem.js";
@@ -2314,7 +2316,10 @@ export class GameRuntime {
       playerRoot: this.playerCore,
       chemObjectSystem: this.chemObjectSystem,
       frameState: this.frameState,
-      readMaterialCandidates: frameState => this.siltPressureRouteSystem?.readInteractionCandidates(frameState) ?? [],
+      readMaterialCandidates: frameState => {
+        const materials = this.mirrorMaterialSystem?.active ? this.mirrorMaterialSystem : this.siltPressureRouteSystem;
+        return materials?.readInteractionCandidates(frameState) ?? [];
+      },
       readSiltFlowCandidate: this.flowExperiment ? frameState => this.siltPressureRouteSystem?.territoryExpansion
         ?.readFlowCandidate(frameState, this.playerCore.position) : null
     });
@@ -2343,7 +2348,29 @@ export class GameRuntime {
       cameraProfileRegistry: this.cameraProfileRegistry,
       visualLanguageRegistry: this.visualLanguageRegistry,
       frameState: this.frameState,
-      runtimeProfile: this.recipeDataSystem.data.firstSliceRuntimeProfile
+      runtimeProfile: this.recipeDataSystem.data.firstSliceRuntimeProfile,
+      actDevelopmentNavigation: new ActDevelopmentNavigation({
+        player: this.playerCore,
+        captureCamera: () => ({ position: this.camera.position.toArray(), yaw: this.cameraYaw, pitch: this.cameraPitch,
+          quaternion: this.camera.quaternion.toArray(), velocity: this.playerMovementController.velocity.toArray() }),
+        restoreCamera: camera => {
+          this.camera.position.fromArray(camera.position);
+          this.camera.quaternion.fromArray(camera.quaternion);
+          this.cameraYaw = camera.yaw;
+          this.cameraPitch = camera.pitch;
+          this.playerMovementController.velocity.fromArray(camera.velocity);
+        },
+        mountMovement: (origin, entering) => {
+          this.playerMovementController.velocity.set(0, 0, 0);
+          if (entering) {
+            this.cameraYaw = 0;
+            this.cameraPitch = 0.10;
+            this.camera.position.fromArray(origin).add(new THREE.Vector3(0, 0.9, 8.8));
+            this.camera.lookAt(this.playerCore.position);
+          }
+          this.camera.updateMatrixWorld(true);
+        }
+      })
     });
 
     this.objectiveSystem = new ObjectiveSystem({
@@ -2428,6 +2455,10 @@ export class GameRuntime {
       flowExperiment: this.flowExperiment,
       siltResistanceExperiment: this.siltResistanceExperiment,
       siltPairExperiment: this.siltPairExperiment
+    });
+    this.mirrorMaterialSystem = new MirrorMaterialSystem({
+      recipeDataSystem: this.recipeDataSystem, scene: this.scene, playerRoot: this.playerCore,
+      frameState: this.frameState, camera: this.camera
     });
     if (this.flowExperiment) {
       const silt = this.siltPressureRouteSystem;
@@ -2665,6 +2696,7 @@ export class GameRuntime {
     this.registry.register("act1RouteContractSystem", this.act1RouteContractSystem, regionScoped);
     this.registry.register("vascularRhythmRouteSystem", this.vascularRhythmRouteSystem, regionScoped);
     this.registry.register("siltPressureRouteSystem", this.siltPressureRouteSystem, regionScoped);
+    if (this.mirrorMaterialSystem) this.registry.register("mirrorMaterialSystem", this.mirrorMaterialSystem, regionScoped);
     this.registry.register("combThresholdFoundationSystem", this.combThresholdFoundationSystem, regionScoped);
     this.registry.register("combThresholdPlayableSystem", this.combThresholdPlayableSystem, regionScoped);
     this.registry.register("apertureFieldsArrivalSystem", this.apertureFieldsArrivalSystem, regionScoped);

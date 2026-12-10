@@ -191,7 +191,7 @@ export class CoreRadialPerformanceSystem {
     const input = frameState.input ?? {};
     const pulseEventId = Number.isFinite(input.pulseEventId) ? input.pulseEventId : 0;
     const freshPulseEvent = pulseEventId > this.lastPulseEventId;
-    const launch = frameState.siltPressureRoute?.materialLaunch?.lastCommitment;
+    const launch = frameState.interactionMaterial?.lastLaunch ?? frameState.siltPressureRoute?.materialLaunch?.lastCommitment;
     const charge = input.siltLaunchCharge;
     const freshLaunch = launch && charge?.commitPressed && launch.chargeSequence > this.lastMaterialLaunchSequence
       && launch.chargeSequence === charge.sequence && launch.frame === frameState.frame

@@ -1,8 +1,9 @@
+import { readActMount } from "../modes/ActDevelopment.js";
 import { readInteractionStep, sameInteractionMount } from "../interaction/InteractionControl.js";
 
 export const FC04_READOUT_SCHEMA = "blob.fc04.interaction-readout.v1";
 
-const MIRROR_CELL = "CELL_ACT_V_MIRROR_001";
+
 const TABS_BY_FAMILY = { host: "Host", core: "Core", view: "View", relationships: "Relationships" };
 const vector = value => Array.isArray(value) && value.length === 3 && value.every(Number.isFinite);
 const sameStep = (a, b) => sameInteractionMount(a, b) && a.frame === b.frame && a.substep === b.substep;
@@ -74,10 +75,7 @@ export function deriveFc04InteractionReadout(frame = {}) {
 }
 
 export function resolveFc04Act(frame = {}) {
-  const mount = frame.firstSliceRuntimeMount;
-  if (!mount || mount.activeRuntimeCellId !== frame.activeCellId) return "I";
-  if (frame.activeCellId === MIRROR_CELL && frame.fc04VisualDevelopment?.actV?.active === true) return "V";
-  return "I";
+  return readActMount(frame)?.actId ?? "I";
 }
 
 export function FC04TabFromDpad(input = {}) {

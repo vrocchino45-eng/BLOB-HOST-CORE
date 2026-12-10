@@ -497,7 +497,12 @@ export class PlaytestHudSystem {
       targetLabel: target.targetLabel && target.targetLabel !== target.targetId ? target.targetLabel : targetLabel,
       cascade, freshConsequence
     }) : null;
-    const primaryInstruction = contextualLabel?.text ?? (actionHint || objective);
+    const mirrorInstruction = resolveFc04Act(frameState) === "V"
+      ? frameState.interactionMaterial?.selection?.held
+        ? "Push with X or pull with RT. Aim with RB + RS, then hold and release X with LT."
+        : "Select a specimen with LB, then hold LT and press A. Relationships → A returns to Surface Wake."
+      : null;
+    const primaryInstruction = mirrorInstruction ?? contextualLabel?.text ?? (actionHint || objective);
     const testPlatformToast = Boolean(testPlatform.active && (testPlatform.elapsedSeconds ?? 999) <= 5.0)
       ? `TEST ${testPlatform.slot ?? "?"}/8 · ${testPlatform.label ?? "platform"} · ~${testPlatform.suggestedSeconds ?? 60}s · next ${testPlatform.nextShortcut ?? "Shift+1"} · `
       : "";

@@ -1,3 +1,4 @@
+import { actDevelopmentAccess } from "../modes/ActDevelopment.js";
 import { deriveFc04InteractionReadout, FC04TabFromDpad } from "../presentation/Fc04InteractionReadout.js";
 
 export const TABS = ["Host", "Core", "View", "Relationships"];
@@ -429,6 +430,9 @@ export class StatusPageSystem {
   renderRelationships(frameState) {
     const readout = deriveFc04InteractionReadout(frameState);
     const inventory = frameState.interactionMaterial?.inventory;
+    const offered = actDevelopmentAccess(frameState);
+    const development = offered === "enter_mirror" ? "A / E · Enter the Mirror development space"
+      : offered === "return_to_surface" ? "A / E · Return to your Surface Wake position" : null;
     return `
       ${this.panelMarkup("RELATIONSHIPS", "Selected, held and actual response", [
         ["Selected", readout.selection ?? "none"],
@@ -440,7 +444,8 @@ export class StatusPageSystem {
         ["Actual motion", readout.actualMotion],
         ["Contact", readout.contact?.braced ? "braced" : readout.contact ? "observed" : "none"],
         ["Local sediment imprint", readout.imprintVisible ? "visible" : "none"],
-        ["Inventory quantity", inventory?.totalQuantity == null ? "n/a" : String(inventory.totalQuantity)]
+        ["Inventory quantity", inventory?.totalQuantity == null ? "n/a" : String(inventory.totalQuantity)],
+        ...(development ? [["Development", development]] : [])
       ], "This panel reports authoritative state. It does not select, hold, charge or release anything.")}
     `;
   }

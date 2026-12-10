@@ -1,3 +1,4 @@
+import { actDevelopmentAccess } from "../modes/ActDevelopment.js";
 import { localChemistryTransitionReason } from '../chemistry/LocalChemistryContextSystem.js';
 import { ControlMap, HOST_CORE_CONTROL_MAP_ID } from "./ControlMap.js";
 import { readInteractionGrip, sameInteractionGrip } from "../interaction/InteractionControl.js";
@@ -820,7 +821,8 @@ export class InputSystem {
       || keyboard.statusTabPrevPressed || keyboard.statusTabNextPressed;
     const activeFamily = frameState.statusPage?.activeTab?.toLowerCase() ?? this.menuFamily;
     const menuAction = state.statusOpen && state.rawInteractPressed && !navigate && !cancel && !toggle
-      ? activeFamily === 'view' ? 'near_far' : activeFamily === 'core' ? 'inspect' : null
+      ? activeFamily === 'view' ? 'near_far' : activeFamily === 'core' ? 'inspect'
+        : activeFamily === 'relationships' ? actDevelopmentAccess(frameState) : null
       : null;
     if (state.statusOpen && navigate) this.menuFamily = null;
     const menuToggle = Boolean(toggle || menuEntry || (state.statusOpen && (cancel || menuAction)));

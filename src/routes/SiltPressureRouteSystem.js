@@ -1,4 +1,4 @@
-import { inSiltFlowWorld } from '../interaction/SiltFlowContract.js';
+import { localChemistryTransitionReason } from '../chemistry/LocalChemistryContextSystem.js';
 import { sameInteractionGrip } from '../interaction/InteractionControl.js';
 import { siltPairIds } from '../contact/SiltPairMomentum.js';
 import * as THREE from "three";
@@ -16,6 +16,10 @@ import { CASCADE_CRESTS, sampleCascadeCrest } from "../visual/CascadeCrests.js";
 import { readFlowStep, siltFlowUnavailableReason } from "../interaction/SiltFlowContract.js";
 
 const ROUTE_CELL_ID = "CELL_SILT_PRESSURE_ROUTE_001";
+const SILT_MATERIAL_MOUNT = Object.freeze({
+  cellId: ROUTE_CELL_ID, systemId: "siltPressureRouteSystem", owner: "SiltPressureRouteSystem",
+  schema: "blob.silt.material-interaction.v1", label: "Silt grain"
+});
 const HUB_CELL_ID = "CELL_SIGNAL_CHORUS_NERVE_001";
 const RECIPE_ID = "SILT_PRESSURE_PLAYABLE_CIRCUIT_HC012A";
 const RELEASE_CREST_NORMAL = new THREE.Vector3(0, 0, 1);
@@ -34,7 +38,8 @@ const TETHER_PULSE_DISTANCE = 0.28;
  */
 export class SiltPressureRouteSystem {
   constructor({ recipeDataSystem, scene, playerRoot, frameState, camera, hostConnectionReceiptLedger = null,
-    flowExperiment = false, siltResistanceExperiment = false, siltPairExperiment = null }) {
+    flowExperiment = false, siltResistanceExperiment = false, siltPairExperiment = null, materialMount = SILT_MATERIAL_MOUNT }) {
+    this.materialMount = materialMount;
     this.flowExperiment = flowExperiment;
     this.siltResistanceExperiment = siltResistanceExperiment;
     if (!recipeDataSystem) throw new Error("[SiltPressureRouteSystem] recipeDataSystem is required.");
@@ -273,15 +278,8 @@ export class SiltPressureRouteSystem {
     this.publish(frameState, true);
   }
 
-  onRuntimeUnmount(frameState) {
-    if (this.siltTrajectory.pairFixture) this.siltTrajectory.clearPairContact();
-    this.returnRoundTrip.suspend();
-    this.gardenSeep.arrivalAt = null;
-    this.animateGardenSeepBed();
-    // LS1D1D2K: region exit is a real release transaction. There may not be
-    // another Silt update after unmount to reconcile the grip with the ledger.
-    // Flush the pending pull and restore any stranded grip owner first.
-    this.flushHeldAbsorbMotion(frameState, 'silt-unmounted');
+  cleanupMaterialCustody(frameState, flushReason) {
+    this.flushHeldAbsorbMotion(frameState, flushReason);
     const departingUnitId = this.siltGrip.heldId;
     // Leaving the region releases an unseated grain without an authored-path
     // teleport on the next mount. Off-route simulation stays paused.
@@ -296,6 +294,17 @@ export class SiltPressureRouteSystem {
     for (const record of this.materialIdentity?.records?.values() ?? []) {
       if (record.owner === 'grip') this.materialIdentity.transfer(record.id, 'environment', 'individual');
     }
+  }
+
+  onRuntimeUnmount(frameState) {
+    if (this.siltTrajectory.pairFixture) this.siltTrajectory.clearPairContact();
+    this.returnRoundTrip.suspend();
+    this.gardenSeep.arrivalAt = null;
+    this.animateGardenSeepBed();
+    // LS1D1D2K: region exit is a real release transaction. There may not be
+    // another Silt update after unmount to reconcile the grip with the ledger.
+    // Flush the pending pull and restore any stranded grip owner first.
+    this.cleanupMaterialCustody(frameState, 'silt-unmounted');
     this.active = false;
     this.gravePressureReliefPresentationAt = -999;
     this.clearReleaseCrests();
@@ -1470,13 +1479,24 @@ export class SiltPressureRouteSystem {
     return entries;
   }
 
+  materialWorldUnavailable(frameState) {
+    if (this.materialMount === SILT_MATERIAL_MOUNT) return siltFlowUnavailableReason(frameState);
+    if (!this.readHeldMotionStep(frameState)) return 'material_region_unmounted';
+    if (frameState.statusPage?.open) return 'menu_open';
+    const transition = localChemistryTransitionReason(frameState);
+    if (transition) return transition;
+    const cameras = [frameState.inspectionCamera, frameState.tightInspectionCamera];
+    if (cameras.some(camera => camera?.coreWorkActive)) return 'core_work';
+    return cameras.some(camera => camera?.active) ? 'inspection' : null;
+  }
+
   readInteractionCandidates(frameState) {
-    if (!this.active || !inSiltFlowWorld(frameState)) return [];
+    if (!this.active || this.materialWorldUnavailable(frameState)) return [];
     this.localPlayer.copy(this.playerRoot.position).sub(this.entryAnchor);
     return this.eligibleGripCandidates().map(({ unit, body }) => ({
-      id: unit.id, root: body, cellId: ROUTE_CELL_ID, label: "Silt grain",
+      id: unit.id, root: body, cellId: this.materialMount.cellId, label: this.materialMount.label,
       material: { unitId: unit.id, generation: unit.generation },
-      attentionScope: "local_entity", targetKind: "material", source: "SiltPressureRouteSystem",
+      attentionScope: "local_entity", targetKind: "material", source: this.materialMount.owner,
       relationshipRange: this.siltGrip.range
     }));
   }
@@ -1676,7 +1696,7 @@ export class SiltPressureRouteSystem {
       && charge.sequence > (this.lastMaterialLaunch?.chargeSequence ?? 0) && Number.isSafeInteger(charge.sequence)
       && charge.validCharge === true && Number.isFinite(charge.charge01) && charge.charge01 >= 0 && charge.charge01 <= 1
       && (input.pulseHeld || charge.sequential) && !input.pulsePressed && !charge.rejectionReason);
-    const rejectionReason = siltFlowUnavailableReason(frameState)
+    const rejectionReason = this.materialWorldUnavailable(frameState)
       ?? (!input.stabilizeHeld ? 'stabilize_released' : null)
       ?? (input.guideFocusPressed || input.statusPageTogglePressed || input.cancelPressed ? 'context_interrupted' : null)
       ?? charge?.rejectionReason
@@ -1911,11 +1931,12 @@ export class SiltPressureRouteSystem {
     const mount = frameState.firstSliceRuntimeMount;
     const { frame } = frameState;
     const substep = frameState.runtimeSimulationSubstepIndex ?? 0;
-    if (!this.active || frameState.activeCellId !== ROUTE_CELL_ID || mount?.activeRuntimeCellId !== ROUTE_CELL_ID
-      || !mount.activeSystemIds?.includes("siltPressureRouteSystem")
+    const { cellId, systemId } = this.materialMount;
+    if (!this.active || frameState.activeCellId !== cellId || mount?.activeRuntimeCellId !== cellId
+      || !mount.activeSystemIds?.includes(systemId)
       || ![mount.mountSequence, frame, substep].every(value => Number.isSafeInteger(value) && value >= 0)
       || substep >= (frameState.runtimeSimulationSubstepCount ?? 1)) return null;
-    return { hostId: frameState.activeHostId ?? null, cellId: ROUTE_CELL_ID,
+    return { hostId: frameState.activeHostId ?? null, cellId,
       mountSequence: mount.mountSequence, mountCount: this.mountCount, frame, substep };
   }
 
@@ -2546,7 +2567,7 @@ export class SiltPressureRouteSystem {
     this.transactionTrace.push(entry);
     if (this.transactionTrace.length > 64) this.transactionTrace.shift();
     // Consume at the authoritative decision point, before the bounded trace rolls over.
-    this.returnRoundTrip.observe(entry);
+    if (this.materialMount === SILT_MATERIAL_MOUNT) this.returnRoundTrip.observe(entry);
     // LS1E1: emit only *after* the authoritative route decision was recorded.
     // Deliberate released matter creates provenance; it does not move to Vascular.
     if (kind === 'silt-trajectory' && entry.outcome === 'released-with-trajectory'
@@ -3068,8 +3089,7 @@ export class SiltPressureRouteSystem {
     return "Move deeper through the released ribs until the deep organ exhales.";
   }
 
-  publish(frameState, active) {
-    const returnDistance = this.playerRoot.position.distanceTo(this.returnPosition);
+  readMaterialPublication(frameState, active) {
     const held = active && this.siltGrip.heldId && this.livingCycle?.units.find(unit => unit.id === this.siltGrip.heldId);
     const materialLaunch = held ? this.readMaterialLaunch(frameState, held)
       : { held: null, validCharge: false, aimValid: false, ready: false, rejectionReason: null };
@@ -3116,57 +3136,68 @@ export class SiltPressureRouteSystem {
     const routeDirection = freshAim
       ? new THREE.Vector3().fromArray(direction.direction).transformDirection(this.root.matrixWorld.clone().invert()).toArray()
       : null;
-    frameState.siltPressureRoute = {
-      materialInteraction: {
-        schema: 'blob.silt.material-interaction.v1', active: Boolean(step), step, siltElapsedSeconds: Number(this.elapsed.toFixed(3)),
-        selection: step ? { aiming: Boolean(aim?.aiming), targeted: describe(aim?.candidateId),
-          held: describe(this.siltGrip.heldId), heldPosition: this.siltGrip.position?.slice() ?? null,
-          positionSpace: 'route-local',
-          aimOrigin: held && this.siltGrip.position ? {
-            space: 'world',
-            position: this.root.localToWorld(this.siltAimWorldPosition.fromArray(this.siltGrip.position)).toArray()
-          } : null,
-          acquisition: this.materialAcquisition ?? null } : null,
-        intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
-          pulseHeld: Boolean(frameState.input?.pulseHeld || (charge?.sequential && !charge.commitPressed && !charge.rejectionReason)), absorbHeld: Boolean(frameState.input?.absorbHeld),
-          chargeProgress01: held && fresh(charge) && charge.unitId === held.id
-            && charge.generation === held.generation && !charge.rejectionReason
-            && Number.isFinite(charge.charge01) ? Math.max(0, Math.min(1, charge.charge01)) : null,
-          charge01: materialLaunch.validCharge && fresh(charge) ? charge.charge01 : null,
-          intendedTargetId: freshAim ? direction.intendedTargetId : null, direction: routeDirection,
-          launchReady: materialLaunch.ready, launchAttempted: Boolean(charge?.commitPressed),
-          launchRejection: materialLaunch.rejectionReason } : null,
-        heldMotion: step ? motion.current : null,
-        freeMotion: step ? [...this.siltTrajectory.freeMotionWitnesses.values()].filter(fresh) : [],
-        contact: step ? contact : null, placement: step ? placement : null,
-        inventory: step && materialIdentity ? {
-          active: Boolean(this.livingCycle?.active),
-          totalQuantity: materialIdentity.totalMass,
-          units: materialIdentity.records.map(record => {
-            const unit = this.livingCycle?.units.find(candidate => candidate.id === record.id);
-            const seated = placement.unitId === record.id;
-            return {
-              unitId: record.id,
-              generation: unit?.generation ?? null,
-              phase: unit?.phase ?? null,
-              custody: record.owner,
-              representation: record.representation,
-              historySequence: record.historySequence,
-              quantity: record.mass,
-              held: this.siltGrip.heldId === record.id,
-              seated,
-              seatId: seated ? placement.siteId : null
-            };
-          })
+    const materialInteraction = {
+      schema: this.materialMount.schema, active: Boolean(step), step, siltElapsedSeconds: Number(this.elapsed.toFixed(3)),
+      selection: step ? { aiming: Boolean(aim?.aiming), targeted: describe(aim?.candidateId),
+        held: describe(this.siltGrip.heldId), heldPosition: this.siltGrip.position?.slice() ?? null,
+        positionSpace: 'route-local',
+        aimOrigin: held && this.siltGrip.position ? {
+          space: 'world',
+          position: this.root.localToWorld(this.siltAimWorldPosition.fromArray(this.siltGrip.position)).toArray()
         } : null,
-        authority: { core: 'corePerformance', receiver: 'coreFlow', reserve: 'siltFlowReserveSettlement' },
-        receipts: { decisions: this.transactionTrace.slice(),
-          contacts: (siltTrajectory.freeMaterialContacts ?? []).map(receipt => ({
-            ...receipt, ...this.siltTrajectory.freeContactResponses.get(receipt.deduplicationId)
-          })),
-          pairs: siltTrajectory.materialPairExperiment?.contacts ?? [], held: motion.samples,
-          attempts: this.materialInteractionAttempts.slice(), free: this.siltTrajectory.freeMotionEvents.slice() }
-      },
+        acquisition: this.materialAcquisition ?? null } : null,
+      intent: step ? { stabilizeHeld: Boolean(frameState.input?.stabilizeHeld),
+        pulseHeld: Boolean(frameState.input?.pulseHeld || (charge?.sequential && !charge.commitPressed && !charge.rejectionReason)), absorbHeld: Boolean(frameState.input?.absorbHeld),
+        chargeProgress01: held && fresh(charge) && charge.unitId === held.id
+          && charge.generation === held.generation && !charge.rejectionReason
+          && Number.isFinite(charge.charge01) ? Math.max(0, Math.min(1, charge.charge01)) : null,
+        charge01: materialLaunch.validCharge && fresh(charge) ? charge.charge01 : null,
+        intendedTargetId: freshAim ? direction.intendedTargetId : null, direction: routeDirection,
+        launchReady: materialLaunch.ready, launchAttempted: Boolean(charge?.commitPressed),
+        launchRejection: materialLaunch.rejectionReason } : null,
+      heldMotion: step ? motion.current : null,
+      freeMotion: step ? [...this.siltTrajectory.freeMotionWitnesses.values()].filter(fresh) : [],
+      contact: step ? contact : null, placement: step ? placement : null,
+      inventory: step && materialIdentity ? {
+        active: Boolean(this.livingCycle?.active),
+        totalQuantity: materialIdentity.totalMass,
+        units: materialIdentity.records.map(record => {
+          const unit = this.livingCycle?.units.find(candidate => candidate.id === record.id);
+          const seated = placement.unitId === record.id;
+          return {
+            unitId: record.id,
+            generation: unit?.generation ?? null,
+            phase: unit?.phase ?? null,
+            custody: record.owner,
+            representation: record.representation,
+            historySequence: record.historySequence,
+            quantity: record.mass,
+            held: this.siltGrip.heldId === record.id,
+            seated,
+            seatId: seated ? placement.siteId : null
+          };
+        })
+      } : null,
+      authority: this.materialMount === SILT_MATERIAL_MOUNT
+        ? { core: 'corePerformance', receiver: 'coreFlow', reserve: 'siltFlowReserveSettlement' }
+        : { core: 'corePerformance', receiver: this.freeMaterialSurface?.id ?? null },
+      ...(this.materialMount === SILT_MATERIAL_MOUNT ? {} : { lastLaunch: this.lastMaterialLaunch }),
+      receipts: { decisions: this.transactionTrace.slice(),
+        contacts: (siltTrajectory.freeMaterialContacts ?? []).map(receipt => ({
+          ...receipt, ...this.siltTrajectory.freeContactResponses.get(receipt.deduplicationId)
+        })),
+        pairs: siltTrajectory.materialPairExperiment?.contacts ?? [], held: motion.samples,
+        attempts: this.materialInteractionAttempts.slice(), free: this.siltTrajectory.freeMotionEvents.slice() }
+    };
+    return { materialInteraction, held, materialLaunch, motion, contact, placement, siltTrajectory, materialIdentity };
+  }
+
+  publish(frameState, active) {
+    const returnDistance = this.playerRoot.position.distanceTo(this.returnPosition);
+    const { materialInteraction, held, materialLaunch, motion, contact, placement, siltTrajectory, materialIdentity } =
+      this.readMaterialPublication(frameState, active);
+    frameState.siltPressureRoute = {
+      materialInteraction,
       returnRoundTrip: this.returnRoundTrip.snapshot(),
       pass: "HC-031S",
       id: this.recipe?.id ?? RECIPE_ID,

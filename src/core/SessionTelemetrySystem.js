@@ -122,6 +122,11 @@ export class SessionTelemetrySystem {
     this.lastSiltPressureReadSequence = frameState.siltPressureRoute?.pressureReadSequence ?? 0;
     this.lastSiltAppetiteDrawSequence = frameState.siltPressureRoute?.appetiteDrawSequence ?? 0;
     this.lastSiltCurrentizedComplete = Boolean(frameState.siltPressureRoute?.completed);
+    this.lastActDevelopmentTravel = 0;
+    this.mirrorMaterialObservation = {
+      lastMaterialDecision: 0, lastMaterialAttempt: 0, lastMaterialMotion: 0, lastFreeMaterialMotion: 0,
+      materialContactIds: new Set(), materialPairIds: new Set()
+    };
     this.lastMaterialDecision = 0;
     this.lastMaterialAttempt = 0;
     this.lastMaterialMotion = 0;
@@ -220,6 +225,13 @@ export class SessionTelemetrySystem {
     this.observeVascularCurrentization(frameState);
     this.observeSiltCurrentization(frameState);
     this.observeSiltMaterialInteraction(frameState);
+    const travel = frameState.actDevelopmentTravel;
+    if (travel?.sequence > this.lastActDevelopmentTravel) {
+      this.lastActDevelopmentTravel = travel.sequence;
+      this.record("act.development.travel", "internal", {
+        percept: { action: travel.action }, developer: { travel, mount: frameState.actRuntime }
+      });
+    }
     this.observeSiltFlow(frameState);
     this.observeMembraneRidge(frameState);
     this.observeAdjacentTerritory(frameState);
@@ -3331,9 +3343,12 @@ export class SessionTelemetrySystem {
   }
 
   observeSiltMaterialInteraction(frameState) {
-    const observation = frameState.siltPressureRoute?.materialInteraction;
+    const mirror = frameState.interactionMaterial?.schema === 'blob.mirror.material-interaction.v1';
+    const observation = mirror ? frameState.interactionMaterial : frameState.siltPressureRoute?.materialInteraction;
     if (!observation) return;
-    const record = (kind, data) => this.record('silt.material.interaction', 'internal', {
+    const cursor = mirror ? this.mirrorMaterialObservation : this;
+    const event = mirror ? 'mirror.material.interaction' : 'silt.material.interaction';
+    const record = (kind, data) => this.record(event, 'internal', {
       percept: { outcome: data.outcome ?? data.response ?? kind },
       developer: { interaction: { ...data, kind } }
     });
@@ -3344,10 +3359,10 @@ export class SessionTelemetrySystem {
         record('trace-gap', { stream, afterSequence: lastSequence, firstAvailableSequence: firstSequence });
       }
     };
-    reportGap('decisions', receipts.decisions, this.lastMaterialDecision);
+    reportGap('decisions', receipts.decisions, cursor.lastMaterialDecision);
     for (const decision of receipts.decisions) {
-      if (decision.sequence <= this.lastMaterialDecision) continue;
-      this.lastMaterialDecision = decision.sequence;
+      if (decision.sequence <= cursor.lastMaterialDecision) continue;
+      cursor.lastMaterialDecision = decision.sequence;
       if (['held-material-motion', 'silt-trajectory', 'silt-contact', 'silt-seat', 'absorb-route'].includes(decision.kind)) {
         record(decision.kind, decision);
       }
@@ -3358,25 +3373,25 @@ export class SessionTelemetrySystem {
       for (const sample of samples) if (!seen.has(sample[key])) record(kind, sample);
       return new Set(samples.map(sample => sample[key]));
     };
-    this.materialContactIds = observeContacts(receipts.contacts, this.materialContactIds,
+    cursor.materialContactIds = observeContacts(receipts.contacts, cursor.materialContactIds,
       'deduplicationId', 'surface-contact');
-    this.materialPairIds = observeContacts(receipts.pairs, this.materialPairIds, 'id', 'pair-contact');
-    reportGap('attempts', receipts.attempts, this.lastMaterialAttempt);
+    cursor.materialPairIds = observeContacts(receipts.pairs, cursor.materialPairIds, 'id', 'pair-contact');
+    reportGap('attempts', receipts.attempts, cursor.lastMaterialAttempt);
     for (const attempt of receipts.attempts) {
-      if (attempt.sequence <= this.lastMaterialAttempt) continue;
-      this.lastMaterialAttempt = attempt.sequence;
+      if (attempt.sequence <= cursor.lastMaterialAttempt) continue;
+      cursor.lastMaterialAttempt = attempt.sequence;
       record(attempt.kind, attempt);
     }
-    reportGap('free', receipts.free, this.lastFreeMaterialMotion);
+    reportGap('free', receipts.free, cursor.lastFreeMaterialMotion);
     for (const free of receipts.free) {
-      if (free.sequence <= this.lastFreeMaterialMotion) continue;
-      this.lastFreeMaterialMotion = free.sequence;
+      if (free.sequence <= cursor.lastFreeMaterialMotion) continue;
+      cursor.lastFreeMaterialMotion = free.sequence;
       record('free-motion', free);
     }
-    reportGap('held', receipts.held, this.lastMaterialMotion);
+    reportGap('held', receipts.held, cursor.lastMaterialMotion);
     for (const motion of receipts.held) {
-      if (motion.sequence <= this.lastMaterialMotion) continue;
-      this.lastMaterialMotion = motion.sequence;
+      if (motion.sequence <= cursor.lastMaterialMotion) continue;
+      cursor.lastMaterialMotion = motion.sequence;
       if (motion.pulse.requestedOutward > 0
           || ['current-step', 'batched', 'prior-step-flush'].includes(motion.absorb.receiptMode)) {
         record('held-motion', motion);
@@ -3494,6 +3509,8 @@ export class SessionTelemetrySystem {
       developerTruth: {
         localChemistryContext: inspectLocalChemistryContext(this.frameState),
         siltMaterialInteraction: this.frameState.siltPressureRoute?.materialInteraction ?? null,
+        interactionMaterial: this.frameState.interactionMaterial ?? null,
+        actRuntime: this.frameState.actRuntime ?? null,
         interactionControl: this.frameState.input?.interactionControl ? {
           profile: this.frameState.input.interactionControl.profile,
           context: this.frameState.input.interactionControl.context,

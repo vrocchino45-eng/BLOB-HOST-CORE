@@ -140,7 +140,15 @@ test("FC04 keeps Act I routes in Act I and checks the Act V mount before present
   const mirror = { activeCellId: "CELL_ACT_V_MIRROR_001", fc04VisualDevelopment: { actV: {active: true} } };
   assert.equal(resolveFc04Act(mirror), "I");
   mirror.firstSliceRuntimeMount = { activeRuntimeCellId: mirror.activeCellId };
+  assert.equal(resolveFc04Act(mirror), "I");
+  mirror.activeHostId = "mirror-test-host";
+  mirror.firstSliceRuntimeMount = { active: true, actId: "V", activeRegionId: "mirror_development",
+    activeRuntimeCellId: mirror.activeCellId, mountSequence: 7 };
+  mirror.actRuntime = { active: true, actId: "V", regionId: "mirror_development",
+    cellId: mirror.activeCellId, hostId: mirror.activeHostId, mountSequence: 7 };
   assert.equal(resolveFc04Act(mirror), "V");
+  mirror.actRuntime.mountSequence--;
+  assert.equal(resolveFc04Act(mirror), "I");
 });
 
 test("FC04 visual profile keeps later acts gated and does not reclassify Act I regions", () => {

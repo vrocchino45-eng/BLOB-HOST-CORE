@@ -16,7 +16,10 @@ export class Fc04VisualDevelopmentSystem {
     this.updateAimCue(frameState);
 
     if (actVAuthorized && !this.actVRoot) this.createActVPrimitiveBackdrop();
-    if (this.actVRoot) this.actVRoot.visible = actVAuthorized;
+    if (this.actVRoot) {
+      this.actVRoot.visible = actVAuthorized;
+      if (actVAuthorized) this.actVRoot.position.fromArray(frameState.actRuntime.origin);
+    }
     frameState.fc04VisualDevelopment = {
       ...(frameState.fc04VisualDevelopment ?? {}),
       schema: "blob.fc04.visual-development.v1",
@@ -28,6 +31,7 @@ export class Fc04VisualDevelopmentSystem {
       actIV: { identity: "Host-Scale / Beyond Ecology / Integration", style: "host_scale", authority: "gated_development_space" },
       actV: {
         ...(frameState.fc04VisualDevelopment?.actV ?? {}),
+        active: actVAuthorized,
         identity: "The Mirror",
         style: "monochrome_primitive",
         authority: actVAuthorized ? "authorized_mount_presentation" : "gated"
