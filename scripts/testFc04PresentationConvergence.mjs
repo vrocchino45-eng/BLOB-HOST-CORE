@@ -122,11 +122,37 @@ test("FC04 D-pad distinguishes normalized opening edges from navigation", () => 
 });
 
 test("FC04 keeps Act I routes in Act I and checks the Act V mount before presentation", () => {
-  for (const activeCellId of [cellId, "CELL_APERTURE_FIELDS_ARRIVAL_001", "CELL_COMB_THRESHOLD_FILTER_001"]) {
-    assert.equal(resolveFc04Act({ activeCellId, firstSliceRuntimeMount: {activeRuntimeCellId: activeCellId} }), "I");
+  for (const activeCellId of [
+    "CELL_MEMBRANE_NURSERY_001",
+    "CELL_SCAR_FLOW_FOLD_001",
+    "CELL_SIGNAL_CHORUS_NERVE_001",
+    "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+    "CELL_VASCULAR_RHYTHM_ROUTE_001",
+    "CELL_SILT_PRESSURE_ROUTE_001",
+    "CELL_COMB_THRESHOLD_FILTER_001",
+    "CELL_APERTURE_FIELDS_ARRIVAL_001"
+  ]) {
+    assert.equal(resolveFc04Act({
+      activeCellId,
+      firstSliceRuntimeMount: { activeRuntimeCellId: activeCellId }
+    }), "I");
   }
   const mirror = { activeCellId: "CELL_ACT_V_MIRROR_001", fc04VisualDevelopment: { actV: {active: true} } };
   assert.equal(resolveFc04Act(mirror), "I");
   mirror.firstSliceRuntimeMount = { activeRuntimeCellId: mirror.activeCellId };
   assert.equal(resolveFc04Act(mirror), "V");
+});
+
+test("FC04 visual profile keeps later acts gated and does not reclassify Act I regions", () => {
+  const frame = mounted();
+  const scene = new THREE.Scene();
+  const view = new Fc04VisualDevelopmentSystem({scene, frameState: frame});
+  view.update(0, frame);
+  assert.equal(frame.fc04VisualDevelopment.activeAct, "I");
+  assert.equal(frame.fc04VisualDevelopment.actI.authority, "existing_runtime");
+  assert.equal(frame.fc04VisualDevelopment.actII.authority, "gated_development_space");
+  assert.equal(frame.fc04VisualDevelopment.actIII.authority, "gated_development_space");
+  assert.equal(frame.fc04VisualDevelopment.actIV.authority, "gated_development_space");
+  assert.equal(frame.fc04VisualDevelopment.actV.authority, "gated");
+  assert.equal(scene.getObjectByName("fc04_act_iii_tonal_memory_development"), undefined);
 });

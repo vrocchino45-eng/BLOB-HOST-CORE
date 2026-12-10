@@ -1,0 +1,24 @@
+{
+  "schema": "blob.fc04-i-v.correction-files.v1",
+  "base": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+  "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+  "paths": [
+    "package.json",
+    "scripts/testFc04PresentationConvergence.mjs",
+    "src/presentation/Fc04VisualDevelopmentSystem.js",
+    "src/presentation/VisualHierarchyCompressionSystem.js",
+    "src/ui/PlaytestHudSystem.js",
+    "docs/planning/fc04-i-v-correction/DIRECTOR-REPORT.md",
+    "docs/planning/fc04-i-v-correction/TEST-RESULTS.json",
+    "docs/planning/fc04-i-v-correction/CAPTURE-MANIFEST.json",
+    "docs/planning/fc04-i-v-correction/CHANGED-FILES.json",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-act-i-normal.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-host-menu.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-core-menu.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-view-menu.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-relationships-menu.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-small-normal.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-silt-act-i-mount.png",
+    "docs/planning/fc04-i-v/captures/fc04-i-v-silt-charge.png"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "blob.fc04-i-v.capture-manifest.v1",
+  "url": "http://127.0.0.1:4180/",
+  "captures": [
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-act-i-normal.png",
+      "viewport": "960x540",
+      "bytes": 189832,
+      "sha256": "3ec52d5c7717c7420a43f65ce57870e29708163761cfe419013444244186b244"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-host-menu.png",
+      "viewport": "960x540",
+      "bytes": 181031,
+      "sha256": "5996488ed465e19991c299e77abe1c9ec8477494a82cbcded57eafc2b2b36efb"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-core-menu.png",
+      "viewport": "960x540",
+      "bytes": 170269,
+      "sha256": "dccd91c521db82a7e30a1255694f8497f65af5d10c4f29499698d43f5e13edf2"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-view-menu.png",
+      "viewport": "960x540",
+      "bytes": 175481,
+      "sha256": "cb28c6347890945b1acc9f900881dcc14e04d9ae066bd848e92d8fd77d229c1a"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-relationships-menu.png",
+      "viewport": "960x540",
+      "bytes": 170958,
+      "sha256": "b80a691495efaf189b86354aa489aaba6c40484e08ccd114941374a579f35845"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-small-normal.png",
+      "viewport": "640x360",
+      "bytes": 114822,
+      "sha256": "c7e12b5a59b226544525d73501b48df520daa42ae0ae7f22dcb43e9c140d1d27"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-silt-act-i-mount.png",
+      "viewport": "960x540",
+      "bytes": 154684,
+      "sha256": "5f353843da12d122bd697b1a138e0118df96d519c278de3a02c453e03ee7e932"
+    },
+    {
+      "path": "docs/planning/fc04-i-v/captures/fc04-i-v-silt-charge.png",
+      "viewport": "960x540",
+      "bytes": 153468,
+      "sha256": "b60770408ca1fca5f958c89f32c37f7ec2cc846d92ce725597cdd16f0a1fa3b9"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "blob.fc04-i-v.correction-results.v1",
+  "base": "1f182149471efa93d1ef1ae4f27dae98eff3b2f3",
+  "runtime": "fb2c1baef8b052101dc887791c07ccf78c7577ba",
+  "classification": "All Surface through Aperture cells are Act I",
+  "actV": "Requires authorized mirror mount",
+  "focusedTests": {
+    "passed": 7,
+    "failed": 0,
+    "command": "npm run test:fc04-i-v"
+  },
+  "integratedTests": {
+    "passed": 11,
+    "failed": 0,
+    "durationMs": 39062.3252,
+    "sha256": "5049D41BCEB7CB901A62824B88852DE28D591E15DC4D3292A954BC2C783C2FFB",
+    "command": "node --test scripts/testFc04PresentationConvergence.mjs scripts/testFC03P2MountedSiltEntry.mjs"
+  },
+  "build": {
+    "passed": true,
+    "modules": 187,
+    "durationSeconds": 55.54,
+    "sha256": "65B754E3D86FE2B77F3EFAF04511BDCBA97595D77093574C7D6813F6A693CA98",
+    "largeChunkWarning": true
+  },
+  "humanPlaytest": "not started",
+  "productionMerged": false,
+  "wave16Opened": false
+}

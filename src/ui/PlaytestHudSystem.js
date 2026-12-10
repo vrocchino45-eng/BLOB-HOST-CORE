@@ -1,7 +1,7 @@
 import { readHostLanguage } from '../language/HostLanguageGrammar.js';
 import { inSiltFlowWorld, SILT_FLOW_CELL } from '../interaction/SiltFlowContract.js';
 import { HUB_RETURN_BOUNDARY_BY_CELL, readCascadeLabel, readContextualWorldLabel } from './ContextualWorldLabels.js';
-import { deriveFc04InteractionReadout } from '../presentation/Fc04InteractionReadout.js';
+import { deriveFc04InteractionReadout, resolveFc04Act } from '../presentation/Fc04InteractionReadout.js';
 
 const SILT_FLOW_GUIDANCE = {
   aim_at_shelf: 'No receiver selected · aim at the round shelf patch',
@@ -718,7 +718,8 @@ export class PlaytestHudSystem {
       hostAudioLastEvent: hostAudio.lastEvent ?? "none",
       hostAudioUnlockConfirmationPlayed: Boolean(hostAudio.unlockConfirmationPlayed),
       hostAudioPlaytestInstruction: hostAudio.playtestInstruction ?? "Click once to enable audio.",
-      fc04InteractionReadout: deriveFc04InteractionReadout(frameState)
+      fc04InteractionReadout: deriveFc04InteractionReadout(frameState),
+      fc04Act: resolveFc04Act(frameState)
     };
   }
 
@@ -733,7 +734,7 @@ export class PlaytestHudSystem {
       return;
     }
 
-    this.titleEl.textContent = state.title;
+    this.titleEl.textContent = `ACT ${state.fc04Act ?? resolveFc04Act(this.frameState)} // ${state.title}`;
     this.objectiveEl.textContent = state.primaryInstruction ?? state.actionHint ?? state.objective;
     this.objectiveEl.style.opacity = !context && state.worldLedBeat ? "0.50" : "1";
     this.objectiveEl.style.transform = !context && state.worldLedBeat ? "translateY(1px)" : "translateY(0)";
@@ -767,7 +768,8 @@ export class PlaytestHudSystem {
         released: "MATERIAL RELEASED", "released-no-contact-yet": "IN FLIGHT · NO CONTACT YET"
       };
       const action = interaction.aim ? "AIM LATCHED" : interaction.selection ? "TARGET SELECTED" : "";
-      this.interactionEl.textContent = [action, charge.trim(), custody.trim(), labels[interaction.outcome]]
+      const actLabel = `ACT ${state.fc04Act ?? resolveFc04Act(this.frameState)}`;
+      this.interactionEl.textContent = [actLabel, action, charge.trim(), custody.trim(), labels[interaction.outcome]]
         .filter((value, index, all) => value && all.indexOf(value) === index).join(" · ");
       this.interactionEl.style.borderColor = interaction.launchReady
         ? "rgba(255, 226, 162, 0.96)"

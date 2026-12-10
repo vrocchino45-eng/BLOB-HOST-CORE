@@ -86,9 +86,9 @@ export class VisualHierarchyCompressionSystem {
       fc04Act: resolveFc04Act(frameState),
       fc04VisualDevelopment: {
         actI: "organic",
-        actII: "field_ecology",
-        actIII: "tonal_material_memory",
-        actIV: "host_scale",
+        actII: "gated_development_space",
+        actIII: "gated_development_space",
+        actIV: "gated_development_space",
         actV: resolveFc04Act(frameState) === "V" ? "primitive_active" : "primitive_gated"
       },
       owner: "VisualHierarchyCompressionSystem",
