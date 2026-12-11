@@ -1,0 +1,23 @@
+{
+  "foundation": "6eda2a5d895226b6f73b22e81a75a10133fba632",
+  "runtimeSourceChanged": false,
+  "self": "docs/planning/fc04-i3-e/c1/CHANGED-FILES.json",
+  "files": [
+    {
+      "path": "docs/planning/fc04-i3-e/c1/BLOCKERS.md",
+      "sha256": "92abfd2e319ff759773bfc0ca0cf3e93545016cc1efa26e11438c11e8587f89d"
+    },
+    {
+      "path": "docs/planning/fc04-i3-e/c1/DIRECTOR-REPORT.md",
+      "sha256": "80fdbaf290ceb0fd35a95a7b4d4160a59239890ddac84ec47f2b9510e4b943d9"
+    },
+    {
+      "path": "docs/planning/fc04-i3-e/c1/JOURNEY.json",
+      "sha256": "57449f1deb6f5ea51656df578e02323a4f68c9058a7998f115fe1c85a9d92282"
+    },
+    {
+      "path": "scripts/runFc04Act1Journey.mjs",
+      "sha256": "cd354e536c88f22a4acdb4346d3c0c696728b141551c8fb0ab2b31da1131cb9a"
+    }
+  ]
+}

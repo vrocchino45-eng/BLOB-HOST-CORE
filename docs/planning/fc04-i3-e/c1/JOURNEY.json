@@ -1,0 +1,3966 @@
+{
+  "foundation": "6eda2a5d895226b6f73b22e81a75a10133fba632",
+  "copilotHandoff": "29416ff97580e507af3754a01ceea489541e9180",
+  "productionBundle": {
+    "name": "index-DN0z1Uj7.js",
+    "sha256": "dcac68019ee89fdbf0a33c5df45e3e2f6449e531704adcb8da36b9bab89a1267",
+    "matchesFoundationBuild": true
+  },
+  "method": {
+    "stepSeconds": 0.0125,
+    "ordinaryStandardGamepad": true,
+    "nativeTransitionCoordinator": true,
+    "writtenGameplayState": false,
+    "humanAcceptance": false
+  },
+  "journeys": [
+    {
+      "id": "c1-silt1",
+      "verdict": "earlier_attempt",
+      "ordinaryStartup": true,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "time": 0.15,
+          "frame": 2,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "time": 12.999999999999796,
+          "frame": 1030,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 29.574999999998855,
+          "frame": 2356,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "time": 45.78750000000185,
+          "frame": 3653,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 87.67500000001137,
+          "frame": 7004,
+          "mount": 5,
+          "act": "I",
+          "name": "Hub"
+        }
+      ],
+      "orderedMounts": [],
+      "ownerCommitOffers": [],
+      "hubReturnSnapshots": [],
+      "regionalWitnesses": {
+        "silt": {
+          "pressureRead": true,
+          "ribsReleased": true,
+          "absorbed": true,
+          "ready": true,
+          "armed": true,
+          "range": 1.3757766036692147,
+          "livingQuantity": 8,
+          "waypoint": 3,
+          "bestAppetiteApproach": {
+            "safe": 0.7247288306039755,
+            "dense": 1.6089876649496306,
+            "position": [
+              7.968327477821441,
+              -2.034524738044158,
+              -13.622411441832604
+            ],
+            "packet": [
+              8.182246746470401,
+              -2.589033687807115,
+              -14.033775895236246
+            ],
+            "frame": 5798
+          },
+          "maxDepth": 0.8338711222921824,
+          "boundary": {
+            "active": true,
+            "mode": "entry_anchored_ellipsoid",
+            "center": {
+              "x": 4.600252501262008,
+              "y": -2.3494949974759827,
+              "z": -2.7007575037860265
+            },
+            "radii": {
+              "x": 13.8,
+              "y": 6.25,
+              "z": 26.8
+            },
+            "owner": "PlayerMovementController",
+            "tuningOwner": "Act1RouteContractSystem",
+            "regionId": "silt_burrow_route",
+            "centerSource": "preserved_gate_entry_position"
+          },
+          "activeAbsorb": false,
+          "safeDraw": 0.6874999999999996,
+          "pathProgress": 0,
+          "pathDistance": 1.3929854279963123,
+          "pressureState": "deep_pressure_relationship_released_silt_route_breathes_toward_hub"
+        }
+      },
+      "lastState": {
+        "frame": 7007,
+        "time": 87.71250000001137,
+        "act": "I",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "mount": 5,
+        "position": [
+          4.1768308559199685,
+          -3.2204143406459043,
+          -2.291736171594207
+        ],
+        "packet": [
+          -0.36725683532121156,
+          0.6933605191214599,
+          -0.28296668866094643
+        ],
+        "packetRead": false,
+        "packetPurity": 0.14,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": true,
+          "offer": "silt_burrow_route",
+          "bestSiltApproach": {
+            "frame": 3236,
+            "distance": 0.4169461172163691,
+            "position": [
+              4.6,
+              -2.35,
+              -2.7
+            ],
+            "reason": "dormant",
+            "selectionRadius": 2.1
+          },
+          "prepared": true
+        },
+        "routeHistory": {
+          "siltReturned": true
+        },
+        "silt": null,
+        "current": {
+          "path": 1,
+          "maxPath": 1,
+          "pulseReads": 2,
+          "distance": 2.0563519292062553,
+          "familiarity": 0.8057692307692308,
+          "state": "stabilize_is_organizing_turbulent_detour"
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "guideGate": false
+      },
+      "pilotInputs": {
+        "hubCommits": 1,
+        "siltPulseOffers": 1,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "routeOrderRequested": null,
+      "modalWitnesses": [],
+      "download": {
+        "bytes": 2769648,
+        "sha256": "6bcfe7a02a0bcbd2d988e783962cde39c362c9c86bdd88416236f69f33f892cb",
+        "schema": "blob.session.telemetry.v1.52",
+        "events": 1085,
+        "movementSamples": 189,
+        "nativeExportEvents": 1,
+        "selectedEventCounts": {
+          "transition.entered": 2,
+          "world.cell.changed": 4,
+          "route.resolved": 2,
+          "silt.pressure_relationship_read": 1,
+          "route.release.started": 1,
+          "telemetry.exported": 1
+        },
+        "selectedEvents": [
+          {
+            "seq": 113,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "owner": "LocalCellMorphSystem",
+              "noGate": true
+            }
+          },
+          {
+            "seq": 114,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+            }
+          },
+          {
+            "seq": 116,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "surface_to_guide",
+              "sourceCellId": "CELL_MEMBRANE_NURSERY_001",
+              "destinationCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "hostLanguageReady": true,
+              "seedSupportActive": false
+            }
+          },
+          {
+            "seq": 929,
+            "frame": 2158,
+            "simT": 27.1,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 956,
+            "frame": 3528,
+            "simT": 44.225,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 970,
+            "frame": 3754,
+            "simT": 47.05,
+            "type": "silt.pressure_relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "chord": "cohere_project",
+              "relationshipSeconds": 0.25,
+              "pathProgress": 0.255,
+              "maxDepthProgress": 0.255,
+              "braceSeconds": 0.013,
+              "unboundPulseCount": 0,
+              "pulseAloneCanReadPressure": false,
+              "nounTargetingAuthorityChanged": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1062,
+            "frame": 5942,
+            "simT": 74.4,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1063,
+            "frame": 5942,
+            "simT": 74.4,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "boundaryBehavior": "silt_released_return_breath"
+            }
+          },
+          {
+            "seq": 1074,
+            "frame": 7000,
+            "simT": 87.625,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1075,
+            "frame": 7000,
+            "simT": 87.625,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1085,
+            "frame": 7007,
+            "simT": 87.713,
+            "type": "telemetry.exported",
+            "developer": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-act-i-1",
+      "verdict": "earlier_attempt",
+      "ordinaryStartup": true,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "time": 0.15,
+          "frame": 2,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "time": 12.999999999999796,
+          "frame": 1030,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 29.574999999998855,
+          "frame": 2356,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "time": 37.57499999999998,
+          "frame": 2996,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 78.27500000000923,
+          "frame": 6252,
+          "mount": 5,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "time": 113.8000000000173,
+          "frame": 9094,
+          "mount": 6,
+          "act": "I",
+          "name": "Vascular"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 123.25000000001945,
+          "frame": 9850,
+          "mount": 7,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "time": 125.73750000002002,
+          "frame": 10049,
+          "mount": 8,
+          "act": "I",
+          "name": "Grave"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "time": 144.21250000000578,
+          "frame": 11527,
+          "mount": 10,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        }
+      ],
+      "orderedMounts": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "seq": 1,
+          "act": "I",
+          "frame": 2,
+          "time": 0.15
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "seq": 2,
+          "act": "I",
+          "frame": 986,
+          "time": 12.449999999999827
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 3,
+          "act": "I",
+          "frame": 2159,
+          "time": 27.112499999998995
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "seq": 4,
+          "act": "I",
+          "frame": 2869,
+          "time": 35.98749999999962
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 5,
+          "act": "I",
+          "frame": 6158,
+          "time": 77.10000000000896
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "seq": 6,
+          "act": "I",
+          "frame": 8974,
+          "time": 112.30000000001696
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 7,
+          "act": "I",
+          "frame": 9680,
+          "time": 121.12500000001897
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "seq": 8,
+          "act": "I",
+          "frame": 9935,
+          "time": 124.3125000000197
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 9,
+          "act": "I",
+          "frame": 11383,
+          "time": 142.4125000000074
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "seq": 10,
+          "act": "I",
+          "frame": 11455,
+          "time": 143.3125000000066
+        }
+      ],
+      "ownerCommitOffers": [
+        {
+          "frame": 2807,
+          "gate": "hub_to_silt_burrow_route",
+          "id": "silt_burrow_route",
+          "distance": 0.7367221544934556,
+          "range": 2.1
+        },
+        {
+          "frame": 8914,
+          "gate": "hub_to_vascular_route",
+          "id": "vascular_route",
+          "distance": 2.088313442528952,
+          "range": 2.1
+        },
+        {
+          "frame": 9872,
+          "gate": "hub_to_grave_memory_route",
+          "id": "grave_memory_route",
+          "distance": 2.028500356385598,
+          "range": 2.1
+        }
+      ],
+      "hubReturnSnapshots": [
+        {
+          "frame": 2159,
+          "history": {}
+        },
+        {
+          "frame": 6158,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.1000266279690086,
+            "siltMaxDepthProgress": 0.8530211513676027
+          }
+        },
+        {
+          "frame": 9680,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.1000266279690086,
+            "siltMaxDepthProgress": 0.8530211513676027,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 0.9852736178185352,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false
+          }
+        },
+        {
+          "frame": 11383,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.1000266279690086,
+            "siltMaxDepthProgress": 0.8530211513676027,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 0.9852736178185352,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false,
+            "graveEntered": true,
+            "graveEntryCount": 1,
+            "graveReturned": true,
+            "graveReturnCount": 1,
+            "graveMemoryImprintCommitted": true,
+            "graveTraceIntegrity": 1,
+            "graveRiskEventCount": 0,
+            "graveResidueRecoilRecovered": false
+          }
+        }
+      ],
+      "regionalWitnesses": {
+        "silt": {
+          "pressureRead": true,
+          "ribsReleased": true,
+          "absorbed": true,
+          "ready": true,
+          "armed": true,
+          "range": 3.767629114336449,
+          "livingQuantity": 8,
+          "waypoint": 3,
+          "bestAppetiteApproach": {
+            "safe": 0.8924038664659972,
+            "dense": 2.562545794045116,
+            "position": [
+              8.191810719562584,
+              -3.4761105727109642,
+              -14.128988615533792
+            ],
+            "packet": [
+              8.182246746470401,
+              -2.589033687807115,
+              -14.033775895236246
+            ],
+            "frame": 5606
+          },
+          "maxDepth": 0.8530211513676027,
+          "boundary": {
+            "active": true,
+            "mode": "entry_anchored_ellipsoid",
+            "center": {
+              "x": 4.600252501262008,
+              "y": -2.3494949974759827,
+              "z": -2.7007575037860265
+            },
+            "radii": {
+              "x": 13.8,
+              "y": 6.25,
+              "z": 26.8
+            },
+            "owner": "PlayerMovementController",
+            "tuningOwner": "Act1RouteContractSystem",
+            "regionId": "silt_burrow_route",
+            "centerSource": "preserved_gate_entry_position"
+          },
+          "activeAbsorb": false,
+          "safeDraw": 0.6874999999999996,
+          "pathProgress": 0.161032905735452,
+          "pathDistance": 0.6264596687808756,
+          "pressureState": "deep_pressure_relationship_released_silt_route_breathes_toward_hub"
+        },
+        "vascular": {
+          "reads": 3,
+          "ready": false,
+          "pathProgress": 0.016744190047583967,
+          "currentDistance": 0.2990705938168588,
+          "returnReady": true,
+          "synchronization": 0.9852736178185352,
+          "turbulence": 0,
+          "state": "circulation_synchronized_relationship_reversed_toward_hub"
+        },
+        "grave": {
+          "reads": [
+            "old_core_husk_memory_001",
+            "scar_lock_plate_001",
+            "inheritance_seed_remnant_001",
+            "residue_silt_cloud_001"
+          ],
+          "stabilized": true,
+          "transferReady": false,
+          "transfer": 1,
+          "returnReady": true,
+          "nearest": "old_core_husk_memory_001",
+          "state": "memory_pearl_settled_return_fold_remembered"
+        }
+      },
+      "lastState": {
+        "frame": 30670,
+        "time": 383.49999999978814,
+        "act": "I",
+        "cell": "CELL_SCAR_FLOW_FOLD_001",
+        "mount": 10,
+        "position": [
+          0.6455017671670203,
+          -2.7011416464572338,
+          -1.075168882988065
+        ],
+        "packet": [
+          -0.36725683532121156,
+          0.6933605191214599,
+          -0.28296668866094643
+        ],
+        "packetRead": false,
+        "packetPurity": 0.14,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "approaches": {
+            "silt": {
+              "frame": 2807,
+              "distance": 0.7367221544934556,
+              "position": [
+                4.6,
+                -2.35,
+                -2.7
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "vascular": {
+              "frame": 8914,
+              "distance": 2.088313442528952,
+              "position": [
+                -4.6,
+                2.45,
+                -2.7
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "grave": {
+              "frame": 9872,
+              "distance": 2.028500356385598,
+              "position": [
+                0.12,
+                0.2,
+                -4.4
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "comb": {
+              "frame": 11450,
+              "distance": 0.8127990479139425,
+              "position": [
+                1.1500000000000001,
+                0.13000000000000003,
+                -1.86
+              ],
+              "reason": "destination_preparing",
+              "selectionRadius": 2.1
+            }
+          },
+          "prepared": true
+        },
+        "routeHistory": {
+          "siltReturned": true,
+          "siltReturnCount": 1,
+          "siltCompleted": true,
+          "siltPressureRead": true,
+          "siltRibsReleased": true,
+          "siltSafeMatterAbsorbed": true,
+          "siltDenseMatterLeftIntact": true,
+          "siltFailureCount": 0,
+          "siltFailureRecovered": false,
+          "siltSettledCompression": 0.1000266279690086,
+          "siltMaxDepthProgress": 0.8530211513676027,
+          "vascularReturned": true,
+          "vascularReturnCount": 1,
+          "vascularCompleted": true,
+          "vascularCadenceReads": 3,
+          "vascularSynchronization": 0.9852736178185352,
+          "vascularCirculationIntegrity": 1,
+          "vascularDesynchronizationRecovered": false,
+          "graveEntered": true,
+          "graveEntryCount": 1,
+          "graveReturned": true,
+          "graveReturnCount": 1,
+          "graveMemoryImprintCommitted": true,
+          "graveTraceIntegrity": 1,
+          "graveRiskEventCount": 0,
+          "graveResidueRecoilRecovered": false
+        },
+        "vascular": null,
+        "grave": null,
+        "comb": null,
+        "silt": null,
+        "current": {
+          "path": 0,
+          "maxPath": 1,
+          "pulseReads": 2,
+          "distance": 2.446507511050683,
+          "familiarity": 0.8057692307692308,
+          "state": "stabilize_is_organizing_turbulent_detour"
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "guideGate": true
+      },
+      "pilotInputs": {
+        "gravePulseOffers": 4,
+        "vascularPulseOffers": 3,
+        "combPulseOffers": 0,
+        "hubCommits": 3,
+        "siltPulseOffers": 1,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "routeOrderRequested": [
+        "silt",
+        "vascular",
+        "grave"
+      ],
+      "modalWitnesses": [],
+      "download": {
+        "bytes": 11195312,
+        "sha256": "869a7bc2a10213287bb904775715a395d633570edffb9dd3a360491fb9495a37",
+        "schema": "blob.session.telemetry.v1.52",
+        "events": 1412,
+        "movementSamples": 1159,
+        "nativeExportEvents": 1,
+        "selectedEventCounts": {
+          "transition.entered": 5,
+          "world.cell.changed": 9,
+          "route.resolved": 4,
+          "silt.pressure_relationship_read": 1,
+          "route.release.started": 2,
+          "vascular.relationship_read": 3,
+          "vascular.relationship_route.completed": 1,
+          "telemetry.exported": 1
+        },
+        "selectedEvents": [
+          {
+            "seq": 113,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "owner": "LocalCellMorphSystem",
+              "noGate": true
+            }
+          },
+          {
+            "seq": 114,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+            }
+          },
+          {
+            "seq": 116,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "surface_to_guide",
+              "sourceCellId": "CELL_MEMBRANE_NURSERY_001",
+              "destinationCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "hostLanguageReady": true,
+              "seedSupportActive": false
+            }
+          },
+          {
+            "seq": 929,
+            "frame": 2158,
+            "simT": 27.1,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 953,
+            "frame": 2868,
+            "simT": 35.975,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 967,
+            "frame": 2977,
+            "simT": 37.337,
+            "type": "silt.pressure_relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "chord": "cohere_project",
+              "relationshipSeconds": 0.25,
+              "pathProgress": 0.101,
+              "maxDepthProgress": 0.101,
+              "braceSeconds": 0.013,
+              "unboundPulseCount": 0,
+              "pulseAloneCanReadPressure": false,
+              "nounTargetingAuthorityChanged": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1041,
+            "frame": 5742,
+            "simT": 71.9,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1042,
+            "frame": 5742,
+            "simT": 71.9,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "boundaryBehavior": "silt_released_return_breath"
+            }
+          },
+          {
+            "seq": 1064,
+            "frame": 6157,
+            "simT": 77.088,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1065,
+            "frame": 6157,
+            "simT": 77.088,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1092,
+            "frame": 8973,
+            "simT": 112.288,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1111,
+            "frame": 9084,
+            "simT": 113.675,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 1.016,
+              "maxDepthProgress": 0.28,
+              "synchronization": 0.389,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1172,
+            "frame": 9204,
+            "simT": 115.175,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 2,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.977,
+              "maxDepthProgress": 0.55,
+              "synchronization": 0.673,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1191,
+            "frame": 9333,
+            "simT": 116.788,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "vascular_route",
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1192,
+            "frame": 9333,
+            "simT": 116.788,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "vascular_route",
+              "boundaryBehavior": "vascular_synchronized_return_current"
+            }
+          },
+          {
+            "seq": 1194,
+            "frame": 9333,
+            "simT": 116.788,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 3,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.89,
+              "maxDepthProgress": 0.82,
+              "synchronization": 0.985,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1196,
+            "frame": 9333,
+            "simT": 116.788,
+            "type": "vascular.relationship_route.completed",
+            "developer": {
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "synchronization": 0.985,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "currentReversedTowardHub": true,
+              "progressionOwner": "VascularRhythmRouteSystem",
+              "crossingOwner": "LocalCellBoundaryMorphSystem",
+              "legacyCadenceWindowProgressionAuthority": false
+            }
+          },
+          {
+            "seq": 1211,
+            "frame": 9679,
+            "simT": 121.113,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1212,
+            "frame": 9679,
+            "simT": 121.113,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1232,
+            "frame": 9934,
+            "simT": 124.3,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "gateId": "hub_to_grave_memory_route",
+              "owner": "LocalCellBoundaryMorphSystem",
+              "commitmentOwner": "HubInvestigationGameplaySystem",
+              "automaticCrossing": false
+            }
+          },
+          {
+            "seq": 1233,
+            "frame": 9934,
+            "simT": 124.3,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "grave_memory_route",
+              "sourceCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "destinationCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "transitionOwner": "LocalCellBoundaryMorphSystem",
+              "deliberateCommitRequired": true
+            }
+          },
+          {
+            "seq": 1234,
+            "frame": 9934,
+            "simT": 124.3,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001"
+            }
+          },
+          {
+            "seq": 1377,
+            "frame": 11382,
+            "simT": 142.4,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "gateId": "grave_memory_to_hub_chamber",
+              "owner": "LocalCellBoundaryMorphSystem"
+            }
+          },
+          {
+            "seq": 1378,
+            "frame": 11382,
+            "simT": 142.4,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1391,
+            "frame": 11454,
+            "simT": 143.3,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+            }
+          },
+          {
+            "seq": 1412,
+            "frame": 30670,
+            "simT": 383.5,
+            "type": "telemetry.exported",
+            "developer": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-act-i-2",
+      "verdict": "aperture_reached",
+      "ordinaryStartup": true,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "time": 0.15,
+          "frame": 2,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "time": 12.999999999999796,
+          "frame": 1030,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 29.574999999998855,
+          "frame": 2356,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "time": 114.57500000001748,
+          "frame": 9156,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 132.6250000000163,
+          "frame": 10600,
+          "mount": 5,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "time": 168.33749999998383,
+          "frame": 13457,
+          "mount": 6,
+          "act": "I",
+          "name": "Vascular"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 177.5999999999754,
+          "frame": 14198,
+          "mount": 7,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "time": 180.18749999997306,
+          "frame": 14405,
+          "mount": 8,
+          "act": "I",
+          "name": "Grave"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 198.5124999999564,
+          "frame": 15871,
+          "mount": 9,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_COMB_THRESHOLD_FILTER_001",
+          "time": 209.3999999999465,
+          "frame": 16742,
+          "mount": 10,
+          "act": "I",
+          "name": "Comb"
+        },
+        {
+          "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+          "time": 222.59999999993448,
+          "frame": 17798,
+          "mount": 11,
+          "act": "I",
+          "name": "Aperture"
+        }
+      ],
+      "orderedMounts": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "seq": 1,
+          "act": "I",
+          "frame": 2,
+          "time": 0.15
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "seq": 2,
+          "act": "I",
+          "frame": 986,
+          "time": 12.449999999999827
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 3,
+          "act": "I",
+          "frame": 2159,
+          "time": 27.112499999998995
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "seq": 4,
+          "act": "I",
+          "frame": 9029,
+          "time": 112.98750000001712
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 5,
+          "act": "I",
+          "frame": 10571,
+          "time": 132.26250000001664
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "seq": 6,
+          "act": "I",
+          "frame": 13421,
+          "time": 167.88749999998424
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 7,
+          "act": "I",
+          "frame": 14127,
+          "time": 176.71249999997622
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "seq": 8,
+          "act": "I",
+          "frame": 14327,
+          "time": 179.21249999997394
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 9,
+          "act": "I",
+          "frame": 15792,
+          "time": 197.5249999999573
+        },
+        {
+          "cell": "CELL_COMB_THRESHOLD_FILTER_001",
+          "seq": 10,
+          "act": "I",
+          "frame": 16634,
+          "time": 208.04999999994772
+        },
+        {
+          "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+          "seq": 11,
+          "act": "I",
+          "frame": 17792,
+          "time": 222.52499999993455
+        }
+      ],
+      "ownerCommitOffers": [
+        {
+          "frame": 8967,
+          "gate": "hub_to_silt_burrow_route",
+          "id": "silt_burrow_route",
+          "distance": 0.42552353114035507,
+          "range": 2.1
+        },
+        {
+          "frame": 13361,
+          "gate": "hub_to_vascular_route",
+          "id": "vascular_route",
+          "distance": 2.072211860682847,
+          "range": 2.1
+        },
+        {
+          "frame": 14264,
+          "gate": "hub_to_grave_memory_route",
+          "id": "grave_memory_route",
+          "distance": 1.915794434817936,
+          "range": 2.1
+        },
+        {
+          "frame": 16569,
+          "gate": "hub_to_comb_threshold",
+          "id": "comb_threshold",
+          "distance": 1.6852101622676496,
+          "range": 2.1
+        }
+      ],
+      "hubReturnSnapshots": [
+        {
+          "frame": 2159,
+          "history": {}
+        },
+        {
+          "frame": 10571,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002778405042666,
+            "siltMaxDepthProgress": 0.8492916325838764
+          }
+        },
+        {
+          "frame": 14127,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002778405042666,
+            "siltMaxDepthProgress": 0.8492916325838764,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 1,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false
+          }
+        },
+        {
+          "frame": 15792,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002778405042666,
+            "siltMaxDepthProgress": 0.8492916325838764,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 1,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false,
+            "graveEntered": true,
+            "graveEntryCount": 1,
+            "graveReturned": true,
+            "graveReturnCount": 1,
+            "graveMemoryImprintCommitted": true,
+            "graveTraceIntegrity": 1,
+            "graveRiskEventCount": 0,
+            "graveResidueRecoilRecovered": false
+          }
+        }
+      ],
+      "regionalWitnesses": {
+        "silt": {
+          "pressureRead": true,
+          "ribsReleased": true,
+          "absorbed": true,
+          "ready": true,
+          "armed": true,
+          "range": 6.498545873901684,
+          "livingQuantity": 8,
+          "waypoint": 3,
+          "bestAppetiteApproach": {
+            "safe": 0.7746642449073778,
+            "dense": 2.5351992950631743,
+            "position": [
+              8.283217453576325,
+              -3.3561753497998925,
+              -14.057297139082646
+            ],
+            "packet": [
+              8.182246746470401,
+              -2.589033687807115,
+              -14.033775895236246
+            ],
+            "frame": 10020
+          },
+          "maxDepth": 0.8492916325838764,
+          "boundary": {
+            "active": true,
+            "mode": "entry_anchored_ellipsoid",
+            "center": {
+              "x": 4.600252501262008,
+              "y": -2.3494949974759827,
+              "z": -2.7007575037860265
+            },
+            "radii": {
+              "x": 13.8,
+              "y": 6.25,
+              "z": 26.8
+            },
+            "owner": "PlayerMovementController",
+            "tuningOwner": "Act1RouteContractSystem",
+            "regionId": "silt_burrow_route",
+            "centerSource": "preserved_gate_entry_position"
+          },
+          "activeAbsorb": false,
+          "safeDraw": 0.6874999999999996,
+          "pathProgress": 0.2982193390567077,
+          "pathDistance": 0.5957763068224059,
+          "pressureState": "deep_pressure_relationship_released_silt_route_breathes_toward_hub"
+        },
+        "vascular": {
+          "reads": 3,
+          "ready": false,
+          "pathProgress": 0.2484311495740114,
+          "currentDistance": 0.421525234453839,
+          "returnReady": true,
+          "synchronization": 1,
+          "turbulence": 0,
+          "state": "circulation_synchronized_relationship_reversed_toward_hub"
+        },
+        "grave": {
+          "reads": [
+            "old_core_husk_memory_001",
+            "residue_silt_cloud_001",
+            "scar_lock_plate_001",
+            "inheritance_seed_remnant_001"
+          ],
+          "stabilized": true,
+          "transferReady": false,
+          "transfer": 1,
+          "returnReady": true,
+          "nearest": "old_core_husk_memory_001",
+          "state": "memory_pearl_settled_return_fold_remembered"
+        },
+        "comb": {
+          "band": 6,
+          "reads": 6,
+          "requiredReads": 6,
+          "sealReady": false,
+          "completed": true,
+          "aperturePrepared": false,
+          "state": "final_membrane_handshake_complete_first_field_view_dilating"
+        }
+      },
+      "lastState": {
+        "frame": 17801,
+        "time": 222.63749999993445,
+        "act": "I",
+        "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+        "mount": 11,
+        "position": [
+          1.2766258377650306,
+          -0.44385136164651295,
+          -12.790276755935908
+        ],
+        "packet": [
+          -0.36725683532121156,
+          0.6933605191214599,
+          -0.28296668866094643
+        ],
+        "packetRead": false,
+        "packetPurity": 0.14,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "approaches": {
+            "silt": {
+              "frame": 4149,
+              "distance": 0.21689822813186269,
+              "position": [
+                4.6,
+                -2.35,
+                -2.7
+              ],
+              "reason": "dormant",
+              "selectionRadius": 2.1
+            },
+            "vascular": {
+              "frame": 13361,
+              "distance": 2.072211860682847,
+              "position": [
+                -4.6,
+                2.45,
+                -2.7
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "grave": {
+              "frame": 14264,
+              "distance": 1.915794434817936,
+              "position": [
+                0.12,
+                0.2,
+                -4.4
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "comb": {
+              "frame": 16041,
+              "distance": 1.3954736681680933,
+              "position": [
+                1.1500000000000001,
+                0.13000000000000003,
+                -1.86
+              ],
+              "reason": "destination_preparing",
+              "selectionRadius": 2.1
+            }
+          },
+          "prepared": true
+        },
+        "routeHistory": {
+          "siltReturned": true,
+          "siltReturnCount": 1,
+          "siltCompleted": true,
+          "siltPressureRead": true,
+          "siltRibsReleased": true,
+          "siltSafeMatterAbsorbed": true,
+          "siltDenseMatterLeftIntact": true,
+          "siltFailureCount": 0,
+          "siltFailureRecovered": false,
+          "siltSettledCompression": 0.10002778405042666,
+          "siltMaxDepthProgress": 0.8492916325838764,
+          "vascularReturned": true,
+          "vascularReturnCount": 1,
+          "vascularCompleted": true,
+          "vascularCadenceReads": 3,
+          "vascularSynchronization": 1,
+          "vascularCirculationIntegrity": 1,
+          "vascularDesynchronizationRecovered": false,
+          "graveEntered": true,
+          "graveEntryCount": 1,
+          "graveReturned": true,
+          "graveReturnCount": 1,
+          "graveMemoryImprintCommitted": true,
+          "graveTraceIntegrity": 1,
+          "graveRiskEventCount": 0,
+          "graveResidueRecoilRecovered": false,
+          "combEntered": true,
+          "combEntryCount": 1,
+          "apertureFieldsEntered": true,
+          "apertureFieldsEntryCount": 1
+        },
+        "vascular": null,
+        "grave": null,
+        "comb": null,
+        "silt": null,
+        "current": {
+          "path": 1,
+          "maxPath": 1,
+          "pulseReads": 2,
+          "distance": 2.0563519292062553,
+          "familiarity": 0.8057692307692308,
+          "state": "stabilize_is_organizing_turbulent_detour"
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "guideGate": false
+      },
+      "pilotInputs": {
+        "gravePulseOffers": 4,
+        "vascularPulseOffers": 3,
+        "combPulseOffers": 8,
+        "hubCommits": 4,
+        "siltPulseOffers": 1,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "routeOrderRequested": [
+        "silt",
+        "vascular",
+        "grave"
+      ],
+      "modalWitnesses": [
+        {
+          "action": "open_Host",
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "tab": "Host",
+          "open": true
+        },
+        {
+          "action": "open_Core",
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "tab": "Core",
+          "open": true
+        },
+        {
+          "action": "open_View",
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "tab": "View",
+          "open": true
+        },
+        {
+          "action": "near_far_roundtrip",
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "before": false,
+          "toggled": true,
+          "after": true
+        },
+        {
+          "action": "open_Relationships",
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "tab": "Relationships",
+          "open": true
+        }
+      ],
+      "download": {
+        "bytes": 7031716,
+        "sha256": "76ceeab52ec1d8afacefda1c6b0cf1ed238ce72253d78878d1db8d462ab95224",
+        "schema": "blob.session.telemetry.v1.52",
+        "events": 1767,
+        "movementSamples": 610,
+        "nativeExportEvents": 1,
+        "selectedEventCounts": {
+          "transition.entered": 5,
+          "world.cell.changed": 10,
+          "route.resolved": 4,
+          "silt.pressure_relationship_read": 1,
+          "route.release.started": 2,
+          "vascular.relationship_read": 3,
+          "vascular.relationship_route.completed": 1,
+          "telemetry.exported": 1
+        },
+        "selectedEvents": [
+          {
+            "seq": 113,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "owner": "LocalCellMorphSystem",
+              "noGate": true
+            }
+          },
+          {
+            "seq": 114,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+            }
+          },
+          {
+            "seq": 116,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "surface_to_guide",
+              "sourceCellId": "CELL_MEMBRANE_NURSERY_001",
+              "destinationCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "hostLanguageReady": true,
+              "seedSupportActive": false
+            }
+          },
+          {
+            "seq": 929,
+            "frame": 2158,
+            "simT": 27.1,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1068,
+            "frame": 9028,
+            "simT": 112.975,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1082,
+            "frame": 9128,
+            "simT": 114.225,
+            "type": "silt.pressure_relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "chord": "cohere_project",
+              "relationshipSeconds": 0.25,
+              "pathProgress": 0.098,
+              "maxDepthProgress": 0.098,
+              "braceSeconds": 0.013,
+              "unboundPulseCount": 0,
+              "pulseAloneCanReadPressure": false,
+              "nounTargetingAuthorityChanged": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1150,
+            "frame": 10157,
+            "simT": 127.088,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1151,
+            "frame": 10157,
+            "simT": 127.088,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "boundaryBehavior": "silt_released_return_breath"
+            }
+          },
+          {
+            "seq": 1169,
+            "frame": 10570,
+            "simT": 132.25,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1170,
+            "frame": 10570,
+            "simT": 132.25,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1201,
+            "frame": 13420,
+            "simT": 167.875,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1219,
+            "frame": 13531,
+            "simT": 169.262,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 1.013,
+              "maxDepthProgress": 0.28,
+              "synchronization": 0.388,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1283,
+            "frame": 13660,
+            "simT": 170.875,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 2,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.92,
+              "maxDepthProgress": 0.55,
+              "synchronization": 0.69,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1302,
+            "frame": 13789,
+            "simT": 172.487,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "vascular_route",
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1303,
+            "frame": 13789,
+            "simT": 172.487,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "vascular_route",
+              "boundaryBehavior": "vascular_synchronized_return_current"
+            }
+          },
+          {
+            "seq": 1305,
+            "frame": 13789,
+            "simT": 172.487,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 3,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.917,
+              "maxDepthProgress": 0.82,
+              "synchronization": 1,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1307,
+            "frame": 13789,
+            "simT": 172.487,
+            "type": "vascular.relationship_route.completed",
+            "developer": {
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "synchronization": 1,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "currentReversedTowardHub": true,
+              "progressionOwner": "VascularRhythmRouteSystem",
+              "crossingOwner": "LocalCellBoundaryMorphSystem",
+              "legacyCadenceWindowProgressionAuthority": false
+            }
+          },
+          {
+            "seq": 1322,
+            "frame": 14126,
+            "simT": 176.7,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1323,
+            "frame": 14126,
+            "simT": 176.7,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1343,
+            "frame": 14326,
+            "simT": 179.2,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "gateId": "hub_to_grave_memory_route",
+              "owner": "LocalCellBoundaryMorphSystem",
+              "commitmentOwner": "HubInvestigationGameplaySystem",
+              "automaticCrossing": false
+            }
+          },
+          {
+            "seq": 1344,
+            "frame": 14326,
+            "simT": 179.2,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "grave_memory_route",
+              "sourceCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "destinationCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "transitionOwner": "LocalCellBoundaryMorphSystem",
+              "deliberateCommitRequired": true
+            }
+          },
+          {
+            "seq": 1345,
+            "frame": 14326,
+            "simT": 179.2,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001"
+            }
+          },
+          {
+            "seq": 1494,
+            "frame": 15791,
+            "simT": 197.512,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "gateId": "grave_memory_to_hub_chamber",
+              "owner": "LocalCellBoundaryMorphSystem"
+            }
+          },
+          {
+            "seq": 1495,
+            "frame": 15791,
+            "simT": 197.512,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1523,
+            "frame": 16633,
+            "simT": 208.037,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_COMB_THRESHOLD_FILTER_001"
+            }
+          },
+          {
+            "seq": 1754,
+            "frame": 17791,
+            "simT": 222.512,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_COMB_THRESHOLD_FILTER_001",
+              "toCellId": "CELL_APERTURE_FIELDS_ARRIVAL_001"
+            }
+          },
+          {
+            "seq": 1767,
+            "frame": 17801,
+            "simT": 222.637,
+            "type": "telemetry.exported",
+            "developer": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-act-i-3",
+      "verdict": "aperture_reached",
+      "ordinaryStartup": true,
+      "route": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "time": 0.15,
+          "frame": 2,
+          "mount": 1,
+          "act": "I",
+          "name": "Surface Wake"
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "time": 12.999999999999796,
+          "frame": 1030,
+          "mount": 2,
+          "act": "I",
+          "name": "Scar / Guide Threshold"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 29.574999999998855,
+          "frame": 2356,
+          "mount": 3,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "time": 103.57500000001498,
+          "frame": 8276,
+          "mount": 4,
+          "act": "I",
+          "name": "Silt"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 133.12500000001586,
+          "frame": 10640,
+          "mount": 5,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "time": 168.63749999998356,
+          "frame": 13481,
+          "mount": 6,
+          "act": "I",
+          "name": "Vascular"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 178.09999999997495,
+          "frame": 14238,
+          "mount": 7,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "time": 180.61249999997267,
+          "frame": 14439,
+          "mount": 8,
+          "act": "I",
+          "name": "Grave"
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "time": 198.78749999995614,
+          "frame": 15893,
+          "mount": 9,
+          "act": "I",
+          "name": "Hub"
+        },
+        {
+          "cell": "CELL_COMB_THRESHOLD_FILTER_001",
+          "time": 206.9624999999487,
+          "frame": 16547,
+          "mount": 10,
+          "act": "I",
+          "name": "Comb"
+        },
+        {
+          "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+          "time": 220.1624999999367,
+          "frame": 17603,
+          "mount": 11,
+          "act": "I",
+          "name": "Aperture"
+        }
+      ],
+      "orderedMounts": [
+        {
+          "cell": "CELL_MEMBRANE_NURSERY_001",
+          "seq": 1,
+          "act": "I",
+          "frame": 2,
+          "time": 0.15
+        },
+        {
+          "cell": "CELL_SCAR_FLOW_FOLD_001",
+          "seq": 2,
+          "act": "I",
+          "frame": 986,
+          "time": 12.449999999999827
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 3,
+          "act": "I",
+          "frame": 2159,
+          "time": 27.112499999998995
+        },
+        {
+          "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+          "seq": 4,
+          "act": "I",
+          "frame": 8149,
+          "time": 101.98750000001462
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 5,
+          "act": "I",
+          "frame": 10505,
+          "time": 131.4375000000174
+        },
+        {
+          "cell": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+          "seq": 6,
+          "act": "I",
+          "frame": 13373,
+          "time": 167.2874999999848
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 7,
+          "act": "I",
+          "frame": 14079,
+          "time": 176.11249999997676
+        },
+        {
+          "cell": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "seq": 8,
+          "act": "I",
+          "frame": 14334,
+          "time": 179.29999999997386
+        },
+        {
+          "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+          "seq": 9,
+          "act": "I",
+          "frame": 15883,
+          "time": 198.66249999995625
+        },
+        {
+          "cell": "CELL_COMB_THRESHOLD_FILTER_001",
+          "seq": 10,
+          "act": "I",
+          "frame": 16519,
+          "time": 206.61249999994902
+        },
+        {
+          "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+          "seq": 11,
+          "act": "I",
+          "frame": 17597,
+          "time": 220.08749999993677
+        }
+      ],
+      "ownerCommitOffers": [
+        {
+          "frame": 8087,
+          "gate": "hub_to_silt_burrow_route",
+          "id": "silt_burrow_route",
+          "distance": 0.3927864563540194,
+          "range": 2.1
+        },
+        {
+          "frame": 13313,
+          "gate": "hub_to_vascular_route",
+          "id": "vascular_route",
+          "distance": 2.097881930377321,
+          "range": 2.1
+        },
+        {
+          "frame": 14271,
+          "gate": "hub_to_grave_memory_route",
+          "id": "grave_memory_route",
+          "distance": 2.026679917125946,
+          "range": 2.1
+        },
+        {
+          "frame": 16454,
+          "gate": "hub_to_comb_threshold",
+          "id": "comb_threshold",
+          "distance": 1.9440916595937667,
+          "range": 2.1
+        }
+      ],
+      "hubReturnSnapshots": [
+        {
+          "frame": 2159,
+          "history": {}
+        },
+        {
+          "frame": 10505,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002199273408342,
+            "siltMaxDepthProgress": 0.845242817184744
+          }
+        },
+        {
+          "frame": 14079,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002199273408342,
+            "siltMaxDepthProgress": 0.845242817184744,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 0.9845859193270824,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false
+          }
+        },
+        {
+          "frame": 15883,
+          "history": {
+            "siltReturned": true,
+            "siltReturnCount": 1,
+            "siltCompleted": true,
+            "siltPressureRead": true,
+            "siltRibsReleased": true,
+            "siltSafeMatterAbsorbed": true,
+            "siltDenseMatterLeftIntact": true,
+            "siltFailureCount": 0,
+            "siltFailureRecovered": false,
+            "siltSettledCompression": 0.10002199273408342,
+            "siltMaxDepthProgress": 0.845242817184744,
+            "vascularReturned": true,
+            "vascularReturnCount": 1,
+            "vascularCompleted": true,
+            "vascularCadenceReads": 3,
+            "vascularSynchronization": 0.9845859193270824,
+            "vascularCirculationIntegrity": 1,
+            "vascularDesynchronizationRecovered": false,
+            "graveEntered": true,
+            "graveEntryCount": 1,
+            "graveReturned": true,
+            "graveReturnCount": 1,
+            "graveMemoryImprintCommitted": true,
+            "graveTraceIntegrity": 1,
+            "graveRiskEventCount": 0,
+            "graveResidueRecoilRecovered": false
+          }
+        }
+      ],
+      "regionalWitnesses": {
+        "silt": {
+          "pressureRead": true,
+          "ribsReleased": true,
+          "absorbed": true,
+          "ready": true,
+          "armed": true,
+          "range": 1.8510175413993015,
+          "livingQuantity": 8,
+          "waypoint": 3,
+          "bestAppetiteApproach": {
+            "safe": 0.737854289228781,
+            "dense": 1.6452107104163463,
+            "position": [
+              8.030936467486924,
+              -1.9921446645785799,
+              -13.63071851678615
+            ],
+            "packet": [
+              8.182246746470401,
+              -2.589033687807115,
+              -14.033775895236246
+            ],
+            "frame": 9941
+          },
+          "maxDepth": 0.845242817184744,
+          "boundary": {
+            "active": true,
+            "mode": "entry_anchored_ellipsoid",
+            "center": {
+              "x": 4.600252501262008,
+              "y": -2.3494949974759827,
+              "z": -2.7007575037860265
+            },
+            "radii": {
+              "x": 13.8,
+              "y": 6.25,
+              "z": 26.8
+            },
+            "owner": "PlayerMovementController",
+            "tuningOwner": "Act1RouteContractSystem",
+            "regionId": "silt_burrow_route",
+            "centerSource": "preserved_gate_entry_position"
+          },
+          "activeAbsorb": false,
+          "safeDraw": 0.6874999999999996,
+          "pathProgress": 0.054553134439807915,
+          "pathDistance": 1.1167023590818976,
+          "pressureState": "deep_pressure_relationship_released_silt_route_breathes_toward_hub"
+        },
+        "vascular": {
+          "reads": 3,
+          "ready": false,
+          "pathProgress": 0.03452288662567175,
+          "currentDistance": 0.271572500652337,
+          "returnReady": true,
+          "synchronization": 0.9845859193270824,
+          "turbulence": 0,
+          "state": "circulation_synchronized_relationship_reversed_toward_hub"
+        },
+        "grave": {
+          "reads": [
+            "old_core_husk_memory_001",
+            "residue_silt_cloud_001",
+            "scar_lock_plate_001",
+            "inheritance_seed_remnant_001"
+          ],
+          "stabilized": true,
+          "transferReady": false,
+          "transfer": 1,
+          "returnReady": true,
+          "nearest": "old_core_husk_memory_001",
+          "state": "memory_pearl_settled_return_fold_remembered"
+        },
+        "comb": {
+          "band": 6,
+          "reads": 6,
+          "requiredReads": 6,
+          "sealReady": false,
+          "completed": true,
+          "aperturePrepared": false,
+          "state": "final_membrane_handshake_complete_first_field_view_dilating"
+        }
+      },
+      "lastState": {
+        "frame": 17606,
+        "time": 220.19999999993667,
+        "act": "I",
+        "cell": "CELL_APERTURE_FIELDS_ARRIVAL_001",
+        "mount": 11,
+        "position": [
+          1.1311892563213222,
+          0.0428487490022991,
+          -12.75160186422201
+        ],
+        "packet": [
+          -0.36725683532121156,
+          0.6933605191214599,
+          -0.28296668866094643
+        ],
+        "packetRead": false,
+        "packetPurity": 0.14,
+        "safeMaterialCycles": 1,
+        "passageOpen": true,
+        "fold": {
+          "stage": 5,
+          "available": true,
+          "done": true,
+          "distance": 1.9642788529797195,
+          "state": "surface_wake_language_learned_safe_seed_readable"
+        },
+        "morph": {
+          "phase": "completed_in_scar_flow_fold",
+          "done": true,
+          "progress": 1
+        },
+        "secondMorph": {
+          "phase": "completed_in_signal_chorus_nerve",
+          "done": true,
+          "progress": 1
+        },
+        "hub": {
+          "active": false,
+          "offer": null,
+          "approaches": {
+            "silt": {
+              "frame": 4149,
+              "distance": 0.21689822813186269,
+              "position": [
+                4.6,
+                -2.35,
+                -2.7
+              ],
+              "reason": "dormant",
+              "selectionRadius": 2.1
+            },
+            "vascular": {
+              "frame": 13313,
+              "distance": 2.097881930377321,
+              "position": [
+                -4.6,
+                2.45,
+                -2.7
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "grave": {
+              "frame": 14271,
+              "distance": 2.026679917125946,
+              "position": [
+                0.12,
+                0.2,
+                -4.4
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            },
+            "comb": {
+              "frame": 16454,
+              "distance": 1.9440916595937667,
+              "position": [
+                1.1500000000000001,
+                0.13000000000000003,
+                -1.86
+              ],
+              "reason": "none",
+              "selectionRadius": 2.1
+            }
+          },
+          "prepared": true
+        },
+        "routeHistory": {
+          "siltReturned": true,
+          "siltReturnCount": 1,
+          "siltCompleted": true,
+          "siltPressureRead": true,
+          "siltRibsReleased": true,
+          "siltSafeMatterAbsorbed": true,
+          "siltDenseMatterLeftIntact": true,
+          "siltFailureCount": 0,
+          "siltFailureRecovered": false,
+          "siltSettledCompression": 0.10002199273408342,
+          "siltMaxDepthProgress": 0.845242817184744,
+          "vascularReturned": true,
+          "vascularReturnCount": 1,
+          "vascularCompleted": true,
+          "vascularCadenceReads": 3,
+          "vascularSynchronization": 0.9845859193270824,
+          "vascularCirculationIntegrity": 1,
+          "vascularDesynchronizationRecovered": false,
+          "graveEntered": true,
+          "graveEntryCount": 1,
+          "graveReturned": true,
+          "graveReturnCount": 1,
+          "graveMemoryImprintCommitted": true,
+          "graveTraceIntegrity": 1,
+          "graveRiskEventCount": 0,
+          "graveResidueRecoilRecovered": false,
+          "combEntered": true,
+          "combEntryCount": 1,
+          "apertureFieldsEntered": true,
+          "apertureFieldsEntryCount": 1
+        },
+        "vascular": null,
+        "grave": null,
+        "comb": null,
+        "silt": null,
+        "current": {
+          "path": 1,
+          "maxPath": 1,
+          "pulseReads": 2,
+          "distance": 2.0563519292062553,
+          "familiarity": 0.8057692307692308,
+          "state": "stabilize_is_organizing_turbulent_detour"
+        },
+        "guide": {
+          "active": false,
+          "stage": 6,
+          "done": true,
+          "state": "guide_threshold_completion_retained",
+          "path": 1,
+          "hold": 0,
+          "alignment": 0,
+          "distance": 0,
+          "travel": 0
+        },
+        "guideGate": false
+      },
+      "pilotInputs": {
+        "gravePulseOffers": 4,
+        "vascularPulseOffers": 3,
+        "combPulseOffers": 8,
+        "hubCommits": 4,
+        "siltPulseOffers": 1,
+        "packetPulseOffers": 1,
+        "absorbOffers": 1,
+        "foldPulseOffers": 1,
+        "scarPulseOffers": 0,
+        "guidePulseOffers": 1,
+        "layeredPulseOffers": 1
+      },
+      "routeOrderRequested": [
+        "silt",
+        "vascular",
+        "grave"
+      ],
+      "modalWitnesses": [],
+      "download": {
+        "bytes": 5922758,
+        "sha256": "15716be293935dad729297a43f45d6a382412b0013c0bf7130b9bcaf9c2e097c",
+        "schema": "blob.session.telemetry.v1.52",
+        "events": 1750,
+        "movementSamples": 477,
+        "nativeExportEvents": 1,
+        "selectedEventCounts": {
+          "transition.entered": 5,
+          "world.cell.changed": 10,
+          "route.resolved": 4,
+          "silt.pressure_relationship_read": 1,
+          "route.release.started": 2,
+          "vascular.relationship_read": 3,
+          "vascular.relationship_route.completed": 1,
+          "telemetry.exported": 1
+        },
+        "selectedEvents": [
+          {
+            "seq": 113,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "owner": "LocalCellMorphSystem",
+              "noGate": true
+            }
+          },
+          {
+            "seq": 114,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+              "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+            }
+          },
+          {
+            "seq": 116,
+            "frame": 985,
+            "simT": 12.437,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "surface_to_guide",
+              "sourceCellId": "CELL_MEMBRANE_NURSERY_001",
+              "destinationCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "hostLanguageReady": true,
+              "seedSupportActive": false
+            }
+          },
+          {
+            "seq": 929,
+            "frame": 2158,
+            "simT": 27.1,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SCAR_FLOW_FOLD_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1046,
+            "frame": 8148,
+            "simT": 101.975,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1060,
+            "frame": 8257,
+            "simT": 103.338,
+            "type": "silt.pressure_relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "chord": "cohere_project",
+              "relationshipSeconds": 0.25,
+              "pathProgress": 0.098,
+              "maxDepthProgress": 0.098,
+              "braceSeconds": 0.013,
+              "unboundPulseCount": 0,
+              "pulseAloneCanReadPressure": false,
+              "nounTargetingAuthorityChanged": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1117,
+            "frame": 10080,
+            "simT": 126.125,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "runtimeCellId": "CELL_SILT_PRESSURE_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1118,
+            "frame": 10080,
+            "simT": 126.125,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "silt_burrow_route",
+              "boundaryBehavior": "silt_released_return_breath"
+            }
+          },
+          {
+            "seq": 1139,
+            "frame": 10504,
+            "simT": 131.425,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1140,
+            "frame": 10504,
+            "simT": 131.425,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1170,
+            "frame": 13372,
+            "simT": 167.275,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1188,
+            "frame": 13483,
+            "simT": 168.662,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 1,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 1.015,
+              "maxDepthProgress": 0.28,
+              "synchronization": 0.388,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1246,
+            "frame": 13603,
+            "simT": 170.162,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 2,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.976,
+              "maxDepthProgress": 0.55,
+              "synchronization": 0.673,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1265,
+            "frame": 13732,
+            "simT": 171.775,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "vascular_route",
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001"
+            }
+          },
+          {
+            "seq": 1266,
+            "frame": 13732,
+            "simT": 171.775,
+            "type": "route.release.started",
+            "developer": {
+              "routeId": "vascular_route",
+              "boundaryBehavior": "vascular_synchronized_return_current"
+            }
+          },
+          {
+            "seq": 1268,
+            "frame": 13732,
+            "simT": 171.775,
+            "type": "vascular.relationship_read",
+            "developer": {
+              "sequence": 3,
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "chord": "cohere_project",
+              "activeValveDistance": 0.89,
+              "maxDepthProgress": 0.82,
+              "synchronization": 0.985,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "legacyCadenceWindowProgressionAuthority": false,
+              "inputTimingGate": false,
+              "gameplayAuthority": false
+            }
+          },
+          {
+            "seq": 1270,
+            "frame": 13732,
+            "simT": 171.775,
+            "type": "vascular.relationship_route.completed",
+            "developer": {
+              "runtimeCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "synchronization": 0.985,
+              "circulationIntegrity": 1,
+              "turbulence": 0,
+              "currentReversedTowardHub": true,
+              "progressionOwner": "VascularRhythmRouteSystem",
+              "crossingOwner": "LocalCellBoundaryMorphSystem",
+              "legacyCadenceWindowProgressionAuthority": false
+            }
+          },
+          {
+            "seq": 1285,
+            "frame": 14078,
+            "simT": 176.1,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1286,
+            "frame": 14078,
+            "simT": 176.1,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_VASCULAR_RHYTHM_ROUTE_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1306,
+            "frame": 14333,
+            "simT": 179.287,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "gateId": "hub_to_grave_memory_route",
+              "owner": "LocalCellBoundaryMorphSystem",
+              "commitmentOwner": "HubInvestigationGameplaySystem",
+              "automaticCrossing": false
+            }
+          },
+          {
+            "seq": 1307,
+            "frame": 14333,
+            "simT": 179.287,
+            "type": "route.resolved",
+            "developer": {
+              "routeId": "grave_memory_route",
+              "sourceCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "destinationCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "transitionOwner": "LocalCellBoundaryMorphSystem",
+              "deliberateCommitRequired": true
+            }
+          },
+          {
+            "seq": 1308,
+            "frame": 14333,
+            "simT": 179.287,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001"
+            }
+          },
+          {
+            "seq": 1458,
+            "frame": 15882,
+            "simT": 198.65,
+            "type": "transition.entered",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "gateId": "grave_memory_to_hub_chamber",
+              "owner": "LocalCellBoundaryMorphSystem"
+            }
+          },
+          {
+            "seq": 1459,
+            "frame": 15882,
+            "simT": 198.65,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+              "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+            }
+          },
+          {
+            "seq": 1480,
+            "frame": 16518,
+            "simT": 206.6,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_SIGNAL_CHORUS_NERVE_001",
+              "toCellId": "CELL_COMB_THRESHOLD_FILTER_001"
+            }
+          },
+          {
+            "seq": 1739,
+            "frame": 17596,
+            "simT": 220.075,
+            "type": "world.cell.changed",
+            "developer": {
+              "fromCellId": "CELL_COMB_THRESHOLD_FILTER_001",
+              "toCellId": "CELL_APERTURE_FIELDS_ARRIVAL_001"
+            }
+          },
+          {
+            "seq": 1750,
+            "frame": 17606,
+            "simT": 220.2,
+            "type": "telemetry.exported",
+            "developer": {}
+          }
+        ]
+      }
+    }
+  ],
+  "hubControls": {
+    "id": "c1-hub-controls",
+    "verdict": "hub_controls_passed",
+    "ordinaryStartup": true,
+    "route": [
+      {
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "time": 0.15,
+        "frame": 2,
+        "mount": 1,
+        "act": "I",
+        "name": "Surface Wake"
+      },
+      {
+        "cell": "CELL_SCAR_FLOW_FOLD_001",
+        "time": 12.999999999999796,
+        "frame": 1030,
+        "mount": 2,
+        "act": "I",
+        "name": "Scar / Guide Threshold"
+      },
+      {
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "time": 27.612499999998967,
+        "frame": 2199,
+        "mount": 3,
+        "act": "I",
+        "name": "Hub"
+      }
+    ],
+    "orderedMounts": [
+      {
+        "cell": "CELL_MEMBRANE_NURSERY_001",
+        "seq": 1,
+        "act": "I",
+        "frame": 2,
+        "time": 0.15
+      },
+      {
+        "cell": "CELL_SCAR_FLOW_FOLD_001",
+        "seq": 2,
+        "act": "I",
+        "frame": 986,
+        "time": 12.449999999999827
+      },
+      {
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "seq": 3,
+        "act": "I",
+        "frame": 2159,
+        "time": 27.112499999998995
+      }
+    ],
+    "ownerCommitOffers": [],
+    "hubReturnSnapshots": [
+      {
+        "frame": 2159,
+        "history": {}
+      }
+    ],
+    "regionalWitnesses": {},
+    "lastState": {
+      "frame": 2202,
+      "time": 27.649999999998965,
+      "act": "I",
+      "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+      "mount": 3,
+      "position": [
+        1.9859501106487105,
+        -0.9187080207756045,
+        -4.024658882271991
+      ],
+      "packet": [
+        -0.36725683532121156,
+        0.6933605191214599,
+        -0.28296668866094643
+      ],
+      "packetRead": false,
+      "packetPurity": 0.14,
+      "safeMaterialCycles": 1,
+      "passageOpen": true,
+      "fold": {
+        "stage": 5,
+        "available": true,
+        "done": true,
+        "distance": 1.9642788529797195,
+        "state": "surface_wake_language_learned_safe_seed_readable"
+      },
+      "morph": {
+        "phase": "completed_in_scar_flow_fold",
+        "done": true,
+        "progress": 1
+      },
+      "secondMorph": {
+        "phase": "completed_in_signal_chorus_nerve",
+        "done": true,
+        "progress": 1
+      },
+      "hub": {
+        "active": true,
+        "offer": null,
+        "approaches": {},
+        "prepared": false
+      },
+      "routeHistory": {},
+      "vascular": null,
+      "grave": null,
+      "comb": null,
+      "silt": null,
+      "current": {
+        "path": 1,
+        "maxPath": 1,
+        "pulseReads": 2,
+        "distance": 2.0563519292062553,
+        "familiarity": 0.8057692307692308,
+        "state": "stabilize_is_organizing_turbulent_detour"
+      },
+      "guide": {
+        "active": false,
+        "stage": 6,
+        "done": true,
+        "state": "guide_threshold_completion_retained",
+        "path": 1,
+        "hold": 0,
+        "alignment": 0,
+        "distance": 0,
+        "travel": 0
+      },
+      "guideGate": false
+    },
+    "pilotInputs": {
+      "gravePulseOffers": 0,
+      "vascularPulseOffers": 0,
+      "combPulseOffers": 0,
+      "hubCommits": 0,
+      "siltPulseOffers": 0,
+      "packetPulseOffers": 1,
+      "absorbOffers": 1,
+      "foldPulseOffers": 1,
+      "scarPulseOffers": 0,
+      "guidePulseOffers": 1,
+      "layeredPulseOffers": 1
+    },
+    "routeOrderRequested": [
+      "silt",
+      "vascular",
+      "grave"
+    ],
+    "modalWitnesses": [
+      {
+        "action": "open_Host",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "tab": "Host",
+        "open": true
+      },
+      {
+        "action": "open_Core",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "tab": "Core",
+        "open": true
+      },
+      {
+        "action": "open_View",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "tab": "View",
+        "open": true
+      },
+      {
+        "action": "near_far_roundtrip",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "before": false,
+        "toggled": true,
+        "after": false,
+        "sameMount": true
+      },
+      {
+        "action": "open_Relationships",
+        "cell": "CELL_SIGNAL_CHORUS_NERVE_001",
+        "tab": "Relationships",
+        "open": true
+      }
+    ],
+    "download": {
+      "bytes": 1609272,
+      "sha256": "9275bba8cf943aef69b2e949af2e987d9b3343cee4f9491c1deeb58be967d815",
+      "schema": "blob.session.telemetry.v1.52",
+      "events": 942,
+      "movementSamples": 66,
+      "nativeExportEvents": 1,
+      "selectedEventCounts": {
+        "transition.entered": 1,
+        "world.cell.changed": 2,
+        "route.resolved": 1,
+        "telemetry.exported": 1
+      },
+      "selectedEvents": [
+        {
+          "seq": 113,
+          "frame": 985,
+          "simT": 12.437,
+          "type": "transition.entered",
+          "developer": {
+            "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+            "toCellId": "CELL_SCAR_FLOW_FOLD_001",
+            "owner": "LocalCellMorphSystem",
+            "noGate": true
+          }
+        },
+        {
+          "seq": 114,
+          "frame": 985,
+          "simT": 12.437,
+          "type": "world.cell.changed",
+          "developer": {
+            "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+            "toCellId": "CELL_SCAR_FLOW_FOLD_001"
+          }
+        },
+        {
+          "seq": 116,
+          "frame": 985,
+          "simT": 12.437,
+          "type": "route.resolved",
+          "developer": {
+            "routeId": "surface_to_guide",
+            "sourceCellId": "CELL_MEMBRANE_NURSERY_001",
+            "destinationCellId": "CELL_SCAR_FLOW_FOLD_001",
+            "hostLanguageReady": true,
+            "seedSupportActive": false
+          }
+        },
+        {
+          "seq": 929,
+          "frame": 2158,
+          "simT": 27.1,
+          "type": "world.cell.changed",
+          "developer": {
+            "fromCellId": "CELL_SCAR_FLOW_FOLD_001",
+            "toCellId": "CELL_SIGNAL_CHORUS_NERVE_001"
+          }
+        },
+        {
+          "seq": 942,
+          "frame": 2202,
+          "simT": 27.65,
+          "type": "telemetry.exported",
+          "developer": {}
+        }
+      ]
+    }
+  },
+  "mirror": {
+    "bytes": 448033,
+    "sha256": "efc81cb56323e2a0991d203ee0dfadd1a1af0c34c817cda245d3c1d48fefa999",
+    "schema": "blob.session.telemetry.v1.52",
+    "events": 52,
+    "movementSamples": 33,
+    "nativeExportEvents": 1,
+    "selectedEventCounts": {
+      "world.cell.changed": 1,
+      "act.development.travel": 1,
+      "mirror.material.interaction": 13,
+      "telemetry.exported": 1
+    },
+    "selectedEvents": [
+      {
+        "seq": 10,
+        "frame": 30,
+        "simT": 0.5,
+        "type": "world.cell.changed",
+        "developer": {
+          "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+          "toCellId": "CELL_ACT_V_MIRROR_001"
+        }
+      },
+      {
+        "seq": 12,
+        "frame": 30,
+        "simT": 0.5,
+        "type": "act.development.travel",
+        "developer": {
+          "travel": {
+            "sequence": 1,
+            "action": "enter_mirror",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "fromCellId": "CELL_MEMBRANE_NURSERY_001",
+            "toCellId": "CELL_ACT_V_MIRROR_001",
+            "frame": 30
+          },
+          "mount": {
+            "active": true,
+            "actId": "V",
+            "regionId": "mirror_development",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "mountSequence": 2,
+            "presentationProfile": "monochrome_primitive",
+            "origin": [
+              128,
+              0,
+              0
+            ],
+            "owner": "ModeController",
+            "developmentSpaces": [
+              {
+                "status": "campaign",
+                "regions": [
+                  "Surface Wake",
+                  "Scar / Guide Threshold",
+                  "Hub Chamber",
+                  "Grave",
+                  "Vascular",
+                  "Silt",
+                  "Comb Threshold",
+                  "Aperture Fields"
+                ],
+                "actId": "I",
+                "id": "interior_awakening",
+                "displayName": "Interior Awakening / Host Nursery Band"
+              },
+              {
+                "status": "registered_geography_pending",
+                "geography": "sandbox",
+                "regions": [
+                  "Arrival Shelf Fields",
+                  "Signal Plains",
+                  "Membrane Ridges",
+                  "Gathering Grounds",
+                  "Bloom Storm Basin",
+                  "Charge Span",
+                  "Grave Expanse",
+                  "Host Route Overlook",
+                  "Helix Vista"
+                ],
+                "actId": "II",
+                "id": "host_ecology",
+                "displayName": "Host Ecology / Field Band",
+                "chapterBeats": "embedded",
+                "progressionLeadIn": [
+                  "Grave Expanse",
+                  "Host Route Overlook",
+                  "Helix Vista"
+                ]
+              },
+              {
+                "status": "registered_geography_pending",
+                "geography": "anatomical_expansion_plus_inversion",
+                "regions": [
+                  "Inverted Shelf",
+                  "B-Strand Threshold",
+                  "Inorganic Ocean Strings",
+                  "Worker Tendril Route",
+                  "Shadow Host Basin",
+                  "Seed Exchange Chamber",
+                  "Reverse Threshold Organ",
+                  "Mirrored Aperture",
+                  "Octave Spine"
+                ],
+                "actId": "III",
+                "id": "tonal_inversion",
+                "displayName": "Tonal Inversion / Strand B"
+              },
+              {
+                "status": "registered_geography_pending",
+                "geography": "expansive_anatomical_integration",
+                "regions": [
+                  "Twin Strand Confluence",
+                  "Octave Lattice",
+                  "Core Choir Fields",
+                  "Beyond Shell",
+                  "Great Host Interior",
+                  "Final Integration Route"
+                ],
+                "actId": "IV",
+                "id": "host_scale",
+                "displayName": "Host-Scale / Beyond Ecology / Integration"
+              },
+              {
+                "status": "authored_development_mount",
+                "geometry": [
+                  "point",
+                  "line",
+                  "circle",
+                  "triangle",
+                  "square"
+                ],
+                "actId": "V",
+                "id": "mirror_development",
+                "displayName": "The Mirror"
+              }
+            ],
+            "access": "return_to_surface"
+          }
+        }
+      },
+      {
+        "seq": 21,
+        "frame": 48,
+        "simT": 0.725,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 1,
+            "kind": "held-material-motion",
+            "frame": 48,
+            "siltElapsedSeconds": 0.238,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 48,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "verb": "grip",
+            "outcome": "acquired-with-outward-headroom",
+            "originalRadius": 0.82,
+            "resultingRadius": 0.82,
+            "outwardHeadroom": 0.78,
+            "noMaterialTransfer": true
+          }
+        }
+      },
+      {
+        "seq": 22,
+        "frame": 48,
+        "simT": 0.725,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 48,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "mirror-specimen-01",
+            "generation": 0
+          }
+        }
+      },
+      {
+        "seq": 28,
+        "frame": 51,
+        "simT": 0.762,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 2,
+            "kind": "held-material-motion",
+            "frame": 51,
+            "siltElapsedSeconds": 0.275,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 51,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "verb": "absorb",
+            "outcome": "inward-displacement",
+            "resultingRadius": 0.811,
+            "appliedDisplacement": 0.009,
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          }
+        }
+      },
+      {
+        "seq": 29,
+        "frame": 51,
+        "simT": 0.762,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 3,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 51,
+            "substep": 0,
+            "kind": "held-motion",
+            "unitId": "mirror-specimen-01",
+            "generation": 0,
+            "corePosition": [
+              0,
+              0,
+              0
+            ],
+            "startPosition": [
+              0,
+              0,
+              -0.82
+            ],
+            "pulse": {
+              "eventId": null,
+              "requestedOutward": 0,
+              "appliedOutward": 0,
+              "braced": false
+            },
+            "absorb": {
+              "requestedInward": 0.009,
+              "appliedInward": 0.009000000000000008,
+              "receiptMode": "current-step"
+            },
+            "endPosition": [
+              0,
+              0,
+              -0.8109999999999999
+            ],
+            "radialDisplacement": -0.009000000000000008,
+            "netDisplacement": [
+              0,
+              0,
+              0.009000000000000008
+            ],
+            "netDistance": 0.009000000000000008
+          }
+        }
+      },
+      {
+        "seq": 33,
+        "frame": 61,
+        "simT": 0.887,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 3,
+            "kind": "held-material-motion",
+            "frame": 61,
+            "siltElapsedSeconds": 0.4,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 61,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "verb": "absorb",
+            "outcome": "inward-displacement",
+            "resultingRadius": 0.73,
+            "appliedDisplacement": 0.081,
+            "receiptReason": "absorb-ended",
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          }
+        }
+      },
+      {
+        "seq": 34,
+        "frame": 61,
+        "simT": 0.887,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 13,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 61,
+            "substep": 0,
+            "kind": "held-motion",
+            "unitId": "mirror-specimen-01",
+            "generation": 0,
+            "corePosition": [
+              0,
+              0,
+              0
+            ],
+            "startPosition": [
+              0,
+              0,
+              -0.7299999999999999
+            ],
+            "pulse": {
+              "eventId": null,
+              "requestedOutward": 0,
+              "appliedOutward": 0,
+              "braced": false
+            },
+            "absorb": {
+              "requestedInward": 0,
+              "appliedInward": 0,
+              "receiptMode": "prior-step-flush"
+            },
+            "endPosition": [
+              0,
+              0,
+              -0.7299999999999999
+            ],
+            "radialDisplacement": 0,
+            "netDisplacement": [
+              0,
+              0,
+              0
+            ],
+            "netDistance": 0
+          }
+        }
+      },
+      {
+        "seq": 40,
+        "frame": 63,
+        "simT": 0.912,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 4,
+            "kind": "held-material-motion",
+            "frame": 63,
+            "siltElapsedSeconds": 0.425,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 63,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "verb": "pulse",
+            "pulseEventId": 1,
+            "outcome": "outward-displacement",
+            "previousRadius": 0.73,
+            "resultingRadius": 1.01,
+            "appliedDisplacement": 0.28,
+            "motionModel": "bounded-kinematic-offset",
+            "noMaterialTransfer": true
+          }
+        }
+      },
+      {
+        "seq": 41,
+        "frame": 63,
+        "simT": 0.912,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 15,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 63,
+            "substep": 0,
+            "kind": "held-motion",
+            "unitId": "mirror-specimen-01",
+            "generation": 0,
+            "corePosition": [
+              0,
+              0,
+              0
+            ],
+            "startPosition": [
+              0,
+              0,
+              -0.7299999999999999
+            ],
+            "pulse": {
+              "eventId": 1,
+              "requestedOutward": 0.28,
+              "appliedOutward": 0.2799999999999999,
+              "braced": false
+            },
+            "absorb": {
+              "requestedInward": 0,
+              "appliedInward": 0,
+              "receiptMode": "none"
+            },
+            "endPosition": [
+              0,
+              0,
+              -1.0099999999999998
+            ],
+            "radialDisplacement": 0.2799999999999999,
+            "netDisplacement": [
+              0,
+              0,
+              -0.2799999999999999
+            ],
+            "netDistance": 0.2799999999999999
+          }
+        }
+      },
+      {
+        "seq": 47,
+        "frame": 148,
+        "simT": 1.975,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 5,
+            "kind": "silt-trajectory",
+            "frame": 148,
+            "siltElapsedSeconds": 1.487,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 148,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "outcome": "released-with-trajectory",
+            "unitId": "mirror-specimen-01",
+            "position": [
+              0,
+              0,
+              -1.01
+            ],
+            "velocity": [
+              0,
+              -0.3076,
+              -0.9124
+            ],
+            "reason": "deliberate-release",
+            "releaseSequence": 1,
+            "noMaterialTransfer": true,
+            "progressionCredit": false,
+            "launch": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "unitId": "mirror-specimen-01",
+              "generation": 0,
+              "frame": 148,
+              "substep": 0,
+              "chargeSequence": 1,
+              "charge01": 0.7021276595744664,
+              "releaseSequence": 1,
+              "intendedTargetId": null,
+              "actualRecipientId": null,
+              "releaseDirection": [
+                0,
+                -0.3194707063887678,
+                -0.947596152250241
+              ],
+              "releasePosition": [
+                0,
+                0,
+                -1.01
+              ],
+              "releaseVelocity": [
+                0,
+                -0.3076,
+                -0.9124
+              ]
+            }
+          }
+        }
+      },
+      {
+        "seq": 48,
+        "frame": 148,
+        "simT": 1.975,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "unitId": "mirror-specimen-01",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 148,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 1,
+            "startPosition": [
+              0,
+              0,
+              -1.0099999999999998
+            ],
+            "startVelocity": [
+              0,
+              -0.3076027095088784,
+              -0.9123939634035556
+            ],
+            "environmentalVelocityDelta": [
+              0,
+              0.002845325062957149,
+              0.00948464416148287
+            ],
+            "seconds": 0.0125,
+            "endPosition": [
+              0,
+              -0.003809467305574016,
+              -1.0212863664905256
+            ],
+            "endVelocity": [
+              0,
+              -0.30475738444592126,
+              -0.9029093192420727
+            ],
+            "netDisplacement": [
+              0,
+              -0.003809467305574016,
+              -0.011286366490525834
+            ],
+            "sequence": 1,
+            "outcome": "native-opposition",
+            "kind": "free-motion"
+          }
+        }
+      },
+      {
+        "seq": 49,
+        "frame": 167,
+        "simT": 2.212,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "unitId": "mirror-specimen-01",
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 167,
+            "substep": 0,
+            "generation": 0,
+            "releaseSequence": 1,
+            "receiverId": "mirror-receiving-surface",
+            "microstep": 0,
+            "contactPosition": [
+              0,
+              -0.06937384434434027,
+              -1.213201984704531
+            ],
+            "normal": [
+              0,
+              -0.092092512388576,
+              0.9957504552657559
+            ],
+            "incomingVelocity": [
+              0,
+              -0.25187369335443927,
+              -0.7280200593008347
+            ],
+            "inwardSpeedRemoved": 0.7017306242658087,
+            "response": "accepted-stop-inward",
+            "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+            "outgoingVelocity": [
+              0,
+              -0.3164978295630814,
+              -0.02927147071423264
+            ],
+            "specificKineticLossLw2PerSecond2": 0.24621293451624077,
+            "kind": "surface-contact"
+          }
+        }
+      },
+      {
+        "seq": 50,
+        "frame": 327,
+        "simT": 4.213,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 6,
+            "kind": "held-material-motion",
+            "frame": 327,
+            "siltElapsedSeconds": 3.725,
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_ACT_V_MIRROR_001",
+              "mountSequence": 2,
+              "mountCount": 1,
+              "frame": 327,
+              "substep": 0
+            },
+            "heldGrainId": "mirror-specimen-01",
+            "candidateAtFrameStart": "mirror-specimen-01",
+            "verb": "grip",
+            "outcome": "acquired-with-outward-headroom",
+            "originalRadius": 1.0766,
+            "resultingRadius": 1.0766,
+            "outwardHeadroom": 0.5234,
+            "noMaterialTransfer": true
+          }
+        }
+      },
+      {
+        "seq": 51,
+        "frame": 327,
+        "simT": 4.213,
+        "type": "mirror.material.interaction",
+        "developer": {
+          "interaction": {
+            "sequence": 2,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_ACT_V_MIRROR_001",
+            "mountSequence": 2,
+            "mountCount": 1,
+            "frame": 327,
+            "substep": 0,
+            "kind": "acquisition",
+            "eligible": true,
+            "attempted": true,
+            "outcome": "accepted",
+            "reason": null,
+            "unitId": "mirror-specimen-01",
+            "generation": 0
+          }
+        }
+      },
+      {
+        "seq": 52,
+        "frame": 329,
+        "simT": 4.238,
+        "type": "telemetry.exported",
+        "developer": {}
+      }
+    ],
+    "entryAndReturn": [
+      "Normal Surface Wake startup",
+      "D-pad Host",
+      "D-pad Core",
+      "D-pad View",
+      "D-pad Relationships",
+      "Ordinary Relationships entry to Mirror",
+      "Near World inside Mirror",
+      "Far World inside Mirror",
+      "Mirror specimen acquired",
+      "Native directed release and physical receiver response",
+      "Same specimen recovered",
+      "Ordinary return to Surface Wake",
+      "Existing quick inspection request in Surface",
+      "Existing Core Work request in Surface"
+    ],
+    "nearFarVerified": true,
+    "coreWorkAfterReturnVerified": true,
+    "unit": "mirror-specimen-01",
+    "generation": 0,
+    "quantity": 2,
+    "release": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "unitId": "mirror-specimen-01",
+      "generation": 0,
+      "frame": 148,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.7021276595744664,
+      "releaseSequence": 1,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        0,
+        -0.3194707063887678,
+        -0.947596152250241
+      ],
+      "releasePosition": [
+        0,
+        0,
+        -1.01
+      ],
+      "releaseVelocity": [
+        0,
+        -0.3076,
+        -0.9124
+      ],
+      "releaseDecisionSequence": 5
+    },
+    "contact": {
+      "unitId": "mirror-specimen-01",
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_ACT_V_MIRROR_001",
+      "mountSequence": 2,
+      "mountCount": 1,
+      "frame": 167,
+      "substep": 0,
+      "generation": 0,
+      "releaseSequence": 1,
+      "receiverId": "mirror-receiving-surface",
+      "microstep": 0,
+      "contactPosition": [
+        0,
+        -0.06937384434434027,
+        -1.213201984704531
+      ],
+      "normal": [
+        0,
+        -0.092092512388576,
+        0.9957504552657559
+      ],
+      "incomingVelocity": [
+        0,
+        -0.25187369335443927,
+        -0.7280200593008347
+      ],
+      "inwardSpeedRemoved": 0.7017306242658087,
+      "response": "accepted-stop-inward",
+      "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_ACT_V_MIRROR_001:2:1:167:0:0:mirror-specimen-01:0:1:mirror-receiving-surface",
+      "outgoingVelocity": [
+        0,
+        -0.3164978295630814,
+        -0.02927147071423264
+      ],
+      "specificKineticLossLw2PerSecond2": 0.24621293451624077
+    }
+  },
+  "gates": {
+    "maintainedPass": 235,
+    "focusedPass": 12,
+    "hubContractPass": 5,
+    "productionBuild": "pass"
+  }
+}

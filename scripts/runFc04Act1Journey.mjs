@@ -4,9 +4,16 @@ import {extname, resolve, sep} from "node:path";
 import { spawn } from 'node:child_process';
 import { writeFileSync, readdirSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const [buildPath, evidencePath] = process.argv.slice(2);
-if (!buildPath || !evidencePath) throw Error('Usage: node scripts/runFc04Act1Journey.mjs BUILD_DIR NEW_EVIDENCE_DIR');
+const [buildPath, evidencePath, mode] = process.argv.slice(2);
+if (!buildPath || !evidencePath) throw Error('Usage: node scripts/runFc04Act1Journey.mjs BUILD_DIR NEW_EVIDENCE_DIR [--hub-controls]');
 const base = resolve(evidencePath);
+const hubControlsOnly = mode === '--hub-controls';
+if (mode && !hubControlsOnly) throw Error('Unknown replay mode: ' + mode);
+const routeKeys = ['silt','vascular','grave'];
+const routeOrder = (process.env.BLOB_HUB_ROUTE_ORDER || routeKeys.join(',')).split(',');
+if (routeOrder.length !== routeKeys.length || !routeKeys.every(key => routeOrder.includes(key))) {
+  throw Error('BLOB_HUB_ROUTE_ORDER must list silt, vascular and grave once each');
+}
 mkdirSync(base);
 const port = Number(process.env.BLOB_CDP_PORT || 9376);
 const serverPort = Number(process.env.BLOB_REPLAY_PORT || 4196);
@@ -120,7 +127,7 @@ try {
   // Keep native input handlers, ownership, and registration order. The clock here
   // supplies a fixed test cadence after a real rendered startup on software GPU.
   output.pacing='Rendered production startup; ordinary standard Gamepad inputs and production registry at 12.5 ms with the native asynchronous transition-preparation coordinator.';
-  const startPilot = () => {
+  const startPilot = (routeOrder, hubControlsOnly) => {
     const r=window.__FC04I, f=r.frameState, pad=window.fcPad, dt=0.0125;
     r.renderer.setAnimationLoop(null);
     const button=(i,down)=>{pad.buttons[i]={value:Number(down),pressed:Boolean(down)};};
@@ -135,6 +142,7 @@ try {
         r.registry.update(dt,f);
         r.updateCamera(dt);
         r.firstSliceTransitionCoordinator.update(dt,f,dt);
+        captureMount();
       }
     };
     const tap=i=>{button(i,true);ticks(1);button(i,false);ticks(2);};
@@ -153,15 +161,57 @@ try {
       const clip=q=>Math.max(-0.76,Math.min(0.76,q));
       pad.axes=[travel*(-c*x+a*z)/(Math.hypot(a,c)||1),-travel*(a*x+b*y+c*z),clip(yaw*1.9),clip(pitch*1.7)];
     };
+    // Use damped standard-stick flight in the pocket and on the return.
+    // The native owner still decides range, acceptance and crossing.
+    const approach=(target,stop=0.18,speed=0.72)=>{
+      if(!target){neutral();return;}
+      const pos=point(r.playerCore.position);
+      const velocity=f.playerKinematics?.velocity ?? {};
+      const drift=[velocity.x??0,velocity.y??0,velocity.z??0];
+      const delta=target.map((x,i)=>x-pos[i]);
+      const separation=Math.hypot(...delta);
+      const correction=delta.map((x,i)=>x-drift[i]*0.24);
+      const magnitude=Math.hypot(...correction);
+      if(magnitude<stop && separation<stop*1.5){neutral();return;}
+      const corrected=pos.map((x,i)=>x+correction[i]/Math.max(0.001,magnitude)*Math.max(0.48,magnitude));
+      steer(corrected,0.01,speed);
+    };
     const wake=r.surfaceWakeGameplaySystem;
     const fold=r.surfaceWakeLayeredInteractionSystem;
     const packet=()=>wake?.packetActive ? point(wake.packetRoot.getWorldPosition(r.playerCore.position.clone())) : null;
     let siltWaypoint=0;
-    let bestSiltApproach=null;
-    const stats={hubCommits:0,siltPulseOffers:0,packetPulseOffers:0,absorbOffers:0,foldPulseOffers:0,scarPulseOffers:0,guidePulseOffers:0,layeredPulseOffers:0};
+    let bestAppetiteApproach=null;
+    const approaches = {};
+    const offers = [];
+    const returns = [];
+    const modalWitnesses = [];
+    let combApproachStaged = false;
+    const mountSequence = [];
+    const world = obj => point(obj?.getWorldPosition(r.playerCore.position.clone()));
+    const rooted = (route, progress) => point(route.root.localToWorld(route.pathCurve.getPointAt(progress)));
+    const returned = name => Boolean(f.act1RouteHistory?.[name+'Returned']);
+    let lastMount = '';
+    function captureMount() {
+      const mount = f.actRuntime;
+      if (!mount?.active || mount.cellId!==f.activeCellId) return;
+      const id = mount.cellId + ':' + mount.mountSequence;
+      if (lastMount === id) return;
+      lastMount = id;
+      mountSequence.push({cell:mount.cellId,seq:mount.mountSequence,act:mount.actId,frame:f.frame,time:f.runtimeSeconds});
+      const history=f.act1RouteHistory ?? {};
+      if(f.activeCellId==='CELL_SIGNAL_CHORUS_NERVE_001') {
+        returns.push({frame:f.frame,history:Object.fromEntries(Object.entries(history).filter(([key]) =>
+          /^(silt|vascular|grave|hubThreeRoute)/.test(key) && typeof history[key] !== 'object'))});
+      }
+    }
+    const stats={gravePulseOffers:0,vascularPulseOffers:0,combPulseOffers:0,hubCommits:0,siltPulseOffers:0,packetPulseOffers:0,absorbOffers:0,foldPulseOffers:0,scarPulseOffers:0,guidePulseOffers:0,layeredPulseOffers:0};
     const detail=()=>{
       const guide=f.guideThresholdLayeredInteraction;
       const silt=f.siltPressureRoute;
+      const vascular=r.vascularRhythmRouteSystem;
+      const grave=r.graveMemoryRouteSystem;
+      const comb=f.combThresholdPlayable;
+      const history=f.act1RouteHistory ?? {};
       const commit=f.hubRouteCommit;
       const returnState=Object.values(f.localCellBoundaryMorphById??{}).find(row=>row.sourceCellId==='CELL_SILT_PRESSURE_ROUTE_001' && row.direction==='return');
       const current=r.guideThresholdGameplaySystem;
@@ -172,12 +222,24 @@ try {
         fold: {stage:fold?.stageIndex,available:fold?.foldAvailable,done:fold?.completed,distance:fold?.focusDistance,
           state:fold?.lastInteraction},morph:{phase:f.localCellMorph?.phase,done:f.localCellMorph?.completed,progress:f.localCellMorph?.progress},
         secondMorph:{phase:f.secondLocalCellMorph?.phase,done:f.secondLocalCellMorph?.completed,progress:f.secondLocalCellMorph?.progress},
-        hub:{active:f.hubChamberFoundation?.active,offer:commit?.available?commit.routeId:null,bestSiltApproach,prepared:f.transitionContinuity?.hubToSiltPlayableReady, jobsRemaining:f.transitionContinuity?.remainingJobCount},
-        routeHistory:{siltEntered:f.act1RouteHistory?.siltEntered,siltReturned:f.act1RouteHistory?.siltReturned,
-          vascularReturned:f.act1RouteHistory?.vascularReturned,graveReturned:f.act1RouteHistory?.graveReturned},
+        hub:{active:f.hubChamberFoundation?.active,offer:commit?.available?commit.routeId:null,approaches,prepared:f.transitionContinuity?.hubToSiltPlayableReady, jobsRemaining:f.transitionContinuity?.remainingJobCount},
+        routeHistory:Object.fromEntries(Object.entries(history).filter(([key]) =>
+          /^(silt|vascular|grave|hubThreeRoute|comb|aperture)/.test(key) && typeof history[key] !== 'object')),
+        vascular:vascular?.active?{reads:vascular.lockedCadenceReads,ready:vascular.currentRelationshipReady,
+          pathProgress:vascular.pathProgress,currentDistance:vascular.pathDistance,returnReady:vascular.returnFoldReady,
+          synchronization:vascular.synchronization,turbulence:vascular.turbulence,state:vascular.lastInteraction}:null,
+        grave:grave?.active?{reads:[...grave.readObjects],stabilized:grave.siltStabilized,
+          transferReady:grave.safeTransferReady(),transfer:grave.safeTransferProgress,returnReady:grave.returnFoldReady,
+          nearest:grave.nearestAuthoredObject()?.id,state:grave.lastInteraction}:null,
+        comb:comb?.active?{band:comb.currentBandNumber,reads:comb.successfulFilterReads,
+          requiredReads:comb.requiredFilterReads,sealReady:comb.membraneReady,completed:comb.challengeComplete,
+          aperturePrepared:f.transitionContinuity?.combToApertureArrivalReady,state:comb.lastInteraction}:null,
         silt:silt?.active?{pressureRead:silt.pressureRead,ribsReleased:silt.ribsReleased,absorbed:silt.safeMatterAbsorbed,
           ready:silt.returnFoldReady,armed:returnState?.proximityReturnGuard?.armed,range:silt.returnFoldDistance,
           livingQuantity:silt.materialInteraction?.inventory?.totalQuantity,waypoint:siltWaypoint,
+          bestAppetiteApproach,maxDepth:r.siltPressureRouteSystem.maxDepthProgress,
+          boundary:f.physicalFeel?.movementBounds,activeAbsorb:f.input?.absorbHeld,
+          safeDraw:r.siltPressureRouteSystem.safeAbsorbSeconds,
           pathProgress:silt.pathProgress,pathDistance:silt.pathDistance,pressureState:r.siltPressureRouteSystem.lastInteraction}:null,
         current:{path:current?.pathProgress,maxPath:current?.maxPathProgress,pulseReads:current?.pulseReads,
           distance:current?.corridorDistance,familiarity:current?.familiarity,state:current?.lastAction},
@@ -244,27 +306,76 @@ try {
       } else {button(6,false);neutral();}
       ticks(11);
     };
+    function inspectHubControls() {
+      neutral();
+      button(6,false);
+      button(7,false);
+      const modes=[[12,'Host'],[13,'Core'],[14,'View'],[15,'Relationships']];
+      for(const [control,tab] of modes) {
+        tap(control);
+        modalWitnesses.push({action:'open_'+tab,cell:f.activeCellId,tab:f.statusPage?.activeTab,open:f.statusPage?.open});
+        if(f.statusPage?.open && tab==='View') {
+          const before=f.cameraControl?.nearWorld?.selected;
+          const mount=f.actRuntime?.mountSequence;
+          tap(0);
+          const toggled=f.cameraControl?.nearWorld?.selected;
+          // Applying the View action closes its menu. The return toggle is
+          // another View action, entered through the same D-pad edge.
+          if(!f.statusPage?.open)tap(control);
+          tap(0);
+          modalWitnesses.push({action:'near_far_roundtrip',cell:f.activeCellId,before,toggled,
+            after:f.cameraControl?.nearWorld?.selected,sameMount:mount===f.actRuntime?.mountSequence});
+        }
+        if(f.statusPage?.open)tap(1);
+      }
+    }
+    const gateIds = {
+      silt:'hub_to_silt_burrow_route', vascular:'hub_to_vascular_route',
+      grave:'hub_to_grave_memory_route', comb:'hub_to_comb_threshold'
+    };
     const hub=()=>{
-      const entry=f.hubChamberFoundation?.routes?.find(route=>route.gateId==='hub_to_silt_burrow_route');
+      const foundation=f.hubChamberFoundation;
+      if(hubControlsOnly) {
+        neutral();
+        if(foundation?.active)inspectHubControls();
+        else ticks(11);
+        return;
+      }
+      const route=routeOrder.find(name=>!returned(name)) ?? 'comb';
+      const entry=[...(foundation?.routes??[]),...(foundation?.thresholds??[])]
+        .find(item=>item.gateId===gateIds[route]);
       const offer=f.hubRouteCommit;
-      if(entry && f.hubChamberFoundation.active && !f.localCellBoundaryMorph?.activeRecipeId) {
+      if(entry && foundation.active && !f.localCellBoundaryMorph?.activeRecipeId) {
         const reading={frame:f.frame,distance:entry.distanceToPlayer,position:entry.position,
           reason:r.hubInvestigationGameplaySystem.routeEntryBlocker(entry,f),selectionRadius:offer?.selectionRadius};
-        if(!bestSiltApproach || reading.distance<bestSiltApproach.distance) bestSiltApproach=reading;
-        steer(entry.position,0.43,0.30);
-        if(offer?.available && offer.routeId===entry.id){tap(0);stats.hubCommits++;}
+        if(!approaches[route] || reading.distance<approaches[route].distance) approaches[route]=reading;
+        if(route==='comb'){
+          // The Comb selector is close to the older remembered Scar fold.
+          // Swim around its approach, then wait inside the Comb offer range.
+          const [x,y,z]=entry.position;
+          const side=[x+1.58,y+0.46,z-2.12];
+          if(distance(side)<0.69)combApproachStaged=true;
+          const target=combApproachStaged ? [x+1.48,y+0.45,z+0.27] : side;
+          approach(target,0.27,0.43);
+          if(combApproachStaged && !modalWitnesses.length && distance(target)<0.65)inspectHubControls();
+        } else {
+          approach(entry.position,0.45,0.44);
+        }
+        if(f.hubRouteCommit?.available && f.hubRouteCommit.routeId===entry.id){
+          offers.push({frame:f.frame,gate:offer.gateId,id:offer.routeId,distance:offer.distance,range:offer.selectionRadius});
+          tap(0);stats.hubCommits++;
+        }
       } else neutral();
       ticks(11);
     };
     const silt=()=>{
       const route=r.siltPressureRouteSystem;
-      const world=obj=>point(obj?.getWorldPosition(r.playerCore.position.clone()));
       button(6,false);
       button(7,false);
       if (!route.ribsReleased) {
         const pressure=route.recipe.pressure;
         const readProgress=(pressure.readProgressMin+pressure.readProgressMax)/2;
-        const band=point(route.root.localToWorld(route.pathCurve.getPointAt(readProgress)));
+        const band=rooted(route,readProgress);
         const inBand=route.pathProgress>=pressure.readProgressMin && route.pathProgress<=pressure.readProgressMax
           && route.pathDistance<pressure.pulseReadRangeFromPassage*0.85;
         if(inBand)neutral();
@@ -279,30 +390,120 @@ try {
           ? point(route.root.localToWorld(r.playerCore.position.clone().fromArray(waypoints[siltWaypoint])))
           : world(route.safePacket);
         if(siltWaypoint<waypoints.length && distance(target)<0.60)siltWaypoint++;
-        steer(target,0.24);
-        if(siltWaypoint>=waypoints.length && distance(world(route.safePacket))<0.63)button(7,true);
+        approach(target);
+        if(siltWaypoint>=waypoints.length){
+          const safe=route.safePacketDistance;
+          const dense=route.nearestDenseDistance;
+          if(Number.isFinite(safe) && (!bestAppetiteApproach || safe<bestAppetiteApproach.safe)){
+            bestAppetiteApproach={safe,dense,position:point(r.playerCore.position),packet:world(route.safePacket),frame:f.frame};
+          }
+          const appetite=route.recipe.appetite;
+          button(7,safe<=appetite.safeAbsorbRange && safe+appetite.selectionDistanceAdvantage<dense);
+        }
       } else if (route.returnFoldReady) {
-        steer(world(route.returnFold),0.24);
-      } else neutral();
+        const target=route.pathProgress>0.11
+          ? point(route.root.localToWorld(route.pathCurve.getPointAt(Math.max(0.03,route.pathProgress-0.13))))
+          : world(route.returnFold);
+        approach(target,0.12);
+      } else {
+        const minDepth=route.recipe.completion.minimumDeepProgress;
+        const ahead=Math.min(0.90,Math.max(0.67,route.pathProgress+0.12));
+        if(route.maxDepthProgress<minDepth)approach(point(route.root.localToWorld(route.pathCurve.getPointAt(ahead))));
+        else neutral();
+      }
       ticks(9);
     };
+    const backedUpFold = (route, position) => {
+      const target=route.pathProgress>0.11 ? rooted(route,Math.max(0.03,route.pathProgress-0.13)) : position;
+      approach(target,0.12);
+    };
+    const vascular=()=>{
+      const route=r.vascularRhythmRouteSystem;
+      if (!route.active) {neutral();ticks(8);return;}
+      if (route.returnFoldReady) {
+        button(6,false);
+        backedUpFold(route,point(route.returnPosition));
+      } else {
+        const valves=route.recipe.anatomy.valveProgress;
+        const reads=route.lockedCadenceReads;
+        const target=rooted(route,valves[Math.min(reads,valves.length-1)]);
+        approach(target,0.20);
+        button(6,true);
+        if(reads<route.recipe.cadence.requiredReads && route.currentRelationshipReady) {
+          tap(2);stats.vascularPulseOffers++;
+        }
+      }
+      ticks(9);
+    };
+    const grave=()=>{
+      const route=r.graveMemoryRouteSystem;
+      if (!route.active) {neutral();ticks(8);return;}
+      const interaction=route.recipe.interaction;
+      if (route.completed) {
+        button(6,false);button(7,false);
+        if(route.returnFoldReady)approach(point(route.returnPosition),0.12);
+        else neutral();
+      } else {
+        const unread=interaction.requiredReadObjects.find(id=>!route.readObjects.has(id));
+        const id=unread ?? 'residue_silt_cloud_001';
+        const target=world(route.objectItems.get(id)?.root);
+        const nearest=route.nearestAuthoredObject();
+        approach(target,0.16,0.63);
+        const canTransfer=!unread && nearest?.id===id && nearest.distance<interaction.safeTransferRange
+          && route.safeTransferReady();
+        button(6,!unread&&!canTransfer);
+        button(7,canTransfer);
+        if(unread && nearest?.id===id && nearest.distance<interaction.pulseRange-0.15){
+          tap(2);stats.gravePulseOffers++;
+        }
+      }
+      ticks(9);
+    };
+    const comb=()=>{
+      const route=r.combThresholdPlayableSystem;
+      const state=f.combThresholdPlayable;
+      if (!route.active || !state?.active) {neutral();ticks(8);return;}
+      const foundation=f.combThresholdFoundation;
+      if(state.successfulFilterReads<state.requiredFilterReads){
+        const target=point(route.entryAnchor.clone().add({x:0,y:0,z:state.activeBandZ}));
+        approach(target,0.15,0.57);
+        button(6,true);
+        if(state.inActiveBand && state.memoryCentered && state.stabilizeHeld && state.cadenceOpen){
+          tap(2);stats.combPulseOffers++;
+        }
+      } else {
+        const seal=foundation?.apertureSealPosition;
+        approach(seal?[seal.x,seal.y,seal.z]:null,0.15,0.55);
+        button(6,true);
+        const boundary=f.localCellBoundaryMorphById?.comb_to_aperture;
+        const crossingReady=boundary?.ready===true || f.firstSliceGates?.comb_to_aperture_fields?.crossable===true;
+        if((!state.challengeComplete && state.membraneReady)
+          || (state.challengeComplete && !f.localCellBoundaryMorph?.activeRecipeId
+            && (crossingReady || (foundation?.apertureViewOpened && state.atFinalSeal
+              && f.transitionContinuity?.combToApertureArrivalReady)))) {
+          tap(2);stats.combPulseOffers++;
+        }
+      }
+      ticks(8);
+    };
     const routes=new Map([['CELL_MEMBRANE_NURSERY_001',surface],['CELL_SCAR_FLOW_FOLD_001',scar],
-      ['CELL_SIGNAL_CHORUS_NERVE_001',hub],['CELL_SILT_PRESSURE_ROUTE_001',silt]]);
-    const canAdvance=()=>routes.has(f.activeCellId)&&!f.act1RouteHistory?.siltReturned;
-    window.journeyPilot={detail,stats,button,ticks,neutral,tap,steer,canAdvance,
+      ['CELL_SIGNAL_CHORUS_NERVE_001',hub],['CELL_SILT_PRESSURE_ROUTE_001',silt],
+      ['CELL_GRAVE_MEMORY_RESIDUE_BED_001',grave],['CELL_VASCULAR_RHYTHM_ROUTE_001',vascular],
+      ['CELL_COMB_THRESHOLD_FILTER_001',comb]]);
+    const canAdvance=()=>routes.has(f.activeCellId) && !(hubControlsOnly && modalWitnesses.length>0);
+    captureMount();
+    window.journeyPilot={detail,stats,offers,returns,mountSequence,modalWitnesses,button,ticks,neutral,tap,steer,canAdvance,
       advance(n){
         for(let i=0;i<n && canAdvance();i++){
-          const move=routes.get(f.activeCellId);
-          if(!move)break;
-          move();
+          routes.get(f.activeCellId)();
         }
         return detail();
       }};
     return detail();
   };
-  output.observations.push(await evaluate('('+startPilot.toString()+')()'));
+  output.observations.push(await evaluate('('+startPilot.toString()+')('+JSON.stringify(routeOrder)+','+JSON.stringify(hubControlsOnly)+')'));
   save();
-  for(let i=0;i<39;i++){
+  for(let i=0;i<145;i++){
     const witness=await evaluate('window.journeyPilot.advance(20)');
     await sleep(40);
     output.observations.push(witness);
@@ -310,8 +511,24 @@ try {
     if(!await evaluate('window.journeyPilot.canAdvance()'))break;
   }
   output.stats=await evaluate('window.journeyPilot.stats');
+  output.routeOrder=routeOrder;
+  output.commits=await evaluate('window.journeyPilot.offers');
+  output.returns=await evaluate('window.journeyPilot.returns');
+  output.mounts=await evaluate('window.journeyPilot.mountSequence');
+  output.modalWitnesses=await evaluate('window.journeyPilot.modalWitnesses');
   await evaluate('window.journeyPilot.button(6,false);window.journeyPilot.button(7,false);window.journeyPilot.neutral();window.journeyPilot.ticks(3)');
   output.terminal=await evaluate('window.journeyPilot.detail()');
+  const view=output.modalWitnesses.find(row=>row.action==='near_far_roundtrip');
+  const menuTabs=output.modalWitnesses.filter(row=>row.action.startsWith('open_') && row.open===true);
+  const hubControlsPassed=output.terminal.hub?.active && menuTabs.length===4 && view?.before===false
+    && view.toggled===true && view.after===false && view.sameMount;
+  const apertureReached=output.terminal.cell==='CELL_APERTURE_FIELDS_ARRIVAL_001'
+    && output.terminal.act==='I'
+    && routeKeys.every(key=>output.terminal.routeHistory[key+'Returned']);
+  output.verdict=hubControlsOnly
+    ? (hubControlsPassed?'hub_controls_passed':'partial')
+    : (apertureReached?'aperture_reached':'partial');
+  if(output.verdict==='partial')process.exitCode=2;
   save();
   await page.call('Input.dispatchKeyEvent',{type:'keyDown',key:'T',code:'KeyT',windowsVirtualKeyCode:84,modifiers:8});
   await page.call('Input.dispatchKeyEvent',{type:'keyUp',key:'T',code:'KeyT',windowsVirtualKeyCode:84,modifiers:8});
