@@ -667,5 +667,24 @@
     "humanAccepted": false,
     "productionMerged": false,
     "wave16Opened": false
+  },
+  "functionalConvergence04FinalIntegration": {
+    "id": "FC04-I3-F",
+    "branch": "candidate/fc04-i3-f",
+    "checkpoint": "42ebd1bfb872e37981da4af096ec0e441d8e48e1",
+    "runtimeMerge": "10602c65fd366f909a4de3f677fe5fe78ee9fb25",
+    "engineeringContinuation": "9f4fd156f88b8ff795527764c4e1e1155cbb338e",
+    "visualContinuation": "9b6d5c9574b98ad95139db43af9fc1eaa75e6146",
+    "directorReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/42ebd1bfb872e37981da4af096ec0e441d8e48e1/docs/planning/fc04-i3-f/DIRECTOR-REPORT.md",
+    "journey": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/42ebd1bfb872e37981da4af096ec0e441d8e48e1/docs/planning/fc04-i3-f/JOURNEY.json",
+    "humanGuide": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/42ebd1bfb872e37981da4af096ec0e441d8e48e1/docs/planning/fc04-i3-f/PLAYTEST.md",
+    "changedFiles": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/42ebd1bfb872e37981da4af096ec0e441d8e48e1/docs/planning/fc04-i3-f/CHANGED-FILES.json",
+    "latestEngineeringContinuationReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/DIRECTOR-REPORT.md",
+    "latestEngineeringContinuationJourney": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/JOURNEY.json",
+    "visualContinuationReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9b6d5c9574b98ad95139db43af9fc1eaa75e6146/docs/planning/fc04-i3-v-c1/DIRECTOR-REPORT.md",
+    "status": "Combined engineering and visual candidate ready for Director human evaluation after Aperture and Mirror browser qualification.",
+    "humanAccepted": false,
+    "productionMerged": false,
+    "wave16Opened": false
   }
 }
