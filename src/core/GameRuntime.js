@@ -2332,7 +2332,8 @@ export class GameRuntime {
     });
     this.fc04VisualDevelopmentSystem = new Fc04VisualDevelopmentSystem({
       scene: this.scene,
-      frameState: this.frameState
+      frameState: this.frameState,
+      targetingSystem: this.targetingSystem
     });
   }
 

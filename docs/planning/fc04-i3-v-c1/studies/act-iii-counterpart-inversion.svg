@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#10151b"/>
+  <text x="54" y="52" fill="#f3f5f7" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">ACT III · COUNTERPART / INVERSION STUDY</text>
+  <text x="54" y="82" fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">NON-PLAYABLE · NON-FINAL · NO MOUNT OR PROGRESSION AUTHORITY</text>
+  <path d="M92 375 C160 210 345 170 475 255 C550 305 563 432 490 503 C390 601 167 561 92 375Z"
+        fill="#314448" stroke="#8eb7b2" stroke-width="5"/>
+  <path d="M702 375 C770 210 955 170 1085 255 C1160 305 1173 432 1100 503 C1000 601 779 561 702 375Z"
+        fill="#302b3e" stroke="#ac9bc7" stroke-width="5"/>
+  <path d="M174 373 C244 290 329 283 393 343 C435 382 412 442 346 458 C272 477 212 433 174 373Z"
+        fill="#172329" stroke="#d0d8d5" stroke-width="3"/>
+  <path d="M784 373 C854 290 939 283 1003 343 C1045 382 1022 442 956 458 C882 477 822 433 784 373Z"
+        fill="#191725" stroke="#d5c9e6" stroke-width="3"/>
+  <path d="M545 380 C600 325 650 325 705 380 C650 435 600 435 545 380Z"
+        fill="none" stroke="#f0b879" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M400 325 C475 255 510 262 560 335 M640 425 C700 495 732 480 790 425"
+        fill="none" stroke="#dce4e7" stroke-width="3" opacity=".8"/>
+  <g fill="#e1e7eb" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600">
+    <text x="130" y="190">Act I anatomical regions</text>
+    <text x="757" y="190">Act II expansive grammar</text>
+    <text x="184" y="345">Inverted Shelf</text>
+    <text x="302" y="528">B-Strand Threshold</text>
+    <text x="754" y="345">Shadow Host Basin</text>
+    <text x="858" y="528">Seed Exchange Chamber</text>
+    <text x="515" y="302">Inorganic Ocean Strings</text>
+    <text x="524" y="472">Worker Tendril Route</text>
+    <text x="496" y="580">Reverse Threshold Organ</text>
+    <text x="520" y="615">Mirrored Aperture</text>
+    <text x="541" y="650">Octave Spine</text>
+    <text x="64" y="695">Counterpart and inversion should read as familiar anatomy re-expressed at sandbox scale, not as a reskinned Act I region.</text>
+  </g>
+  <text x="64" y="727" fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="13">Dashed center seam is a spatial relationship study only; geography, traversal and chapter placement require Director / engineering qualification.</text>
+</svg>

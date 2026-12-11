@@ -1,0 +1,39 @@
+Base: 6eda2a5d895226b6f73b22e81a75a10133fba632
+Candidate: candidate/fc04-i3-v-c1
+Manifest lists tracked modifications and untracked deliverables before this file was written.
+
+ M scripts/testFc04PresentationConvergence.mjs
+ M src/core/GameRuntime.js
+ M src/presentation/Fc04VisualDevelopmentSystem.js
+?? docs/planning/fc04-i3-v-c1/CAPTURE-INDEX.md
+?? docs/planning/fc04-i3-v-c1/DIRECTOR-REPORT.md
+?? docs/planning/fc04-i3-v-c1/KEEP-DISABLE-REGISTER.md
+?? docs/planning/fc04-i3-v-c1/capture-manifest.json
+?? docs/planning/fc04-i3-v-c1/captures/act-i-relationships-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-i-relationships-before.png
+?? docs/planning/fc04-i3-v-c1/captures/act-i-relationships-menu.png
+?? docs/planning/fc04-i3-v-c1/captures/act-i-surface-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-i-surface-before.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-aim-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-charge-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-contact-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-custody-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-deliberate-release-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-independent-aim-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry-before.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-selection-after.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-selection-before.png
+?? docs/planning/fc04-i3-v-c1/captures/act-v-selection.png
+?? docs/planning/fc04-i3-v-c1/captures/menu-core-after.png
+?? docs/planning/fc04-i3-v-c1/captures/menu-host-after.png
+?? docs/planning/fc04-i3-v-c1/captures/menu-relationships-after.png
+?? docs/planning/fc04-i3-v-c1/captures/menu-view-after.png
+?? docs/planning/fc04-i3-v-c1/captures/small-viewport-view-menu-after.png
+?? docs/planning/fc04-i3-v-c1/captures/view-near-far-after.png
+?? docs/planning/fc04-i3-v-c1/studies/README.md
+?? docs/planning/fc04-i3-v-c1/studies/act-ii-connected-sandbox.svg
+?? docs/planning/fc04-i3-v-c1/studies/act-iii-counterpart-inversion.svg
+?? docs/planning/fc04-i3-v-c1/studies/act-iv-nested-convergence.svg
+?? docs/planning/fc04-i3-v-c1/CHANGED-FILES.txt
