@@ -1,0 +1,198 @@
+{
+  "engineering": "9f4fd156f88b8ff795527764c4e1e1155cbb338e",
+  "runtimeMerge": "10602c65fd366f909a4de3f677fe5fe78ee9fb25",
+  "visual": "9b6d5c9574b98ad95139db43af9fc1eaa75e6146",
+  "manifestSelf": "docs/planning/fc04-i3-f/CHANGED-FILES.json",
+  "files": [
+    {
+      "path": "docs/planning/fc04-i3-f/DIRECTOR-REPORT.md",
+      "sha256": "2a611a71dc9f20c335a405fc99ad5a955351ceff8a1cbdc42e6347f03ffebad7",
+      "bytes": 3772
+    },
+    {
+      "path": "docs/planning/fc04-i3-f/JOURNEY.json",
+      "sha256": "fb1ab654af1be1cfdc87d6a52f5df923e47436abe3b8dea5a7fc8455a7bb1686",
+      "bytes": 57874
+    },
+    {
+      "path": "docs/planning/fc04-i3-f/PLAYTEST.md",
+      "sha256": "4ce797bc509e1218cf00b27c2938e891bec0b3e11208c363f2d8d83a80811f4a",
+      "bytes": 3481
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/CAPTURE-INDEX.md",
+      "sha256": "7f75b1c44d73a7fa5102b248defc01e247966d24ec8a914ae0469cf59e585aaa",
+      "bytes": 2160
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/CHANGED-FILES.txt",
+      "sha256": "38b8d25d629a1b0c36db7f1bc2d1b3e4ad429e8fb62783be318e3d2a030f400c",
+      "bytes": 2304
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/DIRECTOR-REPORT.md",
+      "sha256": "bbe82bb3e28e0d09c9b986a1305b2e7dede38a539737c2bc05e02bc1f380d440",
+      "bytes": 4526
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/KEEP-DISABLE-REGISTER.md",
+      "sha256": "c5b45c4e6ae43f32624bdc1ee8b3f2c39bad52d7238fb7e46eecf15b07e91dec",
+      "bytes": 1061
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/capture-manifest.json",
+      "sha256": "876401e018a2e1aae6b73d1d92124910f028f8170601be4256fd6e460aa2a9c9",
+      "bytes": 4142
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-i-relationships-after.png",
+      "sha256": "94193bbdb532138fe3da1d7a2d76317a9478b783a49b82f7a1ff1db752a0e651",
+      "bytes": 228685
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-i-relationships-before.png",
+      "sha256": "85fbc70da0e2d66c6217d72f9d03c2917f07a00d0eacb7e59cfd88848272f1fe",
+      "bytes": 236345
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-i-relationships-menu.png",
+      "sha256": "80ea0897b1b6105969ab54291102f08488188e5ad700e202a8ce2196d004e873",
+      "bytes": 277711
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-i-surface-after.png",
+      "sha256": "b4088a0c58b90fdb75c2b62b7082b0b48c58a531df5f20bda3f7e94ecc05efe7",
+      "bytes": 248220
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-i-surface-before.png",
+      "sha256": "e37a6fe4038113ee11f53db9ad1dffd11f3730b9093f336fc04d62e23a02c116",
+      "bytes": 203187
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-aim-after.png",
+      "sha256": "c23351c67e5b914c8d6bc8dfaf39dbb41fbfe1e94bbcd686ac61506979dd1028",
+      "bytes": 81688
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-charge-after.png",
+      "sha256": "b726e7877bab4a1ec92a80b631351f541859639740d170934bbfa0e6171419f3",
+      "bytes": 82940
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-contact-after.png",
+      "sha256": "8dd6ad229f4cbd585222fa61e45f55703f0affa6ce4893a20bac52eb252c1783",
+      "bytes": 82751
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-custody-after.png",
+      "sha256": "e31dcd90dc706d44a1ae3ce05ffcfc740af2212ecc69481026a78a123c3da743",
+      "bytes": 81484
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-deliberate-release-after.png",
+      "sha256": "6b2e86d653bb7e5e1c845260502c34a1d42fa694fccf16923e133278e45f7ed8",
+      "bytes": 82878
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-independent-aim-after.png",
+      "sha256": "9f6fab6641211b152217031db27790e8b7b7df97e0f872b285561cbd06249ed5",
+      "bytes": 84990
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry-after.png",
+      "sha256": "e9bfa2aff40da3be12db8815e49d32063c7810f293439c653a7730010f096392",
+      "bytes": 75952
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry-before.png",
+      "sha256": "7fa713b831e79119199bd4be4583b418a49e84c3a0c34e5e69dc401b9630c83d",
+      "bytes": 77266
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-mirror-entry.png",
+      "sha256": "3f5a45cc2577b9b62f58859de975b097129d398bd20469b50eff8eee35ccd8bf",
+      "bytes": 76081
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-selection-after.png",
+      "sha256": "f2ed18d1655de00344ff78a3afe6cdfb0ef63c0de22e1a53fc1a7918e1854fba",
+      "bytes": 84718
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-selection-before.png",
+      "sha256": "f53c382066415adb652bdc6530064b5b11fb80eac90b16757aec7395639b273d",
+      "bytes": 83766
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/act-v-selection.png",
+      "sha256": "28f3e96a81ea8632a9b92fa4e2bfb3672c54d6e38a19c83148c33457a14869b6",
+      "bytes": 82884
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/menu-core-after.png",
+      "sha256": "e91ed7c8186f72c8df2f6244b802d0aebd4a84dfdefa73308379d94ea9264769",
+      "bytes": 197705
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/menu-host-after.png",
+      "sha256": "addeb97f37ecb2f4165b8f4238998a94a22eeddbc685d3fd399b958459a7e8d3",
+      "bytes": 197494
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/menu-relationships-after.png",
+      "sha256": "88573ae3c7c512710320266d305290f6ce82c3b1edfa3e1a9a3f1ea38daa717a",
+      "bytes": 198589
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/menu-view-after.png",
+      "sha256": "33924e99fecee8e4c769a607acdbf7bd328690f1b20147edf6c87692d19456a0",
+      "bytes": 197947
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/small-viewport-view-menu-after.png",
+      "sha256": "5caa6ba6db6b275b6260f1d20780cf5e81f61a433ca5c8805c81f7cf95337e1b",
+      "bytes": 167452
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/captures/view-near-far-after.png",
+      "sha256": "00865e28fc6566c7bce9ea54d73e380a71841e74585d023f4052acaae9c85b1c",
+      "bytes": 238066
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/studies/README.md",
+      "sha256": "0240a63bcc25fcc0d3eaa157c5a6f11ae7f83eb4387acc991cf87344933cff4b",
+      "bytes": 680
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/studies/act-ii-connected-sandbox.svg",
+      "sha256": "dab1e95b07b65a152b3149948789043bc08877aa657c441d2153bf02c2295f03",
+      "bytes": 2462
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/studies/act-iii-counterpart-inversion.svg",
+      "sha256": "8ea56c4e2f47ea91f7c4052be7dbe5d5a9cad87f9639e0c419f3d386a0cb6b18",
+      "bytes": 2485
+    },
+    {
+      "path": "docs/planning/fc04-i3-v-c1/studies/act-iv-nested-convergence.svg",
+      "sha256": "c1b6a6c54f09eecd06b1068bceb5f5024d8e16f5c3e383087dd7c583b58a5eac",
+      "bytes": 1992
+    },
+    {
+      "path": "scripts/testFc04PresentationConvergence.mjs",
+      "sha256": "7751b343c979318a65afbe64700936bf71edd567021ae3c5329cc262097b3243",
+      "bytes": 11239
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "sha256": "ed765df5a052ae061b291f8abd1f1816d9dd4019622e5496b43ec42a0ef8850e",
+      "bytes": 158834
+    },
+    {
+      "path": "src/presentation/Fc04VisualDevelopmentSystem.js",
+      "sha256": "d6f3c5c9858638734801be16eb2fe9538d071ada1dd9411285c0812c9380326f",
+      "bytes": 10778
+    }
+  ]
+}
