@@ -606,11 +606,11 @@
   "functionalConvergence04WorldEngineering": {
     "id": "FC04-I3-E",
     "branch": "candidate/fc04-i3-e",
-    "checkpoint": "6eda2a5d895226b6f73b22e81a75a10133fba632",
+    "checkpoint": "9f4fd156f88b8ff795527764c4e1e1155cbb338e",
     "engineeringFoundation": "fb4f725141967b8cb88e141a6476305e66990936",
     "visualReference": "d7e815da05d373f7f37670c5464fba858312ecd2",
     "sharedFileOwnership": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/COORDINATION.md",
-    "status": "Existing integrated runtime pin for Copilot. Continuing authored Act I traversal qualification.",
+    "status": "C1 engineering qualification published. Deepest cell CELL_APERTURE_FIELDS_ARRIVAL_001",
     "owners": {
       "engineering": "Codex: authoritative mount, route and shared gameplay integration",
       "visual": "Copilot: independent presentation and visual work. Coordinate shared changes through this checkpoint."
@@ -619,8 +619,8 @@
     "humanAccepted": false,
     "wave16Opened": false,
     "earlyCheckpoint": "30910a81313f47f40a4796dbfd037d473761bdf7",
-    "directorReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/DIRECTOR-REPORT.md",
-    "blockers": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/6eda2a5d895226b6f73b22e81a75a10133fba632/docs/planning/fc04-i3-e/BLOCKERS.md",
+    "directorReport": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/DIRECTOR-REPORT.md",
+    "blockers": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/BLOCKERS.md",
     "continuation": "FC04-I3-E-C1",
     "activeRegionInventory": {
       "campaignAct": "I",
@@ -645,7 +645,10 @@
       "actualInteraction": "Existing canonical targeting, frame.interactionMaterial and native regional snapshots"
     },
     "ordinaryAccess": "Normal Surface Wake startup. D-pad Right opens Relationships, then A/E enters the Mirror. Same menu action returns to Surface Wake. Authored Act I progression and A/E Hub route offers remain in force.",
-    "sharedFileBoundary": "C1 first changes the browser driver and evidence. Coordinate any demonstrated gameplay correction with Copilot before editing a shared runtime file."
+    "sharedFileBoundary": "C1 first changes the browser driver and evidence. Coordinate any demonstrated gameplay correction with Copilot before editing a shared runtime file.",
+    "runtimePin": "6eda2a5d895226b6f73b22e81a75a10133fba632",
+    "journey": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/JOURNEY.json",
+    "manifest": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/9f4fd156f88b8ff795527764c4e1e1155cbb338e/docs/planning/fc04-i3-e/c1/CHANGED-FILES.json"
   },
   "functionalConvergence04I3V": {
     "id": "FC04-I3-V",
