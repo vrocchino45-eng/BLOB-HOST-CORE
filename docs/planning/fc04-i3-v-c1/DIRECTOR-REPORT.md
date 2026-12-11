@@ -1,7 +1,8 @@
 # FC04-I3-V-C1 Director Report
 
-**Status:** isolated visual candidate for review; not a completed five-Act visual lock.  
-**Source pin:** FC04-I3-E `6eda2a5d895226b6f73b22e81a75a10133fba632`  
+**Status:** isolated visual candidate for review; not a completed five-Act visual lock.
+
+**Source pin:** FC04-I3-E `6eda2a5d895226b6f73b22e81a75a10133fba632`
 **Candidate branch:** `candidate/fc04-i3-v-c1`
 
 ## Runtime changes
