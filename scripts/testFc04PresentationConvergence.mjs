@@ -81,6 +81,46 @@ test("FC04 renders the witnessed world vector from the translated grain and hide
   assert.equal(arrow.visible, false);
 });
 
+test("FC04 distinguishes selected target, held custody, charge and intended aim in world space", () => {
+  const frame = mounted();
+  const scene = new THREE.Scene();
+  const selectedRoot = new THREE.Group();
+  selectedRoot.position.set(6, 2, -3);
+  scene.add(selectedRoot);
+  const targetingSystem = {
+    candidateSnapshotsById: new Map([["target-1", {root: selectedRoot}]])
+  };
+  const view = new Fc04VisualDevelopmentSystem({scene, frameState: frame, targetingSystem});
+  view.update(0, frame);
+
+  const selectedCue = scene.getObjectByName("fc04_selected_target_halo");
+  const custodyCue = scene.getObjectByName("fc04_material_custody_cage");
+  const chargeCue = scene.getObjectByName("fc04_material_charge_arc");
+  const aimCue = scene.getObjectByName("fc04_intended_material_direction");
+  const aimEndpoint = scene.getObjectByName("fc04_intended_aim_endpoint");
+  assert.equal(selectedCue.visible, true);
+  assert.deepEqual(selectedCue.position.toArray(), [6, 2, -3]);
+  assert.equal(custodyCue.visible, true);
+  assert.deepEqual(custodyCue.position.toArray(), [12, 3, 4]);
+  assert.equal(chargeCue.visible, true);
+  assert.equal(chargeCue.geometry.drawRange.count, 41);
+  assert.equal(aimCue.userData.semantic, "intended_material_direction_not_actual_trajectory");
+  assert.equal(aimEndpoint.visible, true);
+  assert.ok(aimEndpoint.position.distanceTo(new THREE.Vector3(12, 5.4, 7.2)) < 1e-8);
+  assert.deepEqual(frame.fc04VisualDevelopment.interactionCues, {
+    selection: true, custody: true, charge: true, intendedAim: true, intendedAimEndpoint: true,
+    owner: "Fc04VisualDevelopmentSystem", gameplayAuthority: false
+  });
+
+  frame.statusPage = {open: true};
+  view.update(0, frame);
+  assert.equal(selectedCue.visible, false);
+  assert.equal(custodyCue.visible, false);
+  assert.equal(chargeCue.visible, false);
+  assert.equal(aimCue.visible, false);
+  assert.equal(aimEndpoint.visible, false);
+});
+
 test("FC04 release, contact, resistance, denial and recovery require the corresponding witness", () => {
   const frame = mounted();
   const material = frame.interactionMaterial;
@@ -163,4 +203,23 @@ test("FC04 visual profile keeps later acts gated and does not reclassify Act I r
   assert.equal(frame.fc04VisualDevelopment.actIV.authority, "gated_development_space");
   assert.equal(frame.fc04VisualDevelopment.actV.authority, "gated");
   assert.equal(scene.getObjectByName("fc04_act_iii_tonal_memory_development"), undefined);
+});
+
+test("FC04 creates the primitive point only on the authenticated Mirror mount", () => {
+  const frame = mounted();
+  frame.activeCellId = "CELL_ACT_V_MIRROR_001";
+  frame.firstSliceRuntimeMount = {
+    active: true, actId: "V", activeRuntimeCellId: frame.activeCellId,
+    activeRegionId: "mirror_development", mountSequence: 7
+  };
+  frame.actRuntime = {
+    active: true, actId: "V", cellId: frame.activeCellId,
+    regionId: "mirror_development", hostId: frame.activeHostId,
+    mountSequence: 7, origin: [128, 0, 0]
+  };
+  const scene = new THREE.Scene();
+  const view = new Fc04VisualDevelopmentSystem({scene, frameState: frame});
+  view.update(0, frame);
+  assert.ok(scene.getObjectByName("fc04_act_v_point")?.isPoints);
+  assert.equal(frame.fc04VisualDevelopment.activeAct, "V");
 });

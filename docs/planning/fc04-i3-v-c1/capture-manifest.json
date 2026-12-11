@@ -1,0 +1,128 @@
+{
+  "schema": "blob.fc04-v-c1.capture-manifest.v1",
+  "baselineCommit": "6eda2a5d895226b6f73b22e81a75a10133fba632",
+  "candidateBranch": "candidate/fc04-i3-v-c1",
+  "captureMethod": "Local browser screenshots; interaction sequences used a synthetic Gamepad API, not a physical controller.",
+  "viewportCss": {
+    "primary": "1600x900",
+    "reducedObserved": "1000x563"
+  },
+  "canvasBuffer": "1280x720",
+  "captures": [
+    {
+      "file": "act-i-relationships-after.png",
+      "bytes": 228685,
+      "sha256": "94193bbdb532138fe3da1d7a2d76317a9478b783a49b82f7a1ff1db752a0e651"
+    },
+    {
+      "file": "act-i-relationships-before.png",
+      "bytes": 236345,
+      "sha256": "85fbc70da0e2d66c6217d72f9d03c2917f07a00d0eacb7e59cfd88848272f1fe"
+    },
+    {
+      "file": "act-i-relationships-menu.png",
+      "bytes": 277711,
+      "sha256": "80ea0897b1b6105969ab54291102f08488188e5ad700e202a8ce2196d004e873"
+    },
+    {
+      "file": "act-i-surface-after.png",
+      "bytes": 248220,
+      "sha256": "b4088a0c58b90fdb75c2b62b7082b0b48c58a531df5f20bda3f7e94ecc05efe7"
+    },
+    {
+      "file": "act-i-surface-before.png",
+      "bytes": 203187,
+      "sha256": "e37a6fe4038113ee11f53db9ad1dffd11f3730b9093f336fc04d62e23a02c116"
+    },
+    {
+      "file": "act-v-aim-after.png",
+      "bytes": 81688,
+      "sha256": "c23351c67e5b914c8d6bc8dfaf39dbb41fbfe1e94bbcd686ac61506979dd1028"
+    },
+    {
+      "file": "act-v-charge-after.png",
+      "bytes": 82940,
+      "sha256": "b726e7877bab4a1ec92a80b631351f541859639740d170934bbfa0e6171419f3"
+    },
+    {
+      "file": "act-v-contact-after.png",
+      "bytes": 82751,
+      "sha256": "8dd6ad229f4cbd585222fa61e45f55703f0affa6ce4893a20bac52eb252c1783"
+    },
+    {
+      "file": "act-v-custody-after.png",
+      "bytes": 81484,
+      "sha256": "e31dcd90dc706d44a1ae3ce05ffcfc740af2212ecc69481026a78a123c3da743"
+    },
+    {
+      "file": "act-v-deliberate-release-after.png",
+      "bytes": 82878,
+      "sha256": "6b2e86d653bb7e5e1c845260502c34a1d42fa694fccf16923e133278e45f7ed8"
+    },
+    {
+      "file": "act-v-independent-aim-after.png",
+      "bytes": 84990,
+      "sha256": "9f6fab6641211b152217031db27790e8b7b7df97e0f872b285561cbd06249ed5"
+    },
+    {
+      "file": "act-v-mirror-entry-after.png",
+      "bytes": 75952,
+      "sha256": "e9bfa2aff40da3be12db8815e49d32063c7810f293439c653a7730010f096392"
+    },
+    {
+      "file": "act-v-mirror-entry-before.png",
+      "bytes": 77266,
+      "sha256": "7fa713b831e79119199bd4be4583b418a49e84c3a0c34e5e69dc401b9630c83d"
+    },
+    {
+      "file": "act-v-mirror-entry.png",
+      "bytes": 76081,
+      "sha256": "3f5a45cc2577b9b62f58859de975b097129d398bd20469b50eff8eee35ccd8bf"
+    },
+    {
+      "file": "act-v-selection-after.png",
+      "bytes": 84718,
+      "sha256": "f2ed18d1655de00344ff78a3afe6cdfb0ef63c0de22e1a53fc1a7918e1854fba"
+    },
+    {
+      "file": "act-v-selection-before.png",
+      "bytes": 83766,
+      "sha256": "f53c382066415adb652bdc6530064b5b11fb80eac90b16757aec7395639b273d"
+    },
+    {
+      "file": "act-v-selection.png",
+      "bytes": 82884,
+      "sha256": "28f3e96a81ea8632a9b92fa4e2bfb3672c54d6e38a19c83148c33457a14869b6"
+    },
+    {
+      "file": "menu-core-after.png",
+      "bytes": 197705,
+      "sha256": "e91ed7c8186f72c8df2f6244b802d0aebd4a84dfdefa73308379d94ea9264769"
+    },
+    {
+      "file": "menu-host-after.png",
+      "bytes": 197494,
+      "sha256": "addeb97f37ecb2f4165b8f4238998a94a22eeddbc685d3fd399b958459a7e8d3"
+    },
+    {
+      "file": "menu-relationships-after.png",
+      "bytes": 198589,
+      "sha256": "88573ae3c7c512710320266d305290f6ce82c3b1edfa3e1a9a3f1ea38daa717a"
+    },
+    {
+      "file": "menu-view-after.png",
+      "bytes": 197947,
+      "sha256": "33924e99fecee8e4c769a607acdbf7bd328690f1b20147edf6c87692d19456a0"
+    },
+    {
+      "file": "small-viewport-view-menu-after.png",
+      "bytes": 167452,
+      "sha256": "5caa6ba6db6b275b6260f1d20780cf5e81f61a433ca5c8805c81f7cf95337e1b"
+    },
+    {
+      "file": "view-near-far-after.png",
+      "bytes": 238066,
+      "sha256": "00865e28fc6566c7bce9ea54d73e380a71841e74585d023f4052acaae9c85b1c"
+    }
+  ]
+}

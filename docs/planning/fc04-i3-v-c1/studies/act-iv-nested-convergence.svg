@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#10151b"/>
+  <text x="54" y="52" fill="#f3f5f7" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">ACT IV · NESTED CONVERGENCE STUDY</text>
+  <text x="54" y="82" fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">NON-PLAYABLE · NON-FINAL · NO MOUNT OR PROGRESSION AUTHORITY</text>
+  <ellipse cx="600" cy="405" rx="480" ry="252" fill="#202c35" stroke="#66858a" stroke-width="4"/>
+  <ellipse cx="600" cy="405" rx="365" ry="190" fill="#26353b" stroke="#7ea7a5" stroke-width="4"/>
+  <ellipse cx="600" cy="405" rx="247" ry="128" fill="#202d34" stroke="#a2c2bd" stroke-width="4"/>
+  <ellipse cx="600" cy="405" rx="122" ry="66" fill="#171f27" stroke="#e4c08f" stroke-width="4"/>
+  <path d="M153 407 C273 312 377 301 492 378 S702 498 835 406 S1000 309 1054 385"
+        fill="none" stroke="#d7e1e3" stroke-width="4"/>
+  <path d="M600 158 L600 652 M122 405 L1078 405" fill="none" stroke="#7e8d98" stroke-width="2" stroke-dasharray="8 10"/>
+  <g fill="#e1e7eb" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">
+    <text x="455" y="173">Beyond Shell</text>
+    <text x="463" y="267">Great Host Interior</text>
+    <text x="466" y="335">Core Choir Fields</text>
+    <text x="528" y="410">Octave Lattice</text>
+    <text x="544" y="463">Twin Strand Confluence</text>
+    <text x="478" y="690">Final Integration Route — relationship target, not a defined ending gate</text>
+  </g>
+  <circle cx="600" cy="405" r="13" fill="#f0b879"/>
+  <g fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="13">
+    <text x="64" y="720">Nested scale and interconnection are the visual thesis; organ-like landmarks remain legible across shell, interior, fields and lattice.</text>
+    <text x="64" y="742">No progression, layout, functional rule or final route is authorized by this study.</text>
+  </g>
+</svg>

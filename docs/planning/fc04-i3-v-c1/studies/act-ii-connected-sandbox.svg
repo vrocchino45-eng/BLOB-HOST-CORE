@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#10151b"/>
+  <text x="54" y="52" fill="#f3f5f7" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">ACT II · CONNECTED SANDBOX STUDY</text>
+  <text x="54" y="82" fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">NON-PLAYABLE · NON-FINAL · NO MOUNT OR PROGRESSION AUTHORITY</text>
+  <path d="M140 380 C210 250 320 210 430 280 S600 440 710 340 S900 220 1040 360
+           C1090 430 1020 570 900 585 S700 540 600 620 S390 630 300 560 S100 500 140 380Z"
+        fill="none" stroke="#60717c" stroke-width="8" stroke-dasharray="14 12"/>
+  <path d="M155 370 C260 340 350 330 455 365 S640 415 735 365 S920 325 1030 370"
+        fill="none" stroke="#c4d2d8" stroke-width="3" opacity=".8"/>
+  <path d="M300 245 L355 155 L410 245 M350 264 L410 174 L470 265 M770 255 L820 154 L870 255"
+        fill="none" stroke="#96c7c5" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+  <ellipse cx="550" cy="455" rx="190" ry="115" fill="#3c5960" opacity=".72" stroke="#85b5b2" stroke-width="4"/>
+  <ellipse cx="550" cy="455" rx="105" ry="55" fill="#172329" stroke="#b6d2d1" stroke-width="3"/>
+  <path d="M820 550 C870 475 970 468 1040 535 C1018 615 915 650 840 615Z" fill="#4a3e48" stroke="#d3a8b7" stroke-width="4"/>
+  <path d="M885 555 C920 520 965 520 1000 550" fill="none" stroke="#e4cad4" stroke-width="4"/>
+  <g fill="#d9e3e7" font-family="Segoe UI, sans-serif" font-size="17" font-weight="600">
+    <text x="84" y="328">Arrival Shelf Fields</text>
+    <text x="450" y="250">Signal Plains</text>
+    <text x="289" y="130">Membrane Ridges</text>
+    <text x="462" y="460">Gathering Grounds</text>
+    <text x="500" y="535">Bloom Storm Basin</text>
+    <text x="742" y="300">Charge Span</text>
+    <text x="820" y="700">Grave Expanse</text>
+    <text x="905" y="445">Host Route Overlook</text>
+    <text x="955" y="590">Helix Vista → Act III</text>
+  </g>
+  <g fill="#f0b879" font-family="Segoe UI, sans-serif" font-size="13">
+    <text x="55" y="712">Chapter beats are local experiences inside one connected geography; the dotted rim is an orientation boundary, not a level chain.</text>
+    <text x="55" y="735">Progression-bearing geography is intentionally limited to Grave Expanse → Host Route Overlook → Helix Vista; exact transition gates remain undecided.</text>
+  </g>
+</svg>
