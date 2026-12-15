@@ -1,4 +1,35 @@
-# Continuous Host 01 · Act I playable study
+# Continuous Host 02 · The Tender and the Listening Fold
+
+**R2 Foundation Lock · Feel pass**
+[Parent build 88fa799](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/commit/88fa7993dec8dc4ae6f058d78a640a0235579fe5) · [Opening audit #2](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/issues/2)
+
+The first playtest described a mix of inhabiting a living Host and following objectives. Test one change to that balance. Let the Host show the next action first. Preserve every route, the seed exchange, existing input bindings, independent Core placement, material custody and early-release recovery. Remove the immediate instruction and beacon at this handoff. Leave later regions and engine progression alone.
+
+## Ownership and consequences
+
+Codex owns the changes under this directory. The earlier Copilot audit supplied the retry concern. No new Copilot review is claimed.
+
+- `host.js` keeps the one progression path. A real seed exchange starts the response. `nursery.js` owns the clock, current, local animals, feeding history and guidance timing. The force is parallel to the Tender–Fold axis and falls away with distance. It cannot set camera orientation. Stabilize cuts it to 8.5% of its usual strength.
+- `tissue.js` and `view.js` show the moving contraction, floating matter, the responding Fold and nine swimmers. `sound.js` pans the paired replies relative to the camera. The two beats remain visible with sound off. `main.js` uses the same quiet interval for instructions, selection and prompts. Releasing a Pulse, asking for help or simply waiting can end that interval.
+- The first wave travels for 1.46 seconds. The Fold answers twice, 0.49 seconds apart. The Host repeats this motion every 4.8 seconds even if the player leaves. The marker returns after seven seconds of unassisted exploration. These timings, the force and the shoal are provisional design choices. The player can act before the first reply arrives.
+- The new save namespace protects 01. Saving keeps the time of the exchange and the positions and velocities of the local animals. Brief in-flight Pulse effects, player motion and inputs clear on reload. New seed cycles preserve the changed Host.
+- Packaging files select version 02. Tests and this report stay separate from the runtime. No raw playthrough data is in the repository.
+
+## Verification
+
+Twenty simulation tests passed. The original fourteen still cover route choices, continuous travel, contact, retry, layout, material and saves. The six new cases cover timing and orientation, immediate help and early action, ten saved detours and retries, pressure and bracing, local animals and a swim from the opening through the Fold without guide input.
+
+A simulated standard controller exercised inspection, layout changes, Near view, a canceled Pulse, the seed exchange, releasing RB during the quiet interval and pressing RB again to restore the marker. The test confirmed one actual Pulse and one delivery. An initial check expected immediate instructions and measured an empty positioning element. It now checks the rendered arrow and text both while hidden and on recall.
+
+The first visual check found a stale instruction fading across the wave. Expired notices now clear on the same step as delivery.
+
+The standalone Chromium replay completed with 134 events in 684 controlled frames and resumed at Aperture. It released assisted swim at delivery, checked that the instruction and arrow were absent, backed away until help returned, retried a premature Fold release, tested Silt contact and carried all three readings through the Comb. Its clock is controlled for repeatability and cannot establish hardware frame rate.
+
+**Human review remains open.** Does the eye follow the signal before the marker returns? Is the push perceptible without taking over steering? Physical controller response, sound balance, touch comfort and sustained hardware frame rate remain unverified. Review those points first. Further propagation through the Hub depends on this exchange feeling clear.
+
+---
+
+# Archived evidence · Continuous Host 01
 
 ## R0 · Read-only audit
 

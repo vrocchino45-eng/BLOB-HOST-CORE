@@ -9,9 +9,19 @@ export function randomStream(seed){
 export const uniforms={
   time:{value:0}, pressure:{value:0}, haze:{value:rgb(0x135067)},
   source:{value:v()}, range:{value:-20}, accent:{value:rgb(0x368091)},
-  pix:{value:650}
+  pix:{value:650}, nurserySource:{value:places.tender},front:{value:-30}
 }
-export const fm=`
+const chemistry=`
+uniform vec3 nurserySource;
+uniform float front;
+float contraction(vec3 p){
+  if(front<0.||front>11.)return 0.;
+  float d=length(p-nurserySource);
+  float x=(d-front)*1.76;
+  return exp(-x*x)*(1.-smoothstep(7.,10.,d));
+}
+`
+export const fm=chemistry+`
 uniform float time,pressure,range;
 uniform vec3 haze,source,accent;
 varying vec3 P,N;
@@ -19,6 +29,8 @@ varying vec2 V;
 vec3 mist(vec3 color){
  float dist=length(cameraPosition-P);
  float ring=abs(length(P-source)-range);
+ float feed=contraction(P);
+ color+=mix(vec3(1.,.42,.14),vec3(.15,.88,.8),smoothstep(1.,7.,front))*feed*.94;
  color+=vec3(.26,.9,.88)*exp(-5.*ring)*.72;
  vec3 veil=haze*(.49+.41*smoothstep(-3.,11.,P.y));
  return mix(color,veil,1.-exp(-.00172*max(0.,dist-3.)*max(0.,dist-3.)));
@@ -33,13 +45,14 @@ float noise(vec2 p){
  return mix(mix(hash21(a),hash21(a+vec2(1,0)),f.x),mix(hash21(a+vec2(0,1)),hash21(a+vec2(1)),f.x),f.y);
 }
 `
-const vx=`
+const vx=chemistry+`
 uniform float time,pressure;
 varying vec3 P,N;
 varying vec2 V;
 void main(){
  V=uv;N=normalize(mat3(modelMatrix)*normal);
  P=(modelMatrix*vec4(position,1.)).xyz;
+ P+=(nurserySource-P)*.071*contraction(P)*smoothstep(.5,1.9,P.y);
  P.y+=.095*sin(time+P.x*.54+P.z*.38)*pressure;
  gl_Position=projectionMatrix*viewMatrix*vec4(P,1.);
 }`

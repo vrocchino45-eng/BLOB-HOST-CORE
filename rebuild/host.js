@@ -1,7 +1,8 @@
+import {Nursery} from './nursery.js'
 import {Grain} from './matter.js'
 import {v,bed,places,routes,veins,sat,profile,regionOf,labels} from './anatomy.js'
 
-export const version='Continuous Host 01'
+export const version='Continuous Host 02'
 const steps={
   sense:['seed','Pulse the drifting seed','pulse'],
   clean:['seed','Steady the seed until the scar lifts','brace'],
@@ -35,7 +36,7 @@ function isSession(s){
     [null,...routes].includes(s.route)&&[null,'seed',...routes].includes(s.cargo)&&
     [s.time,s.yaw,s.pitch,s.cycles].every(Number.isFinite)
 }
-export const SAVE='host.continuous.01'
+export const SAVE='host.continuous.02'
 export class Host {
   constructor(save=null){
     this.p=v(0,3.1,34); this.vel=v(); this.time=0; this.yaw=0; this.pitch=0
@@ -52,12 +53,13 @@ export class Host {
       this.p.fromArray(save.p)
     }
     this.grain=new Grain(this.stage==='roam'?this.cycles-1:this.cycles,isSession(save)?save.grain:null)
+    this.nursery=new Nursery(isSession(save)?save.nursery:null,this.time)
     this.area=regionOf(this.p)
     this.form=profile(this.layout)
     this.emit('start',{resumed:isSession(save)})
   }
   save(){
-    return {version,grain:this.grain.save(),p:this.p.toArray(),...Object.fromEntries(durableKeys.map(k=>[k,this[k]]))}
+    return {version,nursery:this.nursery.save(),grain:this.grain.save(),p:this.p.toArray(),...Object.fromEntries(durableKeys.map(k=>[k,this[k]]))}
   }
   data(){
     return {game:version,session:this.save(),events:this.log,movement:this.samples}
@@ -104,7 +106,7 @@ export class Host {
     if(this.armed){text='Release Stabilize to let the tissue settle';action='release'}
     const pos=this.place(id),dist=this.p.distanceTo(pos)
     const radius=action==='pulse'?this.form.reach:action==='swim'?3.2:action==='select'?5:action==='cross'?4:4.8
-    return {id,pos,text,action,dist,radius}
+    return {id,pos,text,action,dist,radius,quiet:this.nursery.quiet(this)}
   }
   select(){
     if(this.stage!=='choose')return
@@ -171,6 +173,7 @@ export class Host {
     this.reserve=Math.max(0,this.reserve-charge*.13)
     if(!this.planted)this.vel.addScaledVector(this.forward(),-.35-charge*.84)
     this.emit('pulse',{origin:origin.toArray(),reach,charge})
+    this.nursery.pulse(origin,reach,charge)
     if(g.dist>reach){this.feedback('Beyond the echo  ·  swim closer','miss');return}
     this.wave={t:this.time,id:g.id,stage:this.stage,origin,reach}
   }
@@ -208,6 +211,7 @@ export class Host {
     this.drift=flow*(k.brace?.10:1)
     intent.x+=this.drift*Math.sin(this.time*1.36)
     intent.z-=this.drift*.55
+    this.nursery.carry(intent,p,k.brace)
     const floor=bed(p.x,p.z)+.76
     if(this.planted&&(k.up>0||intent.y>.26||!k.brace)){
       this.planted=false;this.detach=this.time+.42;this.emit('detach')
@@ -243,6 +247,7 @@ export class Host {
       this.grain.interpret(this,k)
       k=this.grain.steer(this,k,dt)
     }
+    this.nursery.advance(this,dt,k)
     const was=this.goal()
     this.integrate(dt,k,was)
     if(this.stage==='sieve')this.grain.move(this,dt,k)
@@ -267,7 +272,11 @@ export class Host {
         if(hold(k.draw&&near,.96)>=1){this.cargo='seed';this.setStage('carry','Seed held  ·  find the Tender')}
         break
       case 'carry':
-        if(near){this.cargo=null;this.setStage('listen','The Tender blooms')}
+        if(near&&this.cargo==='seed'){
+          this.cargo=null;this.until=0
+          this.nursery.feed(this)
+          this.setStage('listen')
+        }
         break
       case 'settle':
       case 'cross':{
@@ -329,7 +338,7 @@ export class Host {
     }
     if(k.brace&&!this.last.brace)this.emit('brace')
     if(k.draw&&!this.last.draw)this.emit('draw')
-    this.last={pulse:!!k.pulse,draw:!!k.draw,brace:!!k.brace,commit:!!k.commit,select:!!k.select}
+    this.last={follow:!!k.follow,pulse:!!k.pulse,draw:!!k.draw,brace:!!k.brace,commit:!!k.commit,select:!!k.select}
     if(t>=this.liveTime){
       this.samples.push([+t.toFixed(2),...p.toArray().map(n=>+n.toFixed(2)),this.stage,this.visit])
       if(this.samples.length>9000)this.samples.splice(0,500)

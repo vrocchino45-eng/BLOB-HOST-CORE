@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {span,transit} from './nursery.js'
 import {v,bed,places,colors,cells,routes,roots,regionOf,sat} from './anatomy.js'
 import {tau,rgb,uniforms as U,mesh,environment,Fibers,fm,randomStream} from './tissue.js'
 
@@ -104,7 +105,9 @@ function flower(parent,id){
   return (h,g)=>{
     const t=h.time
     if(!seed&&h.p.distanceToSquared(pos)>40*40){root.visible=false;return}
-    const active=g.id===id
+    const n=h.nursery, replying=id==='fold'&&n.age>=0
+    const active=g.id===id&&(!replying||n.age>=transit)
+    const beat=replying?n.answer:id==='tender'?n.sourceBeat:0
     const held=seed&&h.stage==='carry'
     root.visible=!seed||held||['sense','clean','draw'].includes(h.stage)
     if(!root.visible)return
@@ -112,12 +115,13 @@ function flower(parent,id){
       root.position.copy(held?h.p:h.seed)
       if(held)root.position.add(v(.89*Math.cos(t*2),.48,.89*Math.sin(t*2)))
     }
-    const fed=id==='tender'&&(h.cycles>0||!['sense','clean','draw','carry'].includes(h.stage))
+    const fed=id==='tender'&&n.age>=0
     const done=h.memories.includes(id)||id===h.cargo||fed
     const phaseBeat=.5+.5*Math.cos(t*4*Math.PI)
     const vascular=['vascular','vein2','vein3'].includes(id)
-    const energy=(active?1:done?.75:.37)*(vascular?.59+.59*phaseBeat:1)
-    body.scale.setScalar((held?.4:fed?1.46:1)*(1+.045*Math.sin(t*2.6+phase)))
+    const energy=beat*.88+(active?1:done?.75:.37)*(vascular?.59+.59*phaseBeat:1)
+    const growth=fed?sat(n.age*1.75):0
+    body.scale.setScalar((held?.4:1+.46*growth)*(1+.045*Math.sin(t*2.6+phase)+beat*.13))
     body.rotation.z=(id==='grave'?-1:1)*t*(seed?.34:.105)+phase
     if(!arch&&!seed)body.rotation.x=-.67
     if(!arch)body.rotation.y=t*.34+phase*.12
@@ -134,8 +138,9 @@ function flower(parent,id){
     for(let i=0;i<blades.length;i++){
       const {joint,leaf,tip,a}=blades[i]
       joint.rotation.x=(arch?0:seed?.36:.68)+Math.sin(2*t+3*a)*.29
-      if(fed)joint.rotation.x=.91+.21*Math.sin(t*2+a)
-      if(arch){leaf.position.y=radius*(.44+bloom*.76);tip.position.y=leaf.position.y+radius*.45}
+      if(fed)joint.rotation.x+=growth*(.45+.13*Math.sin(t*2+a))+.24*beat
+      if(replying)joint.rotation.x+=.42*beat
+      if(arch){leaf.position.y=radius*(.44+bloom*.76+.32*beat);tip.position.y=leaf.position.y+radius*.45}
       tip.visible=active||done
       if(id==='comb')tip.visible=i%3===0&&i/3<h.filters
     }
@@ -265,6 +270,73 @@ class SporesLocal{
 }
 
 
+// Small free-swimming filter feeders, with paired fins and a translucent bell.
+function shoal(scene,n){
+  const school=group(scene),shell=jelly(0xffae99,true,1.42),fin=jelly(0xf397ad,true,1.36)
+  const swimmers=n.flock.map((_,i)=>{
+    const body=group(school)
+    mesh(body,petal,shell).scale.set(.152,.132,.261)
+    const heart=bead(body,.072,0xffdeb4)
+    heart.position.z=.085
+    const light=glow(heart,0xff9368,11,.62)
+    const wings=[-1,1].map(side=>{
+      const pivot=group(body)
+      const foil=mesh(pivot,petal,fin)
+      foil.scale.set(.185,.026,.127)
+      foil.position.set(.164*side,0,-.025)
+      foil.rotation.y=.48*side
+      return pivot
+    })
+    body.scale.setScalar(.82+.11*(i%4))
+    return {body,wings,light}
+  })
+  const forward=v(0,0,1),aim=new T.Quaternion()
+  return (h,dt)=>{
+    school.visible=h.p.distanceToSquared(places.tender)<32*32
+    if(!school.visible)return
+    swimmers.forEach(({body,wings,light},i)=>{
+      const {p,vel,startle}=h.nursery.flock[i]
+      body.position.copy(p)
+      if(vel.lengthSq()>.005){
+        aim.setFromUnitVectors(forward,vel.clone().normalize())
+        body.quaternion.slerp(aim,1-Math.exp(-dt*11))
+      }
+      const flap=.18+.72*Math.sin(h.time*(6.6+i*.18)+i+startle*6)
+      wings[0].rotation.z=flap
+      wings[1].rotation.z=-flap
+      light.material.uniforms.strength.value=.56+startle+h.nursery.answer*.5
+    })
+  }
+}
+
+// A stream of fine motes follows the response from the meal to the Fold.
+// Its source stays on the Tender even if the player swims away.
+function feedingStream(scene){
+  const stream=group(scene)
+  const motes=Array.from({length:21},(_,i)=>glow(stream,i%3?0xffbf79:0x85ffeb,.6,1))
+  const wake=glow(stream,0xffb278,3.7,.6)
+  const reply=glow(stream,0x9bffe8,5.4,.8)
+  reply.position.copy(places.fold)
+  return h=>{
+    const n=h.nursery
+    stream.visible=n.age>=0&&h.p.distanceToSquared(places.tender)<38*38
+    if(!stream.visible)return
+    const u=n.front/span
+    wake.position.copy(places.tender).lerp(places.fold,sat(u))
+    wake.material.uniforms.strength.value=.85*sat((1.05-u)*4)
+    reply.material.uniforms.strength.value=.69*n.answer
+    motes.forEach((m,i)=>{
+      const j=i%3,a=2.094*j+i*.24+h.time*2.6
+      const f=u-Math.floor(i/3)*.057
+      m.visible=f>=0&&f<=1
+      if(!m.visible)return
+      const spread=.19+.64*Math.sin(Math.PI*f)
+      m.position.copy(places.tender).lerp(places.fold,f)
+      m.position.x+=spread*Math.cos(a);m.position.y+=spread*Math.sin(a)
+      m.scale.setScalar(.38+.38*Math.sin(Math.PI*f))
+    })
+  }
+}
 export class View{
   constructor(canvas,h){
     const gl=this.gl=new T.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'})
@@ -281,6 +353,8 @@ export class View{
     this.aim=new T.ArrowHelper(v(0,0,-1),v(),2,0xffd78a,.34,.21)
     scene.add(this.aim)
     this.body=swimmer(scene)
+    this.school=shoal(scene,h.nursery)
+    this.stream=feedingStream(scene)
     this.beacon=group(scene)
     const wing=jelly(0x64ffe6,false,1.8)
     for(let s of [-1,1]){
@@ -318,6 +392,7 @@ export class View{
   }
   draw(h,dt,events){
     const g=h.goal(),t=h.time,cam=this.cam
+    U.front.value=h.nursery.front
     U.time.value=t;U.pressure.value=h.pressure
     const tint=cells[h.area][1]
     U.haze.value.lerp(rgb(0x0b344c).lerp(rgb(tint),.11),dt*1.6)
@@ -333,6 +408,8 @@ export class View{
     cam.position.copy(h.p).addScaledVector(offset,distance)
     cam.updateMatrixWorld();this.sky.position.copy(cam.position)
     this.body(h,cam,dt,events)
+    this.school(h,dt)
+    this.stream(h)
     for(const animate of this.organs)animate(h,g)
     this.iron.rotation.y=t*.2
     this.iron.material.uniforms.power.value=h.grain.held?1.9:1
@@ -354,14 +431,14 @@ export class View{
       if(h.cargo===id)s.position.copy(h.p).add(v(Math.sin(2*t)*1.04,.62,Math.cos(t*2)*1.04))
     }
     const fraction=Math.min(1,3.4/Math.max(g.dist,.1))
-    this.beacon.visible=g.dist>4.9&&!h.grain.held
+    this.beacon.visible=g.dist>4.9&&!h.grain.held&&!g.quiet
     this.beacon.position.copy(h.p).lerp(g.pos,fraction).add(v(.54,.62+.23*Math.sin(t*2),.1))
     this.beacon.quaternion.copy(cam.quaternion)
     this.beacon.children[0].rotation.z=.66+.4*Math.sin(t*6)
     this.beacon.children[1].rotation.z=-this.beacon.children[0].rotation.z
     this.flares.forEach((m,i)=>{
       const u=(i/12+t*.25)%1
-      m.visible=g.dist>5&&!h.grain.held
+      m.visible=g.dist>5&&!h.grain.held&&!g.quiet
       if(m.visible){
         m.position.copy(h.p).lerp(g.pos,u).add(v(Math.sin(u*8+t)*.31,Math.sin(u*6)*.5,-.08))
         m.material.uniforms.strength.value=.56*Math.sin(u*Math.PI)

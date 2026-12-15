@@ -24,7 +24,7 @@ function save(){
 function exportLog(){
   const a=document.createElement('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(h.data(),null,2)],{type:'application/json'}))
-  a.download='BLOB_Continuous_Host_01_'+Date.now()+'.json';a.click()
+  a.download='BLOB_Continuous_Host_02_'+Date.now()+'.json';a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),3000)
 }
 let panel='',hand='keys',picked=0,pending=null,confirmReset=false,untilNeutral=false
@@ -62,7 +62,7 @@ function showPanel(){
     const entries=[
       ['WASD / LS','Swim forward, back or sideways'],
       ['Drag / RS','Look and pitch · C rises, Z dives'],
-      ['G / RB','Hold to swim toward the gold marker'],
+      ['G / RB','Reveal the next signal and swim toward it'],
       ['R / R3','Face marker · Shift / L3 boosts'],
       ['X / X','Pulse on release · hold for more reach'],
       ['V / RT','Hold Absorb to draw matter in'],
@@ -256,9 +256,10 @@ function hud(point,k){
   else cue='Hold '+key(act)+(act==='brace'?' to stabilize':' to absorb')
   if(h.planted)cue+='　·　Anchored'
   text('place',cells[h.area][0])
-  text('task',g.text)
-  html('cue',cue)
-  text('note',h.notice);el('note').style.opacity=h.time<h.until?'1':'0'
+  el('mission').hidden=g.quiet
+  text('task',g.quiet?'':g.text)
+  html('cue',g.quiet?'':cue)
+  text('note',h.time<h.until?h.notice:'');el('note').style.opacity=h.time<h.until?'1':'0'
   html('movehint',hand==='pad'?'<span><strong>LS</strong> Swim</span><span><strong>RS</strong> Look</span><span><strong>RB</strong> Follow</span><span><strong>Start</strong> Help</span>':
     '<span><strong>WASD</strong> Swim</span><span><strong>Drag</strong> Look</span><span><strong>G</strong> Follow</span><span><strong>Esc</strong> Controls</span>')
   const visible=h.stage==='choose'||h.route||h.memories.length>0||h.cycles>0
@@ -272,7 +273,7 @@ function hud(point,k){
   el('track').firstElementChild.style.transform='scaleX('+track+')'
   el('reserve').style.transform='scaleX('+h.reserve+')'
   const marker=el('marker'),tag=el('tag')
-  marker.hidden=h.stage==='draw'&&h.meter>.45
+  marker.hidden=g.quiet||h.stage==='draw'&&h.meter>.45
   const frac=innerWidth<620?16:8
   const gap=point.out?0:Math.min(16,4+42/(g.dist+2))
   marker.style.left=Math.max(frac,Math.min(100-frac,point.x))+'%'
@@ -282,7 +283,7 @@ function hud(point,k){
   tag.style.color=point.out?'#e7fff9':''
   for(const id of ['draw','pulse','brace']){
     const btn=el(id)
-    btn.classList.toggle('hint',id===act||(act==='both'&&id!=='pulse')||(['release','cross'].includes(act)&&id==='brace'))
+    btn.classList.toggle('hint',!g.quiet&&(id===act||(act==='both'&&id!=='pulse')||(['release','cross'].includes(act)&&id==='brace')))
     btn.classList.toggle('on',!!k[id]);btn.querySelector('kbd').textContent=map[id]
   }
   el('select').hidden=act!=='select'

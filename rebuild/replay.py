@@ -31,7 +31,7 @@ with sync_playwright() as pl:
      return [get("task"),get("cue"),get("tag"),get("note"),get("place")];
    };
  """)
- p.goto(Path('dist/BLOB_HOST_CORE_01.html').resolve().as_uri())
+ p.goto(Path('dist/BLOB_HOST_CORE_02.html').resolve().as_uri())
  keys=set();state=['']*5;dur=[]
  def setkeys(combo):
   global keys
@@ -70,7 +70,22 @@ with sync_playwright() as pl:
  advance('x',3);advance('xb');advance()
  assert 'drifting' in state[0]
  pulse('Steady');until('gq','Draw the clean');until('gv','Bring the seed')
- until('g','Send a pulse');pulse('Hold steady')
+ # Release assisted swim on delivery. No new input is needed to start the response.
+ for _ in range(90):
+  advance('g')
+  if not state[0]:break
+ assert not state[0] and not state[1] and not state[3]
+ assert p.locator('#marker svg').is_hidden() and p.locator('#mission').is_hidden()
+ advance('',8)
+ capture('wave')
+ advance('',8)
+ capture('answer')
+ assert not state[0] and p.locator('#marker svg').is_hidden()
+ # Leave the signal behind and wait out the help delay before reapproaching.
+ advance('s',11)
+ advance('',48)
+ assert 'Listening Fold' in state[0] and p.locator('#marker svg').is_visible(),state
+ pulse('Hold steady')
  advance('gq',4);advance()
  assert 'early' in state[3] and 'Hold' in state[0],state
  advance('s',8);until('gq','Release Stabilize');advance()
@@ -110,6 +125,9 @@ with sync_playwright() as pl:
  log=json.loads(Path(result.value.path()).read_text())
  assert log['session']['cycles']==1 and log['session']['memories']==['silt','vascular','grave']
  assert log['session']['layout']==[2,2,0]
+ assert sum(e['type']=='tender-fed' for e in log['events'])==1
+ assert sum(e['type']=='fold-beat' for e in log['events'])>=2
+ assert sum(e['type']=='guidance' and e['reason']=='elapsed' for e in log['events'])==1
  assert sum(e['type']=='retry' for e in log['events'])==1
  assert sum(e['type']=='contact' for e in log['events'])==1
  assert sum(e['type']=='launch' for e in log['events'])==1
